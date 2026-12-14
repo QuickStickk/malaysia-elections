@@ -31,6 +31,20 @@ The shared state results files are stored in `data/states/source/`. They origina
 
 The state year selector is based on the source-file coverage for the selected state. A missing year does not mean that no state election occurred; it means a suitable source file has not yet been integrated into this shared explorer. Sabah and Sarawak are loaded through the same shared interface using normalized files in `data/states/history/`. The upstream repository notes that some derived figures may contain discrepancies and can be updated; imports should therefore be independently audited before formal use.
 
+## Gap fill from ElectionData.MY (24 state elections)
+
+The Tindak Malaysia state files stop at 1999 and resume in 2013, and omit Melaka 2021. A coverage audit against the ElectionData.MY MECo candidate-level tables (CC0, derived from Election Commission returns) found exactly 24 state elections missing from the Atlas, and no others:
+
+- the **2004** (21 March) and **2008** (8 March) state elections of all 11 Peninsular states (445 seats each year);
+- the **Melaka 2021** state election (20 November 2021, 28 seats);
+- the **Sarawak 1974** state election (24 August 1974, 48 seats).
+
+Sabah, Singapore and every other Sarawak year already matched MECo's list. For every pre-existing election the seat and candidate counts match MECo, with one difference: Sabah 2008 N.59 Tanjong Batu has a fourth candidate with zero votes in the existing file that MECo omits (the three other candidates' votes add up to the valid total). It is left as it is in the existing source.
+
+The matching rows of `headline_ballots.csv` and `headline_stats.csv` are kept verbatim in `data/states/source/meco-state-gaps-ballots.csv` and `meco-state-gaps-stats.csv`. `scripts/import_meco_state_gaps.py build` writes one normalised file per state, `data/states/history/meco-<state>.json`. The script stops unless, for every contested seat, candidate votes add up to the valid votes, the recorded majority equals the top-two difference, the winner is the unique top vote-getter, the candidate count equals the recorded count, and ballots issued minus rejected minus unreturned equals the valid votes. All 24 elections pass. Uncontested seats (Johor 2004 two, Perak 2004 one, Selangor 2004 and 2008 one each, Kelantan 2008 one) carry no votes, majority, turnout or valid-vote figures. Turnout is ballots issued divided by electorate. A party with no coalition is its own group (DAP in 2004, independents), and coalitions are as MECo labels them (BA in 2004, PR in 2008, PH and PN in 2021).
+
+These files carry **no parliamentary parent** (MECo does not give one) and are **not independently verified against the SPR gazette**. Maps for 2004 and 2008 use the 2003 Peninsular DUN layer and Melaka 2021 the 2018 layer, selected by the usual rule (latest vintage not after the election year); see `data/boundaries/join-thresholds.json` for the reviewed join results.
+
 ## Sabah and Sarawak normalized results
 
 `data/states/history/sabah.json` contains 15 DUN election years from 1967 to 2025, normalized from the earlier Sabah atlas's candidate records (the preserved normalized file is the only copy kept in this repository). Each row preserves the original seat code/name, parent parliamentary seat, winning label, candidate list, votes, turnout and source candidate party/coalition fields.

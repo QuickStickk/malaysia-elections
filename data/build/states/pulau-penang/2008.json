@@ -1,0 +1,1385 @@
+{
+  "schemaVersion": 1,
+  "level": "state",
+  "state": "Pulau Pinang",
+  "year": 2008,
+  "source": "ElectionData.MY MECo (CC0), derived from Election Commission returns",
+  "sourceFile": "history/meco-pulau-penang.json",
+  "sourceUrl": null,
+  "rows": [
+    {
+      "code": "N.01",
+      "name": "PENAGA",
+      "state": "Pulau Pinang",
+      "winner": "BN - UMNO",
+      "group": "BN",
+      "winnerCandidate": "DATO' AZHAR BIN IBRAHIM",
+      "winnerParty": "UMNO",
+      "electorate": 14268,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "USTAZ TAPIUDIN HAMZAH",
+          "party": "PAS",
+          "coalition": "PR",
+          "votes": 5454,
+          "lostDeposit": false
+        },
+        {
+          "name": "DATO' AZHAR BIN IBRAHIM",
+          "party": "UMNO",
+          "coalition": "BN",
+          "votes": 6685,
+          "lostDeposit": false
+        }
+      ],
+      "year": 2008,
+      "sourceSeat": "N.01 Penaga",
+      "majority": 1231,
+      "turnout": 86.31,
+      "validVotes": 12139,
+      "id": "N.01",
+      "auditFlags": []
+    },
+    {
+      "code": "N.02",
+      "name": "BERTAM",
+      "state": "Pulau Pinang",
+      "winner": "BN - UMNO",
+      "group": "BN",
+      "winnerCandidate": "HJH. ZABARIAH BINTI WAHAB",
+      "winnerParty": "UMNO",
+      "electorate": 13660,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "HJH. ZABARIAH BINTI WAHAB",
+          "party": "UMNO",
+          "coalition": "BN",
+          "votes": 6794,
+          "lostDeposit": false
+        },
+        {
+          "name": "NOORSIAH ARSHAD",
+          "party": "PKR",
+          "coalition": "PR",
+          "votes": 4142,
+          "lostDeposit": false
+        }
+      ],
+      "year": 2008,
+      "sourceSeat": "N.02 Bertam",
+      "majority": 2652,
+      "turnout": 82.23,
+      "validVotes": 10936,
+      "id": "N.02",
+      "auditFlags": []
+    },
+    {
+      "code": "N.03",
+      "name": "PINANG TUNGGAL",
+      "state": "Pulau Pinang",
+      "winner": "BN - UMNO",
+      "group": "BN",
+      "winnerCandidate": "DATO' HAJI ROSLAN BIN SAIDIN",
+      "winnerParty": "UMNO",
+      "electorate": 15091,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "HJ. MAHAMAD HASHIM",
+          "party": "PKR",
+          "coalition": "PR",
+          "votes": 4613,
+          "lostDeposit": false
+        },
+        {
+          "name": "DATO' HAJI ROSLAN BIN SAIDIN",
+          "party": "UMNO",
+          "coalition": "BN",
+          "votes": 7848,
+          "lostDeposit": false
+        }
+      ],
+      "year": 2008,
+      "sourceSeat": "N.03 Pinang Tunggal",
+      "majority": 3235,
+      "turnout": 84.7,
+      "validVotes": 12461,
+      "id": "N.03",
+      "auditFlags": []
+    },
+    {
+      "code": "N.04",
+      "name": "PERMATANG BERANGAN",
+      "state": "Pulau Pinang",
+      "winner": "BN - UMNO",
+      "group": "BN",
+      "winnerCandidate": "SHABUDIN BIN YAHAYA",
+      "winnerParty": "UMNO",
+      "electorate": 15174,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "SHABUDIN BIN YAHAYA",
+          "party": "UMNO",
+          "coalition": "BN",
+          "votes": 7295,
+          "lostDeposit": false
+        },
+        {
+          "name": "ARSHAD MD SALLEH",
+          "party": "PAS",
+          "coalition": "PR",
+          "votes": 5310,
+          "lostDeposit": false
+        }
+      ],
+      "year": 2008,
+      "sourceSeat": "N.04 Permatang Berangan",
+      "majority": 1985,
+      "turnout": 84.39,
+      "validVotes": 12605,
+      "id": "N.04",
+      "auditFlags": []
+    },
+    {
+      "code": "N.05",
+      "name": "SUNGAI DUA",
+      "state": "Pulau Pinang",
+      "winner": "BN - UMNO",
+      "group": "BN",
+      "winnerCandidate": "DATO' HAJI JASMIN BIN MOHAMED",
+      "winnerParty": "UMNO",
+      "electorate": 14722,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "USTAZ SALLEH MAN",
+          "party": "PAS",
+          "coalition": "PR",
+          "votes": 5886,
+          "lostDeposit": false
+        },
+        {
+          "name": "DATO' HAJI JASMIN BIN MOHAMED",
+          "party": "UMNO",
+          "coalition": "BN",
+          "votes": 6421,
+          "lostDeposit": false
+        }
+      ],
+      "year": 2008,
+      "sourceSeat": "N.05 Sungai Dua",
+      "majority": 535,
+      "turnout": 84.81,
+      "validVotes": 12307,
+      "id": "N.05",
+      "auditFlags": []
+    },
+    {
+      "code": "N.06",
+      "name": "TELOK AYER TAWAR",
+      "state": "Pulau Pinang",
+      "winner": "BN - UMNO",
+      "group": "BN",
+      "winnerCandidate": "DATO JAHARA BINTI HAMID",
+      "winnerParty": "UMNO",
+      "electorate": 14570,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "NORHAYATI JAAFAR",
+          "party": "PKR",
+          "coalition": "PR",
+          "votes": 5008,
+          "lostDeposit": false
+        },
+        {
+          "name": "DATO JAHARA BINTI HAMID",
+          "party": "UMNO",
+          "coalition": "BN",
+          "votes": 6478,
+          "lostDeposit": false
+        }
+      ],
+      "year": 2008,
+      "sourceSeat": "N.06 Telok Ayer Tawar",
+      "majority": 1470,
+      "turnout": 80.34,
+      "validVotes": 11486,
+      "id": "N.06",
+      "auditFlags": []
+    },
+    {
+      "code": "N.07",
+      "name": "SUNGAI PUYU",
+      "state": "Pulau Pinang",
+      "winner": "PR - DAP",
+      "group": "PR",
+      "winnerCandidate": "PHEE BOON POH",
+      "winnerParty": "DAP",
+      "electorate": 20708,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "TEH LAY CHENG",
+          "party": "MCA",
+          "coalition": "BN",
+          "votes": 3824,
+          "lostDeposit": false
+        },
+        {
+          "name": "PHEE BOON POH",
+          "party": "DAP",
+          "coalition": "PR",
+          "votes": 13025,
+          "lostDeposit": false
+        }
+      ],
+      "year": 2008,
+      "sourceSeat": "N.07 Sungai Puyu",
+      "majority": 9201,
+      "turnout": 82.39,
+      "validVotes": 16849,
+      "id": "N.07",
+      "auditFlags": []
+    },
+    {
+      "code": "N.08",
+      "name": "BAGAN JERMAL",
+      "state": "Pulau Pinang",
+      "winner": "PR - DAP",
+      "group": "PR",
+      "winnerCandidate": "LIM HOCK SENG",
+      "winnerParty": "DAP",
+      "electorate": 21483,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "OOI CHUAN AIK",
+          "party": "MCA",
+          "coalition": "BN",
+          "votes": 5226,
+          "lostDeposit": false
+        },
+        {
+          "name": "LIM HOCK SENG",
+          "party": "DAP",
+          "coalition": "PR",
+          "votes": 11099,
+          "lostDeposit": false
+        }
+      ],
+      "year": 2008,
+      "sourceSeat": "N.08 Bagan Jermal",
+      "majority": 5873,
+      "turnout": 77.17,
+      "validVotes": 16325,
+      "id": "N.08",
+      "auditFlags": []
+    },
+    {
+      "code": "N.09",
+      "name": "BAGAN DALAM",
+      "state": "Pulau Pinang",
+      "winner": "PR - DAP",
+      "group": "PR",
+      "winnerCandidate": "A. TANASEKHARAN",
+      "winnerParty": "DAP",
+      "electorate": 17194,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "PK. SUBBAIYAH",
+          "party": "MIC",
+          "coalition": "BN",
+          "votes": 4669,
+          "lostDeposit": false
+        },
+        {
+          "name": "A. TANASEKHARAN",
+          "party": "DAP",
+          "coalition": "PR",
+          "votes": 7601,
+          "lostDeposit": false
+        }
+      ],
+      "year": 2008,
+      "sourceSeat": "N.09 Bagan Dalam",
+      "majority": 2932,
+      "turnout": 73.19,
+      "validVotes": 12270,
+      "id": "N.09",
+      "auditFlags": []
+    },
+    {
+      "code": "N.10",
+      "name": "SEBERANG JAYA",
+      "state": "Pulau Pinang",
+      "winner": "BN - UMNO",
+      "group": "BN",
+      "winnerCandidate": "DATUK ARIF SHAH BIN OMAR SHAH",
+      "winnerParty": "UMNO",
+      "electorate": 22678,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "DATUK ARIF SHAH BIN OMAR SHAH",
+          "party": "UMNO",
+          "coalition": "BN",
+          "votes": 9395,
+          "lostDeposit": false
+        },
+        {
+          "name": "RAMLI BULAT",
+          "party": "PKR",
+          "coalition": "PR",
+          "votes": 8862,
+          "lostDeposit": false
+        }
+      ],
+      "year": 2008,
+      "sourceSeat": "N.10 Seberang Jaya",
+      "majority": 533,
+      "turnout": 81.54,
+      "validVotes": 18257,
+      "id": "N.10",
+      "auditFlags": []
+    },
+    {
+      "code": "N.11",
+      "name": "PERMATANG PASIR",
+      "state": "Pulau Pinang",
+      "winner": "PR - PAS",
+      "group": "PR",
+      "winnerCandidate": "MOHD. HAMDAN ABD. RAHMAN",
+      "winnerParty": "PAS",
+      "electorate": 20350,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "AHMAD SAHAR SHUIB",
+          "party": "UMNO",
+          "coalition": "BN",
+          "votes": 5571,
+          "lostDeposit": false
+        },
+        {
+          "name": "MOHD. HAMDAN ABD. RAHMAN",
+          "party": "PAS",
+          "coalition": "PR",
+          "votes": 11004,
+          "lostDeposit": false
+        }
+      ],
+      "year": 2008,
+      "sourceSeat": "N.11 Permatang Pasir",
+      "majority": 5433,
+      "turnout": 82.57,
+      "validVotes": 16575,
+      "id": "N.11",
+      "auditFlags": []
+    },
+    {
+      "code": "N.12",
+      "name": "PENANTI",
+      "state": "Pulau Pinang",
+      "winner": "PR - PKR",
+      "group": "PR",
+      "winnerCandidate": "MOHAMMAD FAIRUS",
+      "winnerParty": "PKR",
+      "electorate": 15421,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "DATO' HAJI ABDUL JALIL BIN ABDUL MAJID",
+          "party": "UMNO",
+          "coalition": "BN",
+          "votes": 5127,
+          "lostDeposit": false
+        },
+        {
+          "name": "MOHAMMAD FAIRUS",
+          "party": "PKR",
+          "coalition": "PR",
+          "votes": 7346,
+          "lostDeposit": false
+        }
+      ],
+      "year": 2008,
+      "sourceSeat": "N.12 Penanti",
+      "majority": 2219,
+      "turnout": 82.13,
+      "validVotes": 12473,
+      "id": "N.12",
+      "auditFlags": []
+    },
+    {
+      "code": "N.13",
+      "name": "BERAPIT",
+      "state": "Pulau Pinang",
+      "winner": "PR - DAP",
+      "group": "PR",
+      "winnerCandidate": "ONG KOK FOOI",
+      "winnerParty": "DAP",
+      "electorate": 19895,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "LAU CHIEK TUAN",
+          "party": "MCA",
+          "coalition": "BN",
+          "votes": 5314,
+          "lostDeposit": false
+        },
+        {
+          "name": "ONG KOK FOOI",
+          "party": "DAP",
+          "coalition": "PR",
+          "votes": 10006,
+          "lostDeposit": false
+        }
+      ],
+      "year": 2008,
+      "sourceSeat": "N.13 Berapit",
+      "majority": 4692,
+      "turnout": 78.06,
+      "validVotes": 15320,
+      "id": "N.13",
+      "auditFlags": []
+    },
+    {
+      "code": "N.14",
+      "name": "MACHANG BUBUK",
+      "state": "Pulau Pinang",
+      "winner": "PR - PKR",
+      "group": "PR",
+      "winnerCandidate": "TAN HOCK LEONG",
+      "winnerParty": "PKR",
+      "electorate": 22424,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "LEE KAH CHOON",
+          "party": "GERAKAN",
+          "coalition": "BN",
+          "votes": 6922,
+          "lostDeposit": false
+        },
+        {
+          "name": "TAN HOCK LEONG",
+          "party": "PKR",
+          "coalition": "PR",
+          "votes": 11002,
+          "lostDeposit": false
+        }
+      ],
+      "year": 2008,
+      "sourceSeat": "N.14 Machang Bubuk",
+      "majority": 4080,
+      "turnout": 81.52,
+      "validVotes": 17924,
+      "id": "N.14",
+      "auditFlags": []
+    },
+    {
+      "code": "N.15",
+      "name": "PADANG LALANG",
+      "state": "Pulau Pinang",
+      "winner": "PR - DAP",
+      "group": "PR",
+      "winnerCandidate": "TAN CHEONG HENG",
+      "winnerParty": "DAP",
+      "electorate": 21761,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "TAN TEIK CHENG (TAN THEIK CHENG)",
+          "party": "MCA",
+          "coalition": "BN",
+          "votes": 6279,
+          "lostDeposit": false
+        },
+        {
+          "name": "TAN CHEONG HENG",
+          "party": "DAP",
+          "coalition": "PR",
+          "votes": 10520,
+          "lostDeposit": false
+        }
+      ],
+      "year": 2008,
+      "sourceSeat": "N.15 Padang Lalang",
+      "majority": 4241,
+      "turnout": 78.16,
+      "validVotes": 16799,
+      "id": "N.15",
+      "auditFlags": []
+    },
+    {
+      "code": "N.16",
+      "name": "PERAI",
+      "state": "Pulau Pinang",
+      "winner": "PR - DAP",
+      "group": "PR",
+      "winnerCandidate": "P. RAMASAMY",
+      "winnerParty": "DAP",
+      "electorate": 14175,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "P. RAMASAMY",
+          "party": "DAP",
+          "coalition": "PR",
+          "votes": 7668,
+          "lostDeposit": false
+        },
+        {
+          "name": "R. ULAGANATHAN",
+          "party": "INDEPENDENT",
+          "coalition": null,
+          "votes": 311,
+          "lostDeposit": true
+        },
+        {
+          "name": "L. KRISHNAN",
+          "party": "MIC",
+          "coalition": "BN",
+          "votes": 2492,
+          "lostDeposit": false
+        }
+      ],
+      "year": 2008,
+      "sourceSeat": "N.16 Perai",
+      "majority": 5176,
+      "turnout": 75.14,
+      "validVotes": 10471,
+      "id": "N.16",
+      "auditFlags": []
+    },
+    {
+      "code": "N.17",
+      "name": "BUKIT TENGAH",
+      "state": "Pulau Pinang",
+      "winner": "PR - PKR",
+      "group": "PR",
+      "winnerCandidate": "ONG CHIN WEN",
+      "winnerParty": "PKR",
+      "electorate": 14995,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "NG SIEW LAI",
+          "party": "GERAKAN",
+          "coalition": "BN",
+          "votes": 4832,
+          "lostDeposit": false
+        },
+        {
+          "name": "ONG CHIN WEN",
+          "party": "PKR",
+          "coalition": "PR",
+          "votes": 6736,
+          "lostDeposit": false
+        }
+      ],
+      "year": 2008,
+      "sourceSeat": "N.17 Bukit Tengah",
+      "majority": 1904,
+      "turnout": 78.93,
+      "validVotes": 11568,
+      "id": "N.17",
+      "auditFlags": []
+    },
+    {
+      "code": "N.18",
+      "name": "BUKIT TAMBUN",
+      "state": "Pulau Pinang",
+      "winner": "PR - PKR",
+      "group": "PR",
+      "winnerCandidate": "LAW CHOO KIANG",
+      "winnerParty": "PKR",
+      "electorate": 18208,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "HUAN CHENG GUAN",
+          "party": "GERAKAN",
+          "coalition": "BN",
+          "votes": 4726,
+          "lostDeposit": false
+        },
+        {
+          "name": "LAW CHOO KIANG",
+          "party": "PKR",
+          "coalition": "PR",
+          "votes": 9855,
+          "lostDeposit": false
+        }
+      ],
+      "year": 2008,
+      "sourceSeat": "N.18 Bukit Tambun",
+      "majority": 5129,
+      "turnout": 81.41,
+      "validVotes": 14581,
+      "id": "N.18",
+      "auditFlags": []
+    },
+    {
+      "code": "N.19",
+      "name": "JAWI",
+      "state": "Pulau Pinang",
+      "winner": "PR - DAP",
+      "group": "PR",
+      "winnerCandidate": "TAN BENG HUAT",
+      "winnerParty": "DAP",
+      "electorate": 20167,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "TAN BENG HUAT",
+          "party": "DAP",
+          "coalition": "PR",
+          "votes": 9739,
+          "lostDeposit": false
+        },
+        {
+          "name": "TAN CHENG LIANG",
+          "party": "MCA",
+          "coalition": "BN",
+          "votes": 5949,
+          "lostDeposit": false
+        }
+      ],
+      "year": 2008,
+      "sourceSeat": "N.19 Jawi",
+      "majority": 3790,
+      "turnout": 79.84,
+      "validVotes": 15688,
+      "id": "N.19",
+      "auditFlags": []
+    },
+    {
+      "code": "N.20",
+      "name": "SUNGAI BAKAP",
+      "state": "Pulau Pinang",
+      "winner": "PR - PKR",
+      "group": "PR",
+      "winnerCandidate": "MAKTAR BIN HJ. SHAPEE (HJ. MOKHTAR SHAFIE)",
+      "winnerParty": "PKR",
+      "electorate": 15026,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "MAKTAR BIN HJ. SHAPEE (HJ. MOKHTAR SHAFIE)",
+          "party": "PKR",
+          "coalition": "PR",
+          "votes": 6976,
+          "lostDeposit": false
+        },
+        {
+          "name": "DATO' SERI ABDUL RASHID ABDULLAH",
+          "party": "UMNO",
+          "coalition": "BN",
+          "votes": 4909,
+          "lostDeposit": false
+        }
+      ],
+      "year": 2008,
+      "sourceSeat": "N.20 Sungai Bakap",
+      "majority": 2067,
+      "turnout": 80.44,
+      "validVotes": 11885,
+      "id": "N.20",
+      "auditFlags": []
+    },
+    {
+      "code": "N.21",
+      "name": "SUNGAI ACHEH",
+      "state": "Pulau Pinang",
+      "winner": "BN - UMNO",
+      "group": "BN",
+      "winnerCandidate": "DATO' MAHMUD BIN ZAKARIA",
+      "winnerParty": "UMNO",
+      "electorate": 12347,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "DATO' MAHMUD BIN ZAKARIA",
+          "party": "UMNO",
+          "coalition": "BN",
+          "votes": 5011,
+          "lostDeposit": false
+        },
+        {
+          "name": "DR. AZHAR DATUK HJ. AHAMAD",
+          "party": "PKR",
+          "coalition": "PR",
+          "votes": 4761,
+          "lostDeposit": false
+        }
+      ],
+      "year": 2008,
+      "sourceSeat": "N.21 Sungai Acheh",
+      "majority": 250,
+      "turnout": 80.5,
+      "validVotes": 9772,
+      "id": "N.21",
+      "auditFlags": []
+    },
+    {
+      "code": "N.22",
+      "name": "TANJONG BUNGA",
+      "state": "Pulau Pinang",
+      "winner": "PR - DAP",
+      "group": "PR",
+      "winnerCandidate": "TEH YEE CHEU",
+      "winnerParty": "DAP",
+      "electorate": 16910,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "TEH YEE CHEU",
+          "party": "DAP",
+          "coalition": "PR",
+          "votes": 7021,
+          "lostDeposit": false
+        },
+        {
+          "name": "CHIA LOONG THYE",
+          "party": "GERAKAN",
+          "coalition": "BN",
+          "votes": 5086,
+          "lostDeposit": false
+        }
+      ],
+      "year": 2008,
+      "sourceSeat": "N.22 Tanjong Bunga",
+      "majority": 1935,
+      "turnout": 73.09,
+      "validVotes": 12107,
+      "id": "N.22",
+      "auditFlags": []
+    },
+    {
+      "code": "N.23",
+      "name": "AIR PUTIH",
+      "state": "Pulau Pinang",
+      "winner": "PR - DAP",
+      "group": "PR",
+      "winnerCandidate": "LIM GUAN ENG",
+      "winnerParty": "DAP",
+      "electorate": 12454,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "LIM GUAN ENG",
+          "party": "DAP",
+          "coalition": "PR",
+          "votes": 6601,
+          "lostDeposit": false
+        },
+        {
+          "name": "TAN YOK CHENG",
+          "party": "MCA",
+          "coalition": "BN",
+          "votes": 2540,
+          "lostDeposit": false
+        }
+      ],
+      "year": 2008,
+      "sourceSeat": "N.23 Air Putih",
+      "majority": 4061,
+      "turnout": 74.58,
+      "validVotes": 9141,
+      "id": "N.23",
+      "auditFlags": []
+    },
+    {
+      "code": "N.24",
+      "name": "KEBUN BUNGA",
+      "state": "Pulau Pinang",
+      "winner": "PR - PKR",
+      "group": "PR",
+      "winnerCandidate": "JASON ONG KHAN LEE",
+      "winnerParty": "PKR",
+      "electorate": 18458,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "JASON ONG KHAN LEE",
+          "party": "PKR",
+          "coalition": "PR",
+          "votes": 8307,
+          "lostDeposit": false
+        },
+        {
+          "name": "QUAH KOOI HEONG",
+          "party": "GERAKAN",
+          "coalition": "BN",
+          "votes": 5182,
+          "lostDeposit": false
+        }
+      ],
+      "year": 2008,
+      "sourceSeat": "N.24 Kebun Bunga",
+      "majority": 3125,
+      "turnout": 74.34,
+      "validVotes": 13489,
+      "id": "N.24",
+      "auditFlags": []
+    },
+    {
+      "code": "N.25",
+      "name": "PULAU TIKUS",
+      "state": "Pulau Pinang",
+      "winner": "PR - DAP",
+      "group": "PR",
+      "winnerCandidate": "KOAY TENG HAI",
+      "winnerParty": "DAP",
+      "electorate": 16723,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "KOAY TENG HAI",
+          "party": "DAP",
+          "coalition": "PR",
+          "votes": 6649,
+          "lostDeposit": false
+        },
+        {
+          "name": "DR TENG HOCK NAN",
+          "party": "GERAKAN",
+          "coalition": "BN",
+          "votes": 4935,
+          "lostDeposit": false
+        }
+      ],
+      "year": 2008,
+      "sourceSeat": "N.25 Pulau Tikus",
+      "majority": 1714,
+      "turnout": 70.36,
+      "validVotes": 11584,
+      "id": "N.25",
+      "auditFlags": []
+    },
+    {
+      "code": "N.26",
+      "name": "PADANG KOTA",
+      "state": "Pulau Pinang",
+      "winner": "PR - DAP",
+      "group": "PR",
+      "winnerCandidate": "CHOW KON YEOW",
+      "winnerParty": "DAP",
+      "electorate": 16704,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "TENG CHANG YEOW",
+          "party": "GERAKAN",
+          "coalition": "BN",
+          "votes": 4788,
+          "lostDeposit": false
+        },
+        {
+          "name": "CHOW KON YEOW",
+          "party": "DAP",
+          "coalition": "PR",
+          "votes": 6449,
+          "lostDeposit": false
+        }
+      ],
+      "year": 2008,
+      "sourceSeat": "N.26 Padang Kota",
+      "majority": 1661,
+      "turnout": 68.89,
+      "validVotes": 11237,
+      "id": "N.26",
+      "auditFlags": []
+    },
+    {
+      "code": "N.27",
+      "name": "PENGKALAN KOTA",
+      "state": "Pulau Pinang",
+      "winner": "PR - DAP",
+      "group": "PR",
+      "winnerCandidate": "LAU KENG EE",
+      "winnerParty": "DAP",
+      "electorate": 19508,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "LEE HACK TEIK",
+          "party": "MCA",
+          "coalition": "BN",
+          "votes": 4708,
+          "lostDeposit": false
+        },
+        {
+          "name": "LAU KENG EE",
+          "party": "DAP",
+          "coalition": "PR",
+          "votes": 10185,
+          "lostDeposit": false
+        }
+      ],
+      "year": 2008,
+      "sourceSeat": "N.27 Pengkalan Kota",
+      "majority": 5477,
+      "turnout": 77.35,
+      "validVotes": 14893,
+      "id": "N.27",
+      "auditFlags": []
+    },
+    {
+      "code": "N.28",
+      "name": "KOMTAR",
+      "state": "Pulau Pinang",
+      "winner": "PR - DAP",
+      "group": "PR",
+      "winnerCandidate": "NG WEI AIK",
+      "winnerParty": "DAP",
+      "electorate": 16976,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "NG WEI AIK",
+          "party": "DAP",
+          "coalition": "PR",
+          "votes": 7610,
+          "lostDeposit": false
+        },
+        {
+          "name": "LIM GIM SOON",
+          "party": "MCA",
+          "coalition": "BN",
+          "votes": 4282,
+          "lostDeposit": false
+        }
+      ],
+      "year": 2008,
+      "sourceSeat": "N.28 Komtar",
+      "majority": 3328,
+      "turnout": 71.48,
+      "validVotes": 11892,
+      "id": "N.28",
+      "auditFlags": []
+    },
+    {
+      "code": "N.29",
+      "name": "DATOK KERAMAT",
+      "state": "Pulau Pinang",
+      "winner": "PR - DAP",
+      "group": "PR",
+      "winnerCandidate": "JAGDEEP SINGH DEO",
+      "winnerParty": "DAP",
+      "electorate": 19588,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "JAGDEEP SINGH DEO",
+          "party": "DAP",
+          "coalition": "PR",
+          "votes": 7995,
+          "lostDeposit": false
+        },
+        {
+          "name": "ONG THEAN LYE",
+          "party": "GERAKAN",
+          "coalition": "BN",
+          "votes": 6140,
+          "lostDeposit": false
+        }
+      ],
+      "year": 2008,
+      "sourceSeat": "N.29 Datok Keramat",
+      "majority": 1855,
+      "turnout": 73.74,
+      "validVotes": 14135,
+      "id": "N.29",
+      "auditFlags": []
+    },
+    {
+      "code": "N.30",
+      "name": "SUNGAI PINANG",
+      "state": "Pulau Pinang",
+      "winner": "PR - DAP",
+      "group": "PR",
+      "winnerCandidate": "KOID TENG GUAN",
+      "winnerParty": "DAP",
+      "electorate": 19368,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "KOID TENG GUAN",
+          "party": "DAP",
+          "coalition": "PR",
+          "votes": 8305,
+          "lostDeposit": false
+        },
+        {
+          "name": "BADRUL ZAMAN",
+          "party": "INDEPENDENT",
+          "coalition": null,
+          "votes": 449,
+          "lostDeposit": true
+        },
+        {
+          "name": "LOOI SWEE CHEANG",
+          "party": "GERAKAN",
+          "coalition": "BN",
+          "votes": 5611,
+          "lostDeposit": false
+        }
+      ],
+      "year": 2008,
+      "sourceSeat": "N.30 Sungai Pinang",
+      "majority": 2694,
+      "turnout": 75.4,
+      "validVotes": 14365,
+      "id": "N.30",
+      "auditFlags": []
+    },
+    {
+      "code": "N.31",
+      "name": "BATU LANCANG",
+      "state": "Pulau Pinang",
+      "winner": "PR - DAP",
+      "group": "PR",
+      "winnerCandidate": "LAW HENG KIANG",
+      "winnerParty": "DAP",
+      "electorate": 22225,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "NG FOOK ON",
+          "party": "GERAKAN",
+          "coalition": "BN",
+          "votes": 5200,
+          "lostDeposit": false
+        },
+        {
+          "name": "LAW HENG KIANG",
+          "party": "DAP",
+          "coalition": "PR",
+          "votes": 11945,
+          "lostDeposit": false
+        }
+      ],
+      "year": 2008,
+      "sourceSeat": "N.31 Batu Lancang",
+      "majority": 6745,
+      "turnout": 77.92,
+      "validVotes": 17145,
+      "id": "N.31",
+      "auditFlags": []
+    },
+    {
+      "code": "N.32",
+      "name": "SERI DELIMA",
+      "state": "Pulau Pinang",
+      "winner": "PR - DAP",
+      "group": "PR",
+      "winnerCandidate": "R.S.N. RAYER",
+      "winnerParty": "DAP",
+      "electorate": 20510,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "R.S.N. RAYER",
+          "party": "DAP",
+          "coalition": "PR",
+          "votes": 8402,
+          "lostDeposit": false
+        },
+        {
+          "name": "LOH NAM HOOI",
+          "party": "MCA",
+          "coalition": "BN",
+          "votes": 6274,
+          "lostDeposit": false
+        }
+      ],
+      "year": 2008,
+      "sourceSeat": "N.32 Seri Delima",
+      "majority": 2128,
+      "turnout": 72.72,
+      "validVotes": 14676,
+      "id": "N.32",
+      "auditFlags": []
+    },
+    {
+      "code": "N.33",
+      "name": "AIR ITAM",
+      "state": "Pulau Pinang",
+      "winner": "PR - DAP",
+      "group": "PR",
+      "winnerCandidate": "WONG HON WAI",
+      "winnerParty": "DAP",
+      "electorate": 16721,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "WONG HON WAI",
+          "party": "DAP",
+          "coalition": "PR",
+          "votes": 7401,
+          "lostDeposit": false
+        },
+        {
+          "name": "CHEANG CHEE GOOI",
+          "party": "GERAKAN",
+          "coalition": "BN",
+          "votes": 4674,
+          "lostDeposit": false
+        }
+      ],
+      "year": 2008,
+      "sourceSeat": "N.33 Air Itam",
+      "majority": 2727,
+      "turnout": 73.32,
+      "validVotes": 12075,
+      "id": "N.33",
+      "auditFlags": []
+    },
+    {
+      "code": "N.34",
+      "name": "PAYA TERUBONG",
+      "state": "Pulau Pinang",
+      "winner": "PR - DAP",
+      "group": "PR",
+      "winnerCandidate": "YEOH SOON HIN",
+      "winnerParty": "DAP",
+      "electorate": 28383,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "YEOH SOON HIN",
+          "party": "DAP",
+          "coalition": "PR",
+          "votes": 16848,
+          "lostDeposit": false
+        },
+        {
+          "name": "KOH WAN LEONG",
+          "party": "MCA",
+          "coalition": "BN",
+          "votes": 5727,
+          "lostDeposit": false
+        }
+      ],
+      "year": 2008,
+      "sourceSeat": "N.34 Paya Terubong",
+      "majority": 11121,
+      "turnout": 80.44,
+      "validVotes": 22575,
+      "id": "N.34",
+      "auditFlags": []
+    },
+    {
+      "code": "N.35",
+      "name": "BATU UBAN",
+      "state": "Pulau Pinang",
+      "winner": "PR - PKR",
+      "group": "PR",
+      "winnerCandidate": "RAVEETHARAN",
+      "winnerParty": "PKR",
+      "electorate": 21483,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "RAVEETHARAN",
+          "party": "PKR",
+          "coalition": "PR",
+          "votes": 8099,
+          "lostDeposit": false
+        },
+        {
+          "name": "GOH KHENG SNEAH",
+          "party": "GERAKAN",
+          "coalition": "BN",
+          "votes": 7830,
+          "lostDeposit": false
+        }
+      ],
+      "year": 2008,
+      "sourceSeat": "N.35 Batu Uban",
+      "majority": 269,
+      "turnout": 75.47,
+      "validVotes": 15929,
+      "id": "N.35",
+      "auditFlags": []
+    },
+    {
+      "code": "N.36",
+      "name": "PANTAI JEREJAK",
+      "state": "Pulau Pinang",
+      "winner": "PR - PKR",
+      "group": "PR",
+      "winnerCandidate": "SIM TZE TZIN",
+      "winnerParty": "PKR",
+      "electorate": 17445,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "WONG MUN HOE",
+          "party": "GERAKAN",
+          "coalition": "BN",
+          "votes": 5732,
+          "lostDeposit": false
+        },
+        {
+          "name": "SIM TZE TZIN",
+          "party": "PKR",
+          "coalition": "PR",
+          "votes": 6987,
+          "lostDeposit": false
+        }
+      ],
+      "year": 2008,
+      "sourceSeat": "N.36 Pantai Jerejak",
+      "majority": 1255,
+      "turnout": 74.01,
+      "validVotes": 12719,
+      "id": "N.36",
+      "auditFlags": []
+    },
+    {
+      "code": "N.37",
+      "name": "BATU MAUNG",
+      "state": "Pulau Pinang",
+      "winner": "PR - PKR",
+      "group": "PR",
+      "winnerCandidate": "ABDUL MALIK KASSIM",
+      "winnerParty": "PKR",
+      "electorate": 21785,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "ABDUL MALIK KASSIM",
+          "party": "PKR",
+          "coalition": "PR",
+          "votes": 9768,
+          "lostDeposit": false
+        },
+        {
+          "name": "NORMAN BIN ZAHALAN",
+          "party": "UMNO",
+          "coalition": "BN",
+          "votes": 7103,
+          "lostDeposit": false
+        }
+      ],
+      "year": 2008,
+      "sourceSeat": "N.37 Batu Maung",
+      "majority": 2665,
+      "turnout": 79.2,
+      "validVotes": 16871,
+      "id": "N.37",
+      "auditFlags": []
+    },
+    {
+      "code": "N.38",
+      "name": "BAYAN LEPAS",
+      "state": "Pulau Pinang",
+      "winner": "BN - UMNO",
+      "group": "BN",
+      "winnerCandidate": "SYED AMERRUDDIN BIN SYED AHMAD",
+      "winnerParty": "UMNO",
+      "electorate": 16377,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "CIKGU ASNAH HASHIM",
+          "party": "PAS",
+          "coalition": "PR",
+          "votes": 6164,
+          "lostDeposit": false
+        },
+        {
+          "name": "SYED AMERRUDDIN BIN SYED AHMAD",
+          "party": "UMNO",
+          "coalition": "BN",
+          "votes": 6563,
+          "lostDeposit": false
+        }
+      ],
+      "year": 2008,
+      "sourceSeat": "N.38 Bayan Lepas",
+      "majority": 399,
+      "turnout": 79.2,
+      "validVotes": 12727,
+      "id": "N.38",
+      "auditFlags": []
+    },
+    {
+      "code": "N.39",
+      "name": "PULAU BETONG",
+      "state": "Pulau Pinang",
+      "winner": "BN - UMNO",
+      "group": "BN",
+      "winnerCandidate": "SR. HJ. MUHAMAD FARID SAAD",
+      "winnerParty": "UMNO",
+      "electorate": 12500,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "SR. HJ. MUHAMAD FARID SAAD",
+          "party": "UMNO",
+          "coalition": "BN",
+          "votes": 4990,
+          "lostDeposit": false
+        },
+        {
+          "name": "DR MANSOR OTHMAN",
+          "party": "PKR",
+          "coalition": "PR",
+          "votes": 4696,
+          "lostDeposit": false
+        }
+      ],
+      "year": 2008,
+      "sourceSeat": "N.39 Pulau Betong",
+      "majority": 294,
+      "turnout": 78.78,
+      "validVotes": 9686,
+      "id": "N.39",
+      "auditFlags": []
+    },
+    {
+      "code": "N.40",
+      "name": "TELOK BAHANG",
+      "state": "Pulau Pinang",
+      "winner": "BN - UMNO",
+      "group": "BN",
+      "winnerCandidate": "DR. HILMI BIN YAHAYA",
+      "winnerParty": "UMNO",
+      "electorate": 10888,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "DR. HILMI BIN YAHAYA",
+          "party": "UMNO",
+          "coalition": "BN",
+          "votes": 4434,
+          "lostDeposit": false
+        },
+        {
+          "name": "ABDUL HALIM BIN HUSSAIN",
+          "party": "PKR",
+          "coalition": "PR",
+          "votes": 3969,
+          "lostDeposit": false
+        }
+      ],
+      "year": 2008,
+      "sourceSeat": "N.40 Telok Bahang",
+      "majority": 465,
+      "turnout": 78.66,
+      "validVotes": 8403,
+      "id": "N.40",
+      "auditFlags": []
+    }
+  ]
+}

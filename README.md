@@ -50,5 +50,6 @@ pip install -r requirements-dev.txt && python3 test/smoke.py _site   # headless-
 - Results are **source imports, not audited official returns**. Seats the build flags show a visible warning on the seat card; nothing is silently corrected.
 - Boundaries changed between elections. Results are only drawn on a boundary layer in force at the time, by code, or by a documented exact-name rule for a few early years. Everything else stays grey, and the seat is still in the list.
 - "Won by a different party" compares seats whose name appears once in both elections; coalition renames do not count. A seat held by a party that changed its name will show as changed. This is a guide, not a count.
+- The 2004 and 2008 Peninsular state elections, Melaka 2021 and Sarawak 1974 come from the same MECo tables and are likewise not checked against the SPR gazette; they have no parliamentary-parent link. See `methodology/data-sources.md`.
 - By-elections are not included. The 13th Sarawak state election (12 December 2026) is included from the ElectionData.MY MECo tables (CC0), reconciled to published totals but not checked against the SPR gazette; see `methodology/data-sources.md`.
 - Licensing of the source results is unresolved for some datasets; read [DATA_LICENSE.md](DATA_LICENSE.md) before reusing them.
