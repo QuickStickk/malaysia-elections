@@ -529,6 +529,10 @@ class NumericParsingTests(unittest.TestCase):
         self.assertEqual(parse_number("   "), (None, "empty"))
         self.assertEqual(parse_number(None), (None, "empty"))
         self.assertEqual(parse_number("N/A"), (None, "empty"))
+        self.assertEqual(parse_number("80 %"), (80, "ok"))
+        for bad in ("80%%", "8%0", "%80", "%", "5%5%"):
+            with self.subTest(value=bad):
+                self.assertEqual(parse_number(bad), (None, "malformed" if bad != "%" else "malformed"))
         self.assertEqual(parse_number("12x4"), (None, "malformed"))
         self.assertEqual(parse_number("12,345,678"), (12345678, "ok"))
         for bad in ("1,23", "1,2345", ",123", "12,34,567", "1,234,5"):
