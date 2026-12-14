@@ -1298,7 +1298,7 @@
     "name": "Sarawak",
     "slug": "sarawak",
     "status": "results",
-    "summary": "11 election years · 1969–2021 · includes the first direct state election (polling staggered across 1969–1970), original DUN-seat results and predecessor links.",
+    "summary": "12 election years · 1969–2026 · includes the first direct state election (polling staggered across 1969–1970), original DUN-seat results and predecessor links.",
     "datasets": [
       {
         "key": "1969",
@@ -1376,6 +1376,14 @@
         "label": "2021 Sarawak State Election",
         "file": "history/sarawak.json",
         "format": "json"
+      },
+      {
+        "key": "2026",
+        "year": 2026,
+        "label": "2026 Sarawak State Election",
+        "file": "history/sarawak-2026.json",
+        "format": "json",
+        "source": "ElectionData.MY MECo (CC0), derived from Election Commission returns"
       }
     ],
     "detailAtlasUrl": "./states/sarawak/index.html",

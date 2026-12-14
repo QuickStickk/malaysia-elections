@@ -79,7 +79,12 @@ def parse_number(value: Any) -> tuple[int | float | None, str]:
     original = str(value).strip()
     if not original or original.upper() in UNAVAILABLE_MARKERS:
         return None, "empty"
-    text = original.replace("%", "").strip()
+    text = original
+    # At most one "%", and only as the final character: "80%%" and "8%0" are malformed.
+    if text.endswith("%"):
+        text = text[:-1].rstrip()
+    if "%" in text:
+        return None, "malformed"
     # Thousands separators must be well formed ("1,234" or "12,345,678"); "1,23" is
     # malformed, not 123.
     if "," in text:
