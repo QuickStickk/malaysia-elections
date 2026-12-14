@@ -10,7 +10,7 @@ The upstream data lake publishes both GeoJSON and TopoJSON. The build pipeline d
 https://lake.electiondata.my/maps/delimitations/{region}_{year}_{type}.topojson
 ```
 
-where `type` is `parlimen` or `dun`. These source maps are marked CC0 by ElectionData.MY. The generated snapshots are content-hash named under `data/boundaries/assets/` and are copied into the Pages artifact. The application decodes TopoJSON locally (`js/topo.js`) and draws it as SVG; there is no mapping library and no tile server.
+where `type` is `parlimen` or `dun`. These source maps are marked CC0 by ElectionData.MY. The generated snapshots are content-hash named under `data/boundaries/assets/` and are copied into the Pages artifact. The application decodes TopoJSON locally (`js/topojson.js`) and draws it as SVG; there is no mapping library and no tile server.
 
 ### Parliamentary boundaries
 
@@ -47,13 +47,13 @@ Parliamentary results are joined per region. Kuala Lumpur and Putrajaya (written
 5. For the Peninsular state elections in 1959, 1964 and 1969, and the Sabah DUN elections in 1967 and 1971, source DUN codes do not directly correspond to the selected boundary layer's codes. For these specific years only, the app permits an exact, unique DUN-seat-name match within the same state. The match is accepted only when the boundary seat name is unique in that state's layer and the result name is unique in that state's selected results. No seat-number or fuzzy-name inference is used.
 6. Colour only a polygon that has a direct code match or one of the documented exact-name matches above. Unmatched polygons remain neutral.
 7. Do not add or prorate votes across predecessor constituencies to fabricate totals for later boundaries.
-8. Retain predecessor-seat analysis in the detail panel. It explains how a modern seat relates to older seats, but is not a substitute for an election-year map.
+8. Successor links (for example BN to GPS in Sarawak) are used only to relabel coalitions when two elections are compared. The app does not show predecessor-seat lineage for individual constituencies.
 
 ### Audited legacy DUN-name joins
 
-A comparison of the Tindak Malaysia source CSVs with the MECo 1958 Peninsular DUN boundary layer found unique exact seat-name matches for 277 of 282 seats in 1959, 276 of 282 in 1964, and 276 of 282 in the Peninsular portion of 1969. The shared explorer now uses this strict fallback only for those three election years. Seats with spelling or historical naming differences remain neutral until individually researched.
+The current build audit (see `data/boundaries/join-thresholds.json`) finds unique exact seat-name matches for 281 of 282 Peninsular seats in 1959 and 282 of 282 in each of 1964 and 1969; the one unmatched seat is Perlis 1959 `NO. 4`, which stays neutral until individually researched. The shared explorer uses this strict fallback only for those three election years, plus the Sarawak 1969 and Sabah 1967/1971 cases below.
 
-The 1969 source file also contains the first direct Sarawak DUN election's 48 source rows. Polling was staggered across 1969–1970; the shared state selector now exposes it as a single 1969–1970 dataset and uses the 1968 Sarawak DUN layer. Forty-six seat names match uniquely; the two unmatched names remain neutral and unlinked. Sabah's 1967 and 1971 source codes also require a name-based join to the 1966 DUN boundary. The build audit verifies these joins are exact and unique in both the boundary layer and selected election rows before the map is coloured.
+The 1969 source file also contains the first direct Sarawak DUN election's 48 source rows. Polling was staggered across 1969–1970; the shared state selector now exposes it as a single 1969–1970 dataset and uses the 1968 Sarawak DUN layer. All 48 seat names match uniquely in the current audit. Sabah's 1967 and 1971 source codes also require a name-based join to the 1966 DUN boundary (32 of 32 in each). The build audit verifies these joins are exact and unique in both the boundary layer and selected election rows before the map is coloured.
 
 ### Earliest DUN proxy
 
@@ -67,7 +67,7 @@ The join audit makes the real gaps visible. As of the last review (213 election/
 
 ## Boundary asset build and audit
 
-`scripts/build_boundaries.py` fetches every historical vintage listed in `data/boundaries/catalogue.json` as TopoJSON. It validates the topology structure, arc references, required constituency identifiers and uniqueness constraints. Constituency layers may contain **only Polygon or MultiPolygon** geometry (the renderer draws nothing else); every ring must resolve its arcs, close, have at least four positions and a non-zero extent. Points and lines are rejected. It then checks the map joins used by the frontend for every imported federal and DUN election: normalized original codes are preferred, with only the documented 1955 federal and 1959/1964/1969 state exact-name fallbacks. Pre-1958 state proxy maps are intentionally not treated as election-result joins.
+`scripts/build_boundaries.py` fetches every historical vintage listed in `data/boundaries/catalogue.json` as TopoJSON. It validates the topology structure, arc references, required constituency identifiers and uniqueness constraints. Constituency layers may contain **only Polygon or MultiPolygon** geometry (the renderer draws nothing else); every ring must resolve its arcs, close, have at least four positions and a non-zero extent. Points and lines are rejected. It then checks the map joins used by the frontend for every imported federal and DUN election: normalized original codes are preferred, with only the documented exact-name fallbacks: the 1955 federal election, the 1959, 1964 and 1969 DUN elections, and the Sabah 1967 and 1971 DUN elections. Pre-1958 state proxy maps are intentionally not treated as election-result joins.
 
 ### Election-specific join thresholds
 

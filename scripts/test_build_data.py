@@ -1,6 +1,10 @@
 import unittest
+from pathlib import Path
 
 from build_data import (
+    parse_csv_text,
+    read_csv_rows,
+    finalise_ids,
     apply_source_corrections,
     match_winner_candidate,
     parse_number,
@@ -11,6 +15,20 @@ from build_data import (
     read_csv_rows,
     ROOT,
 )
+
+
+
+def parsed_with_ids(*args, **kwargs):
+    """What build() does: parse, then assign ids once the dataset's rows are final."""
+    rows = parse_csv_text(*args, **kwargs)
+    finalise_ids(rows)
+    return rows
+
+
+def read_rows_with_ids(*args, **kwargs):
+    rows = read_csv_rows(*args, **kwargs)
+    finalise_ids(rows)
+    return rows
 
 
 class NormalizerTests(unittest.TestCase):
@@ -24,7 +42,7 @@ class NormalizerTests(unittest.TestCase):
             "NO. 1,PENANG,NO. 1,WELLESLEY NORTH,ALLIANCE - UMNO,"
             "28190,10,80,100,UMNO,WINNER,55,PMIP,OPPONENT,45\n"
         )
-        rows = parse_csv_text(source, 1955, "federal")
+        rows = parsed_with_ids(source, 1955, "federal")
         self.assertEqual(len(rows), 1)
         self.assertEqual(rows[0]["code"], "NO. 1")
         self.assertEqual(rows[0]["name"], "WELLESLEY NORTH")
@@ -40,7 +58,7 @@ class NormalizerTests(unittest.TestCase):
             "P.1_N.1,KEDAH,P.1,LANGKAWI,N.1,KUAH,PN - PAS,100,20,"
             "PAS,WINNER,60,UMNO,OPPONENT,40\n"
         )
-        rows = parse_csv_text(source, 2023, "state")
+        rows = parsed_with_ids(source, 2023, "state")
         self.assertEqual(rows[0]["code"], "N.1")
         self.assertEqual(rows[0]["parentCode"], "P.1")
         self.assertEqual(rows[0]["parentName"], "LANGKAWI")
@@ -53,7 +71,7 @@ class NormalizerTests(unittest.TestCase):
             "TOTAL ELECTORATE\n"
             ",JOHORE,JOHORE BAHRU CENTRAL,ALLIANCE - UMNO,6224\n"
         )
-        rows = parse_csv_text(source, 1954, "state")
+        rows = parsed_with_ids(source, 1954, "state")
         self.assertIsNone(rows[0]["code"])
         self.assertEqual(rows[0]["id"], "row-1")
         self.assertEqual(rows[0]["name"], "JOHORE BAHRU CENTRAL")
@@ -66,7 +84,7 @@ class NormalizerTests(unittest.TestCase):
             "N.1,NEGRI SEMBILAN,N.1,SEREMBAN,INDEPENDENT - BEBAS,"
             "INDEPENDENT - RING,WINNER,12\n"
         )
-        rows = parse_csv_text(source, 2023, "state")
+        rows = parsed_with_ids(source, 2023, "state")
         self.assertEqual(rows[0]["winnerParty"], "Independent")
         self.assertEqual(canonical_state("NEGRI SEMBILAN"), "NEGERI SEMBILAN")
 
@@ -216,7 +234,7 @@ class NormalizerTests(unittest.TestCase):
             "P.1_N.1,PERAK,N.1,TEST,BN - MCA,180,MCA,WINNER,100,"
             "PEKEMAS,OPPONENT,50,INDEPENDENT - TABLE,THIRD,30\n"
         )
-        rows = parse_csv_text(source, 1982, "state")
+        rows = parsed_with_ids(source, 1982, "state")
         self.assertEqual(rows[0]["winnerCandidate"], "WINNER")
         self.assertEqual(rows[0]["winnerParty"], "MCA")
         self.assertEqual(rows[0]["candidates"][0]["party"], "MCA")
@@ -232,7 +250,7 @@ class NormalizerTests(unittest.TestCase):
             "INDEPENDENT (1) CANDIDATE,INDEPENDENT (1) VOTE\n"
             "N.1,PERAK,N.1,TEST,INDEPENDENT - TABLE,10,,CANDIDATE,10\n"
         )
-        rows = parse_csv_text(source, 1982, "state")
+        rows = parsed_with_ids(source, 1982, "state")
         self.assertEqual(rows[0]["candidates"][0]["party"], "Independent")
         self.assertEqual(rows[0]["winnerCandidate"], "CANDIDATE")
 
@@ -321,7 +339,7 @@ class NormalizerTests(unittest.TestCase):
 
 class Singapore1963SourceTests(unittest.TestCase):
     def test_official_1963_transcription_is_complete_and_arithmetically_consistent(self):
-        rows = read_csv_rows(
+        rows = read_rows_with_ids(
             ROOT / "data" / "states" / "source" / "singapore-1963.csv",
             1963,
             "state",
@@ -360,7 +378,7 @@ HEADER = (
 
 def one_row(code="N.1", winner="BN - UMNO", bn="UMNO,BN-MAN,50", ph="PKR,PH-MAN,40",
             ind1=",,", ind2=",,", valid="90", majority="10", turnout="80", electorate="200"):
-    return parse_csv_text(
+    return parsed_with_ids(
         HEADER + f"X,JOHOR,{code},SEAT ONE,{winner},{valid},{majority},{turnout},{electorate},"
         f"{bn},{ph},{ind1},{ind2}\n",
         2020, "state",
@@ -441,7 +459,7 @@ class ConstituencyIdentityTests(unittest.TestCase):
         for index, code in enumerate((code_a, code_b), start=1):
             body += (f"X,JOHOR,{code},SEAT {index},BN - UMNO,90,10,80,200,"
                      "UMNO,A,50,PKR,B,40,,,,,,\n")
-        return parse_csv_text(HEADER + body, 1955, "state")
+        return parsed_with_ids(HEADER + body, 1955, "state")
 
     def test_real_codes_are_kept_and_used_as_ids(self):
         rows = self.two_rows("N.1", "N.2")
@@ -471,11 +489,36 @@ class ConstituencyIdentityTests(unittest.TestCase):
 
     def test_real_historical_files_keep_unique_ids_and_null_codes(self):
         for name, year in (("1954-johor.csv", 1954), ("1955-selangor.csv", 1955)):
-            rows = read_csv_rows(ROOT / "data" / "states" / "source" / name, year, "state")
+            rows = read_rows_with_ids(ROOT / "data" / "states" / "source" / name, year, "state")
             self.assertTrue(rows)
             self.assertEqual(len({r["id"] for r in rows}), len(rows))
             self.assertTrue(all(r["code"] is None for r in rows))
             self.assertFalse(any(str(r["id"]).startswith("Seat ") for r in rows))
+
+
+class PerDatasetIdTests(unittest.TestCase):
+    def test_ids_are_assigned_per_state_not_across_a_national_file(self):
+        from build_data import finalise_ids
+        perlis = [{"code": f"N.{i:02d}", "name": f"P{i}"} for i in range(1, 4)]
+        kedah = [{"code": f"N.{i:02d}", "name": f"K{i}"} for i in range(1, 4)]
+        for rows in (perlis, kedah):  # each state is a separate dataset, as in build()
+            finalise_ids(rows)
+            self.assertEqual([r["id"] for r in rows], ["N.01", "N.02", "N.03"])
+
+    def test_every_built_row_has_a_unique_id_and_unique_codes_are_the_id(self):
+        import glob, json
+        root = Path(__file__).resolve().parents[1]
+        paths = glob.glob(str(root / "data/build/states/*/[0-9]*.json")) + glob.glob(str(root / "data/build/federal/[0-9]*.json"))
+        self.assertGreater(len(paths), 100)
+        for path in paths:
+            rows = json.loads(Path(path).read_text(encoding="utf-8"))["rows"]
+            ids = [r["id"] for r in rows]
+            self.assertEqual(len(ids), len(set(ids)), path)
+            codes = [r["code"] for r in rows if r.get("code")]
+            if len(codes) == len(set(codes)):
+                for r in rows:
+                    if r.get("code"):
+                        self.assertEqual(r["id"], r["code"], path)
 
 
 class NumericParsingTests(unittest.TestCase):
@@ -487,6 +530,10 @@ class NumericParsingTests(unittest.TestCase):
         self.assertEqual(parse_number(None), (None, "empty"))
         self.assertEqual(parse_number("N/A"), (None, "empty"))
         self.assertEqual(parse_number("12x4"), (None, "malformed"))
+        self.assertEqual(parse_number("12,345,678"), (12345678, "ok"))
+        for bad in ("1,23", "1,2345", ",123", "12,34,567", "1,234,5"):
+            with self.subTest(value=bad):
+                self.assertEqual(parse_number(bad), (None, "malformed"))
         self.assertEqual(parse_number("nan"), (None, "malformed"))
         self.assertEqual(parse_number("inf"), (None, "malformed"))
 

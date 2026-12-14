@@ -15,7 +15,9 @@ LINK = re.compile(r"\[([^\]]+)\]\(([^)\s]+)\)")
 def _safe_href(url: str) -> str:
     # Repository docs link to each other as .md; the published site serves them as .html.
     url = re.sub(r"^((?!https?:)[^#?]*)\.md(#.*)?$", r"\1.html\2", url)
-    if re.match(r"^(https?:|mailto:|#|\.{0,2}/|[A-Za-z0-9_.\-/]+$)", url):
+    # Absolute http(s)/mailto links, in-page anchors, or a plain relative path
+    # (letters, digits and . _ - / only; no scheme colon, no query tricks).
+    if re.fullmatch(r"(?:https?://[^\s\"'<>]+|mailto:[^\s\"'<>]+|#[\w\-]*|(?!/)(?:\.{1,2}/)*[A-Za-z0-9_.\-/]*(?:#[\w\-]*)?)", url):
         return url
     return "#"
 
@@ -107,8 +109,8 @@ PAGE = """<!doctype html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
 <title>{title} · Malaysia Election Atlas</title>
 <link rel="stylesheet" href="{root}css/style.css"></head>
-<body class="doc"><header class="top"><a class="brand" href="{root}"><span class="brand-mark" aria-hidden="true"></span><span>Malaysia Election Atlas</span></a>
-<a class="back" href="{root}">&larr; Back to the map</a></header>
+<body class="doc"><header class="top"><a class="brand" href="{home}"><span class="brand-mark" aria-hidden="true"></span><span>Malaysia Election Atlas</span></a>
+<a class="back" href="{home}">&larr; Back to the map</a></header>
 <main class="doc-body">
 {body}
 </main></body></html>
@@ -118,4 +120,5 @@ PAGE = """<!doctype html>
 def page(markdown: str, root: str) -> str:
     m = re.search(r"^# (.+)$", markdown, re.M)
     title = html.escape(m.group(1).strip()) if m else "Documentation"
-    return PAGE.format(title=title, root=root, body=render(markdown))
+    # An empty href would reload the current page; the site root from a top-level doc is "./".
+    return PAGE.format(title=title, root=root, home=root or "./", body=render(markdown))

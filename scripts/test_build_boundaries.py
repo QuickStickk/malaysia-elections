@@ -263,6 +263,20 @@ class JoinThresholdTests(unittest.TestCase):
         self.assertTrue(threshold_issues([check], {"schemaVersion": 9, "checks": {}}))
 
 
+class DuplicateResultCodeTests(unittest.TestCase):
+    def test_a_code_repeated_in_results_is_not_a_direct_join(self):
+        features = [{"properties": {"code_dun": "N.01", "dun": "N.01 A", "state": "Perlis"}}]
+        rows = [{"code": "N. 01", "name": "A"}, {"code": "N.1", "name": "B"}]
+        check = audit_join(rows, features, "dun", 2018, "peninsular", "Perlis", vintage=2018)
+        self.assertEqual(check["directCodeMatches"], 0)
+        self.assertEqual([s["category"] for s in check["unmatchedSeats"]], ["code_repeated_in_results"] * 2)
+
+    def test_a_unique_code_still_joins(self):
+        features = [{"properties": {"code_dun": "N.01", "dun": "N.01 A", "state": "Perlis"}}]
+        check = audit_join([{"code": "N. 01", "name": "A"}], features, "dun", 2018, "peninsular", "Perlis", vintage=2018)
+        self.assertEqual(check["directCodeMatches"], 1)
+
+
 class UnmatchedCategoryTests(unittest.TestCase):
     def test_unmatched_seats_are_listed_with_a_category(self):
         rows = [{"code": "", "name": "A"}, {"code": "P.99", "name": "B"}]

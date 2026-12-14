@@ -36,7 +36,7 @@ Every deployed site serves the normalized election data as plain JSON under `/da
 
 | Field | Type | Notes |
 |---|---|---|
-| `id` | string | Stable internal id used in URLs. Equals `code` when the source code is unique; otherwise `row-<n>` (1-based source row position). Singapore 1963 uses Atlas-assigned `SG-1963-###`. |
+| `id` | string | Stable internal id used in URLs. Equals `code` when the source code is unique; otherwise `row-<n>` (1-based position of the row within that election's rows for the state). Singapore 1963 uses Atlas-assigned `SG-1963-###`. |
 | `code` | string or null | The constituency code exactly as the source gives it, e.g. `P. 001`, `N.05`; empty/null when the source has none. Never invented. |
 | `name`, `state` | string | Constituency name as in the source and the state it belongs to. |
 | `parentCode`, `parentName` | string | Parliamentary parent seat for DUN rows; equals the seat itself for federal rows. |

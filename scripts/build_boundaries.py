@@ -355,6 +355,9 @@ def audit_join(
             name_counts[name] += 1
 
     row_names = Counter(bare_seat_name(row.get("name")) for row in rows)
+    # The browser (js/data.js) refuses to colour a polygon when the same normalized
+    # code appears on more than one result row, so the audit must not count it either.
+    row_codes = Counter(normalize_code(row.get("code")) for row in rows)
     matched_codes = 0
     matched_names = 0
     unmatched: list[dict[str, str]] = []
@@ -366,7 +369,7 @@ def audit_join(
     for row in rows:
         code = normalize_code(row.get("code"))
         matches = code_index.get(code, []) if code else []
-        if len(matches) == 1:
+        if len(matches) == 1 and row_codes[code] == 1:
             matched_codes += 1
             continue
         name = bare_seat_name(row.get("name"))
@@ -380,6 +383,8 @@ def audit_join(
         )
         if not code:
             category = "no_source_code"
+        elif row_codes[code] > 1:
+            category = "code_repeated_in_results"
         elif len(matches) > 1:
             category = "code_shared_by_several_boundary_features"
         else:
@@ -489,6 +494,7 @@ EXCEPTION_REASONS = {
         "The source code does not exist in the selected boundary vintage and no unique documented "
         "exact-name fallback applies. Typically a seat created or renumbered between delimitations."
     ),
+    "code_repeated_in_results": "The same normalized code appears on several result rows, so no single row can own the shape (the browser refuses this join too).",
     "code_shared_by_several_boundary_features": "Several boundary features share this code, so no unique shape can be chosen.",
 }
 

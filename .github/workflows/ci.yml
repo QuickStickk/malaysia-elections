@@ -5,9 +5,18 @@ on:
   push:
     branches-ignore: [main]
   workflow_call:
+    inputs:
+      upload-pages:
+        description: Upload the tested _site as the Pages artifact (the deploy workflow sets this)
+        type: boolean
+        default: false
 
 permissions:
   contents: read
+
+concurrency:
+  group: ci-${{ github.workflow }}-${{ github.head_ref || github.ref }}
+  cancel-in-progress: true
 
 jobs:
   checks:
@@ -67,6 +76,7 @@ jobs:
         run: python test/smoke.py _site
 
       - name: Upload the tested site
+        if: inputs.upload-pages
         uses: actions/upload-pages-artifact@v3
         with:
           path: _site

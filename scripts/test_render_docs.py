@@ -23,6 +23,20 @@ class RenderDocsTests(unittest.TestCase):
         self.assertIn("<title>Hello", h)
         self.assertIn('href="../"', h)
 
+    def test_top_level_docs_link_back_to_the_site_root_not_to_themselves(self):
+        h = page("# Licence\n\ntext", "")
+        self.assertNotIn('href=""', h)
+        self.assertEqual(h.count('href="./"'), 2)
+        self.assertIn('href="css/style.css"', h)
+
+    def test_unsafe_or_odd_hrefs_are_neutralised(self):
+        for bad in ("javascript:alert(1)", "./x:y", "data:text/html,hi", "//evil.example/x"):
+            with self.subTest(url=bad):
+                self.assertIn('href="#"', render(f"[t]({bad})"))
+        for ok in ("a.html", "../methodology/x.html#sec", "https://example.org/p", "#top"):
+            with self.subTest(url=ok):
+                self.assertNotIn('href="#">', render(f"[t]({ok})").replace('href="#top">', ""))
+
     def test_every_real_doc_renders(self):
         root = Path(__file__).resolve().parents[1]
         for md in [*root.glob("methodology/*.md"), root / "README.md", root / "DATA_LICENSE.md"]:
