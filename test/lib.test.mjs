@@ -1,7 +1,7 @@
 import test from "node:test";
 import assert from "node:assert/strict";
 import { tally, majorityOf, seatGroup, seatParty, normalizeCode, normalizeName, canonicalState, regionOfState, candidateShare, auditMessages } from "../js/lib.js";
-import { partyColour, inkOn, NEUTRAL } from "../js/palette.js";
+import { partyColour, inkOn, NEUTRAL, WIKIPEDIA } from "../js/palette.js";
 import { buildTrend } from "../js/trend.js";
 
 const row = (group, party, extra = {}) => ({ group, winner: group + " - " + party, winnerParty: party, ...extra });
@@ -68,4 +68,13 @@ test("trend pools only groups that never reached 8% of seats", () => {
   const { groups, columns } = buildTrend([e(2000, { BN: 80, PR: 15, TINY: 5 }), e(2005, { BN: 70, PR: 27, TINY: 3 })]);
   assert.deepEqual(groups, ["BN", "PR", "Other"]);
   assert.equal(columns[0].parts.Other, 5);
+});
+
+test("palette uses Wikipedia colours for the main coalitions", () => {
+  assert.equal(partyColour("BN"), "#000080");
+  assert.equal(partyColour("PH"), "#D7282F");
+  assert.equal(partyColour("pn"), "#031E61");
+  assert.equal(partyColour("GPS"), "#FF6060");
+  assert.equal(partyColour("Independent"), "#DCDCDC");
+  for (const v of Object.values(WIKIPEDIA)) assert.match(v, /^#[0-9A-F]{6}$/);
 });

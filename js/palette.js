@@ -1,19 +1,36 @@
-// One colour per coalition/party. Hand-picked for distinctness on a white and a
-// dark background; unknown labels fall back to a stable hash so the same label
-// is the same colour on every page.
-const KNOWN = {
-  BN: "#2f4b9a", ALLIANCE: "#6f8fd0", PH: "#e0364c", PR: "#ef7d8a", BA: "#e9a3ab",
-  PN: "#0e8c8c", GPS: "#7a55c4", GRS: "#1f9e5f", WARISAN: "#f0a202", DAP: "#d4552f",
-  PAS: "#2d8a4e", PMIP: "#5cb27a", UMNO: "#3a56a8", PKR: "#cf2f5b", GERAKAN: "#b9772f",
-  APU: "#8c6d46", GS: "#8e9aa6", GR: "#bf4f86", S46: "#b08a2e", SNAP: "#2aa6c8",
-  PBS: "#e58a1f", USNO: "#35a085", BERJAYA: "#d9572b", PAP: "#b8962a", PBDS: "#2c7d63",
-  SUPP: "#a8569a", PPP: "#7d8f3a", SF: "#7e8fb0", BS: "#9a7bb0", BERJASA: "#4f8f8f",
-  "SABAH ALLIANCE": "#5aa0b8", "SABAH ALLIANCE - USNO": "#5aa0b8", "SARAWAK ALLIANCE": "#56a3a0",
-  PESAKA: "#a07a58", "PESAKA (1)": "#a07a58", NEGARA: "#9c8f5a", UDP: "#7b8b9d", PERMAS: "#8f7fa8",
-  PSB: "#c17a4a", PRM: "#c24a4a", UPKO: "#4a8bb5", STAR: "#6a8f4f", MUDA: "#3ba3a3",
-  KDM: "#8a6fb5", PBM: "#2b2f5c", PEKEMAS: "#9a8f7a",
-  INDEPENDENT: "#7b8794", "DIRECT (NO PARTY)": "#9aa3ad",
+// Colours follow English Wikipedia's shared party-colour table
+// (Module:Political party, read 2026-12-14), so the atlas matches the colours
+// readers already see on Wikipedia election pages. Named CSS colours in that
+// table are written out as hex here.
+export const WIKIPEDIA = {
+  // coalitions
+  BN: "#000080", ALLIANCE: "#000080", PH: "#D7282F", PR: "#FF6600", BA: "#F2003C",
+  PN: "#031E61", GPS: "#FF6060", GRS: "#4682B4", GR: "#ADD8E6", GS: "#008800",
+  APU: "#FFFF00", BS: "#ADD8E6",
+  // parties
+  UMNO: "#C00000", DAP: "#ED1C24", PKR: "#00ADEF", PAS: "#009000", PMIP: "#009000",
+  GERAKAN: "#FF0000", WARISAN: "#A4E5FC", BERSATU: "#E62020", AMANAH: "#FFA009",
+  MCA: "#102A7E", MIC: "#00A988", PPP: "#DAA520", S46: "#FFFF00", SF: "#C00000",
+  PRM: "#D00000", PSM: "#800000", PEKEMAS: "#C00000", MUDA: "#000000", PBM: "#622CA8",
+  PUTRA: "#FFEA00", BERSAMA: "#EEBD00", IMAN: "#CD0000", LDP: "#FF7F00", KITA: "#F2D6C0",
+  // Sabah
+  PBS: "#ADD8E6", USNO: "#008000", BERJAYA: "#000000", UPKO: "#ABCDFF", STAR: "#78D7F5",
+  PBRS: "#FEDF00", SAPP: "#F8F6BC", KDM: "#F6787F", GAGASAN: "#FF0000",
+  // Sarawak and Singapore
+  SUPP: "#FFFF00", SNAP: "#717190", PBB: "#FDEF8B", PRS: "#186D43", PDP: "#6ABFE6",
+  PBDS: "#E0F810", PSB: "#FBFF94", UDP: "#FF0000", SAPO: "#A600A6", PAP: "#2C59AC",
+  INDEPENDENT: "#DCDCDC",
 };
+
+// Wikipedia has no colour for these (or lists the entry blank). They keep the
+// atlas's own hand-picked colours and are the only non-Wikipedia ones.
+export const OWN = {
+  "SABAH ALLIANCE": "#5AA0B8", "SABAH ALLIANCE - USNO": "#5AA0B8", "SARAWAK ALLIANCE": "#56A3A0",
+  PESAKA: "#A07A58", "PESAKA (1)": "#A07A58", NEGARA: "#9C8F5A", PERMAS: "#8F7FA8",
+  BERJASA: "#4F8F8F", "DIRECT (NO PARTY)": "#9AA3ad",
+};
+
+const KNOWN = { ...OWN, ...WIKIPEDIA };
 
 export const NEUTRAL = "#cfd6de";
 
