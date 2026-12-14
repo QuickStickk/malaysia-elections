@@ -18,6 +18,8 @@ jobs:
   checks:
     # Builds _site once, tests it, and uploads that exact folder as the Pages artifact.
     uses: ./.github/workflows/ci.yml
+    with:
+      upload-pages: true
 
   deploy:
     needs: checks

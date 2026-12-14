@@ -79,7 +79,13 @@ def parse_number(value: Any) -> tuple[int | float | None, str]:
     original = str(value).strip()
     if not original or original.upper() in UNAVAILABLE_MARKERS:
         return None, "empty"
-    text = original.replace(",", "").replace("%", "").strip()
+    text = original.replace("%", "").strip()
+    # Thousands separators must be well formed ("1,234" or "12,345,678"); "1,23" is
+    # malformed, not 123.
+    if "," in text:
+        if not re.fullmatch(r"[+-]?\d{1,3}(?:,\d{3})+(?:\.\d+)?", text):
+            return None, "malformed"
+        text = text.replace(",", "")
     try:
         result = float(text)
     except ValueError:
@@ -233,6 +239,19 @@ def assign_internal_ids(rows: list[dict[str, Any]]) -> None:
         row["id"] = candidate
     for row in rows:
         row.pop("_position", None)
+
+
+def finalise_ids(rows: list[dict[str, Any]]) -> None:
+    """Assign ids once a dataset's rows are final (one election, one state).
+
+    Must run after rows are filtered to a single dataset: national state CSVs hold
+    every state, and each state restarts its codes at N.01, so assigning over the
+    whole file would treat the second state's valid codes as duplicates.
+    """
+    for position, row in enumerate(rows, start=1):
+        row["_position"] = position
+        row.pop("id", None)
+    assign_internal_ids(rows)
 
 
 def parse_csv_text(text: str, year: int, kind: str) -> list[dict[str, Any]]:
@@ -396,7 +415,6 @@ def parse_csv_text(text: str, year: int, kind: str) -> list[dict[str, Any]]:
         if numeric_issues:
             row_out["_numericIssues"] = numeric_issues
         rows.append(row_out)
-    assign_internal_ids(rows)
     return rows
 
 
@@ -766,8 +784,9 @@ def national_trend_entry(year: int, label: str, rows: list[dict[str, Any]]) -> d
     seats: dict[str, int] = {}
     contested = 0
     for row in rows:
-        group = str(row.get("group") or row.get("winnerParty") or "Not recorded").strip() or "Not recorded"
-        seats[group] = seats.get(group, 0) + 1
+        group = seat_group_label(row)
+        if group != "Not recorded":
+            seats[group] = seats.get(group, 0) + 1
         if not row.get("uncontested"):
             contested += 1
     return {
@@ -854,6 +873,7 @@ def build(update_baseline: bool = False) -> dict[str, Any]:
         if not rows:
             raise ValueError(f"Federal dataset {year} contains no constituency rows")
         label = f"federal/{year}"
+        finalise_ids(rows)
         audit_rows(rows, label, warnings)
         output = BUILD / "federal" / f"{year}.json"
         write_json(
@@ -923,6 +943,7 @@ def build(update_baseline: bool = False) -> dict[str, Any]:
             applied_corrections.extend(
                 apply_source_corrections(rows, state_name, year, correction_specs)
             )
+            finalise_ids(rows)
             audit_rows(rows, source_label, warnings)
             output = BUILD / "states" / state_slug / f"{year}.json"
             write_json(

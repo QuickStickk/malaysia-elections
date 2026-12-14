@@ -138,6 +138,12 @@ def main() -> int:
             check(page.locator("h1").count() == 1, "rendered methodology page has a heading")
             check(page.locator("a.back").count() == 1, "rendered docs link back to the map")
             page.close()
+            page = browser.new_page()
+            page.goto(base + "DATA_LICENSE.html")
+            page.click("a.back")
+            page.wait_for_selector("button.bar", state="attached", timeout=15000)
+            check(page.url.split("#")[0] == base, f"top-level doc's back link returns to the map (landed on {page.url})")
+            page.close()
 
         # phone width: no horizontal overflow
         page, errors = open_page("/federal/2018", width=390, height=800)

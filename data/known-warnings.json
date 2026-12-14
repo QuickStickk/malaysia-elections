@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "observedAt": "2026-12-14",
-  "description": "Count ceilings plus row-level SHA-256 fingerprints for the remaining reviewed source-data discrepancies. Fingerprints are value-sensitive: they hash the source, category, seat and the discrepancy values themselves, so a flagged seat whose discrepancy changes fails the build. Five seats whose recorded winner is not the top vote-getter and one 1955 Selangor seat with no candidate votes were surfaced by the stricter checks added on 2026-12-05 and are pinned here as visible, unresolved regressions; they are not approvals. Earlier resolved fingerprints were removed only after documented correction overlays. See revisions[] for the 2026-12-14 re-pin.",
+  "description": "Count ceilings plus row-level SHA-256 fingerprints for the remaining reviewed source-data discrepancies. Fingerprints are value-sensitive: they hash the source, category, seat and the discrepancy values themselves, so a flagged seat whose discrepancy changes fails the build. The stricter checks added on 2026-12-05 surfaced one 1955 Selangor seat with no candidate votes and five seats whose recorded winner was not the top vote-getter. Since 2026-12-14 four of those five are known to be old-parser artefacts and no longer flag, and the fifth is reported as winner_candidate_unresolved (see revisions[]). The remaining entries are pinned as visible, unresolved discrepancies; they are not approvals. Earlier resolved fingerprints were removed only after documented correction overlays. See revisions[] for the 2026-12-14 re-pin.",
   "warningLimits": {
     "candidate_votes_do_not_sum_to_valid_votes": 4,
     "contested_candidate_votes_missing": 1,
