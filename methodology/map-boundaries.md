@@ -36,7 +36,7 @@ The boundary vintage schedule is stored in `data/boundaries/catalogue.json` so t
 
 ## Regions and the Federal Territories
 
-Parliamentary results are joined per region. Kuala Lumpur and Putrajaya (written `WILAYAH PERSEKUTUAN <name>` in the sources) are audited with Peninsular Malaysia, and Labuan with Sabah, because the digitised layers include them there. Earlier versions of the audit skipped these 118 federal rows; they are now checked.
+Parliamentary results are joined per region. Kuala Lumpur and Putrajaya (written `WILAYAH PERSEKUTUAN <name>` in the sources) are audited with Peninsular Malaysia, and Labuan with Sabah. Earlier versions of the audit skipped these 118 federal rows. Kuala Lumpur and Putrajaya join cleanly. **Labuan has no shape in the Sabah layers**, so its seat is unmatched in all nine elections it appears in; it stays in the list and neutral on the map, and is recorded as a pinned exception.
 
 ## Join and historical-result rules
 
@@ -62,6 +62,8 @@ The catalogue's earliest Peninsular DUN layer is 1958, while selected state cont
 ### Coverage limitations
 
 The listed vintages are digitised map layers, not proof that every feature can be joined to every results file. Historical codes, names and delimitation schedules vary. The map note reports how many polygons are directly joined; unmatched features are left neutral, and the original results remain available in the table.
+
+The join audit makes the real gaps visible. As of the last review (213 election/vintage checks, 8,878 result rows, 8,797 matched, 81 unmatched), the unmatched seats are: Labuan in nine federal elections; one Perlis 1959 seat; and, most significantly, **Sarawak's parliamentary seats in 1974 (10 of 24), 1986 (23 of 24), 1995 (12 of 27) and 2004 (26 of 28)**, where the results' seat numbering does not match the selected boundary vintage's. On those federal maps most of Sarawak is neutral, and the on-page note says how many results were joined. Fixing this needs a reviewed code crosswalk; it has not been done, and no names are guessed. All 81 are pinned in `data/boundaries/join-thresholds.json` so they cannot grow unnoticed.
 
 ## Boundary asset build and audit
 
