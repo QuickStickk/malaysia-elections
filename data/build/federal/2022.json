@@ -9121,7 +9121,7 @@
       "parentName": "TENOM",
       "winner": "INDEPENDENT",
       "group": "INDEPENDENT",
-      "winnerCandidate": "RIDUAN BIN RUBIN",
+      "winnerCandidate": "",
       "winnerParty": "Independent",
       "majority": 1108,
       "turnout": 69.16,
@@ -9163,7 +9163,14 @@
         }
       ],
       "year": 2022,
-      "auditFlags": []
+      "auditFlags": [
+        {
+          "type": "winner_candidate_unresolved",
+          "reason": "ambiguous",
+          "sourceWinner": "INDEPENDENT",
+          "candidateCount": 5
+        }
+      ]
     },
     {
       "id": "P. 182",

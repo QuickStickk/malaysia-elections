@@ -30,14 +30,17 @@ BUILD_REPORT = BOUNDARIES / "build-report.json"
 MAX_ASSET_BYTES = 30 * 1024 * 1024
 TIMEOUT_SECONDS = 60
 RETRIES = 3
-USER_AGENT = "MalaysiaElectionAtlas/1.0 (+https://github.com/SRonaldooo/malaysia-election-atlas)"
+USER_AGENT = "MalaysiaElectionAtlas/1.0 (+https://github.com/QuickStickk/malaysia-elections)"
+JOIN_THRESHOLDS = BOUNDARIES / "join-thresholds.json"
 
 REGION_STATES = {
     "peninsular": {
         "PERLIS", "KEDAH", "KELANTAN", "TERENGGANU", "PULAU PINANG",
         "PERAK", "SELANGOR", "NEGERI SEMBILAN", "MELAKA", "JOHOR", "PAHANG",
+        # Federal Territories: the source files write them "WILAYAH PERSEKUTUAN <name>".
+        "KUALA LUMPUR", "PUTRAJAYA",
     },
-    "sabah": {"SABAH"},
+    "sabah": {"SABAH", "LABUAN"},   # Labuan's parliamentary seat sits in the Sabah boundary files
     "sarawak": {"SARAWAK"},
 }
 
@@ -63,8 +66,16 @@ def canonical_state(value: Any) -> str:
         "NEGRI SEMBILAN": "NEGERI SEMBILAN",
         "MALACCA": "MELAKA",
         "MALACCA (SETTLEMENT OF MALACCA)": "MELAKA",
+        "MALACCA (SETTLEMENT OF)": "MELAKA",
+        "TRENGGANU (STATE OF)": "TERENGGANU",
     }
-    return aliases.get(state, state)
+    if state in aliases:
+        return aliases[state]
+    # "WILAYAH PERSEKUTUAN KUALA LUMPUR", "W.P. KUALA LUMPUR", "WP LABUAN" -> "KUALA LUMPUR", "LABUAN"
+    territory = re.fullmatch(r"(?:WILAYAH PERSEKUTUAN|W\.?\s?P\.?)\s+(.+)", state)
+    if territory:
+        return territory.group(1).strip()
+    return state
 
 
 def normalize_code(value: Any) -> str:
@@ -124,6 +135,66 @@ def finite_number(value: Any) -> bool:
     return isinstance(value, (int, float)) and not isinstance(value, bool) and math.isfinite(value)
 
 
+def decode_arc(arcs: list[Any], index: int, quantized: bool, cache: dict[int, list[tuple[float, float]]]):
+    """Absolute coordinates of one arc (delta-decoded when the topology is quantized)."""
+    if index not in cache:
+        points: list[tuple[float, float]] = []
+        x = y = 0.0
+        for point in arcs[index]:
+            if quantized:
+                x += point[0]
+                y += point[1]
+            else:
+                x, y = point[0], point[1]
+            points.append((x, y))
+        cache[index] = points
+    return cache[index]
+
+
+def ring_problem(ring: Any, arcs: list[Any], quantized: bool, cache: dict[int, list[tuple[float, float]]]) -> str | None:
+    """Why a TopoJSON ring cannot be drawn as a closed, non-degenerate polygon outline, or None."""
+    if not isinstance(ring, list) or not ring:
+        return "a ring has no arcs"
+    points: list[tuple[float, float]] = []
+    for encoded in ring:
+        if isinstance(encoded, bool) or not isinstance(encoded, int):
+            return "a ring references a non-integer arc"
+        arc_points = decode_arc(arcs, encoded if encoded >= 0 else ~encoded, quantized, cache)
+        if encoded < 0:
+            arc_points = arc_points[::-1]
+        points.extend(arc_points if not points else arc_points[1:])
+    if len(points) < 4:
+        return f"a ring has only {len(points)} positions (a closed ring needs 4)"
+    if points[0] != points[-1]:
+        return "a ring is not closed"
+    xs, ys = [p[0] for p in points], [p[1] for p in points]
+    if max(xs) == min(xs) or max(ys) == min(ys):
+        return "a ring has zero width or height"
+    return None
+
+
+def polygon_problem(
+    geometry_type: str, refs: Any, arcs: list[Any], quantized: bool, cache: dict[int, list[tuple[float, float]]]
+) -> str | None:
+    """None when the geometry yields at least one drawable ring, otherwise the reason it does not."""
+    if geometry_type == "Polygon":
+        polygons = [refs]
+    elif geometry_type == "MultiPolygon":
+        polygons = refs
+    else:
+        return f"unsupported geometry type {geometry_type!r}"
+    if not isinstance(polygons, list) or not polygons:
+        return "it has no polygons"
+    for polygon in polygons:
+        if not isinstance(polygon, list) or not polygon:
+            return "a polygon has no rings"
+        for ring in polygon:
+            problem = ring_problem(ring, arcs, quantized, cache)
+            if problem:
+                return problem
+    return None
+
+
 def validate_topology(topology: Any, kind: str, label: str) -> tuple[str, list[dict[str, Any]]]:
     if not isinstance(topology, dict) or topology.get("type") != "Topology":
         raise ValueError(f"{label}: response is not a Topology object")
@@ -160,7 +231,11 @@ def validate_topology(topology: Any, kind: str, label: str) -> tuple[str, list[d
     code_field = "code_parlimen" if kind == "parliament" else "code_dun"
     seen: set[tuple[str, str]] = set()
     features: list[dict[str, Any]] = []
-    accepted_geometry_types = {"Point", "MultiPoint", "LineString", "MultiLineString", "Polygon", "MultiPolygon"}
+    # The map renderer (js/map.js) draws only polygons, so a constituency
+    # boundary layer may contain nothing else.
+    accepted_geometry_types = {"Polygon", "MultiPolygon"}
+    quantized = transform is not None
+    decoded: dict[int, list[tuple[float, float]]] = {}
 
     for index, geometry in enumerate(geometries, start=1):
         if geometry.get("type") not in accepted_geometry_types:
@@ -183,13 +258,15 @@ def validate_topology(topology: Any, kind: str, label: str) -> tuple[str, list[d
         seen.add(identity)
 
         refs = geometry.get("arcs")
-        if geometry.get("type") in {"LineString", "MultiLineString", "Polygon", "MultiPolygon"}:
-            if refs is None:
-                raise ValueError(f"{label}: feature {index} has no arcs")
-            for encoded in arc_indices(refs):
-                arc_index = encoded if encoded >= 0 else ~encoded
-                if arc_index < 0 or arc_index >= len(arcs):
-                    raise ValueError(f"{label}: feature {index} references missing arc {encoded}")
+        if refs is None:
+            raise ValueError(f"{label}: feature {index} has no arcs")
+        for encoded in arc_indices(refs):
+            arc_index = encoded if encoded >= 0 else ~encoded
+            if arc_index < 0 or arc_index >= len(arcs):
+                raise ValueError(f"{label}: feature {index} references missing arc {encoded}")
+        problem = polygon_problem(geometry["type"], refs, arcs, quantized, decoded)
+        if problem:
+            raise ValueError(f"{label}: feature {index} ({code}) is not drawable: {problem}")
         features.append({"properties": properties, "type": geometry["type"]})
 
     return object_name, features
@@ -259,6 +336,7 @@ def audit_join(
     year: int,
     region: str,
     state_name: str | None = None,
+    vintage: int | None = None,
 ) -> dict[str, Any]:
     target_state = canonical_state(state_name) if state_name else None
     candidates = [
@@ -300,9 +378,16 @@ def audit_join(
             if fallback_allowed
             else "No documented name fallback is enabled for this election year and boundary vintage."
         )
+        if not code:
+            category = "no_source_code"
+        elif len(matches) > 1:
+            category = "code_shared_by_several_boundary_features"
+        else:
+            category = "code_absent_from_boundary_vintage"
         unmatched.append({
             "code": str(row.get("code") or ""),
             "name": str(row.get("name") or ""),
+            "category": category,
             "reason": reason,
         })
 
@@ -312,6 +397,8 @@ def audit_join(
         "region": region,
         "state": state_name,
         "electionYear": year,
+        "boundaryVintage": vintage,
+        "nameFallbackEnabled": fallback_allowed,
         "boundaryFeatureCount": len(candidates),
         "resultRowCount": len(rows),
         "matchedRows": matched,
@@ -320,6 +407,8 @@ def audit_join(
         "unmatchedRows": len(rows) - matched,
         "unmatchedSeats": unmatched,
         "unmatchedExamples": unmatched[:12],
+        "directCodeMatchRate": round(matched_codes / len(rows) * 100, 2) if rows else None,
+        "exactNameMatchRate": round(matched_names / len(rows) * 100, 2) if rows else None,
         "matchRate": round(matched / len(rows) * 100, 2) if rows else None,
     }
 
@@ -359,8 +448,8 @@ def audit_election_joins(
             config = catalogue["kinds"]["parliament"][region]
             asset, proxy = selected_asset(assets_by_key, "parliament", region, year, config)
             if proxy:
-                continue
-            check = audit_join(regional_rows, asset["features"], "parliament", year, region)
+                continue  # a proxy layer is only a neutral reference shape; it is never a result match
+            check = audit_join(regional_rows, asset["features"], "parliament", year, region, vintage=asset["year"])
             checks.append(check)
 
     for state in state_manifest:
@@ -379,19 +468,137 @@ def audit_election_joins(
             asset, proxy = selected_asset(assets_by_key, "dun", region, year, config)
             if proxy or not rows:
                 continue
-            checks.append(audit_join(rows, asset["features"], "dun", year, region, state_name))
+            checks.append(audit_join(rows, asset["features"], "dun", year, region, state_name, vintage=asset["year"]))
 
-    failures = [
-        check for check in checks
-        if check["resultRowCount"] > 0 and check["matchedRows"] == 0
-    ]
-    if failures:
-        examples = "; ".join(
-            f"{item['kind']} {item.get('state') or item['region']} {item['electionYear']}"
-            for item in failures[:10]
-        )
-        raise ValueError(f"No election rows matched their selected historical boundary: {examples}")
     return checks
+
+
+def check_key(check: dict[str, Any]) -> str:
+    """Stable identity of one election / boundary-vintage join check."""
+    scope = check["state"] if check.get("state") else check["region"]
+    return f"{check['kind']}|{scope}|{check['electionYear']}"
+
+
+def _seat_identity(code: Any, name: Any) -> str:
+    return f"{normalize_code(code)}|{bare_seat_name(name)}"
+
+
+EXCEPTION_REASONS = {
+    "no_source_code": "The source row has no constituency code and no documented name fallback applies.",
+    "code_absent_from_boundary_vintage": (
+        "The source code does not exist in the selected boundary vintage and no unique documented "
+        "exact-name fallback applies. Typically a seat created or renumbered between delimitations."
+    ),
+    "code_shared_by_several_boundary_features": "Several boundary features share this code, so no unique shape can be chosen.",
+}
+
+
+def threshold_issues(checks: list[dict[str, Any]], thresholds: Any) -> list[str]:
+    """Compare every election/vintage join with its reviewed, election-specific floor.
+
+    A check fails when it is not listed (a new combination needs review), when the
+    result rows or boundary vintage no longer match what was reviewed, when direct
+    code matches or documented exact-name matches fall below the pinned minimum, or
+    when any seat is unmatched that is not a documented exception. Unmatched seats
+    listed as exceptions that now match are fine (improvements are allowed).
+    """
+    if not isinstance(thresholds, dict) or thresholds.get("schemaVersion") != 1:
+        return ["data/boundaries/join-thresholds.json has an unsupported or missing schemaVersion"]
+    pinned = thresholds.get("checks")
+    if not isinstance(pinned, dict):
+        return ["data/boundaries/join-thresholds.json must contain a checks object"]
+    issues: list[str] = []
+    seen_keys: set[str] = set()
+    for check in checks:
+        key = check_key(check)
+        seen_keys.add(key)
+        entry = pinned.get(key)
+        if entry is None:
+            issues.append(f"{key}: no reviewed join threshold (new election/boundary combination)")
+            continue
+        if entry.get("boundaryVintage") != check.get("boundaryVintage"):
+            issues.append(
+                f"{key}: boundary vintage is {check.get('boundaryVintage')}, reviewed against {entry.get('boundaryVintage')}"
+            )
+        if entry.get("resultRows") != check["resultRowCount"]:
+            issues.append(f"{key}: {check['resultRowCount']} result rows, reviewed with {entry.get('resultRows')}")
+        if check["directCodeMatches"] < int(entry.get("minDirectCodeMatches", 0)):
+            issues.append(
+                f"{key}: direct code matches fell to {check['directCodeMatches']} (floor {entry.get('minDirectCodeMatches')})"
+            )
+        if check["documentedExactNameMatches"] < int(entry.get("minExactNameMatches", 0)):
+            issues.append(
+                f"{key}: exact-name matches fell to {check['documentedExactNameMatches']} (floor {entry.get('minExactNameMatches')})"
+            )
+        allowed = {_seat_identity(item.get("code"), item.get("name")) for item in entry.get("exceptions", [])}
+        for seat in check["unmatchedSeats"]:
+            if _seat_identity(seat["code"], seat["name"]) not in allowed:
+                issues.append(f"{key}: unmatched seat {seat['code']!r} {seat['name']!r} is not a documented exception")
+    for key in sorted(set(pinned) - seen_keys):
+        issues.append(f"{key}: reviewed join threshold no longer corresponds to any election check")
+    return issues
+
+
+def build_thresholds(checks: list[dict[str, Any]], previous: Any = None) -> dict[str, Any]:
+    """Pin the current join results as the reviewed floors (run with --update-join-thresholds).
+
+    Human-written `note` fields on an existing exception are carried over. The pinned
+    exceptions are observed gaps, not a claim that those seats are correctly unmatched.
+    """
+    old_checks = previous.get("checks", {}) if isinstance(previous, dict) else {}
+    result: dict[str, Any] = {}
+    for check in sorted(checks, key=check_key):
+        key = check_key(check)
+        old_notes = {
+            _seat_identity(item.get("code"), item.get("name")): item.get("note")
+            for item in old_checks.get(key, {}).get("exceptions", [])
+            if item.get("note")
+        }
+        exceptions = []
+        for seat in check["unmatchedSeats"]:
+            item = {
+                "code": seat["code"],
+                "name": seat["name"],
+                "category": seat["category"],
+                "reason": EXCEPTION_REASONS[seat["category"]],
+            }
+            note = old_notes.get(_seat_identity(seat["code"], seat["name"]))
+            if note:
+                item["note"] = note
+            exceptions.append(item)
+        result[key] = {
+            "boundaryVintage": check["boundaryVintage"],
+            "resultRows": check["resultRowCount"],
+            "minDirectCodeMatches": check["directCodeMatches"],
+            "minExactNameMatches": check["documentedExactNameMatches"],
+            "exceptions": exceptions,
+        }
+    return {
+        "schemaVersion": 1,
+        "observedAt": time.strftime("%Y-%m-%d", time.gmtime()),
+        "policy": (
+            "Election-specific join floors. Each entry pins the boundary vintage, the number of result rows, "
+            "the minimum direct code matches and documented exact-name matches, and lists every result seat "
+            "that did not match a shape. The build fails if a combination is missing, a floor is breached, or "
+            "a new seat goes unmatched. Exceptions are observed gaps pinned for visibility; they are not "
+            "evidence that the seat is correctly unmatched. Proxy boundary layers are never audited as matches. "
+            "Regenerate only with --update-join-thresholds and explain the diff."
+        ),
+        "checks": result,
+    }
+
+
+def format_join_table(checks: list[dict[str, Any]]) -> str:
+    lines = ["Join audit (election / boundary vintage): rows, direct code, exact name, unmatched, match %"]
+    for check in sorted(checks, key=check_key):
+        lines.append(
+            f"  {check_key(check)} v{check['boundaryVintage']}: {check['resultRowCount']} rows, "
+            f"{check['directCodeMatches']} code, {check['documentedExactNameMatches']} name, "
+            f"{check['unmatchedRows']} unmatched, {check['matchRate']}%"
+        )
+        for seat in check["unmatchedSeats"]:
+            lines.append(f"      unmatched [{seat['category']}] {seat['code']!r} {seat['name']!r}")
+    return "\n".join(lines)
 
 
 def source_lock_issues(assets: dict[str, dict[str, Any]], lock: dict[str, Any]) -> list[str]:
@@ -479,6 +686,22 @@ def main() -> int:
             print("Boundary source hashes and feature counts match the committed lock.")
 
         checks = audit_election_joins(catalogue, assets)
+        print(format_join_table(checks))
+        if "--update-join-thresholds" in sys.argv[1:]:
+            previous = read_json(JOIN_THRESHOLDS) if JOIN_THRESHOLDS.is_file() else None
+            write_json(JOIN_THRESHOLDS, build_thresholds(checks, previous))
+            print("UPDATED join thresholds. Review the diff and explain it before committing.")
+        if not JOIN_THRESHOLDS.is_file():
+            raise FileNotFoundError(
+                "data/boundaries/join-thresholds.json is missing; review the table above and "
+                "create it with --update-join-thresholds"
+            )
+        threshold_problems = threshold_issues(checks, read_json(JOIN_THRESHOLDS))
+        if threshold_problems:
+            raise ValueError(
+                f"{len(threshold_problems)} join threshold failure(s): " + "; ".join(threshold_problems[:12])
+            )
+        print(f"Join thresholds: all {len(checks)} checks meet their reviewed floors.")
         write_summary = {
             "schemaVersion": 1,
             "source": catalogue.get("source", "ElectionData.MY"),
@@ -494,6 +717,8 @@ def main() -> int:
             "joinSummary": {
                 "checks": len(checks),
                 "resultRows": sum(check["resultRowCount"] for check in checks),
+                "directCodeMatches": sum(check["directCodeMatches"] for check in checks),
+                "documentedExactNameMatches": sum(check["documentedExactNameMatches"] for check in checks),
                 "matchedRows": sum(check["matchedRows"] for check in checks),
                 "unmatchedRows": sum(check["unmatchedRows"] for check in checks),
             },

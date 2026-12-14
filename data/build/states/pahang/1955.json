@@ -8,8 +8,8 @@
   "sourceUrl": null,
   "rows": [
     {
-      "id": "Seat 1",
-      "code": "Seat 1",
+      "id": "row-1",
+      "code": null,
       "name": "CAMERON HIGHLANDS",
       "state": "PAHANG",
       "parentCode": "",
@@ -39,11 +39,16 @@
         }
       ],
       "year": 1955,
-      "auditFlags": []
+      "auditFlags": [
+        {
+          "type": "missing_constituency_code",
+          "internalId": "row-1"
+        }
+      ]
     },
     {
-      "id": "Seat 2",
-      "code": "Seat 2",
+      "id": "row-2",
+      "code": null,
       "name": "LIPIS EAST",
       "state": "PAHANG",
       "parentCode": "",
@@ -73,11 +78,16 @@
         }
       ],
       "year": 1955,
-      "auditFlags": []
+      "auditFlags": [
+        {
+          "type": "missing_constituency_code",
+          "internalId": "row-2"
+        }
+      ]
     },
     {
-      "id": "Seat 3",
-      "code": "Seat 3",
+      "id": "row-3",
+      "code": null,
       "name": "TEMERLOH TENGAH",
       "state": "PAHANG",
       "parentCode": "",
@@ -107,11 +117,16 @@
         }
       ],
       "year": 1955,
-      "auditFlags": []
+      "auditFlags": [
+        {
+          "type": "missing_constituency_code",
+          "internalId": "row-3"
+        }
+      ]
     },
     {
-      "id": "Seat 4",
-      "code": "Seat 4",
+      "id": "row-4",
+      "code": null,
       "name": "TEMERLOH UTARA",
       "state": "PAHANG",
       "parentCode": "",
@@ -141,11 +156,16 @@
         }
       ],
       "year": 1955,
-      "auditFlags": []
+      "auditFlags": [
+        {
+          "type": "missing_constituency_code",
+          "internalId": "row-4"
+        }
+      ]
     },
     {
-      "id": "Seat 5",
-      "code": "Seat 5",
+      "id": "row-5",
+      "code": null,
       "name": "TEMERLOH SELATAN",
       "state": "PAHANG",
       "parentCode": "",
@@ -175,11 +195,16 @@
         }
       ],
       "year": 1955,
-      "auditFlags": []
+      "auditFlags": [
+        {
+          "type": "missing_constituency_code",
+          "internalId": "row-5"
+        }
+      ]
     },
     {
-      "id": "Seat 6",
-      "code": "Seat 6",
+      "id": "row-6",
+      "code": null,
       "name": "TEMERLOH TIMOR",
       "state": "PAHANG",
       "parentCode": "",
@@ -209,11 +234,16 @@
         }
       ],
       "year": 1955,
-      "auditFlags": []
+      "auditFlags": [
+        {
+          "type": "missing_constituency_code",
+          "internalId": "row-6"
+        }
+      ]
     },
     {
-      "id": "Seat 7",
-      "code": "Seat 7",
+      "id": "row-7",
+      "code": null,
       "name": "KUANTAN WEST AND SOUTH",
       "state": "PAHANG",
       "parentCode": "",
@@ -243,11 +273,16 @@
         }
       ],
       "year": 1955,
-      "auditFlags": []
+      "auditFlags": [
+        {
+          "type": "missing_constituency_code",
+          "internalId": "row-7"
+        }
+      ]
     },
     {
-      "id": "Seat 8",
-      "code": "Seat 8",
+      "id": "row-8",
+      "code": null,
       "name": "PEKAN UTARA",
       "state": "PAHANG",
       "parentCode": "",
@@ -277,11 +312,16 @@
         }
       ],
       "year": 1955,
-      "auditFlags": []
+      "auditFlags": [
+        {
+          "type": "missing_constituency_code",
+          "internalId": "row-8"
+        }
+      ]
     },
     {
-      "id": "Seat 9",
-      "code": "Seat 9",
+      "id": "row-9",
+      "code": null,
       "name": "PEKAN SELATAN",
       "state": "PAHANG",
       "parentCode": "",
@@ -317,11 +357,16 @@
         }
       ],
       "year": 1955,
-      "auditFlags": []
+      "auditFlags": [
+        {
+          "type": "missing_constituency_code",
+          "internalId": "row-9"
+        }
+      ]
     },
     {
-      "id": "Seat 10",
-      "code": "Seat 10",
+      "id": "row-10",
+      "code": null,
       "name": "KUALA LIPIS NORTH WEST",
       "state": "PAHANG",
       "parentCode": "",
@@ -345,11 +390,16 @@
         }
       ],
       "year": 1955,
-      "auditFlags": []
+      "auditFlags": [
+        {
+          "type": "missing_constituency_code",
+          "internalId": "row-10"
+        }
+      ]
     },
     {
-      "id": "Seat 11",
-      "code": "Seat 11",
+      "id": "row-11",
+      "code": null,
       "name": "KUALA LIPIS SOUTH WEST",
       "state": "PAHANG",
       "parentCode": "",
@@ -373,11 +423,16 @@
         }
       ],
       "year": 1955,
-      "auditFlags": []
+      "auditFlags": [
+        {
+          "type": "missing_constituency_code",
+          "internalId": "row-11"
+        }
+      ]
     },
     {
-      "id": "Seat 12",
-      "code": "Seat 12",
+      "id": "row-12",
+      "code": null,
       "name": "RAUB SELATAN",
       "state": "PAHANG",
       "parentCode": "",
@@ -401,11 +456,16 @@
         }
       ],
       "year": 1955,
-      "auditFlags": []
+      "auditFlags": [
+        {
+          "type": "missing_constituency_code",
+          "internalId": "row-12"
+        }
+      ]
     },
     {
-      "id": "Seat 13",
-      "code": "Seat 13",
+      "id": "row-13",
+      "code": null,
       "name": "RAUB UTARA",
       "state": "PAHANG",
       "parentCode": "",
@@ -429,11 +489,16 @@
         }
       ],
       "year": 1955,
-      "auditFlags": []
+      "auditFlags": [
+        {
+          "type": "missing_constituency_code",
+          "internalId": "row-13"
+        }
+      ]
     },
     {
-      "id": "Seat 14",
-      "code": "Seat 14",
+      "id": "row-14",
+      "code": null,
       "name": "BENTONG TIMOR",
       "state": "PAHANG",
       "parentCode": "",
@@ -457,11 +522,16 @@
         }
       ],
       "year": 1955,
-      "auditFlags": []
+      "auditFlags": [
+        {
+          "type": "missing_constituency_code",
+          "internalId": "row-14"
+        }
+      ]
     },
     {
-      "id": "Seat 15",
-      "code": "Seat 15",
+      "id": "row-15",
+      "code": null,
       "name": "BENTONG BARAT",
       "state": "PAHANG",
       "parentCode": "",
@@ -485,11 +555,16 @@
         }
       ],
       "year": 1955,
-      "auditFlags": []
+      "auditFlags": [
+        {
+          "type": "missing_constituency_code",
+          "internalId": "row-15"
+        }
+      ]
     },
     {
-      "id": "Seat 16",
-      "code": "Seat 16",
+      "id": "row-16",
+      "code": null,
       "name": "KUANTAN NORTH EAST",
       "state": "PAHANG",
       "parentCode": "",
@@ -513,7 +588,12 @@
         }
       ],
       "year": 1955,
-      "auditFlags": []
+      "auditFlags": [
+        {
+          "type": "missing_constituency_code",
+          "internalId": "row-16"
+        }
+      ]
     }
   ]
 }

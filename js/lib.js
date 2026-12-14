@@ -6,6 +6,30 @@ export function esc(value) {
   ));
 }
 
+/** Only http(s) links are ever rendered as links; anything else (javascript:,
+ *  data:, malformed text) becomes "" so callers can show plain text instead. */
+export function safeUrl(value) {
+  try {
+    const url = new URL(String(value == null ? "" : value).trim());
+    return url.protocol === "https:" || url.protocol === "http:" ? url.href : "";
+  } catch {
+    return "";
+  }
+}
+
+/** Old links used "Seat N" for rows whose source had no code. Those rows are now "row-N". */
+export function migrateSeatId(value) {
+  if (value == null) return value;
+  const m = /^Seat (\d+)$/.exec(String(value));
+  return m ? `row-${m[1]}` : value;
+}
+
+/** The source's constituency code, or a plain "no code" marker. Never an internal id. */
+export function codeText(row) {
+  const code = row && row.code != null ? String(row.code).trim() : "";
+  return code || "no code";
+}
+
 export function fmt(value, digits = 2) {
   if (value == null || value === "") return "—";
   const number = Number(value);
@@ -91,20 +115,25 @@ export function normalizeName(value) {
     .replace(/[^\p{L}\p{N}]+/gu, " ").replace(/\s+/g, " ").trim();
 }
 
+/** Strips a leading seat number ("N.12 ", "P. 7 ", "NO. 12 ") from a seat name.
+ *  Keep in step with bare_seat_name() in scripts/build_boundaries.py. */
 export function bareSeatName(value) {
-  return String(value || "").replace(/^[A-Z][.]?[ ]*[0-9]+[ ]*/i, "").trim();
+  return String(value || "").replace(/^(?:NO\.?\s*\d+|[A-Z]\.?\s*\d+)\s*/i, "").trim();
 }
 
 const STATE_ALIASES = {
   JOHORE: "JOHOR", PENANG: "PULAU PINANG", "PENANG (SETTLEMENT OF)": "PULAU PINANG",
   "PULAU PINANG (SETTLEMENT OF)": "PULAU PINANG", TRENGGANU: "TERENGGANU",
   "NEGRI SEMBILAN": "NEGERI SEMBILAN", MALACCA: "MELAKA",
-  "MALACCA (SETTLEMENT OF MALACCA)": "MELAKA",
+  "MALACCA (SETTLEMENT OF MALACCA)": "MELAKA", "MALACCA (SETTLEMENT OF)": "MELAKA",
 };
 
 export function canonicalState(value) {
   const s = String(value || "").trim().toUpperCase().replace(/\s+/g, " ");
-  return STATE_ALIASES[s] || s;
+  if (STATE_ALIASES[s]) return STATE_ALIASES[s];
+  // "WILAYAH PERSEKUTUAN KUALA LUMPUR" / "W.P. LABUAN" -> "KUALA LUMPUR" / "LABUAN"
+  const territory = /^(?:WILAYAH PERSEKUTUAN|W\.?\s?P\.?)\s+(.+)$/.exec(s);
+  return territory ? territory[1].trim() : s;
 }
 
 /** Which boundary layer family a state belongs to. */
@@ -145,7 +174,11 @@ export function auditMessages(row) {
       case "duplicate_candidate_record": return "The same candidate and party appear more than once in this contest.";
       case "negative_majority": return `The recorded majority (${fmt(flag.sourceMajority)}) is negative.`;
       case "duplicate_constituency_code": return "This source contains a duplicate constituency code.";
-      case "missing_constituency_code": return "The source row has no constituency code.";
+      case "missing_constituency_code": return "The source row has no constituency code. The atlas keeps it empty and identifies this seat internally only.";
+      case "winner_candidate_unresolved": return flag.reason === "ambiguous"
+        ? `The source names the winner only as “${flag.sourceWinner}” and several candidates fit that label, so the winning candidate is left unattributed.`
+        : `The source's winner label “${flag.sourceWinner}” matches none of the recorded candidates, so the winning candidate is left unattributed.`;
+      case "malformed_numeric_value": return `The source value “${flag.sourceValue}” for ${flag.field} is not a number, so it is shown as missing.`;
       default: return "A source-data audit flag is attached to this constituency.";
     }
   });

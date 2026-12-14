@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "state": "Singapore",
+  "note": "Seats won by coalition in each election in the dataset, computed from the imported rows. Constituency boundaries and the number of seats changed over time, so totals are not comparable seat-by-seat.",
+  "elections": [
+    {
+      "year": 1963,
+      "label": "1963 Legislative Assembly Election · 21 September",
+      "seatCount": 51,
+      "contestedSeats": 51,
+      "seatsByGroup": {
+        "PAP": 37,
+        "BS": 13,
+        "UPP": 1
+      }
+    }
+  ]
+}

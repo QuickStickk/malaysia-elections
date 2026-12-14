@@ -4,7 +4,7 @@ The repository contains application code, original or migrated election source d
 
 ## Application code
 
-The top-level LICENSE file applies to the Atlas application code. It should not be interpreted as relicensing third-party election datasets or map sources.
+The top-level LICENSE file (MIT, copyright QuickStickk) applies to the Atlas application code. It should not be interpreted as relicensing third-party election datasets or map sources.
 
 ## Historical boundary maps
 

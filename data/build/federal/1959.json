@@ -1918,7 +1918,7 @@
       "parentName": "SEREMBAN BARAT",
       "winner": "INDEPENDENT",
       "group": "INDEPENDENT",
-      "winnerCandidate": "QUEK KAI DONG",
+      "winnerCandidate": "",
       "winnerParty": "Independent",
       "majority": 803,
       "turnout": 83.26,
@@ -1953,7 +1953,14 @@
         }
       ],
       "year": 1959,
-      "auditFlags": []
+      "auditFlags": [
+        {
+          "type": "winner_candidate_unresolved",
+          "reason": "ambiguous",
+          "sourceWinner": "INDEPENDENT",
+          "candidateCount": 4
+        }
+      ]
     },
     {
       "id": "P.52",

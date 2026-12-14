@@ -2,11 +2,11 @@
 
 ## Reproducible browser-data build
 
-The source imports are preserved and treated as inputs, not edited in place. The standard-library script `scripts/build_data.py` compiles federal CSVs, Peninsular state CSVs and the existing normalized Sabah/Sarawak JSON into one browser-facing row schema. Generated files are written to the git-ignored `data/build/` directory, with separate JSON datasets for each federal election and each configured state election.
+The source imports are preserved and treated as inputs, not edited in place. The standard-library script `scripts/build_data.py` compiles federal CSVs, Peninsular state CSVs and the existing normalized Sabah/Sarawak JSON into one browser-facing row schema. Generated files are written to `data/build/`, which **is committed** so the site works without a build step, with separate JSON datasets for each federal election and each configured state election, per-state seat-count trends and a validation report.
 
-The shared frontend reads only these precompiled JSON files. It no longer parses the original CSV variants at runtime. GitHub Actions runs the build and the unit tests before deployment; local development uses the same commands documented in the root README.
+The shared frontend reads only these precompiled JSON files. It no longer parses the original CSV variants at runtime. GitHub Actions rebuilds the data, fails if the committed `data/build/` or `data/known-warnings.json` differs from the rebuild (`git diff --exit-code`), runs the unit tests and a headless-browser smoke test, and only then deploys. Local development uses the same commands documented in the root README.
 
-The build checks source-file availability, minimum column compatibility, non-empty configured datasets, duplicate constituency codes, candidate-vote sums and recorded majorities where enough source values exist. Duplicate-code and arithmetic discrepancies are reported in `data/build/validation-report.json` as non-fatal warnings with representative examples. No source values are changed to make a check pass. The report describes automated consistency checks only; it is not an independent verification against SPR gazetted returns, and it does not yet audit remote GeoJSON joins.
+The build checks source-file availability, minimum column compatibility, non-empty configured datasets, duplicate and missing constituency codes, malformed numeric cells, winner attribution, candidate-vote sums and recorded majorities where enough source values exist. Discrepancies are reported in `data/build/validation-report.json` as non-fatal warnings with representative examples. No source values are changed to make a check pass. The report describes automated consistency checks only; it is not an independent verification against SPR gazetted returns, and map joins are audited separately by `scripts/build_boundaries.py` (see [map-boundaries.md](map-boundaries.md)).
 
 ## Federal parliamentary results
 
@@ -29,15 +29,15 @@ The shared state results files are stored in `data/states/source/`. They origina
 - The 2023 PRN6 results for Kedah, Kelantan, Negeri Sembilan, Pulau Pinang, Selangor and Terengganu.
 - Separate 2026 result files for Johor, Melaka and Negeri Sembilan.
 
-The state year selector is based on the source-file coverage for the selected state. A missing year does not mean that no state election occurred; it means a suitable source file has not yet been integrated into this shared explorer. Sabah and Sarawak are now also loaded through the same shared interface using normalized files in `data/states/history/`; their original standalone maps remain supplementary research tools. The upstream repository notes that some derived figures may contain discrepancies and can be updated; imports should therefore be independently audited before formal use.
+The state year selector is based on the source-file coverage for the selected state. A missing year does not mean that no state election occurred; it means a suitable source file has not yet been integrated into this shared explorer. Sabah and Sarawak are loaded through the same shared interface using normalized files in `data/states/history/`. The upstream repository notes that some derived figures may contain discrepancies and can be updated; imports should therefore be independently audited before formal use.
 
 ## Sabah and Sarawak normalized results
 
-`data/states/history/sabah.json` contains 15 DUN election years from 1967 to 2025, normalized from the migrated source records in `states/sabah/data/`. Each row preserves the original seat code/name, parent parliamentary seat, winning label, candidate list, votes, turnout and source candidate party/coalition fields. The Sabah crosswalks and detailed predecessor research remain in `states/sabah/`.
+`data/states/history/sabah.json` contains 15 DUN election years from 1967 to 2025, normalized from the earlier Sabah atlas's candidate records (the preserved normalized file is the only copy kept in this repository). Each row preserves the original seat code/name, parent parliamentary seat, winning label, candidate list, votes, turnout and source candidate party/coalition fields.
 
 `data/states/source/1969.csv` contains 48 Sarawak DUN source rows for the first direct state election, with unique source seat codes, names and recorded winners. Polling began in 1969 and was suspended during the emergency, with the remaining contests completed in 1970; the shared selector labels it 1969–1970 and uses the 1968 Sarawak boundary vintage. Two constituency names do not match the digitised boundary layer exactly and therefore remain uncoloured.
 
-`data/states/history/sarawak.json` contains the later 10 DUN election years from 1979 to 2021, flattened from `states/sarawak/history.json`. Records are deduplicated per election by original unique constituency code, so the same predecessor result appearing in multiple later-seat histories is counted only once. Older constituencies remain separate source-seat rows; their predecessor links are retained as metadata. The separate Sarawak atlas still contains the 2026 nomination snapshot and expanded predecessor research.
+`data/states/history/sarawak.json` contains the later 10 DUN election years from 1979 to 2021, flattened from the earlier Sarawak atlas's history file. Records are deduplicated per election by original unique constituency code, so the same predecessor result appearing in multiple later-seat histories is counted only once. Older constituencies remain separate source-seat rows; their predecessor links are retained as metadata.
 
 ## Coalition and individual-party interpretation
 
@@ -55,15 +55,25 @@ Federal and state by-elections (PRK) are not yet imported into the unified explo
 
 ## Sabah
 
-Sabah candidate-level DUN election files and redelineation crosswalks are migrated from [SRonaldooo/sabah-election-atlas](https://github.com/SRonaldooo/sabah-election-atlas), sourced primarily from Tindak Malaysia. The original map uses ElectionData.MY's 2019 Sabah DUN delimitation.
+Sabah candidate-level DUN election files are migrated from [SRonaldooo/sabah-election-atlas](https://github.com/SRonaldooo/sabah-election-atlas), sourced primarily from Tindak Malaysia. The original map uses ElectionData.MY's 2019 Sabah DUN delimitation.
 
 ## Sarawak
 
-Sarawak normalized historical results and predecessor-seat links are migrated from [SRonaldooo/sarawak-election-2026](https://github.com/SRonaldooo/sarawak-election-2026). The current map interface includes a 2026 nomination snapshot, which must not be interpreted as a completed election result.
+Sarawak normalized historical results and predecessor-seat links are migrated from [SRonaldooo/sarawak-election-2026](https://github.com/SRonaldooo/sarawak-election-2026).
+
+**The 13th Sarawak state election (polling on 12 December 2026) is not imported.** Authoritative candidate-level results from the Election Commission have not been obtained, and unofficial election-night figures are deliberately not substituted. The selector lists only the elections that have source data; a missing year means *data not yet imported*, not that no election took place. This repository contains no 2026 nomination snapshot.
 
 ## Additional source catalogue
 
 [**ElectionData.MY Data Catalogue**](https://electiondata.my/data-catalogue/) lists candidate-level and constituency-level results for federal elections, the 13 states and by-elections from 1955 onwards, plus boundary datasets for multiple delimitation periods.
+
+## Constituency identity, corrections and derived values
+
+- **Source code vs internal id.** Each row has an `id` (used in URLs and selection) and a `code` (the constituency code *as the source gives it*). Where the source has a unique code the id is that code. Where a source row has no code (124 rows in the 1954/55 state tables) `code` is empty, the interface shows "no code", and the id is `row-<n>` from the row's position in the source file. Nothing is presented as an official code unless the source supplied it. Older share links of the form `Seat N` are migrated to `row-N`.
+- **Winner attribution.** The winning candidate is identified by the source's party/coalition label, matched against candidate labels in three tiers (exact source label, party part of `GROUP - PARTY`, group). If the label fits more than one candidate (typically several independents) no candidate is marked as the winner and the seat is flagged `winner_candidate_unresolved`. Vote totals are never used to pick a winner.
+- **Malformed numbers.** Empty cells and documented "unavailable" markers become `null`. Any other unparseable numeric text becomes `null` **and** raises a `malformed_numeric_value` flag; it is never silently read as zero.
+- **Original, derived and corrected values.** Original values are as the source gives them. Derived values (vote share, a margin or valid-vote total calculated from candidate votes, as for Singapore 1963) are labelled as calculated. Corrected values come only from `data/source-corrections.json` overlays, each with evidence, and are marked on the seat card.
+- **Baseline.** `data/known-warnings.json` pins the accepted warnings by count and by a value-sensitive fingerprint; the build fails on any new or changed warning. Changing it requires a documented `revisions[]` entry. The accepted list is in [known-discrepancies.md](known-discrepancies.md).
 
 ## Data quality statement
 

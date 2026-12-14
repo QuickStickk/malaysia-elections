@@ -1,0 +1,2078 @@
+{
+  "schemaVersion": 1,
+  "observedAt": "2026-12-14",
+  "policy": "Election-specific join floors. Each entry pins the boundary vintage, the number of result rows, the minimum direct code matches and documented exact-name matches, and lists every result seat that did not match a shape. The build fails if a combination is missing, a floor is breached, or a new seat goes unmatched. Exceptions are observed gaps pinned for visibility; they are not evidence that the seat is correctly unmatched. Proxy boundary layers are never audited as matches. Regenerate only with --update-join-thresholds and explain the diff.",
+  "checks": {
+    "dun|Johor|1959": {
+      "boundaryVintage": 1958,
+      "resultRows": 32,
+      "minDirectCodeMatches": 0,
+      "minExactNameMatches": 32,
+      "exceptions": []
+    },
+    "dun|Johor|1964": {
+      "boundaryVintage": 1958,
+      "resultRows": 32,
+      "minDirectCodeMatches": 0,
+      "minExactNameMatches": 32,
+      "exceptions": []
+    },
+    "dun|Johor|1969": {
+      "boundaryVintage": 1958,
+      "resultRows": 32,
+      "minDirectCodeMatches": 0,
+      "minExactNameMatches": 32,
+      "exceptions": []
+    },
+    "dun|Johor|1974": {
+      "boundaryVintage": 1974,
+      "resultRows": 32,
+      "minDirectCodeMatches": 32,
+      "minExactNameMatches": 0,
+      "exceptions": []
+    },
+    "dun|Johor|1978": {
+      "boundaryVintage": 1974,
+      "resultRows": 32,
+      "minDirectCodeMatches": 32,
+      "minExactNameMatches": 0,
+      "exceptions": []
+    },
+    "dun|Johor|1982": {
+      "boundaryVintage": 1974,
+      "resultRows": 32,
+      "minDirectCodeMatches": 32,
+      "minExactNameMatches": 0,
+      "exceptions": []
+    },
+    "dun|Johor|1986": {
+      "boundaryVintage": 1984,
+      "resultRows": 36,
+      "minDirectCodeMatches": 36,
+      "minExactNameMatches": 0,
+      "exceptions": []
+    },
+    "dun|Johor|1990": {
+      "boundaryVintage": 1984,
+      "resultRows": 36,
+      "minDirectCodeMatches": 36,
+      "minExactNameMatches": 0,
+      "exceptions": []
+    },
+    "dun|Johor|1995": {
+      "boundaryVintage": 1994,
+      "resultRows": 40,
+      "minDirectCodeMatches": 40,
+      "minExactNameMatches": 0,
+      "exceptions": []
+    },
+    "dun|Johor|1999": {
+      "boundaryVintage": 1994,
+      "resultRows": 40,
+      "minDirectCodeMatches": 40,
+      "minExactNameMatches": 0,
+      "exceptions": []
+    },
+    "dun|Johor|2013": {
+      "boundaryVintage": 2003,
+      "resultRows": 56,
+      "minDirectCodeMatches": 56,
+      "minExactNameMatches": 0,
+      "exceptions": []
+    },
+    "dun|Johor|2018": {
+      "boundaryVintage": 2018,
+      "resultRows": 56,
+      "minDirectCodeMatches": 56,
+      "minExactNameMatches": 0,
+      "exceptions": []
+    },
+    "dun|Johor|2022": {
+      "boundaryVintage": 2018,
+      "resultRows": 56,
+      "minDirectCodeMatches": 56,
+      "minExactNameMatches": 0,
+      "exceptions": []
+    },
+    "dun|Johor|2026": {
+      "boundaryVintage": 2018,
+      "resultRows": 56,
+      "minDirectCodeMatches": 56,
+      "minExactNameMatches": 0,
+      "exceptions": []
+    },
+    "dun|Kedah|1959": {
+      "boundaryVintage": 1958,
+      "resultRows": 24,
+      "minDirectCodeMatches": 0,
+      "minExactNameMatches": 24,
+      "exceptions": []
+    },
+    "dun|Kedah|1964": {
+      "boundaryVintage": 1958,
+      "resultRows": 24,
+      "minDirectCodeMatches": 0,
+      "minExactNameMatches": 24,
+      "exceptions": []
+    },
+    "dun|Kedah|1969": {
+      "boundaryVintage": 1958,
+      "resultRows": 24,
+      "minDirectCodeMatches": 0,
+      "minExactNameMatches": 24,
+      "exceptions": []
+    },
+    "dun|Kedah|1974": {
+      "boundaryVintage": 1974,
+      "resultRows": 26,
+      "minDirectCodeMatches": 26,
+      "minExactNameMatches": 0,
+      "exceptions": []
+    },
+    "dun|Kedah|1978": {
+      "boundaryVintage": 1974,
+      "resultRows": 26,
+      "minDirectCodeMatches": 26,
+      "minExactNameMatches": 0,
+      "exceptions": []
+    },
+    "dun|Kedah|1982": {
+      "boundaryVintage": 1974,
+      "resultRows": 26,
+      "minDirectCodeMatches": 26,
+      "minExactNameMatches": 0,
+      "exceptions": []
+    },
+    "dun|Kedah|1986": {
+      "boundaryVintage": 1984,
+      "resultRows": 28,
+      "minDirectCodeMatches": 28,
+      "minExactNameMatches": 0,
+      "exceptions": []
+    },
+    "dun|Kedah|1990": {
+      "boundaryVintage": 1984,
+      "resultRows": 28,
+      "minDirectCodeMatches": 28,
+      "minExactNameMatches": 0,
+      "exceptions": []
+    },
+    "dun|Kedah|1995": {
+      "boundaryVintage": 1994,
+      "resultRows": 36,
+      "minDirectCodeMatches": 36,
+      "minExactNameMatches": 0,
+      "exceptions": []
+    },
+    "dun|Kedah|1999": {
+      "boundaryVintage": 1994,
+      "resultRows": 36,
+      "minDirectCodeMatches": 36,
+      "minExactNameMatches": 0,
+      "exceptions": []
+    },
+    "dun|Kedah|2013": {
+      "boundaryVintage": 2003,
+      "resultRows": 36,
+      "minDirectCodeMatches": 36,
+      "minExactNameMatches": 0,
+      "exceptions": []
+    },
+    "dun|Kedah|2018": {
+      "boundaryVintage": 2018,
+      "resultRows": 36,
+      "minDirectCodeMatches": 36,
+      "minExactNameMatches": 0,
+      "exceptions": []
+    },
+    "dun|Kedah|2023": {
+      "boundaryVintage": 2018,
+      "resultRows": 36,
+      "minDirectCodeMatches": 36,
+      "minExactNameMatches": 0,
+      "exceptions": []
+    },
+    "dun|Kelantan|1959": {
+      "boundaryVintage": 1958,
+      "resultRows": 30,
+      "minDirectCodeMatches": 0,
+      "minExactNameMatches": 30,
+      "exceptions": []
+    },
+    "dun|Kelantan|1964": {
+      "boundaryVintage": 1958,
+      "resultRows": 30,
+      "minDirectCodeMatches": 0,
+      "minExactNameMatches": 30,
+      "exceptions": []
+    },
+    "dun|Kelantan|1969": {
+      "boundaryVintage": 1958,
+      "resultRows": 30,
+      "minDirectCodeMatches": 0,
+      "minExactNameMatches": 30,
+      "exceptions": []
+    },
+    "dun|Kelantan|1974": {
+      "boundaryVintage": 1974,
+      "resultRows": 36,
+      "minDirectCodeMatches": 36,
+      "minExactNameMatches": 0,
+      "exceptions": []
+    },
+    "dun|Kelantan|1978": {
+      "boundaryVintage": 1974,
+      "resultRows": 36,
+      "minDirectCodeMatches": 36,
+      "minExactNameMatches": 0,
+      "exceptions": []
+    },
+    "dun|Kelantan|1982": {
+      "boundaryVintage": 1974,
+      "resultRows": 36,
+      "minDirectCodeMatches": 36,
+      "minExactNameMatches": 0,
+      "exceptions": []
+    },
+    "dun|Kelantan|1986": {
+      "boundaryVintage": 1984,
+      "resultRows": 39,
+      "minDirectCodeMatches": 39,
+      "minExactNameMatches": 0,
+      "exceptions": []
+    },
+    "dun|Kelantan|1990": {
+      "boundaryVintage": 1984,
+      "resultRows": 39,
+      "minDirectCodeMatches": 39,
+      "minExactNameMatches": 0,
+      "exceptions": []
+    },
+    "dun|Kelantan|1995": {
+      "boundaryVintage": 1994,
+      "resultRows": 43,
+      "minDirectCodeMatches": 43,
+      "minExactNameMatches": 0,
+      "exceptions": []
+    },
+    "dun|Kelantan|1999": {
+      "boundaryVintage": 1994,
+      "resultRows": 43,
+      "minDirectCodeMatches": 43,
+      "minExactNameMatches": 0,
+      "exceptions": []
+    },
+    "dun|Kelantan|2013": {
+      "boundaryVintage": 2003,
+      "resultRows": 45,
+      "minDirectCodeMatches": 45,
+      "minExactNameMatches": 0,
+      "exceptions": []
+    },
+    "dun|Kelantan|2018": {
+      "boundaryVintage": 2018,
+      "resultRows": 45,
+      "minDirectCodeMatches": 45,
+      "minExactNameMatches": 0,
+      "exceptions": []
+    },
+    "dun|Kelantan|2023": {
+      "boundaryVintage": 2018,
+      "resultRows": 45,
+      "minDirectCodeMatches": 45,
+      "minExactNameMatches": 0,
+      "exceptions": []
+    },
+    "dun|Melaka|1959": {
+      "boundaryVintage": 1958,
+      "resultRows": 20,
+      "minDirectCodeMatches": 0,
+      "minExactNameMatches": 20,
+      "exceptions": []
+    },
+    "dun|Melaka|1964": {
+      "boundaryVintage": 1958,
+      "resultRows": 20,
+      "minDirectCodeMatches": 0,
+      "minExactNameMatches": 20,
+      "exceptions": []
+    },
+    "dun|Melaka|1969": {
+      "boundaryVintage": 1958,
+      "resultRows": 20,
+      "minDirectCodeMatches": 0,
+      "minExactNameMatches": 20,
+      "exceptions": []
+    },
+    "dun|Melaka|1974": {
+      "boundaryVintage": 1974,
+      "resultRows": 20,
+      "minDirectCodeMatches": 20,
+      "minExactNameMatches": 0,
+      "exceptions": []
+    },
+    "dun|Melaka|1978": {
+      "boundaryVintage": 1974,
+      "resultRows": 20,
+      "minDirectCodeMatches": 20,
+      "minExactNameMatches": 0,
+      "exceptions": []
+    },
+    "dun|Melaka|1982": {
+      "boundaryVintage": 1974,
+      "resultRows": 20,
+      "minDirectCodeMatches": 20,
+      "minExactNameMatches": 0,
+      "exceptions": []
+    },
+    "dun|Melaka|1986": {
+      "boundaryVintage": 1984,
+      "resultRows": 20,
+      "minDirectCodeMatches": 20,
+      "minExactNameMatches": 0,
+      "exceptions": []
+    },
+    "dun|Melaka|1990": {
+      "boundaryVintage": 1984,
+      "resultRows": 20,
+      "minDirectCodeMatches": 20,
+      "minExactNameMatches": 0,
+      "exceptions": []
+    },
+    "dun|Melaka|1995": {
+      "boundaryVintage": 1994,
+      "resultRows": 25,
+      "minDirectCodeMatches": 25,
+      "minExactNameMatches": 0,
+      "exceptions": []
+    },
+    "dun|Melaka|1999": {
+      "boundaryVintage": 1994,
+      "resultRows": 25,
+      "minDirectCodeMatches": 25,
+      "minExactNameMatches": 0,
+      "exceptions": []
+    },
+    "dun|Melaka|2013": {
+      "boundaryVintage": 2003,
+      "resultRows": 28,
+      "minDirectCodeMatches": 28,
+      "minExactNameMatches": 0,
+      "exceptions": []
+    },
+    "dun|Melaka|2018": {
+      "boundaryVintage": 2018,
+      "resultRows": 28,
+      "minDirectCodeMatches": 28,
+      "minExactNameMatches": 0,
+      "exceptions": []
+    },
+    "dun|Melaka|2026": {
+      "boundaryVintage": 2018,
+      "resultRows": 28,
+      "minDirectCodeMatches": 28,
+      "minExactNameMatches": 0,
+      "exceptions": []
+    },
+    "dun|Negeri Sembilan|1959": {
+      "boundaryVintage": 1958,
+      "resultRows": 24,
+      "minDirectCodeMatches": 0,
+      "minExactNameMatches": 24,
+      "exceptions": []
+    },
+    "dun|Negeri Sembilan|1964": {
+      "boundaryVintage": 1958,
+      "resultRows": 24,
+      "minDirectCodeMatches": 0,
+      "minExactNameMatches": 24,
+      "exceptions": []
+    },
+    "dun|Negeri Sembilan|1969": {
+      "boundaryVintage": 1958,
+      "resultRows": 24,
+      "minDirectCodeMatches": 0,
+      "minExactNameMatches": 24,
+      "exceptions": []
+    },
+    "dun|Negeri Sembilan|1974": {
+      "boundaryVintage": 1974,
+      "resultRows": 24,
+      "minDirectCodeMatches": 24,
+      "minExactNameMatches": 0,
+      "exceptions": []
+    },
+    "dun|Negeri Sembilan|1978": {
+      "boundaryVintage": 1974,
+      "resultRows": 24,
+      "minDirectCodeMatches": 24,
+      "minExactNameMatches": 0,
+      "exceptions": []
+    },
+    "dun|Negeri Sembilan|1982": {
+      "boundaryVintage": 1974,
+      "resultRows": 24,
+      "minDirectCodeMatches": 24,
+      "minExactNameMatches": 0,
+      "exceptions": []
+    },
+    "dun|Negeri Sembilan|1986": {
+      "boundaryVintage": 1984,
+      "resultRows": 28,
+      "minDirectCodeMatches": 28,
+      "minExactNameMatches": 0,
+      "exceptions": []
+    },
+    "dun|Negeri Sembilan|1990": {
+      "boundaryVintage": 1984,
+      "resultRows": 28,
+      "minDirectCodeMatches": 28,
+      "minExactNameMatches": 0,
+      "exceptions": []
+    },
+    "dun|Negeri Sembilan|1995": {
+      "boundaryVintage": 1994,
+      "resultRows": 32,
+      "minDirectCodeMatches": 32,
+      "minExactNameMatches": 0,
+      "exceptions": []
+    },
+    "dun|Negeri Sembilan|1999": {
+      "boundaryVintage": 1994,
+      "resultRows": 32,
+      "minDirectCodeMatches": 32,
+      "minExactNameMatches": 0,
+      "exceptions": []
+    },
+    "dun|Negeri Sembilan|2013": {
+      "boundaryVintage": 2003,
+      "resultRows": 36,
+      "minDirectCodeMatches": 36,
+      "minExactNameMatches": 0,
+      "exceptions": []
+    },
+    "dun|Negeri Sembilan|2018": {
+      "boundaryVintage": 2018,
+      "resultRows": 36,
+      "minDirectCodeMatches": 36,
+      "minExactNameMatches": 0,
+      "exceptions": []
+    },
+    "dun|Negeri Sembilan|2023": {
+      "boundaryVintage": 2018,
+      "resultRows": 36,
+      "minDirectCodeMatches": 36,
+      "minExactNameMatches": 0,
+      "exceptions": []
+    },
+    "dun|Negeri Sembilan|2026": {
+      "boundaryVintage": 2018,
+      "resultRows": 36,
+      "minDirectCodeMatches": 36,
+      "minExactNameMatches": 0,
+      "exceptions": []
+    },
+    "dun|Pahang|1959": {
+      "boundaryVintage": 1958,
+      "resultRows": 24,
+      "minDirectCodeMatches": 0,
+      "minExactNameMatches": 24,
+      "exceptions": []
+    },
+    "dun|Pahang|1964": {
+      "boundaryVintage": 1958,
+      "resultRows": 24,
+      "minDirectCodeMatches": 0,
+      "minExactNameMatches": 24,
+      "exceptions": []
+    },
+    "dun|Pahang|1969": {
+      "boundaryVintage": 1958,
+      "resultRows": 24,
+      "minDirectCodeMatches": 0,
+      "minExactNameMatches": 24,
+      "exceptions": []
+    },
+    "dun|Pahang|1974": {
+      "boundaryVintage": 1974,
+      "resultRows": 32,
+      "minDirectCodeMatches": 32,
+      "minExactNameMatches": 0,
+      "exceptions": []
+    },
+    "dun|Pahang|1978": {
+      "boundaryVintage": 1974,
+      "resultRows": 32,
+      "minDirectCodeMatches": 32,
+      "minExactNameMatches": 0,
+      "exceptions": []
+    },
+    "dun|Pahang|1982": {
+      "boundaryVintage": 1974,
+      "resultRows": 32,
+      "minDirectCodeMatches": 32,
+      "minExactNameMatches": 0,
+      "exceptions": []
+    },
+    "dun|Pahang|1986": {
+      "boundaryVintage": 1984,
+      "resultRows": 33,
+      "minDirectCodeMatches": 33,
+      "minExactNameMatches": 0,
+      "exceptions": []
+    },
+    "dun|Pahang|1990": {
+      "boundaryVintage": 1984,
+      "resultRows": 33,
+      "minDirectCodeMatches": 33,
+      "minExactNameMatches": 0,
+      "exceptions": []
+    },
+    "dun|Pahang|1995": {
+      "boundaryVintage": 1994,
+      "resultRows": 38,
+      "minDirectCodeMatches": 38,
+      "minExactNameMatches": 0,
+      "exceptions": []
+    },
+    "dun|Pahang|1999": {
+      "boundaryVintage": 1994,
+      "resultRows": 38,
+      "minDirectCodeMatches": 38,
+      "minExactNameMatches": 0,
+      "exceptions": []
+    },
+    "dun|Pahang|2013": {
+      "boundaryVintage": 2003,
+      "resultRows": 42,
+      "minDirectCodeMatches": 42,
+      "minExactNameMatches": 0,
+      "exceptions": []
+    },
+    "dun|Pahang|2018": {
+      "boundaryVintage": 2018,
+      "resultRows": 42,
+      "minDirectCodeMatches": 42,
+      "minExactNameMatches": 0,
+      "exceptions": []
+    },
+    "dun|Pahang|2022": {
+      "boundaryVintage": 2018,
+      "resultRows": 42,
+      "minDirectCodeMatches": 42,
+      "minExactNameMatches": 0,
+      "exceptions": []
+    },
+    "dun|Perak|1959": {
+      "boundaryVintage": 1958,
+      "resultRows": 40,
+      "minDirectCodeMatches": 0,
+      "minExactNameMatches": 40,
+      "exceptions": []
+    },
+    "dun|Perak|1964": {
+      "boundaryVintage": 1958,
+      "resultRows": 40,
+      "minDirectCodeMatches": 0,
+      "minExactNameMatches": 40,
+      "exceptions": []
+    },
+    "dun|Perak|1969": {
+      "boundaryVintage": 1958,
+      "resultRows": 40,
+      "minDirectCodeMatches": 0,
+      "minExactNameMatches": 40,
+      "exceptions": []
+    },
+    "dun|Perak|1974": {
+      "boundaryVintage": 1974,
+      "resultRows": 42,
+      "minDirectCodeMatches": 42,
+      "minExactNameMatches": 0,
+      "exceptions": []
+    },
+    "dun|Perak|1978": {
+      "boundaryVintage": 1974,
+      "resultRows": 42,
+      "minDirectCodeMatches": 42,
+      "minExactNameMatches": 0,
+      "exceptions": []
+    },
+    "dun|Perak|1982": {
+      "boundaryVintage": 1974,
+      "resultRows": 42,
+      "minDirectCodeMatches": 42,
+      "minExactNameMatches": 0,
+      "exceptions": []
+    },
+    "dun|Perak|1986": {
+      "boundaryVintage": 1984,
+      "resultRows": 46,
+      "minDirectCodeMatches": 46,
+      "minExactNameMatches": 0,
+      "exceptions": []
+    },
+    "dun|Perak|1990": {
+      "boundaryVintage": 1984,
+      "resultRows": 46,
+      "minDirectCodeMatches": 46,
+      "minExactNameMatches": 0,
+      "exceptions": []
+    },
+    "dun|Perak|1995": {
+      "boundaryVintage": 1994,
+      "resultRows": 52,
+      "minDirectCodeMatches": 52,
+      "minExactNameMatches": 0,
+      "exceptions": []
+    },
+    "dun|Perak|1999": {
+      "boundaryVintage": 1994,
+      "resultRows": 52,
+      "minDirectCodeMatches": 52,
+      "minExactNameMatches": 0,
+      "exceptions": []
+    },
+    "dun|Perak|2013": {
+      "boundaryVintage": 2003,
+      "resultRows": 59,
+      "minDirectCodeMatches": 59,
+      "minExactNameMatches": 0,
+      "exceptions": []
+    },
+    "dun|Perak|2018": {
+      "boundaryVintage": 2018,
+      "resultRows": 59,
+      "minDirectCodeMatches": 59,
+      "minExactNameMatches": 0,
+      "exceptions": []
+    },
+    "dun|Perak|2022": {
+      "boundaryVintage": 2018,
+      "resultRows": 59,
+      "minDirectCodeMatches": 59,
+      "minExactNameMatches": 0,
+      "exceptions": []
+    },
+    "dun|Perlis|1959": {
+      "boundaryVintage": 1958,
+      "resultRows": 12,
+      "minDirectCodeMatches": 0,
+      "minExactNameMatches": 11,
+      "exceptions": [
+        {
+          "code": "NO. 4",
+          "name": "KANGAR TOWN",
+          "category": "code_absent_from_boundary_vintage",
+          "reason": "The source code does not exist in the selected boundary vintage and no unique documented exact-name fallback applies. Typically a seat created or renumbered between delimitations."
+        }
+      ]
+    },
+    "dun|Perlis|1964": {
+      "boundaryVintage": 1958,
+      "resultRows": 12,
+      "minDirectCodeMatches": 0,
+      "minExactNameMatches": 12,
+      "exceptions": []
+    },
+    "dun|Perlis|1969": {
+      "boundaryVintage": 1958,
+      "resultRows": 12,
+      "minDirectCodeMatches": 0,
+      "minExactNameMatches": 12,
+      "exceptions": []
+    },
+    "dun|Perlis|1974": {
+      "boundaryVintage": 1974,
+      "resultRows": 12,
+      "minDirectCodeMatches": 12,
+      "minExactNameMatches": 0,
+      "exceptions": []
+    },
+    "dun|Perlis|1978": {
+      "boundaryVintage": 1974,
+      "resultRows": 12,
+      "minDirectCodeMatches": 12,
+      "minExactNameMatches": 0,
+      "exceptions": []
+    },
+    "dun|Perlis|1982": {
+      "boundaryVintage": 1974,
+      "resultRows": 12,
+      "minDirectCodeMatches": 12,
+      "minExactNameMatches": 0,
+      "exceptions": []
+    },
+    "dun|Perlis|1986": {
+      "boundaryVintage": 1984,
+      "resultRows": 14,
+      "minDirectCodeMatches": 14,
+      "minExactNameMatches": 0,
+      "exceptions": []
+    },
+    "dun|Perlis|1990": {
+      "boundaryVintage": 1984,
+      "resultRows": 14,
+      "minDirectCodeMatches": 14,
+      "minExactNameMatches": 0,
+      "exceptions": []
+    },
+    "dun|Perlis|1995": {
+      "boundaryVintage": 1994,
+      "resultRows": 15,
+      "minDirectCodeMatches": 15,
+      "minExactNameMatches": 0,
+      "exceptions": []
+    },
+    "dun|Perlis|1999": {
+      "boundaryVintage": 1994,
+      "resultRows": 15,
+      "minDirectCodeMatches": 15,
+      "minExactNameMatches": 0,
+      "exceptions": []
+    },
+    "dun|Perlis|2013": {
+      "boundaryVintage": 2003,
+      "resultRows": 15,
+      "minDirectCodeMatches": 15,
+      "minExactNameMatches": 0,
+      "exceptions": []
+    },
+    "dun|Perlis|2018": {
+      "boundaryVintage": 2018,
+      "resultRows": 15,
+      "minDirectCodeMatches": 15,
+      "minExactNameMatches": 0,
+      "exceptions": []
+    },
+    "dun|Perlis|2022": {
+      "boundaryVintage": 2018,
+      "resultRows": 15,
+      "minDirectCodeMatches": 15,
+      "minExactNameMatches": 0,
+      "exceptions": []
+    },
+    "dun|Pulau Pinang|1959": {
+      "boundaryVintage": 1958,
+      "resultRows": 24,
+      "minDirectCodeMatches": 0,
+      "minExactNameMatches": 24,
+      "exceptions": []
+    },
+    "dun|Pulau Pinang|1964": {
+      "boundaryVintage": 1958,
+      "resultRows": 24,
+      "minDirectCodeMatches": 0,
+      "minExactNameMatches": 24,
+      "exceptions": []
+    },
+    "dun|Pulau Pinang|1969": {
+      "boundaryVintage": 1958,
+      "resultRows": 24,
+      "minDirectCodeMatches": 0,
+      "minExactNameMatches": 24,
+      "exceptions": []
+    },
+    "dun|Pulau Pinang|1974": {
+      "boundaryVintage": 1974,
+      "resultRows": 27,
+      "minDirectCodeMatches": 27,
+      "minExactNameMatches": 0,
+      "exceptions": []
+    },
+    "dun|Pulau Pinang|1978": {
+      "boundaryVintage": 1974,
+      "resultRows": 27,
+      "minDirectCodeMatches": 27,
+      "minExactNameMatches": 0,
+      "exceptions": []
+    },
+    "dun|Pulau Pinang|1982": {
+      "boundaryVintage": 1974,
+      "resultRows": 27,
+      "minDirectCodeMatches": 27,
+      "minExactNameMatches": 0,
+      "exceptions": []
+    },
+    "dun|Pulau Pinang|1986": {
+      "boundaryVintage": 1984,
+      "resultRows": 33,
+      "minDirectCodeMatches": 33,
+      "minExactNameMatches": 0,
+      "exceptions": []
+    },
+    "dun|Pulau Pinang|1990": {
+      "boundaryVintage": 1984,
+      "resultRows": 33,
+      "minDirectCodeMatches": 33,
+      "minExactNameMatches": 0,
+      "exceptions": []
+    },
+    "dun|Pulau Pinang|1995": {
+      "boundaryVintage": 1994,
+      "resultRows": 33,
+      "minDirectCodeMatches": 33,
+      "minExactNameMatches": 0,
+      "exceptions": []
+    },
+    "dun|Pulau Pinang|1999": {
+      "boundaryVintage": 1994,
+      "resultRows": 33,
+      "minDirectCodeMatches": 33,
+      "minExactNameMatches": 0,
+      "exceptions": []
+    },
+    "dun|Pulau Pinang|2013": {
+      "boundaryVintage": 2003,
+      "resultRows": 40,
+      "minDirectCodeMatches": 40,
+      "minExactNameMatches": 0,
+      "exceptions": []
+    },
+    "dun|Pulau Pinang|2018": {
+      "boundaryVintage": 2018,
+      "resultRows": 40,
+      "minDirectCodeMatches": 40,
+      "minExactNameMatches": 0,
+      "exceptions": []
+    },
+    "dun|Pulau Pinang|2023": {
+      "boundaryVintage": 2018,
+      "resultRows": 40,
+      "minDirectCodeMatches": 40,
+      "minExactNameMatches": 0,
+      "exceptions": []
+    },
+    "dun|Sabah|1967": {
+      "boundaryVintage": 1966,
+      "resultRows": 32,
+      "minDirectCodeMatches": 0,
+      "minExactNameMatches": 32,
+      "exceptions": []
+    },
+    "dun|Sabah|1971": {
+      "boundaryVintage": 1966,
+      "resultRows": 32,
+      "minDirectCodeMatches": 0,
+      "minExactNameMatches": 32,
+      "exceptions": []
+    },
+    "dun|Sabah|1976": {
+      "boundaryVintage": 1974,
+      "resultRows": 48,
+      "minDirectCodeMatches": 48,
+      "minExactNameMatches": 0,
+      "exceptions": []
+    },
+    "dun|Sabah|1981": {
+      "boundaryVintage": 1974,
+      "resultRows": 48,
+      "minDirectCodeMatches": 48,
+      "minExactNameMatches": 0,
+      "exceptions": []
+    },
+    "dun|Sabah|1985": {
+      "boundaryVintage": 1984,
+      "resultRows": 48,
+      "minDirectCodeMatches": 48,
+      "minExactNameMatches": 0,
+      "exceptions": []
+    },
+    "dun|Sabah|1986": {
+      "boundaryVintage": 1984,
+      "resultRows": 48,
+      "minDirectCodeMatches": 48,
+      "minExactNameMatches": 0,
+      "exceptions": []
+    },
+    "dun|Sabah|1990": {
+      "boundaryVintage": 1984,
+      "resultRows": 48,
+      "minDirectCodeMatches": 48,
+      "minExactNameMatches": 0,
+      "exceptions": []
+    },
+    "dun|Sabah|1994": {
+      "boundaryVintage": 1994,
+      "resultRows": 48,
+      "minDirectCodeMatches": 48,
+      "minExactNameMatches": 0,
+      "exceptions": []
+    },
+    "dun|Sabah|1999": {
+      "boundaryVintage": 1994,
+      "resultRows": 48,
+      "minDirectCodeMatches": 48,
+      "minExactNameMatches": 0,
+      "exceptions": []
+    },
+    "dun|Sabah|2004": {
+      "boundaryVintage": 2003,
+      "resultRows": 60,
+      "minDirectCodeMatches": 60,
+      "minExactNameMatches": 0,
+      "exceptions": []
+    },
+    "dun|Sabah|2008": {
+      "boundaryVintage": 2003,
+      "resultRows": 60,
+      "minDirectCodeMatches": 60,
+      "minExactNameMatches": 0,
+      "exceptions": []
+    },
+    "dun|Sabah|2013": {
+      "boundaryVintage": 2003,
+      "resultRows": 60,
+      "minDirectCodeMatches": 60,
+      "minExactNameMatches": 0,
+      "exceptions": []
+    },
+    "dun|Sabah|2018": {
+      "boundaryVintage": 2003,
+      "resultRows": 60,
+      "minDirectCodeMatches": 60,
+      "minExactNameMatches": 0,
+      "exceptions": []
+    },
+    "dun|Sabah|2020": {
+      "boundaryVintage": 2019,
+      "resultRows": 73,
+      "minDirectCodeMatches": 73,
+      "minExactNameMatches": 0,
+      "exceptions": []
+    },
+    "dun|Sabah|2025": {
+      "boundaryVintage": 2019,
+      "resultRows": 73,
+      "minDirectCodeMatches": 73,
+      "minExactNameMatches": 0,
+      "exceptions": []
+    },
+    "dun|Sarawak|1969": {
+      "boundaryVintage": 1968,
+      "resultRows": 48,
+      "minDirectCodeMatches": 0,
+      "minExactNameMatches": 48,
+      "exceptions": []
+    },
+    "dun|Sarawak|1979": {
+      "boundaryVintage": 1977,
+      "resultRows": 48,
+      "minDirectCodeMatches": 48,
+      "minExactNameMatches": 0,
+      "exceptions": []
+    },
+    "dun|Sarawak|1983": {
+      "boundaryVintage": 1977,
+      "resultRows": 48,
+      "minDirectCodeMatches": 48,
+      "minExactNameMatches": 0,
+      "exceptions": []
+    },
+    "dun|Sarawak|1987": {
+      "boundaryVintage": 1987,
+      "resultRows": 48,
+      "minDirectCodeMatches": 48,
+      "minExactNameMatches": 0,
+      "exceptions": []
+    },
+    "dun|Sarawak|1991": {
+      "boundaryVintage": 1987,
+      "resultRows": 56,
+      "minDirectCodeMatches": 56,
+      "minExactNameMatches": 0,
+      "exceptions": []
+    },
+    "dun|Sarawak|1996": {
+      "boundaryVintage": 1996,
+      "resultRows": 62,
+      "minDirectCodeMatches": 62,
+      "minExactNameMatches": 0,
+      "exceptions": []
+    },
+    "dun|Sarawak|2001": {
+      "boundaryVintage": 1996,
+      "resultRows": 62,
+      "minDirectCodeMatches": 62,
+      "minExactNameMatches": 0,
+      "exceptions": []
+    },
+    "dun|Sarawak|2006": {
+      "boundaryVintage": 2005,
+      "resultRows": 71,
+      "minDirectCodeMatches": 71,
+      "minExactNameMatches": 0,
+      "exceptions": []
+    },
+    "dun|Sarawak|2011": {
+      "boundaryVintage": 2005,
+      "resultRows": 71,
+      "minDirectCodeMatches": 71,
+      "minExactNameMatches": 0,
+      "exceptions": []
+    },
+    "dun|Sarawak|2016": {
+      "boundaryVintage": 2015,
+      "resultRows": 82,
+      "minDirectCodeMatches": 82,
+      "minExactNameMatches": 0,
+      "exceptions": []
+    },
+    "dun|Sarawak|2021": {
+      "boundaryVintage": 2015,
+      "resultRows": 82,
+      "minDirectCodeMatches": 82,
+      "minExactNameMatches": 0,
+      "exceptions": []
+    },
+    "dun|Selangor|1959": {
+      "boundaryVintage": 1958,
+      "resultRows": 28,
+      "minDirectCodeMatches": 0,
+      "minExactNameMatches": 28,
+      "exceptions": []
+    },
+    "dun|Selangor|1964": {
+      "boundaryVintage": 1958,
+      "resultRows": 28,
+      "minDirectCodeMatches": 0,
+      "minExactNameMatches": 28,
+      "exceptions": []
+    },
+    "dun|Selangor|1969": {
+      "boundaryVintage": 1958,
+      "resultRows": 28,
+      "minDirectCodeMatches": 0,
+      "minExactNameMatches": 28,
+      "exceptions": []
+    },
+    "dun|Selangor|1974": {
+      "boundaryVintage": 1974,
+      "resultRows": 33,
+      "minDirectCodeMatches": 33,
+      "minExactNameMatches": 0,
+      "exceptions": []
+    },
+    "dun|Selangor|1978": {
+      "boundaryVintage": 1974,
+      "resultRows": 33,
+      "minDirectCodeMatches": 33,
+      "minExactNameMatches": 0,
+      "exceptions": []
+    },
+    "dun|Selangor|1982": {
+      "boundaryVintage": 1974,
+      "resultRows": 33,
+      "minDirectCodeMatches": 33,
+      "minExactNameMatches": 0,
+      "exceptions": []
+    },
+    "dun|Selangor|1986": {
+      "boundaryVintage": 1984,
+      "resultRows": 42,
+      "minDirectCodeMatches": 42,
+      "minExactNameMatches": 0,
+      "exceptions": []
+    },
+    "dun|Selangor|1990": {
+      "boundaryVintage": 1984,
+      "resultRows": 42,
+      "minDirectCodeMatches": 42,
+      "minExactNameMatches": 0,
+      "exceptions": []
+    },
+    "dun|Selangor|1995": {
+      "boundaryVintage": 1994,
+      "resultRows": 48,
+      "minDirectCodeMatches": 48,
+      "minExactNameMatches": 0,
+      "exceptions": []
+    },
+    "dun|Selangor|1999": {
+      "boundaryVintage": 1994,
+      "resultRows": 48,
+      "minDirectCodeMatches": 48,
+      "minExactNameMatches": 0,
+      "exceptions": []
+    },
+    "dun|Selangor|2013": {
+      "boundaryVintage": 2003,
+      "resultRows": 56,
+      "minDirectCodeMatches": 56,
+      "minExactNameMatches": 0,
+      "exceptions": []
+    },
+    "dun|Selangor|2018": {
+      "boundaryVintage": 2018,
+      "resultRows": 56,
+      "minDirectCodeMatches": 56,
+      "minExactNameMatches": 0,
+      "exceptions": []
+    },
+    "dun|Selangor|2023": {
+      "boundaryVintage": 2018,
+      "resultRows": 56,
+      "minDirectCodeMatches": 56,
+      "minExactNameMatches": 0,
+      "exceptions": []
+    },
+    "dun|Terengganu|1959": {
+      "boundaryVintage": 1958,
+      "resultRows": 24,
+      "minDirectCodeMatches": 0,
+      "minExactNameMatches": 24,
+      "exceptions": []
+    },
+    "dun|Terengganu|1964": {
+      "boundaryVintage": 1958,
+      "resultRows": 24,
+      "minDirectCodeMatches": 0,
+      "minExactNameMatches": 24,
+      "exceptions": []
+    },
+    "dun|Terengganu|1969": {
+      "boundaryVintage": 1958,
+      "resultRows": 24,
+      "minDirectCodeMatches": 0,
+      "minExactNameMatches": 24,
+      "exceptions": []
+    },
+    "dun|Terengganu|1974": {
+      "boundaryVintage": 1974,
+      "resultRows": 28,
+      "minDirectCodeMatches": 28,
+      "minExactNameMatches": 0,
+      "exceptions": []
+    },
+    "dun|Terengganu|1978": {
+      "boundaryVintage": 1974,
+      "resultRows": 28,
+      "minDirectCodeMatches": 28,
+      "minExactNameMatches": 0,
+      "exceptions": []
+    },
+    "dun|Terengganu|1982": {
+      "boundaryVintage": 1974,
+      "resultRows": 28,
+      "minDirectCodeMatches": 28,
+      "minExactNameMatches": 0,
+      "exceptions": []
+    },
+    "dun|Terengganu|1986": {
+      "boundaryVintage": 1984,
+      "resultRows": 32,
+      "minDirectCodeMatches": 32,
+      "minExactNameMatches": 0,
+      "exceptions": []
+    },
+    "dun|Terengganu|1990": {
+      "boundaryVintage": 1984,
+      "resultRows": 32,
+      "minDirectCodeMatches": 32,
+      "minExactNameMatches": 0,
+      "exceptions": []
+    },
+    "dun|Terengganu|1995": {
+      "boundaryVintage": 1994,
+      "resultRows": 32,
+      "minDirectCodeMatches": 32,
+      "minExactNameMatches": 0,
+      "exceptions": []
+    },
+    "dun|Terengganu|1999": {
+      "boundaryVintage": 1994,
+      "resultRows": 32,
+      "minDirectCodeMatches": 32,
+      "minExactNameMatches": 0,
+      "exceptions": []
+    },
+    "dun|Terengganu|2013": {
+      "boundaryVintage": 2003,
+      "resultRows": 32,
+      "minDirectCodeMatches": 32,
+      "minExactNameMatches": 0,
+      "exceptions": []
+    },
+    "dun|Terengganu|2018": {
+      "boundaryVintage": 2018,
+      "resultRows": 32,
+      "minDirectCodeMatches": 32,
+      "minExactNameMatches": 0,
+      "exceptions": []
+    },
+    "dun|Terengganu|2023": {
+      "boundaryVintage": 2018,
+      "resultRows": 32,
+      "minDirectCodeMatches": 32,
+      "minExactNameMatches": 0,
+      "exceptions": []
+    },
+    "parliament|peninsular|1955": {
+      "boundaryVintage": 1954,
+      "resultRows": 52,
+      "minDirectCodeMatches": 0,
+      "minExactNameMatches": 52,
+      "exceptions": []
+    },
+    "parliament|peninsular|1959": {
+      "boundaryVintage": 1958,
+      "resultRows": 104,
+      "minDirectCodeMatches": 104,
+      "minExactNameMatches": 0,
+      "exceptions": []
+    },
+    "parliament|peninsular|1964": {
+      "boundaryVintage": 1958,
+      "resultRows": 104,
+      "minDirectCodeMatches": 104,
+      "minExactNameMatches": 0,
+      "exceptions": []
+    },
+    "parliament|peninsular|1969": {
+      "boundaryVintage": 1958,
+      "resultRows": 104,
+      "minDirectCodeMatches": 104,
+      "minExactNameMatches": 0,
+      "exceptions": []
+    },
+    "parliament|peninsular|1974": {
+      "boundaryVintage": 1974,
+      "resultRows": 114,
+      "minDirectCodeMatches": 114,
+      "minExactNameMatches": 0,
+      "exceptions": []
+    },
+    "parliament|peninsular|1978": {
+      "boundaryVintage": 1974,
+      "resultRows": 114,
+      "minDirectCodeMatches": 114,
+      "minExactNameMatches": 0,
+      "exceptions": []
+    },
+    "parliament|peninsular|1982": {
+      "boundaryVintage": 1974,
+      "resultRows": 114,
+      "minDirectCodeMatches": 114,
+      "minExactNameMatches": 0,
+      "exceptions": []
+    },
+    "parliament|peninsular|1986": {
+      "boundaryVintage": 1984,
+      "resultRows": 132,
+      "minDirectCodeMatches": 132,
+      "minExactNameMatches": 0,
+      "exceptions": []
+    },
+    "parliament|peninsular|1990": {
+      "boundaryVintage": 1984,
+      "resultRows": 132,
+      "minDirectCodeMatches": 132,
+      "minExactNameMatches": 0,
+      "exceptions": []
+    },
+    "parliament|peninsular|1995": {
+      "boundaryVintage": 1994,
+      "resultRows": 144,
+      "minDirectCodeMatches": 144,
+      "minExactNameMatches": 0,
+      "exceptions": []
+    },
+    "parliament|peninsular|1999": {
+      "boundaryVintage": 1994,
+      "resultRows": 144,
+      "minDirectCodeMatches": 144,
+      "minExactNameMatches": 0,
+      "exceptions": []
+    },
+    "parliament|peninsular|2004": {
+      "boundaryVintage": 2003,
+      "resultRows": 165,
+      "minDirectCodeMatches": 165,
+      "minExactNameMatches": 0,
+      "exceptions": []
+    },
+    "parliament|peninsular|2008": {
+      "boundaryVintage": 2003,
+      "resultRows": 165,
+      "minDirectCodeMatches": 165,
+      "minExactNameMatches": 0,
+      "exceptions": []
+    },
+    "parliament|peninsular|2013": {
+      "boundaryVintage": 2003,
+      "resultRows": 165,
+      "minDirectCodeMatches": 165,
+      "minExactNameMatches": 0,
+      "exceptions": []
+    },
+    "parliament|peninsular|2018": {
+      "boundaryVintage": 2018,
+      "resultRows": 165,
+      "minDirectCodeMatches": 165,
+      "minExactNameMatches": 0,
+      "exceptions": []
+    },
+    "parliament|peninsular|2022": {
+      "boundaryVintage": 2018,
+      "resultRows": 165,
+      "minDirectCodeMatches": 165,
+      "minExactNameMatches": 0,
+      "exceptions": []
+    },
+    "parliament|sabah|1969": {
+      "boundaryVintage": 1966,
+      "resultRows": 16,
+      "minDirectCodeMatches": 16,
+      "minExactNameMatches": 0,
+      "exceptions": []
+    },
+    "parliament|sabah|1974": {
+      "boundaryVintage": 1974,
+      "resultRows": 16,
+      "minDirectCodeMatches": 16,
+      "minExactNameMatches": 0,
+      "exceptions": []
+    },
+    "parliament|sabah|1978": {
+      "boundaryVintage": 1974,
+      "resultRows": 16,
+      "minDirectCodeMatches": 16,
+      "minExactNameMatches": 0,
+      "exceptions": []
+    },
+    "parliament|sabah|1982": {
+      "boundaryVintage": 1974,
+      "resultRows": 16,
+      "minDirectCodeMatches": 16,
+      "minExactNameMatches": 0,
+      "exceptions": []
+    },
+    "parliament|sabah|1986": {
+      "boundaryVintage": 1984,
+      "resultRows": 21,
+      "minDirectCodeMatches": 20,
+      "minExactNameMatches": 0,
+      "exceptions": [
+        {
+          "code": "P. 133",
+          "name": "LABUAN",
+          "category": "code_absent_from_boundary_vintage",
+          "reason": "The source code does not exist in the selected boundary vintage and no unique documented exact-name fallback applies. Typically a seat created or renumbered between delimitations.",
+          "note": "Labuan (P.133/P.145/P.166 in successive numberings) has no shape in the Sabah boundary layers, so its seat is listed in the table and left neutral on the map."
+        }
+      ]
+    },
+    "parliament|sabah|1990": {
+      "boundaryVintage": 1984,
+      "resultRows": 21,
+      "minDirectCodeMatches": 20,
+      "minExactNameMatches": 0,
+      "exceptions": [
+        {
+          "code": "P. 133",
+          "name": "LABUAN",
+          "category": "code_absent_from_boundary_vintage",
+          "reason": "The source code does not exist in the selected boundary vintage and no unique documented exact-name fallback applies. Typically a seat created or renumbered between delimitations.",
+          "note": "Labuan (P.133/P.145/P.166 in successive numberings) has no shape in the Sabah boundary layers, so its seat is listed in the table and left neutral on the map."
+        }
+      ]
+    },
+    "parliament|sabah|1995": {
+      "boundaryVintage": 1994,
+      "resultRows": 21,
+      "minDirectCodeMatches": 20,
+      "minExactNameMatches": 0,
+      "exceptions": [
+        {
+          "code": "P. 145",
+          "name": "LABUAN",
+          "category": "code_absent_from_boundary_vintage",
+          "reason": "The source code does not exist in the selected boundary vintage and no unique documented exact-name fallback applies. Typically a seat created or renumbered between delimitations.",
+          "note": "Labuan (P.133/P.145/P.166 in successive numberings) has no shape in the Sabah boundary layers, so its seat is listed in the table and left neutral on the map."
+        }
+      ]
+    },
+    "parliament|sabah|1999": {
+      "boundaryVintage": 1994,
+      "resultRows": 21,
+      "minDirectCodeMatches": 20,
+      "minExactNameMatches": 0,
+      "exceptions": [
+        {
+          "code": "P. 145",
+          "name": "LABUAN",
+          "category": "code_absent_from_boundary_vintage",
+          "reason": "The source code does not exist in the selected boundary vintage and no unique documented exact-name fallback applies. Typically a seat created or renumbered between delimitations.",
+          "note": "Labuan (P.133/P.145/P.166 in successive numberings) has no shape in the Sabah boundary layers, so its seat is listed in the table and left neutral on the map."
+        }
+      ]
+    },
+    "parliament|sabah|2004": {
+      "boundaryVintage": 2003,
+      "resultRows": 26,
+      "minDirectCodeMatches": 25,
+      "minExactNameMatches": 0,
+      "exceptions": [
+        {
+          "code": "P. 166",
+          "name": "LABUAN",
+          "category": "code_absent_from_boundary_vintage",
+          "reason": "The source code does not exist in the selected boundary vintage and no unique documented exact-name fallback applies. Typically a seat created or renumbered between delimitations.",
+          "note": "Labuan (P.133/P.145/P.166 in successive numberings) has no shape in the Sabah boundary layers, so its seat is listed in the table and left neutral on the map."
+        }
+      ]
+    },
+    "parliament|sabah|2008": {
+      "boundaryVintage": 2003,
+      "resultRows": 26,
+      "minDirectCodeMatches": 25,
+      "minExactNameMatches": 0,
+      "exceptions": [
+        {
+          "code": "P. 166",
+          "name": "LABUAN",
+          "category": "code_absent_from_boundary_vintage",
+          "reason": "The source code does not exist in the selected boundary vintage and no unique documented exact-name fallback applies. Typically a seat created or renumbered between delimitations.",
+          "note": "Labuan (P.133/P.145/P.166 in successive numberings) has no shape in the Sabah boundary layers, so its seat is listed in the table and left neutral on the map."
+        }
+      ]
+    },
+    "parliament|sabah|2013": {
+      "boundaryVintage": 2003,
+      "resultRows": 26,
+      "minDirectCodeMatches": 25,
+      "minExactNameMatches": 0,
+      "exceptions": [
+        {
+          "code": "P.166",
+          "name": "LABUAN",
+          "category": "code_absent_from_boundary_vintage",
+          "reason": "The source code does not exist in the selected boundary vintage and no unique documented exact-name fallback applies. Typically a seat created or renumbered between delimitations.",
+          "note": "Labuan (P.133/P.145/P.166 in successive numberings) has no shape in the Sabah boundary layers, so its seat is listed in the table and left neutral on the map."
+        }
+      ]
+    },
+    "parliament|sabah|2018": {
+      "boundaryVintage": 2003,
+      "resultRows": 26,
+      "minDirectCodeMatches": 25,
+      "minExactNameMatches": 0,
+      "exceptions": [
+        {
+          "code": "P. 166",
+          "name": "LABUAN",
+          "category": "code_absent_from_boundary_vintage",
+          "reason": "The source code does not exist in the selected boundary vintage and no unique documented exact-name fallback applies. Typically a seat created or renumbered between delimitations.",
+          "note": "Labuan (P.133/P.145/P.166 in successive numberings) has no shape in the Sabah boundary layers, so its seat is listed in the table and left neutral on the map."
+        }
+      ]
+    },
+    "parliament|sabah|2022": {
+      "boundaryVintage": 2019,
+      "resultRows": 26,
+      "minDirectCodeMatches": 25,
+      "minExactNameMatches": 0,
+      "exceptions": [
+        {
+          "code": "P. 166",
+          "name": "LABUAN",
+          "category": "code_absent_from_boundary_vintage",
+          "reason": "The source code does not exist in the selected boundary vintage and no unique documented exact-name fallback applies. Typically a seat created or renumbered between delimitations.",
+          "note": "Labuan (P.133/P.145/P.166 in successive numberings) has no shape in the Sabah boundary layers, so its seat is listed in the table and left neutral on the map."
+        }
+      ]
+    },
+    "parliament|sarawak|1969": {
+      "boundaryVintage": 1968,
+      "resultRows": 24,
+      "minDirectCodeMatches": 24,
+      "minExactNameMatches": 0,
+      "exceptions": []
+    },
+    "parliament|sarawak|1974": {
+      "boundaryVintage": 1968,
+      "resultRows": 24,
+      "minDirectCodeMatches": 14,
+      "minExactNameMatches": 0,
+      "exceptions": [
+        {
+          "code": "P.145",
+          "name": "RAJANG",
+          "category": "code_absent_from_boundary_vintage",
+          "reason": "The source code does not exist in the selected boundary vintage and no unique documented exact-name fallback applies. Typically a seat created or renumbered between delimitations.",
+          "note": "Sarawak parliamentary codes in the results use a different numbering from this boundary vintage (seats renumbered or created after the vintage). Seats stay listed and neutral; no crosswalk has been reviewed yet."
+        },
+        {
+          "code": "P.146",
+          "name": "MUKAH",
+          "category": "code_absent_from_boundary_vintage",
+          "reason": "The source code does not exist in the selected boundary vintage and no unique documented exact-name fallback applies. Typically a seat created or renumbered between delimitations.",
+          "note": "Sarawak parliamentary codes in the results use a different numbering from this boundary vintage (seats renumbered or created after the vintage). Seats stay listed and neutral; no crosswalk has been reviewed yet."
+        },
+        {
+          "code": "P.147",
+          "name": "JULAU",
+          "category": "code_absent_from_boundary_vintage",
+          "reason": "The source code does not exist in the selected boundary vintage and no unique documented exact-name fallback applies. Typically a seat created or renumbered between delimitations.",
+          "note": "Sarawak parliamentary codes in the results use a different numbering from this boundary vintage (seats renumbered or created after the vintage). Seats stay listed and neutral; no crosswalk has been reviewed yet."
+        },
+        {
+          "code": "P.148",
+          "name": "KANOWIT",
+          "category": "code_absent_from_boundary_vintage",
+          "reason": "The source code does not exist in the selected boundary vintage and no unique documented exact-name fallback applies. Typically a seat created or renumbered between delimitations.",
+          "note": "Sarawak parliamentary codes in the results use a different numbering from this boundary vintage (seats renumbered or created after the vintage). Seats stay listed and neutral; no crosswalk has been reviewed yet."
+        },
+        {
+          "code": "P.149",
+          "name": "KAPIT",
+          "category": "code_absent_from_boundary_vintage",
+          "reason": "The source code does not exist in the selected boundary vintage and no unique documented exact-name fallback applies. Typically a seat created or renumbered between delimitations.",
+          "note": "Sarawak parliamentary codes in the results use a different numbering from this boundary vintage (seats renumbered or created after the vintage). Seats stay listed and neutral; no crosswalk has been reviewed yet."
+        },
+        {
+          "code": "P.150",
+          "name": "ULU RAJANG",
+          "category": "code_absent_from_boundary_vintage",
+          "reason": "The source code does not exist in the selected boundary vintage and no unique documented exact-name fallback applies. Typically a seat created or renumbered between delimitations.",
+          "note": "Sarawak parliamentary codes in the results use a different numbering from this boundary vintage (seats renumbered or created after the vintage). Seats stay listed and neutral; no crosswalk has been reviewed yet."
+        },
+        {
+          "code": "P.151",
+          "name": "BINTULU",
+          "category": "code_absent_from_boundary_vintage",
+          "reason": "The source code does not exist in the selected boundary vintage and no unique documented exact-name fallback applies. Typically a seat created or renumbered between delimitations.",
+          "note": "Sarawak parliamentary codes in the results use a different numbering from this boundary vintage (seats renumbered or created after the vintage). Seats stay listed and neutral; no crosswalk has been reviewed yet."
+        },
+        {
+          "code": "P.152",
+          "name": "MIRI-SUBIS",
+          "category": "code_absent_from_boundary_vintage",
+          "reason": "The source code does not exist in the selected boundary vintage and no unique documented exact-name fallback applies. Typically a seat created or renumbered between delimitations.",
+          "note": "Sarawak parliamentary codes in the results use a different numbering from this boundary vintage (seats renumbered or created after the vintage). Seats stay listed and neutral; no crosswalk has been reviewed yet."
+        },
+        {
+          "code": "P.153",
+          "name": "BARAM",
+          "category": "code_absent_from_boundary_vintage",
+          "reason": "The source code does not exist in the selected boundary vintage and no unique documented exact-name fallback applies. Typically a seat created or renumbered between delimitations.",
+          "note": "Sarawak parliamentary codes in the results use a different numbering from this boundary vintage (seats renumbered or created after the vintage). Seats stay listed and neutral; no crosswalk has been reviewed yet."
+        },
+        {
+          "code": "P.154",
+          "name": "LIMBANG-LAWAS",
+          "category": "code_absent_from_boundary_vintage",
+          "reason": "The source code does not exist in the selected boundary vintage and no unique documented exact-name fallback applies. Typically a seat created or renumbered between delimitations.",
+          "note": "Sarawak parliamentary codes in the results use a different numbering from this boundary vintage (seats renumbered or created after the vintage). Seats stay listed and neutral; no crosswalk has been reviewed yet."
+        }
+      ]
+    },
+    "parliament|sarawak|1978": {
+      "boundaryVintage": 1977,
+      "resultRows": 24,
+      "minDirectCodeMatches": 24,
+      "minExactNameMatches": 0,
+      "exceptions": []
+    },
+    "parliament|sarawak|1982": {
+      "boundaryVintage": 1977,
+      "resultRows": 24,
+      "minDirectCodeMatches": 24,
+      "minExactNameMatches": 0,
+      "exceptions": []
+    },
+    "parliament|sarawak|1986": {
+      "boundaryVintage": 1977,
+      "resultRows": 24,
+      "minDirectCodeMatches": 1,
+      "minExactNameMatches": 0,
+      "exceptions": [
+        {
+          "code": "P. 155",
+          "name": "BANDAR KUCHING",
+          "category": "code_absent_from_boundary_vintage",
+          "reason": "The source code does not exist in the selected boundary vintage and no unique documented exact-name fallback applies. Typically a seat created or renumbered between delimitations.",
+          "note": "Sarawak parliamentary codes in the results use a different numbering from this boundary vintage (seats renumbered or created after the vintage). Seats stay listed and neutral; no crosswalk has been reviewed yet."
+        },
+        {
+          "code": "P. 156",
+          "name": "SANTUBONG",
+          "category": "code_absent_from_boundary_vintage",
+          "reason": "The source code does not exist in the selected boundary vintage and no unique documented exact-name fallback applies. Typically a seat created or renumbered between delimitations.",
+          "note": "Sarawak parliamentary codes in the results use a different numbering from this boundary vintage (seats renumbered or created after the vintage). Seats stay listed and neutral; no crosswalk has been reviewed yet."
+        },
+        {
+          "code": "P. 157",
+          "name": "SAMARAHAN",
+          "category": "code_absent_from_boundary_vintage",
+          "reason": "The source code does not exist in the selected boundary vintage and no unique documented exact-name fallback applies. Typically a seat created or renumbered between delimitations.",
+          "note": "Sarawak parliamentary codes in the results use a different numbering from this boundary vintage (seats renumbered or created after the vintage). Seats stay listed and neutral; no crosswalk has been reviewed yet."
+        },
+        {
+          "code": "P. 158",
+          "name": "PADAWAN",
+          "category": "code_absent_from_boundary_vintage",
+          "reason": "The source code does not exist in the selected boundary vintage and no unique documented exact-name fallback applies. Typically a seat created or renumbered between delimitations.",
+          "note": "Sarawak parliamentary codes in the results use a different numbering from this boundary vintage (seats renumbered or created after the vintage). Seats stay listed and neutral; no crosswalk has been reviewed yet."
+        },
+        {
+          "code": "P. 159",
+          "name": "SERIAN",
+          "category": "code_absent_from_boundary_vintage",
+          "reason": "The source code does not exist in the selected boundary vintage and no unique documented exact-name fallback applies. Typically a seat created or renumbered between delimitations.",
+          "note": "Sarawak parliamentary codes in the results use a different numbering from this boundary vintage (seats renumbered or created after the vintage). Seats stay listed and neutral; no crosswalk has been reviewed yet."
+        },
+        {
+          "code": "P. 160",
+          "name": "SIMUNJAN",
+          "category": "code_absent_from_boundary_vintage",
+          "reason": "The source code does not exist in the selected boundary vintage and no unique documented exact-name fallback applies. Typically a seat created or renumbered between delimitations.",
+          "note": "Sarawak parliamentary codes in the results use a different numbering from this boundary vintage (seats renumbered or created after the vintage). Seats stay listed and neutral; no crosswalk has been reviewed yet."
+        },
+        {
+          "code": "P. 161",
+          "name": "BATANG LUPAR",
+          "category": "code_absent_from_boundary_vintage",
+          "reason": "The source code does not exist in the selected boundary vintage and no unique documented exact-name fallback applies. Typically a seat created or renumbered between delimitations.",
+          "note": "Sarawak parliamentary codes in the results use a different numbering from this boundary vintage (seats renumbered or created after the vintage). Seats stay listed and neutral; no crosswalk has been reviewed yet."
+        },
+        {
+          "code": "P. 162",
+          "name": "LUBOK ANTU",
+          "category": "code_absent_from_boundary_vintage",
+          "reason": "The source code does not exist in the selected boundary vintage and no unique documented exact-name fallback applies. Typically a seat created or renumbered between delimitations.",
+          "note": "Sarawak parliamentary codes in the results use a different numbering from this boundary vintage (seats renumbered or created after the vintage). Seats stay listed and neutral; no crosswalk has been reviewed yet."
+        },
+        {
+          "code": "P. 163",
+          "name": "BETONG",
+          "category": "code_absent_from_boundary_vintage",
+          "reason": "The source code does not exist in the selected boundary vintage and no unique documented exact-name fallback applies. Typically a seat created or renumbered between delimitations.",
+          "note": "Sarawak parliamentary codes in the results use a different numbering from this boundary vintage (seats renumbered or created after the vintage). Seats stay listed and neutral; no crosswalk has been reviewed yet."
+        },
+        {
+          "code": "P. 164",
+          "name": "SARATOK",
+          "category": "code_absent_from_boundary_vintage",
+          "reason": "The source code does not exist in the selected boundary vintage and no unique documented exact-name fallback applies. Typically a seat created or renumbered between delimitations.",
+          "note": "Sarawak parliamentary codes in the results use a different numbering from this boundary vintage (seats renumbered or created after the vintage). Seats stay listed and neutral; no crosswalk has been reviewed yet."
+        },
+        {
+          "code": "P. 165",
+          "name": "PALOH",
+          "category": "code_absent_from_boundary_vintage",
+          "reason": "The source code does not exist in the selected boundary vintage and no unique documented exact-name fallback applies. Typically a seat created or renumbered between delimitations.",
+          "note": "Sarawak parliamentary codes in the results use a different numbering from this boundary vintage (seats renumbered or created after the vintage). Seats stay listed and neutral; no crosswalk has been reviewed yet."
+        },
+        {
+          "code": "P. 166",
+          "name": "SARIKEI",
+          "category": "code_absent_from_boundary_vintage",
+          "reason": "The source code does not exist in the selected boundary vintage and no unique documented exact-name fallback applies. Typically a seat created or renumbered between delimitations.",
+          "note": "Sarawak parliamentary codes in the results use a different numbering from this boundary vintage (seats renumbered or created after the vintage). Seats stay listed and neutral; no crosswalk has been reviewed yet."
+        },
+        {
+          "code": "P. 167",
+          "name": "SIBU",
+          "category": "code_absent_from_boundary_vintage",
+          "reason": "The source code does not exist in the selected boundary vintage and no unique documented exact-name fallback applies. Typically a seat created or renumbered between delimitations.",
+          "note": "Sarawak parliamentary codes in the results use a different numbering from this boundary vintage (seats renumbered or created after the vintage). Seats stay listed and neutral; no crosswalk has been reviewed yet."
+        },
+        {
+          "code": "P. 168",
+          "name": "RAJANG",
+          "category": "code_absent_from_boundary_vintage",
+          "reason": "The source code does not exist in the selected boundary vintage and no unique documented exact-name fallback applies. Typically a seat created or renumbered between delimitations.",
+          "note": "Sarawak parliamentary codes in the results use a different numbering from this boundary vintage (seats renumbered or created after the vintage). Seats stay listed and neutral; no crosswalk has been reviewed yet."
+        },
+        {
+          "code": "P. 169",
+          "name": "MUKAH",
+          "category": "code_absent_from_boundary_vintage",
+          "reason": "The source code does not exist in the selected boundary vintage and no unique documented exact-name fallback applies. Typically a seat created or renumbered between delimitations.",
+          "note": "Sarawak parliamentary codes in the results use a different numbering from this boundary vintage (seats renumbered or created after the vintage). Seats stay listed and neutral; no crosswalk has been reviewed yet."
+        },
+        {
+          "code": "P. 170",
+          "name": "JULAU",
+          "category": "code_absent_from_boundary_vintage",
+          "reason": "The source code does not exist in the selected boundary vintage and no unique documented exact-name fallback applies. Typically a seat created or renumbered between delimitations.",
+          "note": "Sarawak parliamentary codes in the results use a different numbering from this boundary vintage (seats renumbered or created after the vintage). Seats stay listed and neutral; no crosswalk has been reviewed yet."
+        },
+        {
+          "code": "P. 171",
+          "name": "KANOWIT",
+          "category": "code_absent_from_boundary_vintage",
+          "reason": "The source code does not exist in the selected boundary vintage and no unique documented exact-name fallback applies. Typically a seat created or renumbered between delimitations.",
+          "note": "Sarawak parliamentary codes in the results use a different numbering from this boundary vintage (seats renumbered or created after the vintage). Seats stay listed and neutral; no crosswalk has been reviewed yet."
+        },
+        {
+          "code": "P. 172",
+          "name": "KAPIT",
+          "category": "code_absent_from_boundary_vintage",
+          "reason": "The source code does not exist in the selected boundary vintage and no unique documented exact-name fallback applies. Typically a seat created or renumbered between delimitations.",
+          "note": "Sarawak parliamentary codes in the results use a different numbering from this boundary vintage (seats renumbered or created after the vintage). Seats stay listed and neutral; no crosswalk has been reviewed yet."
+        },
+        {
+          "code": "P. 173",
+          "name": "ULU RAJANG",
+          "category": "code_absent_from_boundary_vintage",
+          "reason": "The source code does not exist in the selected boundary vintage and no unique documented exact-name fallback applies. Typically a seat created or renumbered between delimitations.",
+          "note": "Sarawak parliamentary codes in the results use a different numbering from this boundary vintage (seats renumbered or created after the vintage). Seats stay listed and neutral; no crosswalk has been reviewed yet."
+        },
+        {
+          "code": "P. 174",
+          "name": "BINTULU",
+          "category": "code_absent_from_boundary_vintage",
+          "reason": "The source code does not exist in the selected boundary vintage and no unique documented exact-name fallback applies. Typically a seat created or renumbered between delimitations.",
+          "note": "Sarawak parliamentary codes in the results use a different numbering from this boundary vintage (seats renumbered or created after the vintage). Seats stay listed and neutral; no crosswalk has been reviewed yet."
+        },
+        {
+          "code": "P. 175",
+          "name": "LAMBIR",
+          "category": "code_absent_from_boundary_vintage",
+          "reason": "The source code does not exist in the selected boundary vintage and no unique documented exact-name fallback applies. Typically a seat created or renumbered between delimitations.",
+          "note": "Sarawak parliamentary codes in the results use a different numbering from this boundary vintage (seats renumbered or created after the vintage). Seats stay listed and neutral; no crosswalk has been reviewed yet."
+        },
+        {
+          "code": "P. 176",
+          "name": "BARAM",
+          "category": "code_absent_from_boundary_vintage",
+          "reason": "The source code does not exist in the selected boundary vintage and no unique documented exact-name fallback applies. Typically a seat created or renumbered between delimitations.",
+          "note": "Sarawak parliamentary codes in the results use a different numbering from this boundary vintage (seats renumbered or created after the vintage). Seats stay listed and neutral; no crosswalk has been reviewed yet."
+        },
+        {
+          "code": "P. 177",
+          "name": "BUKIT MAS",
+          "category": "code_absent_from_boundary_vintage",
+          "reason": "The source code does not exist in the selected boundary vintage and no unique documented exact-name fallback applies. Typically a seat created or renumbered between delimitations.",
+          "note": "Sarawak parliamentary codes in the results use a different numbering from this boundary vintage (seats renumbered or created after the vintage). Seats stay listed and neutral; no crosswalk has been reviewed yet."
+        }
+      ]
+    },
+    "parliament|sarawak|1990": {
+      "boundaryVintage": 1987,
+      "resultRows": 27,
+      "minDirectCodeMatches": 27,
+      "minExactNameMatches": 0,
+      "exceptions": []
+    },
+    "parliament|sarawak|1995": {
+      "boundaryVintage": 1987,
+      "resultRows": 27,
+      "minDirectCodeMatches": 15,
+      "minExactNameMatches": 0,
+      "exceptions": [
+        {
+          "code": "P. 181",
+          "name": "JULAU",
+          "category": "code_absent_from_boundary_vintage",
+          "reason": "The source code does not exist in the selected boundary vintage and no unique documented exact-name fallback applies. Typically a seat created or renumbered between delimitations.",
+          "note": "Sarawak parliamentary codes in the results use a different numbering from this boundary vintage (seats renumbered or created after the vintage). Seats stay listed and neutral; no crosswalk has been reviewed yet."
+        },
+        {
+          "code": "P. 182",
+          "name": "KANOWIT",
+          "category": "code_absent_from_boundary_vintage",
+          "reason": "The source code does not exist in the selected boundary vintage and no unique documented exact-name fallback applies. Typically a seat created or renumbered between delimitations.",
+          "note": "Sarawak parliamentary codes in the results use a different numbering from this boundary vintage (seats renumbered or created after the vintage). Seats stay listed and neutral; no crosswalk has been reviewed yet."
+        },
+        {
+          "code": "P. 183",
+          "name": "LANANG",
+          "category": "code_absent_from_boundary_vintage",
+          "reason": "The source code does not exist in the selected boundary vintage and no unique documented exact-name fallback applies. Typically a seat created or renumbered between delimitations.",
+          "note": "Sarawak parliamentary codes in the results use a different numbering from this boundary vintage (seats renumbered or created after the vintage). Seats stay listed and neutral; no crosswalk has been reviewed yet."
+        },
+        {
+          "code": "P. 184",
+          "name": "SIBU",
+          "category": "code_absent_from_boundary_vintage",
+          "reason": "The source code does not exist in the selected boundary vintage and no unique documented exact-name fallback applies. Typically a seat created or renumbered between delimitations.",
+          "note": "Sarawak parliamentary codes in the results use a different numbering from this boundary vintage (seats renumbered or created after the vintage). Seats stay listed and neutral; no crosswalk has been reviewed yet."
+        },
+        {
+          "code": "P. 185",
+          "name": "MUKAH",
+          "category": "code_absent_from_boundary_vintage",
+          "reason": "The source code does not exist in the selected boundary vintage and no unique documented exact-name fallback applies. Typically a seat created or renumbered between delimitations.",
+          "note": "Sarawak parliamentary codes in the results use a different numbering from this boundary vintage (seats renumbered or created after the vintage). Seats stay listed and neutral; no crosswalk has been reviewed yet."
+        },
+        {
+          "code": "P. 186",
+          "name": "SELANGAU",
+          "category": "code_absent_from_boundary_vintage",
+          "reason": "The source code does not exist in the selected boundary vintage and no unique documented exact-name fallback applies. Typically a seat created or renumbered between delimitations.",
+          "note": "Sarawak parliamentary codes in the results use a different numbering from this boundary vintage (seats renumbered or created after the vintage). Seats stay listed and neutral; no crosswalk has been reviewed yet."
+        },
+        {
+          "code": "P. 187",
+          "name": "KAPIT",
+          "category": "code_absent_from_boundary_vintage",
+          "reason": "The source code does not exist in the selected boundary vintage and no unique documented exact-name fallback applies. Typically a seat created or renumbered between delimitations.",
+          "note": "Sarawak parliamentary codes in the results use a different numbering from this boundary vintage (seats renumbered or created after the vintage). Seats stay listed and neutral; no crosswalk has been reviewed yet."
+        },
+        {
+          "code": "P. 188",
+          "name": "HULU RAJANG",
+          "category": "code_absent_from_boundary_vintage",
+          "reason": "The source code does not exist in the selected boundary vintage and no unique documented exact-name fallback applies. Typically a seat created or renumbered between delimitations.",
+          "note": "Sarawak parliamentary codes in the results use a different numbering from this boundary vintage (seats renumbered or created after the vintage). Seats stay listed and neutral; no crosswalk has been reviewed yet."
+        },
+        {
+          "code": "P. 189",
+          "name": "BINTULU",
+          "category": "code_absent_from_boundary_vintage",
+          "reason": "The source code does not exist in the selected boundary vintage and no unique documented exact-name fallback applies. Typically a seat created or renumbered between delimitations.",
+          "note": "Sarawak parliamentary codes in the results use a different numbering from this boundary vintage (seats renumbered or created after the vintage). Seats stay listed and neutral; no crosswalk has been reviewed yet."
+        },
+        {
+          "code": "P. 190",
+          "name": "MIRI",
+          "category": "code_absent_from_boundary_vintage",
+          "reason": "The source code does not exist in the selected boundary vintage and no unique documented exact-name fallback applies. Typically a seat created or renumbered between delimitations.",
+          "note": "Sarawak parliamentary codes in the results use a different numbering from this boundary vintage (seats renumbered or created after the vintage). Seats stay listed and neutral; no crosswalk has been reviewed yet."
+        },
+        {
+          "code": "P. 191",
+          "name": "BARAM",
+          "category": "code_absent_from_boundary_vintage",
+          "reason": "The source code does not exist in the selected boundary vintage and no unique documented exact-name fallback applies. Typically a seat created or renumbered between delimitations.",
+          "note": "Sarawak parliamentary codes in the results use a different numbering from this boundary vintage (seats renumbered or created after the vintage). Seats stay listed and neutral; no crosswalk has been reviewed yet."
+        },
+        {
+          "code": "P. 192",
+          "name": "BUKIT MAS",
+          "category": "code_absent_from_boundary_vintage",
+          "reason": "The source code does not exist in the selected boundary vintage and no unique documented exact-name fallback applies. Typically a seat created or renumbered between delimitations.",
+          "note": "Sarawak parliamentary codes in the results use a different numbering from this boundary vintage (seats renumbered or created after the vintage). Seats stay listed and neutral; no crosswalk has been reviewed yet."
+        }
+      ]
+    },
+    "parliament|sarawak|1999": {
+      "boundaryVintage": 1996,
+      "resultRows": 28,
+      "minDirectCodeMatches": 28,
+      "minExactNameMatches": 0,
+      "exceptions": []
+    },
+    "parliament|sarawak|2004": {
+      "boundaryVintage": 1996,
+      "resultRows": 28,
+      "minDirectCodeMatches": 2,
+      "minExactNameMatches": 0,
+      "exceptions": [
+        {
+          "code": "P.194",
+          "name": "PETRA JAYA",
+          "category": "code_absent_from_boundary_vintage",
+          "reason": "The source code does not exist in the selected boundary vintage and no unique documented exact-name fallback applies. Typically a seat created or renumbered between delimitations.",
+          "note": "Sarawak parliamentary codes in the results use a different numbering from this boundary vintage (seats renumbered or created after the vintage). Seats stay listed and neutral; no crosswalk has been reviewed yet."
+        },
+        {
+          "code": "P.195",
+          "name": "BANDAR KUCHING",
+          "category": "code_absent_from_boundary_vintage",
+          "reason": "The source code does not exist in the selected boundary vintage and no unique documented exact-name fallback applies. Typically a seat created or renumbered between delimitations.",
+          "note": "Sarawak parliamentary codes in the results use a different numbering from this boundary vintage (seats renumbered or created after the vintage). Seats stay listed and neutral; no crosswalk has been reviewed yet."
+        },
+        {
+          "code": "P.196",
+          "name": "STAMPIN",
+          "category": "code_absent_from_boundary_vintage",
+          "reason": "The source code does not exist in the selected boundary vintage and no unique documented exact-name fallback applies. Typically a seat created or renumbered between delimitations.",
+          "note": "Sarawak parliamentary codes in the results use a different numbering from this boundary vintage (seats renumbered or created after the vintage). Seats stay listed and neutral; no crosswalk has been reviewed yet."
+        },
+        {
+          "code": "P.197",
+          "name": "KOTA SAMARAHAN",
+          "category": "code_absent_from_boundary_vintage",
+          "reason": "The source code does not exist in the selected boundary vintage and no unique documented exact-name fallback applies. Typically a seat created or renumbered between delimitations.",
+          "note": "Sarawak parliamentary codes in the results use a different numbering from this boundary vintage (seats renumbered or created after the vintage). Seats stay listed and neutral; no crosswalk has been reviewed yet."
+        },
+        {
+          "code": "P.198",
+          "name": "MAMBONG",
+          "category": "code_absent_from_boundary_vintage",
+          "reason": "The source code does not exist in the selected boundary vintage and no unique documented exact-name fallback applies. Typically a seat created or renumbered between delimitations.",
+          "note": "Sarawak parliamentary codes in the results use a different numbering from this boundary vintage (seats renumbered or created after the vintage). Seats stay listed and neutral; no crosswalk has been reviewed yet."
+        },
+        {
+          "code": "P.199",
+          "name": "SERIAN",
+          "category": "code_absent_from_boundary_vintage",
+          "reason": "The source code does not exist in the selected boundary vintage and no unique documented exact-name fallback applies. Typically a seat created or renumbered between delimitations.",
+          "note": "Sarawak parliamentary codes in the results use a different numbering from this boundary vintage (seats renumbered or created after the vintage). Seats stay listed and neutral; no crosswalk has been reviewed yet."
+        },
+        {
+          "code": "P.200",
+          "name": "BATANG SADONG",
+          "category": "code_absent_from_boundary_vintage",
+          "reason": "The source code does not exist in the selected boundary vintage and no unique documented exact-name fallback applies. Typically a seat created or renumbered between delimitations.",
+          "note": "Sarawak parliamentary codes in the results use a different numbering from this boundary vintage (seats renumbered or created after the vintage). Seats stay listed and neutral; no crosswalk has been reviewed yet."
+        },
+        {
+          "code": "P.201",
+          "name": "BATANG LUPAR",
+          "category": "code_absent_from_boundary_vintage",
+          "reason": "The source code does not exist in the selected boundary vintage and no unique documented exact-name fallback applies. Typically a seat created or renumbered between delimitations.",
+          "note": "Sarawak parliamentary codes in the results use a different numbering from this boundary vintage (seats renumbered or created after the vintage). Seats stay listed and neutral; no crosswalk has been reviewed yet."
+        },
+        {
+          "code": "P.202",
+          "name": "SRI AMAN",
+          "category": "code_absent_from_boundary_vintage",
+          "reason": "The source code does not exist in the selected boundary vintage and no unique documented exact-name fallback applies. Typically a seat created or renumbered between delimitations.",
+          "note": "Sarawak parliamentary codes in the results use a different numbering from this boundary vintage (seats renumbered or created after the vintage). Seats stay listed and neutral; no crosswalk has been reviewed yet."
+        },
+        {
+          "code": "P.203",
+          "name": "LUBOK ANTU",
+          "category": "code_absent_from_boundary_vintage",
+          "reason": "The source code does not exist in the selected boundary vintage and no unique documented exact-name fallback applies. Typically a seat created or renumbered between delimitations.",
+          "note": "Sarawak parliamentary codes in the results use a different numbering from this boundary vintage (seats renumbered or created after the vintage). Seats stay listed and neutral; no crosswalk has been reviewed yet."
+        },
+        {
+          "code": "P.204",
+          "name": "BETONG",
+          "category": "code_absent_from_boundary_vintage",
+          "reason": "The source code does not exist in the selected boundary vintage and no unique documented exact-name fallback applies. Typically a seat created or renumbered between delimitations.",
+          "note": "Sarawak parliamentary codes in the results use a different numbering from this boundary vintage (seats renumbered or created after the vintage). Seats stay listed and neutral; no crosswalk has been reviewed yet."
+        },
+        {
+          "code": "P.205",
+          "name": "SARATOK",
+          "category": "code_absent_from_boundary_vintage",
+          "reason": "The source code does not exist in the selected boundary vintage and no unique documented exact-name fallback applies. Typically a seat created or renumbered between delimitations.",
+          "note": "Sarawak parliamentary codes in the results use a different numbering from this boundary vintage (seats renumbered or created after the vintage). Seats stay listed and neutral; no crosswalk has been reviewed yet."
+        },
+        {
+          "code": "P.206",
+          "name": "KUALA RAJANG",
+          "category": "code_absent_from_boundary_vintage",
+          "reason": "The source code does not exist in the selected boundary vintage and no unique documented exact-name fallback applies. Typically a seat created or renumbered between delimitations.",
+          "note": "Sarawak parliamentary codes in the results use a different numbering from this boundary vintage (seats renumbered or created after the vintage). Seats stay listed and neutral; no crosswalk has been reviewed yet."
+        },
+        {
+          "code": "P.207",
+          "name": "SARIKEI",
+          "category": "code_absent_from_boundary_vintage",
+          "reason": "The source code does not exist in the selected boundary vintage and no unique documented exact-name fallback applies. Typically a seat created or renumbered between delimitations.",
+          "note": "Sarawak parliamentary codes in the results use a different numbering from this boundary vintage (seats renumbered or created after the vintage). Seats stay listed and neutral; no crosswalk has been reviewed yet."
+        },
+        {
+          "code": "P.208",
+          "name": "JULAU",
+          "category": "code_absent_from_boundary_vintage",
+          "reason": "The source code does not exist in the selected boundary vintage and no unique documented exact-name fallback applies. Typically a seat created or renumbered between delimitations.",
+          "note": "Sarawak parliamentary codes in the results use a different numbering from this boundary vintage (seats renumbered or created after the vintage). Seats stay listed and neutral; no crosswalk has been reviewed yet."
+        },
+        {
+          "code": "P.209",
+          "name": "KANOWIT",
+          "category": "code_absent_from_boundary_vintage",
+          "reason": "The source code does not exist in the selected boundary vintage and no unique documented exact-name fallback applies. Typically a seat created or renumbered between delimitations.",
+          "note": "Sarawak parliamentary codes in the results use a different numbering from this boundary vintage (seats renumbered or created after the vintage). Seats stay listed and neutral; no crosswalk has been reviewed yet."
+        },
+        {
+          "code": "P.210",
+          "name": "LANANG",
+          "category": "code_absent_from_boundary_vintage",
+          "reason": "The source code does not exist in the selected boundary vintage and no unique documented exact-name fallback applies. Typically a seat created or renumbered between delimitations.",
+          "note": "Sarawak parliamentary codes in the results use a different numbering from this boundary vintage (seats renumbered or created after the vintage). Seats stay listed and neutral; no crosswalk has been reviewed yet."
+        },
+        {
+          "code": "P.211",
+          "name": "SIBU",
+          "category": "code_absent_from_boundary_vintage",
+          "reason": "The source code does not exist in the selected boundary vintage and no unique documented exact-name fallback applies. Typically a seat created or renumbered between delimitations.",
+          "note": "Sarawak parliamentary codes in the results use a different numbering from this boundary vintage (seats renumbered or created after the vintage). Seats stay listed and neutral; no crosswalk has been reviewed yet."
+        },
+        {
+          "code": "P.212",
+          "name": "MUKAH",
+          "category": "code_absent_from_boundary_vintage",
+          "reason": "The source code does not exist in the selected boundary vintage and no unique documented exact-name fallback applies. Typically a seat created or renumbered between delimitations.",
+          "note": "Sarawak parliamentary codes in the results use a different numbering from this boundary vintage (seats renumbered or created after the vintage). Seats stay listed and neutral; no crosswalk has been reviewed yet."
+        },
+        {
+          "code": "P.213",
+          "name": "SELANGAU",
+          "category": "code_absent_from_boundary_vintage",
+          "reason": "The source code does not exist in the selected boundary vintage and no unique documented exact-name fallback applies. Typically a seat created or renumbered between delimitations.",
+          "note": "Sarawak parliamentary codes in the results use a different numbering from this boundary vintage (seats renumbered or created after the vintage). Seats stay listed and neutral; no crosswalk has been reviewed yet."
+        },
+        {
+          "code": "P.214",
+          "name": "KAPIT",
+          "category": "code_absent_from_boundary_vintage",
+          "reason": "The source code does not exist in the selected boundary vintage and no unique documented exact-name fallback applies. Typically a seat created or renumbered between delimitations.",
+          "note": "Sarawak parliamentary codes in the results use a different numbering from this boundary vintage (seats renumbered or created after the vintage). Seats stay listed and neutral; no crosswalk has been reviewed yet."
+        },
+        {
+          "code": "P.215",
+          "name": "HULU RAJANG",
+          "category": "code_absent_from_boundary_vintage",
+          "reason": "The source code does not exist in the selected boundary vintage and no unique documented exact-name fallback applies. Typically a seat created or renumbered between delimitations.",
+          "note": "Sarawak parliamentary codes in the results use a different numbering from this boundary vintage (seats renumbered or created after the vintage). Seats stay listed and neutral; no crosswalk has been reviewed yet."
+        },
+        {
+          "code": "P.216",
+          "name": "BINTULU",
+          "category": "code_absent_from_boundary_vintage",
+          "reason": "The source code does not exist in the selected boundary vintage and no unique documented exact-name fallback applies. Typically a seat created or renumbered between delimitations.",
+          "note": "Sarawak parliamentary codes in the results use a different numbering from this boundary vintage (seats renumbered or created after the vintage). Seats stay listed and neutral; no crosswalk has been reviewed yet."
+        },
+        {
+          "code": "P.217",
+          "name": "MIRI",
+          "category": "code_absent_from_boundary_vintage",
+          "reason": "The source code does not exist in the selected boundary vintage and no unique documented exact-name fallback applies. Typically a seat created or renumbered between delimitations.",
+          "note": "Sarawak parliamentary codes in the results use a different numbering from this boundary vintage (seats renumbered or created after the vintage). Seats stay listed and neutral; no crosswalk has been reviewed yet."
+        },
+        {
+          "code": "P.218",
+          "name": "BARAM",
+          "category": "code_absent_from_boundary_vintage",
+          "reason": "The source code does not exist in the selected boundary vintage and no unique documented exact-name fallback applies. Typically a seat created or renumbered between delimitations.",
+          "note": "Sarawak parliamentary codes in the results use a different numbering from this boundary vintage (seats renumbered or created after the vintage). Seats stay listed and neutral; no crosswalk has been reviewed yet."
+        },
+        {
+          "code": "P.219",
+          "name": "BUKIT MAS",
+          "category": "code_absent_from_boundary_vintage",
+          "reason": "The source code does not exist in the selected boundary vintage and no unique documented exact-name fallback applies. Typically a seat created or renumbered between delimitations.",
+          "note": "Sarawak parliamentary codes in the results use a different numbering from this boundary vintage (seats renumbered or created after the vintage). Seats stay listed and neutral; no crosswalk has been reviewed yet."
+        }
+      ]
+    },
+    "parliament|sarawak|2008": {
+      "boundaryVintage": 2005,
+      "resultRows": 31,
+      "minDirectCodeMatches": 31,
+      "minExactNameMatches": 0,
+      "exceptions": []
+    },
+    "parliament|sarawak|2013": {
+      "boundaryVintage": 2005,
+      "resultRows": 31,
+      "minDirectCodeMatches": 31,
+      "minExactNameMatches": 0,
+      "exceptions": []
+    },
+    "parliament|sarawak|2018": {
+      "boundaryVintage": 2015,
+      "resultRows": 31,
+      "minDirectCodeMatches": 31,
+      "minExactNameMatches": 0,
+      "exceptions": []
+    },
+    "parliament|sarawak|2022": {
+      "boundaryVintage": 2015,
+      "resultRows": 31,
+      "minDirectCodeMatches": 31,
+      "minExactNameMatches": 0,
+      "exceptions": []
+    }
+  }
+}

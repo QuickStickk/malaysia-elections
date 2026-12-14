@@ -4252,7 +4252,7 @@
       "parentName": "KOTA BELUD",
       "winner": "INDEPENDENT",
       "group": "INDEPENDENT",
-      "winnerCandidate": "MOHAMMAD YAHYA BIN LAMPONG @ YAHYA LAMPONG",
+      "winnerCandidate": "",
       "winnerParty": "Independent",
       "majority": 4590,
       "turnout": 79.63,
@@ -4299,7 +4299,14 @@
         }
       ],
       "year": 1982,
-      "auditFlags": []
+      "auditFlags": [
+        {
+          "type": "winner_candidate_unresolved",
+          "reason": "ambiguous",
+          "sourceWinner": "INDEPENDENT",
+          "candidateCount": 6
+        }
+      ]
     },
     {
       "id": "P.118",
@@ -4674,7 +4681,7 @@
       "parentName": "SILAM",
       "winner": "INDEPENDENT",
       "group": "INDEPENDENT",
-      "winnerCandidate": "ABDILLAH HAJI ABDUL HAMID",
+      "winnerCandidate": "",
       "winnerParty": "Independent",
       "majority": 1777,
       "turnout": 67.21,
@@ -4703,7 +4710,14 @@
         }
       ],
       "year": 1982,
-      "auditFlags": []
+      "auditFlags": [
+        {
+          "type": "winner_candidate_unresolved",
+          "reason": "ambiguous",
+          "sourceWinner": "INDEPENDENT",
+          "candidateCount": 3
+        }
+      ]
     },
     {
       "id": "P.129",
@@ -4806,7 +4820,7 @@
       "parentName": "MAS GADING",
       "winner": "INDEPENDENT",
       "group": "INDEPENDENT",
-      "winnerCandidate": "PATRICK ANEK UREN",
+      "winnerCandidate": "",
       "winnerParty": "Independent",
       "majority": 314,
       "turnout": 74.4,
@@ -4847,7 +4861,14 @@
         }
       ],
       "year": 1982,
-      "auditFlags": []
+      "auditFlags": [
+        {
+          "type": "winner_candidate_unresolved",
+          "reason": "ambiguous",
+          "sourceWinner": "INDEPENDENT",
+          "candidateCount": 5
+        }
+      ]
     },
     {
       "id": "P.132",
@@ -5062,7 +5083,7 @@
       "parentName": "BATANG LUPAR",
       "winner": "INDEPENDENT",
       "group": "INDEPENDENT",
-      "winnerCandidate": "EDWEN AK TANGKON",
+      "winnerCandidate": "",
       "winnerParty": "Independent",
       "majority": 629,
       "turnout": 60.17,
@@ -5091,7 +5112,14 @@
         }
       ],
       "year": 1982,
-      "auditFlags": []
+      "auditFlags": [
+        {
+          "type": "winner_candidate_unresolved",
+          "reason": "ambiguous",
+          "sourceWinner": "INDEPENDENT",
+          "candidateCount": 3
+        }
+      ]
     },
     {
       "id": "P.139",
@@ -5164,7 +5192,7 @@
       "parentName": "SARATOK",
       "winner": "INDEPENDENT",
       "group": "INDEPENDENT",
-      "winnerCandidate": "LANGGU AK SAGA @ EDMUND",
+      "winnerCandidate": "",
       "winnerParty": "Independent",
       "majority": 1795,
       "turnout": 73.19,
@@ -5193,7 +5221,14 @@
         }
       ],
       "year": 1982,
-      "auditFlags": []
+      "auditFlags": [
+        {
+          "type": "winner_candidate_unresolved",
+          "reason": "ambiguous",
+          "sourceWinner": "INDEPENDENT",
+          "candidateCount": 3
+        }
+      ]
     },
     {
       "id": "P.142",

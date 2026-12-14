@@ -59,19 +59,39 @@ def cell(row: dict[str, str | None], header: str | None) -> str:
     return str(value or "").strip()
 
 
-def number(value: Any) -> int | float | None:
+# Markers that mean "the source deliberately has no figure here". They are
+# treated like an empty cell, not as malformed data.
+UNAVAILABLE_MARKERS = {"-", "--", "\u2013", "\u2014", "N/A", "NA", "N.A.", "NIL", "NULL", "NONE"}
+
+
+def parse_number(value: Any) -> tuple[int | float | None, str]:
+    """Parse a source numeric cell and say what kind of cell it was.
+
+    Returns (value, status) where status is one of:
+      "empty"       the cell was blank or held an explicit unavailable marker
+      "ok"          the cell held a finite number
+      "malformed"   the cell held something that is not a finite number
+    A malformed cell yields None like an empty one, but callers must record the
+    difference (see the malformed_numeric_value audit flag).
+    """
     if value is None:
-        return None
-    text = str(value).strip().replace(",", "").replace("%", "")
-    if not text:
-        return None
+        return None, "empty"
+    original = str(value).strip()
+    if not original or original.upper() in UNAVAILABLE_MARKERS:
+        return None, "empty"
+    text = original.replace(",", "").replace("%", "").strip()
     try:
         result = float(text)
     except ValueError:
-        return None
-    if not (float("-inf") < result < float("inf")):
-        return None
-    return int(result) if result.is_integer() else result
+        return None, "malformed"
+    if result != result or result in (float("inf"), float("-inf")):
+        return None, "malformed"
+    return (int(result) if result.is_integer() else result), "ok"
+
+
+def number(value: Any) -> int | float | None:
+    """Numeric value of a cell, or None when blank or malformed (see parse_number)."""
+    return parse_number(value)[0]
 
 
 def canonical_state(value: str) -> str:
@@ -121,6 +141,98 @@ def winning_party_name(winner: str, candidate: dict[str, Any] | None) -> str:
     if label.upper() in coalition_labels:
         return "Not recorded"
     return normalize_party_name(label)
+
+
+def match_winner_candidate(
+    winner_label: str, candidates: list[dict[str, Any]]
+) -> tuple[dict[str, Any] | None, str | None]:
+    """Find the candidate the source's winning-party label points at.
+
+    Only source labels are used. Vote totals are never consulted, so a source
+    whose recorded winner is not the top vote-getter stays visible to the
+    winner_is_not_top_vote_getter audit instead of being "repaired".
+
+    Returns (candidate, None) for exactly one match, otherwise (None, reason)
+    with reason "no_match" or "ambiguous". Tiers, most specific first:
+      1. the candidate's own source party label equals the winning label
+      2. the label's party part ("SF - LPM" -> LPM) names one candidate, narrowed by
+         its coalition prefix if several share the party
+      3. the label's group (coalition or party) names one candidate
+    A tier that matches several candidates is ambiguous and is not widened.
+    """
+    label = re.sub(r"\s+", " ", str(winner_label or "")).strip().upper()
+    if not label or not candidates:
+        return None, "no_match"
+    if label in {"INDEPENDENT", "BEBAS"} or re.match(r"^(INDEPENDENT|BEBAS)\s*-", label):
+        independents_exact = [
+            c for c in candidates
+            if re.sub(r"\s+", " ", str(c.get("sourcePartyLabel") or "")).strip().upper() == label
+        ]
+        if len(independents_exact) == 1:
+            return independents_exact[0], None
+        if len(independents_exact) > 1:
+            return None, "ambiguous"
+        independents = [c for c in candidates if str(c.get("party") or "").upper() == "INDEPENDENT"]
+        if len(independents) == 1:
+            return independents[0], None
+        return None, "ambiguous" if independents else "no_match"
+
+    exact = [
+        c for c in candidates
+        if re.sub(r"\s+", " ", str(c.get("sourcePartyLabel") or "")).strip().upper() == label
+    ]
+    if len(exact) == 1:
+        return exact[0], None
+    if len(exact) > 1:
+        return None, "ambiguous"
+
+    group = group_party(label).upper()
+    parts = re.split(r"\s+-\s+", label)
+    if len(parts) > 1:
+        party_part = normalize_party_name(" - ".join(parts[1:])).upper()
+        by_party = [c for c in candidates if str(c.get("party") or "").upper() == party_part]
+        if len(by_party) == 1:
+            return by_party[0], None
+        if len(by_party) > 1:
+            narrowed = [c for c in by_party if str(c.get("coalition") or "").upper() == group]
+            if len(narrowed) == 1:
+                return narrowed[0], None
+            return None, "ambiguous"
+
+    by_group = [
+        c for c in candidates
+        if str(c.get("party") or "").upper() == group
+        or str(c.get("coalition") or "").upper() == group
+    ]
+    if len(by_group) == 1:
+        return by_group[0], None
+    return None, "ambiguous" if by_group else "no_match"
+
+
+def assign_internal_ids(rows: list[dict[str, Any]]) -> None:
+    """Give every row an id that is unique within its dataset.
+
+    A row with a unique source code keeps that code as its id, which keeps
+    existing #sel=<code> links working. A row with a missing or repeated code
+    gets "row-<n>", where n is its 1-based position among the source rows. That
+    form can never be mistaken for a source code and is stable for a given file.
+    """
+    taken: set[str] = set()
+    for row in rows:
+        code = row.get("code")
+        if code and code not in taken:
+            taken.add(code)
+            row["id"] = code
+    for row in rows:
+        if row.get("id") is not None:
+            continue
+        candidate = f"row-{row.pop('_position')}"
+        while candidate in taken:
+            candidate += "x"
+        taken.add(candidate)
+        row["id"] = candidate
+    for row in rows:
+        row.pop("_position", None)
 
 
 def parse_csv_text(text: str, year: int, kind: str) -> list[dict[str, Any]]:
@@ -189,6 +301,15 @@ def parse_csv_text(text: str, year: int, kind: str) -> list[dict[str, Any]]:
             continue
         winner = cell(raw, winner_header)
         candidates: list[dict[str, Any]] = []
+        numeric_issues: list[dict[str, str]] = []
+
+        def read_number(field: str, header: str | None) -> int | float | None:
+            text = cell(raw, header)
+            value, status = parse_number(text)
+            if status == "malformed":
+                numeric_issues.append({"field": field, "sourceValue": text})
+            return value
+
         coalition_labels = {"BN", "ALLIANCE", "GPS", "GRS", "PH", "PN", "PR", "SABAH ALLIANCE"}
         for candidate_header in candidate_headers:
             candidate_name = cell(raw, candidate_header)
@@ -229,7 +350,7 @@ def parse_csv_text(text: str, year: int, kind: str) -> list[dict[str, Any]]:
             candidate = {
                 "name": candidate_name,
                 "party": party,
-                "votes": number(cell(raw, vote_header)),
+                "votes": read_number(f"{candidate_name} votes", vote_header),
             }
             if coalition:
                 candidate["coalition"] = coalition
@@ -237,47 +358,45 @@ def parse_csv_text(text: str, year: int, kind: str) -> list[dict[str, Any]]:
                 candidate["sourcePartyLabel"] = source_party_label
             candidates.append(candidate)
 
-        winning_group = group_party(winner).upper()
-        winner_candidate = next(
-            (
-                candidate for candidate in candidates
-                if candidate["party"].upper() == winning_group
-                or str(candidate.get("coalition", "")).upper() == winning_group
-            ),
-            None,
-        )
-        if not winner_candidate and candidates:
-            with_votes = [candidate for candidate in candidates if candidate["votes"] is not None]
-            winner_candidate = (
-                sorted(with_votes, key=lambda candidate: candidate["votes"], reverse=True)[0]
-                if with_votes
-                else candidates[0]
-            )
+        winner_candidate, winner_problem = match_winner_candidate(winner, candidates)
+        if winner_candidate is None and not candidates:
+            winner_problem = None  # nothing to attribute: no candidate records exist
 
-        code = cell(raw, code_header) or f"Seat {row_index}"
-        name = cell(raw, name_header) or code
+        source_code = cell(raw, code_header)
+        name = cell(raw, name_header) or source_code
         uncontested_value = cell(raw, uncontested_header)
-        rows.append(
-            {
-                "id": code,
-                "code": code,
-                "name": name,
-                "state": cell(raw, find_header(headers, ("STATE",))),
-                "parentCode": cell(raw, parent_code_header),
-                "parentName": cell(raw, parent_name_header),
-                "winner": winner,
-                "group": group_party(winner),
-                "winnerCandidate": winner_candidate["name"] if winner_candidate else "",
-                "winnerParty": winning_party_name(winner, winner_candidate),
-                "majority": number(cell(raw, majority_header)),
-                "turnout": number(cell(raw, turnout_header)),
-                "electorate": number(cell(raw, electorate_header)),
-                "validVotes": number(cell(raw, valid_header)),
-                "uncontested": uncontested_value.upper() in {"Y", "YES", "TRUE", "1"},
-                "candidates": candidates,
-                "year": year,
-            }
-        )
+        majority = read_number("winning majority", majority_header)
+        turnout = read_number("turnout", turnout_header)
+        electorate = read_number("total electorate", electorate_header)
+        valid_votes = read_number("total valid votes", valid_header)
+        row_out: dict[str, Any] = {
+            "_position": row_index,
+            "id": None,
+            # The source's own constituency code, exactly as written, or None
+            # when the source row has none. Never a generated placeholder.
+            "code": source_code or None,
+            "name": name,
+            "state": cell(raw, find_header(headers, ("STATE",))),
+            "parentCode": cell(raw, parent_code_header),
+            "parentName": cell(raw, parent_name_header),
+            "winner": winner,
+            "group": group_party(winner),
+            "winnerCandidate": winner_candidate["name"] if winner_candidate else "",
+            "winnerParty": winning_party_name(winner, winner_candidate),
+            "majority": majority,
+            "turnout": turnout,
+            "electorate": electorate,
+            "validVotes": valid_votes,
+            "uncontested": uncontested_value.upper() in {"Y", "YES", "TRUE", "1"},
+            "candidates": candidates,
+            "year": year,
+        }
+        if winner_problem:
+            row_out["_winnerProblem"] = winner_problem
+        if numeric_issues:
+            row_out["_numericIssues"] = numeric_issues
+        rows.append(row_out)
+    assign_internal_ids(rows)
     return rows
 
 
@@ -311,6 +430,8 @@ def audit_rows(
         code = str(row.get("code") or "").strip()
         name = str(row.get("name") or "").strip()
         row["auditFlags"] = []
+        winner_problem = row.pop("_winnerProblem", None)
+        numeric_issues = row.pop("_numericIssues", [])
 
         def record_issue(category: str, detail: str, **values: Any) -> None:
             # The fingerprint is value-sensitive: if a flagged seat's discrepancy
@@ -339,7 +460,8 @@ def audit_rows(
         if not code:
             record_issue(
                 "missing_constituency_code",
-                name or f"row {row_index} has no constituency code",
+                f"{name or 'row ' + str(row_index)}: the source row has no constituency code",
+                internalId=row.get("id"),
             )
         elif code in seen:
             record_issue(
@@ -347,6 +469,24 @@ def audit_rows(
                 f"{code}: duplicate constituency code",
             )
         seen.add(code)
+
+        for issue in numeric_issues:
+            record_issue(
+                "malformed_numeric_value",
+                f"{code or name}: {issue['field']} is {issue['sourceValue']!r}, which is not a number",
+                field=issue["field"],
+                sourceValue=issue["sourceValue"],
+            )
+        if winner_problem is None and row.get("winner") and not row.get("winnerCandidate") and row.get("candidates"):
+            winner_problem = "not_recorded"
+        if winner_problem:
+            record_issue(
+                "winner_candidate_unresolved",
+                f"{code or name}: source winner {row.get('winner')!r} could not be matched to exactly one candidate ({winner_problem})",
+                reason=winner_problem,
+                sourceWinner=row.get("winner"),
+                candidateCount=len(row.get("candidates", [])),
+            )
 
         votes = [candidate.get("votes") for candidate in row.get("candidates", [])]
         valid_votes = row.get("validVotes")
@@ -639,6 +779,41 @@ def national_trend_entry(year: int, label: str, rows: list[dict[str, Any]]) -> d
     }
 
 
+def seat_group_label(row: dict[str, Any]) -> str:
+    """Winning group of a seat, labelled exactly as js/lib.js seatGroup() does."""
+    text = str(row.get("group") or group_party(row.get("winner", ""))).strip() or "Not recorded"
+    if text == "Not recorded":
+        return text
+    if re.match(r"^(?:independent|bebas)(?:\s*-.*)?$", text, re.I):
+        return "Independent"
+    if re.match(r"^direct$", text, re.I):
+        return "Direct (no party)"
+    return text
+
+
+def state_trend_entry(year: int, label: str, rows: list[dict[str, Any]]) -> dict[str, Any]:
+    """Seats won per group for one state election.
+
+    Mirrors what the "Over time" tab used to compute in the browser from every
+    election file: seats with no recorded winner are not counted for any group.
+    """
+    seats: dict[str, int] = {}
+    contested = 0
+    for row in rows:
+        group = seat_group_label(row)
+        if group != "Not recorded":
+            seats[group] = seats.get(group, 0) + 1
+        if not row.get("uncontested"):
+            contested += 1
+    return {
+        "year": year,
+        "label": label,
+        "seatCount": len(rows),
+        "contestedSeats": contested,
+        "seatsByGroup": dict(sorted(seats.items(), key=lambda item: (-item[1], item[0]))),
+    }
+
+
 def build(update_baseline: bool = False) -> dict[str, Any]:
     warnings: dict[str, dict[str, Any]] = {}
     federal_catalogue = read_json(ROOT / "data" / "federal" / "elections.json")
@@ -715,6 +890,7 @@ def build(update_baseline: bool = False) -> dict[str, Any]:
     for state in state_manifest:
         state_name = state["name"]
         state_slug = state["slug"]
+        state_trends: list[dict[str, Any]] = []
         for dataset in state.get("datasets", []):
             year = int(dataset["year"])
             source_path = ROOT / "data" / "states" / dataset["file"]
@@ -762,6 +938,7 @@ def build(update_baseline: bool = False) -> dict[str, Any]:
                     "rows": rows,
                 },
             )
+            state_trends.append(state_trend_entry(year, str(dataset.get("label", year)), rows))
             summary["states"]["datasets"] += 1
             summary["states"]["rows"] += len(rows)
             summary["states"]["candidateEntries"] += sum(len(row.get("candidates", [])) for row in rows)
@@ -770,6 +947,21 @@ def build(update_baseline: bool = False) -> dict[str, Any]:
             )
             state_summary["datasets"] += 1
             state_summary["rows"] += len(rows)
+
+        if state_trends:
+            write_json(
+                BUILD / "states" / state_slug / "trends.json",
+                {
+                    "schemaVersion": 1,
+                    "state": state_name,
+                    "note": (
+                        "Seats won by coalition in each election in the dataset, computed from the "
+                        "imported rows. Constituency boundaries and the number of seats changed over "
+                        "time, so totals are not comparable seat-by-seat."
+                    ),
+                    "elections": sorted(state_trends, key=lambda entry: entry["year"]),
+                },
+            )
 
     applied_ids = {item["id"] for item in applied_corrections}
     missing_corrections = sorted(set(correction_ids) - applied_ids)

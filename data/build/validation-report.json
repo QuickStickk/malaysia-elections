@@ -70,88 +70,165 @@
     }
   },
   "warnings": {
-    "winner_is_not_top_vote_getter": {
-      "count": 5,
+    "winner_candidate_unresolved": {
+      "count": 10,
       "examples": [
         {
-          "source": "federal/1969",
-          "detail": "P. 138: recorded winner has 787 votes but another candidate has 2020"
+          "source": "federal/1959",
+          "detail": "P.51: source winner 'INDEPENDENT' could not be matched to exactly one candidate (ambiguous)"
         },
         {
-          "source": "federal/1978",
-          "detail": "P.124: recorded winner has 2766 votes but another candidate has 4935"
+          "source": "federal/1982",
+          "detail": "P.117: source winner 'INDEPENDENT' could not be matched to exactly one candidate (ambiguous)"
         },
         {
-          "source": "federal/1986",
-          "detail": "P. 133: recorded winner has 780 votes but another candidate has 2448"
+          "source": "federal/1982",
+          "detail": "P.128: source winner 'INDEPENDENT' could not be matched to exactly one candidate (ambiguous)"
         },
         {
-          "source": "federal/2018",
-          "detail": "P. 115: recorded winner has 383 votes but another candidate has 38125"
+          "source": "federal/1982",
+          "detail": "P.131: source winner 'INDEPENDENT' could not be matched to exactly one candidate (ambiguous)"
+        },
+        {
+          "source": "federal/1982",
+          "detail": "P.138: source winner 'INDEPENDENT' could not be matched to exactly one candidate (ambiguous)"
+        },
+        {
+          "source": "federal/1982",
+          "detail": "P.141: source winner 'INDEPENDENT' could not be matched to exactly one candidate (ambiguous)"
+        },
+        {
+          "source": "federal/2022",
+          "detail": "P. 181: source winner 'INDEPENDENT' could not be matched to exactly one candidate (ambiguous)"
         },
         {
           "source": "states/terengganu/1974 (source/1974.csv)",
-          "detail": "N.20: recorded winner has 196 votes but another candidate has 1706"
+          "detail": "N.20: source winner 'INDEPENDENT' could not be matched to exactly one candidate (ambiguous)"
         }
       ],
       "issues": [
         {
-          "fingerprint": "5ecdb4481241b255fea1823546bbe80199b54306114ad1ed75679bc9337a3c71",
-          "type": "winner_is_not_top_vote_getter",
-          "source": "federal/1969",
-          "code": "P. 138",
-          "name": "KANOWIT",
+          "fingerprint": "2c7fb49c63a957dda13f0efc60808d80c7781bd5504998cd629646acbbf5ce83",
+          "type": "winner_candidate_unresolved",
+          "source": "federal/1959",
+          "code": "P.51",
+          "name": "SEREMBAN BARAT",
+          "rowPosition": 51,
+          "reason": "ambiguous",
+          "sourceWinner": "INDEPENDENT",
+          "candidateCount": 4
+        },
+        {
+          "fingerprint": "d486ffc6b324411302eb7f1de859ab966f012815088e340b6376f3f1867ff4d9",
+          "type": "winner_candidate_unresolved",
+          "source": "federal/1982",
+          "code": "P.117",
+          "name": "KOTA BELUD",
+          "rowPosition": 117,
+          "reason": "ambiguous",
+          "sourceWinner": "INDEPENDENT",
+          "candidateCount": 6
+        },
+        {
+          "fingerprint": "a9ba7f3bb4eeb69ba1143de10818ae313c0dd0a38d09eb9a2985a9a1312d583f",
+          "type": "winner_candidate_unresolved",
+          "source": "federal/1982",
+          "code": "P.128",
+          "name": "SILAM",
+          "rowPosition": 128,
+          "reason": "ambiguous",
+          "sourceWinner": "INDEPENDENT",
+          "candidateCount": 3
+        },
+        {
+          "fingerprint": "168d3c64da6c1bfd0d5eb53223dc3a2eddf928e4de26f49dca3d498e2b503ce1",
+          "type": "winner_candidate_unresolved",
+          "source": "federal/1982",
+          "code": "P.131",
+          "name": "MAS GADING",
+          "rowPosition": 131,
+          "reason": "ambiguous",
+          "sourceWinner": "INDEPENDENT",
+          "candidateCount": 5
+        },
+        {
+          "fingerprint": "059cd223b0ca9295802bd062c31c07dcdaa18e0deeabe8cc9510789a64d5566d",
+          "type": "winner_candidate_unresolved",
+          "source": "federal/1982",
+          "code": "P.138",
+          "name": "BATANG LUPAR",
           "rowPosition": 138,
-          "winnerVotes": 787,
-          "topVotes": 2020
+          "reason": "ambiguous",
+          "sourceWinner": "INDEPENDENT",
+          "candidateCount": 3
         },
         {
-          "fingerprint": "b0ec4eabf7465c100ec5607cdcc59ebe6b7811d12e3002ab4bb33ac54678fda3",
-          "type": "winner_is_not_top_vote_getter",
-          "source": "federal/1978",
-          "code": "P.124",
-          "name": "KINABATANGAN",
-          "rowPosition": 124,
-          "winnerVotes": 2766,
-          "topVotes": 4935
+          "fingerprint": "1145805b63c779bee8e94144a369bbeec01beb597e529abd2db5ce087286b9a7",
+          "type": "winner_candidate_unresolved",
+          "source": "federal/1982",
+          "code": "P.141",
+          "name": "SARATOK",
+          "rowPosition": 141,
+          "reason": "ambiguous",
+          "sourceWinner": "INDEPENDENT",
+          "candidateCount": 3
         },
         {
-          "fingerprint": "477c63240ac0ecb3d000c920405dbbaf9498c89fbe7675de1acd90b54f2c3dfd",
-          "type": "winner_is_not_top_vote_getter",
-          "source": "federal/1986",
-          "code": "P. 133",
-          "name": "LABUAN",
-          "rowPosition": 133,
-          "winnerVotes": 780,
-          "topVotes": 2448
+          "fingerprint": "0562db5ca99c2be74312e062832ab7f9d9bd508b6362222a79e72f35f82b4869",
+          "type": "winner_candidate_unresolved",
+          "source": "federal/2022",
+          "code": "P. 181",
+          "name": "TENOM",
+          "rowPosition": 181,
+          "reason": "ambiguous",
+          "sourceWinner": "INDEPENDENT",
+          "candidateCount": 5
         },
         {
-          "fingerprint": "67b95e30e9b31cb8d7f27e6cd6c599fbab06621bc4c80bb46dcca60c94a8d27a",
-          "type": "winner_is_not_top_vote_getter",
-          "source": "federal/2018",
-          "code": "P. 115",
-          "name": "BATU",
-          "rowPosition": 115,
-          "winnerVotes": 383,
-          "topVotes": 38125
-        },
-        {
-          "fingerprint": "edcad84cb090d52a5ce9832c1fd3e364093953fb25dc3c0d4e62af126e6cbe04",
-          "type": "winner_is_not_top_vote_getter",
+          "fingerprint": "6a85d800bcb3e3624ba5716aa66a952f3bd414a7ad4042d8f9b1d22bf97a05b0",
+          "type": "winner_candidate_unresolved",
           "source": "states/terengganu/1974 (source/1974.csv)",
           "code": "N.20",
           "name": "BATU BUROK",
           "rowPosition": 20,
-          "winnerVotes": 196,
-          "topVotes": 1706
+          "reason": "ambiguous",
+          "sourceWinner": "INDEPENDENT",
+          "candidateCount": 4
+        },
+        {
+          "fingerprint": "93549a0ad4165e0b9961ccca5422fc760df1528543b2a89783f9faf21d3caf81",
+          "type": "winner_candidate_unresolved",
+          "source": "states/pahang/1959 (source/1959.csv)",
+          "code": "NO. 5",
+          "name": "CAMERON HIGHLANDS",
+          "rowPosition": 5,
+          "reason": "ambiguous",
+          "sourceWinner": "INDEPENDENT",
+          "candidateCount": 3
+        },
+        {
+          "fingerprint": "77cfbb93af99ebf22521159d0914a69896aa7201313954e03d5ff3b8e39a6c5b",
+          "type": "winner_candidate_unresolved",
+          "source": "states/sarawak/1969 (source/1969.csv)",
+          "code": "S. 36",
+          "name": "NGEMAH",
+          "rowPosition": 36,
+          "reason": "ambiguous",
+          "sourceWinner": "INDEPENDENT",
+          "candidateCount": 7
         }
       ],
       "fingerprints": [
-        "5ecdb4481241b255fea1823546bbe80199b54306114ad1ed75679bc9337a3c71",
-        "b0ec4eabf7465c100ec5607cdcc59ebe6b7811d12e3002ab4bb33ac54678fda3",
-        "477c63240ac0ecb3d000c920405dbbaf9498c89fbe7675de1acd90b54f2c3dfd",
-        "67b95e30e9b31cb8d7f27e6cd6c599fbab06621bc4c80bb46dcca60c94a8d27a",
-        "edcad84cb090d52a5ce9832c1fd3e364093953fb25dc3c0d4e62af126e6cbe04"
+        "2c7fb49c63a957dda13f0efc60808d80c7781bd5504998cd629646acbbf5ce83",
+        "d486ffc6b324411302eb7f1de859ab966f012815088e340b6376f3f1867ff4d9",
+        "a9ba7f3bb4eeb69ba1143de10818ae313c0dd0a38d09eb9a2985a9a1312d583f",
+        "168d3c64da6c1bfd0d5eb53223dc3a2eddf928e4de26f49dca3d498e2b503ce1",
+        "059cd223b0ca9295802bd062c31c07dcdaa18e0deeabe8cc9510789a64d5566d",
+        "1145805b63c779bee8e94144a369bbeec01beb597e529abd2db5ce087286b9a7",
+        "0562db5ca99c2be74312e062832ab7f9d9bd508b6362222a79e72f35f82b4869",
+        "6a85d800bcb3e3624ba5716aa66a952f3bd414a7ad4042d8f9b1d22bf97a05b0",
+        "93549a0ad4165e0b9961ccca5422fc760df1528543b2a89783f9faf21d3caf81",
+        "77cfbb93af99ebf22521159d0914a69896aa7201313954e03d5ff3b8e39a6c5b"
       ]
     },
     "recorded_majority_differs_from_candidate_votes": {
@@ -303,6 +380,1287 @@
         "26e1d977bfd94278d3ef272b65f93746954873caf585e87504635095fd20ad65"
       ]
     },
+    "missing_constituency_code": {
+      "count": 124,
+      "examples": [
+        {
+          "source": "states/perlis/1955 (source/1955-perlis.csv)",
+          "detail": "KUALA PERLIS: the source row has no constituency code"
+        },
+        {
+          "source": "states/perlis/1955 (source/1955-perlis.csv)",
+          "detail": "KANGAR: the source row has no constituency code"
+        },
+        {
+          "source": "states/perlis/1955 (source/1955-perlis.csv)",
+          "detail": "SANGLANG: the source row has no constituency code"
+        },
+        {
+          "source": "states/perlis/1955 (source/1955-perlis.csv)",
+          "detail": "PAYA: the source row has no constituency code"
+        },
+        {
+          "source": "states/perlis/1955 (source/1955-perlis.csv)",
+          "detail": "MATA AYER: the source row has no constituency code"
+        },
+        {
+          "source": "states/perlis/1955 (source/1955-perlis.csv)",
+          "detail": "BESERI/TITI TINGGI: the source row has no constituency code"
+        },
+        {
+          "source": "states/perlis/1955 (source/1955-perlis.csv)",
+          "detail": "KURONG ANAI: the source row has no constituency code"
+        },
+        {
+          "source": "states/perlis/1955 (source/1955-perlis.csv)",
+          "detail": "ARAU: the source row has no constituency code"
+        }
+      ],
+      "issues": [
+        {
+          "fingerprint": "19c243c7bc10bff4a273c61431c3690da09ebbc11e24073fe7b2b214c2abe03f",
+          "type": "missing_constituency_code",
+          "source": "states/perlis/1955 (source/1955-perlis.csv)",
+          "code": "",
+          "name": "KUALA PERLIS",
+          "rowPosition": 1,
+          "internalId": "row-1"
+        },
+        {
+          "fingerprint": "6ef9b79c0826d924154d111d88f505ff31d8dc1e796322c73e63c1be548f18fb",
+          "type": "missing_constituency_code",
+          "source": "states/perlis/1955 (source/1955-perlis.csv)",
+          "code": "",
+          "name": "KANGAR",
+          "rowPosition": 2,
+          "internalId": "row-2"
+        },
+        {
+          "fingerprint": "0b56280b9fe35ee9c5dcfe76b87b887211da29e571f7b68645f5530b14ed41f6",
+          "type": "missing_constituency_code",
+          "source": "states/perlis/1955 (source/1955-perlis.csv)",
+          "code": "",
+          "name": "SANGLANG",
+          "rowPosition": 3,
+          "internalId": "row-3"
+        },
+        {
+          "fingerprint": "69158344673ea41b83b598bdb62cb88fcb80eb91c31f274faa5efaa9dc6da884",
+          "type": "missing_constituency_code",
+          "source": "states/perlis/1955 (source/1955-perlis.csv)",
+          "code": "",
+          "name": "PAYA",
+          "rowPosition": 4,
+          "internalId": "row-4"
+        },
+        {
+          "fingerprint": "9c4734854af08064e472db81b367461c2c4408f5768ce00ca865908176f6533d",
+          "type": "missing_constituency_code",
+          "source": "states/perlis/1955 (source/1955-perlis.csv)",
+          "code": "",
+          "name": "MATA AYER",
+          "rowPosition": 5,
+          "internalId": "row-5"
+        },
+        {
+          "fingerprint": "07cfdb2ec8f6bc04f5bf7a8961e1c07af1b44c97ad1c0c21575c0e60b75c6345",
+          "type": "missing_constituency_code",
+          "source": "states/perlis/1955 (source/1955-perlis.csv)",
+          "code": "",
+          "name": "BESERI/TITI TINGGI",
+          "rowPosition": 6,
+          "internalId": "row-6"
+        },
+        {
+          "fingerprint": "bbcb9727f01c51bec2d51cb3307a220e066dd518443b870795353ce4319cf657",
+          "type": "missing_constituency_code",
+          "source": "states/perlis/1955 (source/1955-perlis.csv)",
+          "code": "",
+          "name": "KURONG ANAI",
+          "rowPosition": 7,
+          "internalId": "row-7"
+        },
+        {
+          "fingerprint": "89184a184ae974f33ad40597caa9e05c324bcaf4b83da324af8d801a2b4c6dd8",
+          "type": "missing_constituency_code",
+          "source": "states/perlis/1955 (source/1955-perlis.csv)",
+          "code": "",
+          "name": "ARAU",
+          "rowPosition": 8,
+          "internalId": "row-8"
+        },
+        {
+          "fingerprint": "8ccb103070c261958fb9c340ba0202b8d74abd20b4926359a82935c7790da2a1",
+          "type": "missing_constituency_code",
+          "source": "states/perlis/1955 (source/1955-perlis.csv)",
+          "code": "",
+          "name": "HUTAN AJI",
+          "rowPosition": 9,
+          "internalId": "row-9"
+        },
+        {
+          "fingerprint": "7902d2cdc68b51400ace1fe0a16e92a908fcbd0b3cc77525f4d760edb87e00ee",
+          "type": "missing_constituency_code",
+          "source": "states/kelantan/1955 (source/1955-kelantan.csv)",
+          "code": "",
+          "name": "BACHOK UTARA",
+          "rowPosition": 1,
+          "internalId": "row-1"
+        },
+        {
+          "fingerprint": "4aa2ea7d62f0c7a513ac2bf0a018ed513a1164b272ca4e2b3a6b3ae2a76ddff6",
+          "type": "missing_constituency_code",
+          "source": "states/kelantan/1955 (source/1955-kelantan.csv)",
+          "code": "",
+          "name": "BACHOK SELATAN",
+          "rowPosition": 2,
+          "internalId": "row-2"
+        },
+        {
+          "fingerprint": "15e7fe431be532763d50fe39ec4738468b77562dad2cac43f5d428a9b25783b7",
+          "type": "missing_constituency_code",
+          "source": "states/kelantan/1955 (source/1955-kelantan.csv)",
+          "code": "",
+          "name": "PASIR MAS UTARA",
+          "rowPosition": 3,
+          "internalId": "row-3"
+        },
+        {
+          "fingerprint": "672ac622344d8e0ea5a55e63b5e5c2b0aad1e2dbe0c3d94d0e49cd117edd2208",
+          "type": "missing_constituency_code",
+          "source": "states/kelantan/1955 (source/1955-kelantan.csv)",
+          "code": "",
+          "name": "PASIR MAS TENGAH",
+          "rowPosition": 4,
+          "internalId": "row-4"
+        },
+        {
+          "fingerprint": "76b1b0f609542bc5e7ed08e3aa4d1ad7fae672c7ac41faf1730fbced231f82d8",
+          "type": "missing_constituency_code",
+          "source": "states/kelantan/1955 (source/1955-kelantan.csv)",
+          "code": "",
+          "name": "BANDAR KOTA BHARU",
+          "rowPosition": 5,
+          "internalId": "row-5"
+        },
+        {
+          "fingerprint": "1f5b13521ca849150f7b23e6c1d2bd385b865815f69f9aaca707a7ec6d6cadcf",
+          "type": "missing_constituency_code",
+          "source": "states/kelantan/1955 (source/1955-kelantan.csv)",
+          "code": "",
+          "name": "KOTA BHARU SELATAN",
+          "rowPosition": 6,
+          "internalId": "row-6"
+        },
+        {
+          "fingerprint": "846857923e4828bfcccadcabdbcba7285eaeb9c4f5f724c984b098b363f7545b",
+          "type": "missing_constituency_code",
+          "source": "states/kelantan/1955 (source/1955-kelantan.csv)",
+          "code": "",
+          "name": "MACHANG",
+          "rowPosition": 7,
+          "internalId": "row-7"
+        },
+        {
+          "fingerprint": "34be782c1f6e8df49b0c69f7ebedbec4716a9bd20aa735df0688b9e45f1959e2",
+          "type": "missing_constituency_code",
+          "source": "states/kelantan/1955 (source/1955-kelantan.csv)",
+          "code": "",
+          "name": "ULU KELANTAN",
+          "rowPosition": 8,
+          "internalId": "row-8"
+        },
+        {
+          "fingerprint": "24f60c645ccaec49f27a3cc375cb6c587056964f82ce4565528a136e267b5579",
+          "type": "missing_constituency_code",
+          "source": "states/kelantan/1955 (source/1955-kelantan.csv)",
+          "code": "",
+          "name": "PASIR MAS SELATAN",
+          "rowPosition": 9,
+          "internalId": "row-9"
+        },
+        {
+          "fingerprint": "e9d6e673578ffce1ef2ea51d7c2d18b11f16c74b64bff8d569a7561c1af1fcc1",
+          "type": "missing_constituency_code",
+          "source": "states/kelantan/1955 (source/1955-kelantan.csv)",
+          "code": "",
+          "name": "TUMPAT UTARA",
+          "rowPosition": 10,
+          "internalId": "row-10"
+        },
+        {
+          "fingerprint": "bd4778edcbf218466c8bb328dddbf282bd28657d46c812c3be6384db44c346d4",
+          "type": "missing_constituency_code",
+          "source": "states/kelantan/1955 (source/1955-kelantan.csv)",
+          "code": "",
+          "name": "TUMPAT SELATAN",
+          "rowPosition": 11,
+          "internalId": "row-11"
+        },
+        {
+          "fingerprint": "0378a48e268e090314543f020eda2fa34844b1cd0add3f5addeabcc664c6713b",
+          "type": "missing_constituency_code",
+          "source": "states/kelantan/1955 (source/1955-kelantan.csv)",
+          "code": "",
+          "name": "KOTA BHARU UTARA",
+          "rowPosition": 12,
+          "internalId": "row-12"
+        },
+        {
+          "fingerprint": "d0bc32cdd2155c5353cedd09fac286cc3790c836aff3c6fb9041315ecfdc805a",
+          "type": "missing_constituency_code",
+          "source": "states/kelantan/1955 (source/1955-kelantan.csv)",
+          "code": "",
+          "name": "KOTA BHARU TENGAH",
+          "rowPosition": 13,
+          "internalId": "row-13"
+        },
+        {
+          "fingerprint": "d41eb3e102c6c0adeef632b968c9841645856e60ef5a62579d7475262d32d572",
+          "type": "missing_constituency_code",
+          "source": "states/kelantan/1955 (source/1955-kelantan.csv)",
+          "code": "",
+          "name": "PASIR PUTEH UTARA",
+          "rowPosition": 14,
+          "internalId": "row-14"
+        },
+        {
+          "fingerprint": "454b24e6dd905ffadc8a59aff0737c7365330bb33afae984d91c48becdfac77b",
+          "type": "missing_constituency_code",
+          "source": "states/kelantan/1955 (source/1955-kelantan.csv)",
+          "code": "",
+          "name": "PASIR PUTEH SELATAN",
+          "rowPosition": 15,
+          "internalId": "row-15"
+        },
+        {
+          "fingerprint": "862ca0a2a3cc1475e2805b94b5235a31ba09eca0db543575019e2152584b54b6",
+          "type": "missing_constituency_code",
+          "source": "states/kelantan/1955 (source/1955-kelantan.csv)",
+          "code": "",
+          "name": "TANAH MERAH",
+          "rowPosition": 16,
+          "internalId": "row-16"
+        },
+        {
+          "fingerprint": "cea21757b92e8cb1d04a14a4a95afe3add5c4a461306ad3a0aeb05f0550279f2",
+          "type": "missing_constituency_code",
+          "source": "states/pulau-penang/1955 (source/1955-pulau-penang.csv)",
+          "code": "",
+          "name": "TANJONG EAST",
+          "rowPosition": 1,
+          "internalId": "row-1"
+        },
+        {
+          "fingerprint": "8a92b217d5f1cd61a4c9feec901893a1b5df0ff9e0746a2fdd65989894f7b312",
+          "type": "missing_constituency_code",
+          "source": "states/pulau-penang/1955 (source/1955-pulau-penang.csv)",
+          "code": "",
+          "name": "TANJONG WEST",
+          "rowPosition": 2,
+          "internalId": "row-2"
+        },
+        {
+          "fingerprint": "be7c813b70ab2b20a2a678d8d2fff1dc337ec7d6022f60612c56762269f3e0e2",
+          "type": "missing_constituency_code",
+          "source": "states/pulau-penang/1955 (source/1955-pulau-penang.csv)",
+          "code": "",
+          "name": "KELAWEI",
+          "rowPosition": 3,
+          "internalId": "row-3"
+        },
+        {
+          "fingerprint": "7d498e5ad18217d2fb0b08c4c44c7e1056a94ffc2bde7207dd8e0cadfe6008f9",
+          "type": "missing_constituency_code",
+          "source": "states/pulau-penang/1955 (source/1955-pulau-penang.csv)",
+          "code": "",
+          "name": "JELUTONG",
+          "rowPosition": 4,
+          "internalId": "row-4"
+        },
+        {
+          "fingerprint": "37192eafbd99b40a7f60375f3585fe986524e95739d018eae9799cec58e91291",
+          "type": "missing_constituency_code",
+          "source": "states/pulau-penang/1955 (source/1955-pulau-penang.csv)",
+          "code": "",
+          "name": "WEST COAST",
+          "rowPosition": 5,
+          "internalId": "row-5"
+        },
+        {
+          "fingerprint": "8a36654577a19fa5a98272e9e492ef1e6906f9f2f105ad5ac7c6b8b6b24b4bd0",
+          "type": "missing_constituency_code",
+          "source": "states/pulau-penang/1955 (source/1955-pulau-penang.csv)",
+          "code": "",
+          "name": "PROVINCE NORTH",
+          "rowPosition": 6,
+          "internalId": "row-6"
+        },
+        {
+          "fingerprint": "99c5c4457431e6085d640cf4b7f0ba7451459edd0b429cf7538cece4629a4001",
+          "type": "missing_constituency_code",
+          "source": "states/pulau-penang/1955 (source/1955-pulau-penang.csv)",
+          "code": "",
+          "name": "PROVINCE SOUTH",
+          "rowPosition": 7,
+          "internalId": "row-7"
+        },
+        {
+          "fingerprint": "7b5c9afa7a6302498d8b0b03fac1a251dd68c8cc98a7b12723d4ede3d128b152",
+          "type": "missing_constituency_code",
+          "source": "states/pulau-penang/1955 (source/1955-pulau-penang.csv)",
+          "code": "",
+          "name": "BUKIT MERTAJAM",
+          "rowPosition": 8,
+          "internalId": "row-8"
+        },
+        {
+          "fingerprint": "708ff83ecdd4174f711f2fff4accbff98d5d2a7e0ec3f212bd2f500fab6fda92",
+          "type": "missing_constituency_code",
+          "source": "states/pulau-penang/1955 (source/1955-pulau-penang.csv)",
+          "code": "",
+          "name": "BUTTERWORTH",
+          "rowPosition": 9,
+          "internalId": "row-9"
+        },
+        {
+          "fingerprint": "b792d20e112efc9f45396c822cbf5fa89ded2c97aa9528213565b2db168df2f9",
+          "type": "missing_constituency_code",
+          "source": "states/pulau-penang/1955 (source/1955-pulau-penang.csv)",
+          "code": "",
+          "name": "BATU KAWAN",
+          "rowPosition": 10,
+          "internalId": "row-10"
+        },
+        {
+          "fingerprint": "e4663bc4302801d7a64c88d0e197dd44cc1587a3dd6a3c1725938ddd2977d5d1",
+          "type": "missing_constituency_code",
+          "source": "states/pulau-penang/1955 (source/1955-pulau-penang.csv)",
+          "code": "",
+          "name": "NORTH COAST",
+          "rowPosition": 11,
+          "internalId": "row-11"
+        },
+        {
+          "fingerprint": "6c50fe717384936650e9d3c9ae7ecc4352e67be2784e9686f01042265f737d4a",
+          "type": "missing_constituency_code",
+          "source": "states/pulau-penang/1955 (source/1955-pulau-penang.csv)",
+          "code": "",
+          "name": "EAST COAST",
+          "rowPosition": 12,
+          "internalId": "row-12"
+        },
+        {
+          "fingerprint": "bfb64e98e69176cc542929fcf87072909569862adbce66310ff5ece2102bd179",
+          "type": "missing_constituency_code",
+          "source": "states/pulau-penang/1955 (source/1955-pulau-penang.csv)",
+          "code": "",
+          "name": "SOUTH COAST",
+          "rowPosition": 13,
+          "internalId": "row-13"
+        },
+        {
+          "fingerprint": "bceba7e5c5adff26b935359c8d7cbd12195c91dc2d5ef1190653915e13f2bfdc",
+          "type": "missing_constituency_code",
+          "source": "states/pulau-penang/1955 (source/1955-pulau-penang.csv)",
+          "code": "",
+          "name": "PROVINCE CENTRAL",
+          "rowPosition": 14,
+          "internalId": "row-14"
+        },
+        {
+          "fingerprint": "a815cd4fdfcbe82331a9663f22dcdc6bcab666c648d5ed34fbf3f43e35f4892d",
+          "type": "missing_constituency_code",
+          "source": "states/perak/1955 (source/1955-perak.csv)",
+          "code": "",
+          "name": "KRIAN EAST",
+          "rowPosition": 1,
+          "internalId": "row-1"
+        },
+        {
+          "fingerprint": "7525f15f867984f4ae3c74e4691de87a06bb2fcd5a6d6d8dcc0a1dfe45725055",
+          "type": "missing_constituency_code",
+          "source": "states/perak/1955 (source/1955-perak.csv)",
+          "code": "",
+          "name": "KRIAN WEST",
+          "rowPosition": 2,
+          "internalId": "row-2"
+        },
+        {
+          "fingerprint": "b4ce287e346df91540a39b88d383916eb7cd0324dcb657986ee9db4136b04dd2",
+          "type": "missing_constituency_code",
+          "source": "states/perak/1955 (source/1955-perak.csv)",
+          "code": "",
+          "name": "BATANG PADANG NORTH",
+          "rowPosition": 3,
+          "internalId": "row-3"
+        },
+        {
+          "fingerprint": "306dbc0a20013be676bf9bcd3f17f05b4e0fd5fd28ea01605c1c3c572e23dc20",
+          "type": "missing_constituency_code",
+          "source": "states/perak/1955 (source/1955-perak.csv)",
+          "code": "",
+          "name": "BATANG PADANG SOUTH",
+          "rowPosition": 4,
+          "internalId": "row-4"
+        },
+        {
+          "fingerprint": "0259e16390c7315036325af0328f4a71688b131311f5563f5d8f2e52352508ba",
+          "type": "missing_constituency_code",
+          "source": "states/perak/1955 (source/1955-perak.csv)",
+          "code": "",
+          "name": "TAIPING",
+          "rowPosition": 5,
+          "internalId": "row-5"
+        },
+        {
+          "fingerprint": "d5790e19989e0615d77fc0efe1f09d700654a83113f5effd5f8dc00d1f2a71ce",
+          "type": "missing_constituency_code",
+          "source": "states/perak/1955 (source/1955-perak.csv)",
+          "code": "",
+          "name": "SELAMA AND LARUT NORTH",
+          "rowPosition": 6,
+          "internalId": "row-6"
+        },
+        {
+          "fingerprint": "b89d00b298184456400a650a88f7d13d0a257ed44d2819cd7399d67357edfc64",
+          "type": "missing_constituency_code",
+          "source": "states/perak/1955 (source/1955-perak.csv)",
+          "code": "",
+          "name": "LARUT SOUTH AND MATANG",
+          "rowPosition": 7,
+          "internalId": "row-7"
+        },
+        {
+          "fingerprint": "3cfa76d5d4952f1ba647efb5bebf771700a43ae4e61b9da13c61e0ff3d2d4749",
+          "type": "missing_constituency_code",
+          "source": "states/perak/1955 (source/1955-perak.csv)",
+          "code": "",
+          "name": "DINDINGS",
+          "rowPosition": 8,
+          "internalId": "row-8"
+        },
+        {
+          "fingerprint": "472be97900d2c3741d64fa6760a1f116ad263f8488e340da87003ac0af2a66c5",
+          "type": "missing_constituency_code",
+          "source": "states/perak/1955 (source/1955-perak.csv)",
+          "code": "",
+          "name": "KUALA KANGSAR",
+          "rowPosition": 9,
+          "internalId": "row-9"
+        },
+        {
+          "fingerprint": "09aa4b607c2fa08b3667cb0e82f6952168bdf29f9c35f24c78bd5828fc592f70",
+          "type": "missing_constituency_code",
+          "source": "states/perak/1955 (source/1955-perak.csv)",
+          "code": "",
+          "name": "UPPER PERAK",
+          "rowPosition": 10,
+          "internalId": "row-10"
+        },
+        {
+          "fingerprint": "27b7379ab33a22c6515d9f1bc8586e63403b71c1de9238bb62bdf017c08199b5",
+          "type": "missing_constituency_code",
+          "source": "states/perak/1955 (source/1955-perak.csv)",
+          "code": "",
+          "name": "LOWER PERAK NORTH",
+          "rowPosition": 11,
+          "internalId": "row-11"
+        },
+        {
+          "fingerprint": "01ed0cf328389d3f82176743b0b266adcde805cfd98b86154b48705b26d6b0fa",
+          "type": "missing_constituency_code",
+          "source": "states/perak/1955 (source/1955-perak.csv)",
+          "code": "",
+          "name": "PARIT",
+          "rowPosition": 12,
+          "internalId": "row-12"
+        },
+        {
+          "fingerprint": "794fbda704589aff96ebb62c467b7d7fa043a7d9871709fe844eeaa4be6deceb",
+          "type": "missing_constituency_code",
+          "source": "states/perak/1955 (source/1955-perak.csv)",
+          "code": "",
+          "name": "TELUK ANSON",
+          "rowPosition": 13,
+          "internalId": "row-13"
+        },
+        {
+          "fingerprint": "d1a53a392f97fb12fe7f5c2d8a074e8bf1ebfac67398ef05be1a48f92037e5c6",
+          "type": "missing_constituency_code",
+          "source": "states/perak/1955 (source/1955-perak.csv)",
+          "code": "",
+          "name": "LOWER PERAK SOUTH",
+          "rowPosition": 14,
+          "internalId": "row-14"
+        },
+        {
+          "fingerprint": "1aac89088840bedb50d14c16985255e671e04a7c2262f7552fa6e678036aa26d",
+          "type": "missing_constituency_code",
+          "source": "states/perak/1955 (source/1955-perak.csv)",
+          "code": "",
+          "name": "IPOH NORTH",
+          "rowPosition": 15,
+          "internalId": "row-15"
+        },
+        {
+          "fingerprint": "4d52989ce6bdd9e493a9f6ed65350ce9ed9a4c901cefc7ca6ba33f1410ca33e0",
+          "type": "missing_constituency_code",
+          "source": "states/perak/1955 (source/1955-perak.csv)",
+          "code": "",
+          "name": "IPOH SOUTH",
+          "rowPosition": 16,
+          "internalId": "row-16"
+        },
+        {
+          "fingerprint": "e947b6947a0af204e313eebdbd5df72c76963c0d0628956601cb0c9509329d4f",
+          "type": "missing_constituency_code",
+          "source": "states/perak/1955 (source/1955-perak.csv)",
+          "code": "",
+          "name": "IPOH EAST",
+          "rowPosition": 17,
+          "internalId": "row-17"
+        },
+        {
+          "fingerprint": "83e249aa6e547886616919cc5e3fb475b38af29dc1b2c59afa809402e84f0c30",
+          "type": "missing_constituency_code",
+          "source": "states/perak/1955 (source/1955-perak.csv)",
+          "code": "",
+          "name": "KINTA NORTH",
+          "rowPosition": 18,
+          "internalId": "row-18"
+        },
+        {
+          "fingerprint": "56fc348b2500451d8a7d57c41df1526d9ae26b71909df47f87d5b5eaf563f4ca",
+          "type": "missing_constituency_code",
+          "source": "states/perak/1955 (source/1955-perak.csv)",
+          "code": "",
+          "name": "SUNGEI SIPUT",
+          "rowPosition": 19,
+          "internalId": "row-19"
+        },
+        {
+          "fingerprint": "b1df213a769b0bb493292ac2777bc187815a3f07a4ae981308947d447f81fcee",
+          "type": "missing_constituency_code",
+          "source": "states/perak/1955 (source/1955-perak.csv)",
+          "code": "",
+          "name": "KINTA SOUTH",
+          "rowPosition": 20,
+          "internalId": "row-20"
+        },
+        {
+          "fingerprint": "6961450d0e2826c4d5118469be6bc2f1b74ba6a20cc16b4f0bded45ecf7fd76d",
+          "type": "missing_constituency_code",
+          "source": "states/selangor/1955 (source/1955-selangor.csv)",
+          "code": "",
+          "name": "KUALA SELANGOR",
+          "rowPosition": 1,
+          "internalId": "row-1"
+        },
+        {
+          "fingerprint": "efb6cdee634ff80818dad0fafe732070678da868e7a417cc29ba03b0a2a422fe",
+          "type": "missing_constituency_code",
+          "source": "states/selangor/1955 (source/1955-selangor.csv)",
+          "code": "",
+          "name": "SELANGOR ULU",
+          "rowPosition": 2,
+          "internalId": "row-2"
+        },
+        {
+          "fingerprint": "5b7154cf03bb5790a7c433abe2225f6267d5174dc22c115869fd5ee5f07e37c0",
+          "type": "missing_constituency_code",
+          "source": "states/selangor/1955 (source/1955-selangor.csv)",
+          "code": "",
+          "name": "KLANG SOUTH",
+          "rowPosition": 3,
+          "internalId": "row-3"
+        },
+        {
+          "fingerprint": "ccb14e00f3d2833afc3663e9607340c0e05e2066bd5561e72b0a9ea206693922",
+          "type": "missing_constituency_code",
+          "source": "states/selangor/1955 (source/1955-selangor.csv)",
+          "code": "",
+          "name": "KUALA LUMPUR TIMOR",
+          "rowPosition": 4,
+          "internalId": "row-4"
+        },
+        {
+          "fingerprint": "76d8d5eaebb8009677519e7a093322a7d54d45c620d44b167ac39e9b5d7262b2",
+          "type": "missing_constituency_code",
+          "source": "states/selangor/1955 (source/1955-selangor.csv)",
+          "code": "",
+          "name": "KUALA LUMPUR SELATAN",
+          "rowPosition": 5,
+          "internalId": "row-5"
+        },
+        {
+          "fingerprint": "4eead0bc09c35ca68ef1cd2d16cc7ca72849e1e7d52334bc2637b4aa77b42c83",
+          "type": "missing_constituency_code",
+          "source": "states/selangor/1955 (source/1955-selangor.csv)",
+          "code": "",
+          "name": "KUALA LUMPUR MUNICIPALITY EAST",
+          "rowPosition": 6,
+          "internalId": "row-6"
+        },
+        {
+          "fingerprint": "5e51d466a3ea3950df5ba53e0220aa8569f79f0ac66da37a53815da543421b1e",
+          "type": "missing_constituency_code",
+          "source": "states/selangor/1955 (source/1955-selangor.csv)",
+          "code": "",
+          "name": "KUALA LUMPUR MUNICIPALITY WEST",
+          "rowPosition": 7,
+          "internalId": "row-7"
+        },
+        {
+          "fingerprint": "e703f045820b8a2df80140b142f73965e24d4186fdeb018a23d266f8a935f92e",
+          "type": "missing_constituency_code",
+          "source": "states/selangor/1955 (source/1955-selangor.csv)",
+          "code": "",
+          "name": "KUALA LUMPUR MUNICIPALITY SOUTH",
+          "rowPosition": 8,
+          "internalId": "row-8"
+        },
+        {
+          "fingerprint": "abd049cfe244ea9203db8803f6314df0005a5abfe8d07a76002ec0c693e109b1",
+          "type": "missing_constituency_code",
+          "source": "states/selangor/1955 (source/1955-selangor.csv)",
+          "code": "",
+          "name": "ULU LANGAT",
+          "rowPosition": 9,
+          "internalId": "row-9"
+        },
+        {
+          "fingerprint": "2313df8d3d987aedcbe2775dddc16e5ff2deebe4bb620652e549fdf3478431c6",
+          "type": "missing_constituency_code",
+          "source": "states/selangor/1955 (source/1955-selangor.csv)",
+          "code": "",
+          "name": "KUALA LANGAT",
+          "rowPosition": 10,
+          "internalId": "row-10"
+        },
+        {
+          "fingerprint": "a0c1e06e8cfd60631de6df22f1891b41abdc970fe78c8002f31ae9e2fd38e8bd",
+          "type": "missing_constituency_code",
+          "source": "states/selangor/1955 (source/1955-selangor.csv)",
+          "code": "",
+          "name": "KUALA LUMPUR BARAT",
+          "rowPosition": 11,
+          "internalId": "row-11"
+        },
+        {
+          "fingerprint": "c83c83dbdbe4d220fec017bbaa4465ed34d1731825172e656abca24434f02f77",
+          "type": "missing_constituency_code",
+          "source": "states/selangor/1955 (source/1955-selangor.csv)",
+          "code": "",
+          "name": "KLANG NORTH",
+          "rowPosition": 12,
+          "internalId": "row-12"
+        },
+        {
+          "fingerprint": "e0bd9ec0a04cf07a8f242748ab0e5bcd21ea01e313bff8731d96605ff11aab0c",
+          "type": "missing_constituency_code",
+          "source": "states/selangor/1955 (source/1955-selangor.csv)",
+          "code": "",
+          "name": "SABAK BERNAM",
+          "rowPosition": 13,
+          "internalId": "row-13"
+        },
+        {
+          "fingerprint": "ff92dde730327ee1eb0afca8f3b96919bfebd410abf295c82726ade814e4a592",
+          "type": "missing_constituency_code",
+          "source": "states/negeri-sembilan/1955 (source/1955-negeri-sembilan.csv)",
+          "code": "",
+          "name": "SEREMBAN TIMUR",
+          "rowPosition": 1,
+          "internalId": "row-1"
+        },
+        {
+          "fingerprint": "895c648bb519521c7e4bc37d15a98d5a189c39872728f0e4dcc9ede0031094ac",
+          "type": "missing_constituency_code",
+          "source": "states/negeri-sembilan/1955 (source/1955-negeri-sembilan.csv)",
+          "code": "",
+          "name": "SEREMBAN BARAT",
+          "rowPosition": 2,
+          "internalId": "row-2"
+        },
+        {
+          "fingerprint": "230042b2373db98a802fad68b973b2de4be9b34432b7f6ae2a101af545f5bde4",
+          "type": "missing_constituency_code",
+          "source": "states/negeri-sembilan/1955 (source/1955-negeri-sembilan.csv)",
+          "code": "",
+          "name": "LUKUT",
+          "rowPosition": 3,
+          "internalId": "row-3"
+        },
+        {
+          "fingerprint": "f2fbbf90925e549bf544ba194485abb0aed5611aa494130c65cdbf4af53b1fd5",
+          "type": "missing_constituency_code",
+          "source": "states/negeri-sembilan/1955 (source/1955-negeri-sembilan.csv)",
+          "code": "",
+          "name": "LINGGI",
+          "rowPosition": 4,
+          "internalId": "row-4"
+        },
+        {
+          "fingerprint": "81258d4819e81da6d21b894a6f2ccf09c1692f350b89e0e8bd04c930878f0adf",
+          "type": "missing_constituency_code",
+          "source": "states/negeri-sembilan/1955 (source/1955-negeri-sembilan.csv)",
+          "code": "",
+          "name": "TAMPIN",
+          "rowPosition": 5,
+          "internalId": "row-5"
+        },
+        {
+          "fingerprint": "ceaeb970e9b0f467e2d452e15e02b8cfcbcd0b168cb942e684872e6499678302",
+          "type": "missing_constituency_code",
+          "source": "states/negeri-sembilan/1955 (source/1955-negeri-sembilan.csv)",
+          "code": "",
+          "name": "JELEBU",
+          "rowPosition": 6,
+          "internalId": "row-6"
+        },
+        {
+          "fingerprint": "51baf682a4db49f941f3b14258e248f47d16519e443b87a5243d536a50120023",
+          "type": "missing_constituency_code",
+          "source": "states/negeri-sembilan/1955 (source/1955-negeri-sembilan.csv)",
+          "code": "",
+          "name": "PILAH TENGAH",
+          "rowPosition": 7,
+          "internalId": "row-7"
+        },
+        {
+          "fingerprint": "f028649d6f68a67b5fa119bc30bbd38965a7431b4b7f0ef77fe731ced4aaca11",
+          "type": "missing_constituency_code",
+          "source": "states/negeri-sembilan/1955 (source/1955-negeri-sembilan.csv)",
+          "code": "",
+          "name": "JOHOL",
+          "rowPosition": 8,
+          "internalId": "row-8"
+        },
+        {
+          "fingerprint": "573063510ecfc89141f54ee9e33d7ffd20be2423ab7602c3a90f32a446ca6fc2",
+          "type": "missing_constituency_code",
+          "source": "states/negeri-sembilan/1955 (source/1955-negeri-sembilan.csv)",
+          "code": "",
+          "name": "JEMPOL",
+          "rowPosition": 9,
+          "internalId": "row-9"
+        },
+        {
+          "fingerprint": "46a7c77987c48e127e4a6a1fc0d06c3972252ec01ed5de3932170278a8547b98",
+          "type": "missing_constituency_code",
+          "source": "states/negeri-sembilan/1955 (source/1955-negeri-sembilan.csv)",
+          "code": "",
+          "name": "SEREMBAN UTARA",
+          "rowPosition": 10,
+          "internalId": "row-10"
+        },
+        {
+          "fingerprint": "bccddb1408e679fb0f68fb9697b2ceb359f188b26bb534bb521dcadd1b0fa1a1",
+          "type": "missing_constituency_code",
+          "source": "states/negeri-sembilan/1955 (source/1955-negeri-sembilan.csv)",
+          "code": "",
+          "name": "SEREMBAN TENGAH",
+          "rowPosition": 11,
+          "internalId": "row-11"
+        },
+        {
+          "fingerprint": "876b76383c35dad6a7ca7c5b3ede55079fa8babb2b4a2def6601e16caf21b2f7",
+          "type": "missing_constituency_code",
+          "source": "states/negeri-sembilan/1955 (source/1955-negeri-sembilan.csv)",
+          "code": "",
+          "name": "REMBAU",
+          "rowPosition": 12,
+          "internalId": "row-12"
+        },
+        {
+          "fingerprint": "9016f5188d69b3c906bb8270e9580080b40f42b3fb7a8a99ed87d3f836be1620",
+          "type": "missing_constituency_code",
+          "source": "states/melaka/1955 (source/1955-melaka.csv)",
+          "code": "",
+          "name": "ALOR GAJAH WEST",
+          "rowPosition": 1,
+          "internalId": "row-1"
+        },
+        {
+          "fingerprint": "fa163efd4625fb7753dbb80c8cf48458b84ce1d5c2cfb5042bfafa0da3e83e00",
+          "type": "missing_constituency_code",
+          "source": "states/melaka/1955 (source/1955-melaka.csv)",
+          "code": "",
+          "name": "ALOR GAJAH EAST",
+          "rowPosition": 2,
+          "internalId": "row-2"
+        },
+        {
+          "fingerprint": "3673ecd9a8cef6333defde76c61eb6f016eb86d5b5aa0b9e082b2b8b17908d48",
+          "type": "missing_constituency_code",
+          "source": "states/melaka/1955 (source/1955-melaka.csv)",
+          "code": "",
+          "name": "JASIN NORTH",
+          "rowPosition": 3,
+          "internalId": "row-3"
+        },
+        {
+          "fingerprint": "c643a97f8477bced7e8a0c8df6491188d31cb656ab901253463339459ad4953f",
+          "type": "missing_constituency_code",
+          "source": "states/melaka/1955 (source/1955-melaka.csv)",
+          "code": "",
+          "name": "JASIN SOUTH",
+          "rowPosition": 4,
+          "internalId": "row-4"
+        },
+        {
+          "fingerprint": "ab9605d1f87e74ec933decc7efe447eb66fcd8c63ddc3bcd1f6a9b5b19781f13",
+          "type": "missing_constituency_code",
+          "source": "states/melaka/1955 (source/1955-melaka.csv)",
+          "code": "",
+          "name": "WEST CENTRAL",
+          "rowPosition": 5,
+          "internalId": "row-5"
+        },
+        {
+          "fingerprint": "65fedb888e28fea49a5fcc9ade883783a314b2c92feefadc6056841cb4ce66f6",
+          "type": "missing_constituency_code",
+          "source": "states/melaka/1955 (source/1955-melaka.csv)",
+          "code": "",
+          "name": "EAST CENTRAL",
+          "rowPosition": 6,
+          "internalId": "row-6"
+        },
+        {
+          "fingerprint": "f78875ebc084c795e4eabdaaf3a7fdcb1f005a23ba05bbe9cadea45c3f1a2fe6",
+          "type": "missing_constituency_code",
+          "source": "states/melaka/1955 (source/1955-melaka.csv)",
+          "code": "",
+          "name": "WEST FORT",
+          "rowPosition": 7,
+          "internalId": "row-7"
+        },
+        {
+          "fingerprint": "11f2be0ffe89a77a9d08eb97217f04f1b7a2bb2d0efeab53a3fe4ba0f2b5ef60",
+          "type": "missing_constituency_code",
+          "source": "states/melaka/1955 (source/1955-melaka.csv)",
+          "code": "",
+          "name": "EAST FORT",
+          "rowPosition": 8,
+          "internalId": "row-8"
+        },
+        {
+          "fingerprint": "f8cd6d11e89b6a5bb43be67886652826ace5ac70bd9909345d3e3ab3c8b7528a",
+          "type": "missing_constituency_code",
+          "source": "states/johor/1954 (source/1954-johor.csv)",
+          "code": "",
+          "name": "JOHORE BAHRU CENTRAL",
+          "rowPosition": 1,
+          "internalId": "row-1"
+        },
+        {
+          "fingerprint": "1f48658218943894edac2d7b041136437cd9802c2e747a6dc99c49ed719ae615",
+          "type": "missing_constituency_code",
+          "source": "states/johor/1954 (source/1954-johor.csv)",
+          "code": "",
+          "name": "JOHORE BAHRU COASTAL",
+          "rowPosition": 2,
+          "internalId": "row-2"
+        },
+        {
+          "fingerprint": "8f36a89f800d05215dedf34644db43e0c12638583c33c8ba6e479a4cd8f7aee9",
+          "type": "missing_constituency_code",
+          "source": "states/johor/1954 (source/1954-johor.csv)",
+          "code": "",
+          "name": "JOHORE BAHRU INLAND",
+          "rowPosition": 3,
+          "internalId": "row-3"
+        },
+        {
+          "fingerprint": "f434bbd0d10408aef656cd013e0a627d43448becd3d44c4217d1471392578090",
+          "type": "missing_constituency_code",
+          "source": "states/johor/1954 (source/1954-johor.csv)",
+          "code": "",
+          "name": "KOTA TINGGI",
+          "rowPosition": 4,
+          "internalId": "row-4"
+        },
+        {
+          "fingerprint": "1af9d1a33d6e7ee8d0f45d67fbc65af872bdda5ba165d4f1b196b53a32694a39",
+          "type": "missing_constituency_code",
+          "source": "states/johor/1954 (source/1954-johor.csv)",
+          "code": "",
+          "name": "BATU PAHAT CENTRAL",
+          "rowPosition": 5,
+          "internalId": "row-5"
+        },
+        {
+          "fingerprint": "06b086af37c0f148f238334abc534e132cfbf7d9fac953378901df046bf75ac9",
+          "type": "missing_constituency_code",
+          "source": "states/johor/1954 (source/1954-johor.csv)",
+          "code": "",
+          "name": "BATU PAHAT COASTAL",
+          "rowPosition": 6,
+          "internalId": "row-6"
+        },
+        {
+          "fingerprint": "fc8c59a44ace02b875cda4c490a73d60151265baf32429f507773867620d21be",
+          "type": "missing_constituency_code",
+          "source": "states/johor/1954 (source/1954-johor.csv)",
+          "code": "",
+          "name": "BATU PAHAT INLAND",
+          "rowPosition": 7,
+          "internalId": "row-7"
+        },
+        {
+          "fingerprint": "afe9fc7de7d75c3961e2121b00c27b0b026e6e20c300e45cbee932b943b11e36",
+          "type": "missing_constituency_code",
+          "source": "states/johor/1954 (source/1954-johor.csv)",
+          "code": "",
+          "name": "PONTIAN",
+          "rowPosition": 8,
+          "internalId": "row-8"
+        },
+        {
+          "fingerprint": "8d67ee837224ba021a8089bfea4769b2cb5b81601fff610b5e01c5ccfe3fb3dc",
+          "type": "missing_constituency_code",
+          "source": "states/johor/1954 (source/1954-johor.csv)",
+          "code": "",
+          "name": "MUAR CENTRAL",
+          "rowPosition": 9,
+          "internalId": "row-9"
+        },
+        {
+          "fingerprint": "767cc4b41456babe8258070fe00c3c6d65719e3d12e3c4d6f08c90347815c817",
+          "type": "missing_constituency_code",
+          "source": "states/johor/1954 (source/1954-johor.csv)",
+          "code": "",
+          "name": "MUAR COASTAL",
+          "rowPosition": 10,
+          "internalId": "row-10"
+        },
+        {
+          "fingerprint": "2c0a66bb66d60c3cb740a933f3f3ee4a8a273fff112f3b5e71f9f77566f0a239",
+          "type": "missing_constituency_code",
+          "source": "states/johor/1954 (source/1954-johor.csv)",
+          "code": "",
+          "name": "MUAR INLAND",
+          "rowPosition": 11,
+          "internalId": "row-11"
+        },
+        {
+          "fingerprint": "387ddc329507b2e3d1c318106e3a51586475e7456686985b0f1258c70631cf45",
+          "type": "missing_constituency_code",
+          "source": "states/johor/1954 (source/1954-johor.csv)",
+          "code": "",
+          "name": "TANGKAK",
+          "rowPosition": 12,
+          "internalId": "row-12"
+        },
+        {
+          "fingerprint": "c9a13fa46c7f2511fda91e7d311575d49c369137fe7f8fd3bac8fe5b79636feb",
+          "type": "missing_constituency_code",
+          "source": "states/johor/1954 (source/1954-johor.csv)",
+          "code": "",
+          "name": "SEGAMAT NORTH",
+          "rowPosition": 13,
+          "internalId": "row-13"
+        },
+        {
+          "fingerprint": "dba5cb15caba1d21a550d88e0ee5848617a6600cc1951368108804528916c6de",
+          "type": "missing_constituency_code",
+          "source": "states/johor/1954 (source/1954-johor.csv)",
+          "code": "",
+          "name": "SEGAMAT SOUTH",
+          "rowPosition": 14,
+          "internalId": "row-14"
+        },
+        {
+          "fingerprint": "524987c883a48e7a99c77af5e063ba44ff6903c41247a09a1c54daaaff41ea42",
+          "type": "missing_constituency_code",
+          "source": "states/johor/1954 (source/1954-johor.csv)",
+          "code": "",
+          "name": "KLUANG",
+          "rowPosition": 15,
+          "internalId": "row-15"
+        },
+        {
+          "fingerprint": "146a630711f625b931cbd4997c9b9b782d2e534cddd38c5f4ece78efaac6b4c8",
+          "type": "missing_constituency_code",
+          "source": "states/johor/1954 (source/1954-johor.csv)",
+          "code": "",
+          "name": "MERSING",
+          "rowPosition": 16,
+          "internalId": "row-16"
+        },
+        {
+          "fingerprint": "fb775f34d2e7a22135427a1ee5656d52a93bbf7f611b9d65984d66265f4f2dcc",
+          "type": "missing_constituency_code",
+          "source": "states/pahang/1955 (source/1955-pahang.csv)",
+          "code": "",
+          "name": "CAMERON HIGHLANDS",
+          "rowPosition": 1,
+          "internalId": "row-1"
+        },
+        {
+          "fingerprint": "2da5b927470b3cc7e6ace6573296dea0d43bec24cdd3dd6e0706f20518805921",
+          "type": "missing_constituency_code",
+          "source": "states/pahang/1955 (source/1955-pahang.csv)",
+          "code": "",
+          "name": "LIPIS EAST",
+          "rowPosition": 2,
+          "internalId": "row-2"
+        },
+        {
+          "fingerprint": "bf72f1561496f9d218f49d6731676968e5fe50a8fbe2397b8ccade23e9c3378a",
+          "type": "missing_constituency_code",
+          "source": "states/pahang/1955 (source/1955-pahang.csv)",
+          "code": "",
+          "name": "TEMERLOH TENGAH",
+          "rowPosition": 3,
+          "internalId": "row-3"
+        },
+        {
+          "fingerprint": "4626b3379d71a3f13599d262cd70f9adfd6b18407792f8ad1cd8c09d865f8363",
+          "type": "missing_constituency_code",
+          "source": "states/pahang/1955 (source/1955-pahang.csv)",
+          "code": "",
+          "name": "TEMERLOH UTARA",
+          "rowPosition": 4,
+          "internalId": "row-4"
+        },
+        {
+          "fingerprint": "cabb120e810ecbdb9105d9d0c74ce9e0dbf6f0a6b6cc41a65e7d349917751fba",
+          "type": "missing_constituency_code",
+          "source": "states/pahang/1955 (source/1955-pahang.csv)",
+          "code": "",
+          "name": "TEMERLOH SELATAN",
+          "rowPosition": 5,
+          "internalId": "row-5"
+        },
+        {
+          "fingerprint": "f27b382bb19d53a13ed36ca692f3b8851090cb513c9ad06ec6ff15b25c258507",
+          "type": "missing_constituency_code",
+          "source": "states/pahang/1955 (source/1955-pahang.csv)",
+          "code": "",
+          "name": "TEMERLOH TIMOR",
+          "rowPosition": 6,
+          "internalId": "row-6"
+        },
+        {
+          "fingerprint": "494e7f6621a902bb8921b6272f71add34364c21a4c7e1ed662ad82694dbe5e11",
+          "type": "missing_constituency_code",
+          "source": "states/pahang/1955 (source/1955-pahang.csv)",
+          "code": "",
+          "name": "KUANTAN WEST AND SOUTH",
+          "rowPosition": 7,
+          "internalId": "row-7"
+        },
+        {
+          "fingerprint": "b0d1f6ed0ea82421f5375c294dfad1f2c7754c5bb16204a5549179d9e5c6dc6a",
+          "type": "missing_constituency_code",
+          "source": "states/pahang/1955 (source/1955-pahang.csv)",
+          "code": "",
+          "name": "PEKAN UTARA",
+          "rowPosition": 8,
+          "internalId": "row-8"
+        },
+        {
+          "fingerprint": "3b3854f14705512f9fce6e5ecb07d5b98bb8d5d82c1fdd48285b3f68c6325cff",
+          "type": "missing_constituency_code",
+          "source": "states/pahang/1955 (source/1955-pahang.csv)",
+          "code": "",
+          "name": "PEKAN SELATAN",
+          "rowPosition": 9,
+          "internalId": "row-9"
+        },
+        {
+          "fingerprint": "a311f8c295f113248c2b43305528066c7c9ecb258aea192c2f973944196c1599",
+          "type": "missing_constituency_code",
+          "source": "states/pahang/1955 (source/1955-pahang.csv)",
+          "code": "",
+          "name": "KUALA LIPIS NORTH WEST",
+          "rowPosition": 10,
+          "internalId": "row-10"
+        },
+        {
+          "fingerprint": "0aba7416a7e38fb9171afca8d893650fee65b47039b37123adc3583d2d1d05cc",
+          "type": "missing_constituency_code",
+          "source": "states/pahang/1955 (source/1955-pahang.csv)",
+          "code": "",
+          "name": "KUALA LIPIS SOUTH WEST",
+          "rowPosition": 11,
+          "internalId": "row-11"
+        },
+        {
+          "fingerprint": "34270b7c6110a005226f57d3eb4d46b5dd3ef3f356f73fb18277fa736c55e283",
+          "type": "missing_constituency_code",
+          "source": "states/pahang/1955 (source/1955-pahang.csv)",
+          "code": "",
+          "name": "RAUB SELATAN",
+          "rowPosition": 12,
+          "internalId": "row-12"
+        },
+        {
+          "fingerprint": "648ca7575bbb7a227fffe07e9e66472b78c7d20b10af14cd0bf555c012626ab7",
+          "type": "missing_constituency_code",
+          "source": "states/pahang/1955 (source/1955-pahang.csv)",
+          "code": "",
+          "name": "RAUB UTARA",
+          "rowPosition": 13,
+          "internalId": "row-13"
+        },
+        {
+          "fingerprint": "7aabf43470d5c2cb6c18021487afddb68e39518901539b204d55c91132cacb30",
+          "type": "missing_constituency_code",
+          "source": "states/pahang/1955 (source/1955-pahang.csv)",
+          "code": "",
+          "name": "BENTONG TIMOR",
+          "rowPosition": 14,
+          "internalId": "row-14"
+        },
+        {
+          "fingerprint": "bc3e2b102b051deccb98cf30162e411d4ad795fc6e765f9da37191c218bfc7de",
+          "type": "missing_constituency_code",
+          "source": "states/pahang/1955 (source/1955-pahang.csv)",
+          "code": "",
+          "name": "BENTONG BARAT",
+          "rowPosition": 15,
+          "internalId": "row-15"
+        },
+        {
+          "fingerprint": "2f370f07eee92425667c7f0d7bdefcb2593c3d3587459d597660e734e8f46ffc",
+          "type": "missing_constituency_code",
+          "source": "states/pahang/1955 (source/1955-pahang.csv)",
+          "code": "",
+          "name": "KUANTAN NORTH EAST",
+          "rowPosition": 16,
+          "internalId": "row-16"
+        }
+      ],
+      "fingerprints": [
+        "19c243c7bc10bff4a273c61431c3690da09ebbc11e24073fe7b2b214c2abe03f",
+        "6ef9b79c0826d924154d111d88f505ff31d8dc1e796322c73e63c1be548f18fb",
+        "0b56280b9fe35ee9c5dcfe76b87b887211da29e571f7b68645f5530b14ed41f6",
+        "69158344673ea41b83b598bdb62cb88fcb80eb91c31f274faa5efaa9dc6da884",
+        "9c4734854af08064e472db81b367461c2c4408f5768ce00ca865908176f6533d",
+        "07cfdb2ec8f6bc04f5bf7a8961e1c07af1b44c97ad1c0c21575c0e60b75c6345",
+        "bbcb9727f01c51bec2d51cb3307a220e066dd518443b870795353ce4319cf657",
+        "89184a184ae974f33ad40597caa9e05c324bcaf4b83da324af8d801a2b4c6dd8",
+        "8ccb103070c261958fb9c340ba0202b8d74abd20b4926359a82935c7790da2a1",
+        "7902d2cdc68b51400ace1fe0a16e92a908fcbd0b3cc77525f4d760edb87e00ee",
+        "4aa2ea7d62f0c7a513ac2bf0a018ed513a1164b272ca4e2b3a6b3ae2a76ddff6",
+        "15e7fe431be532763d50fe39ec4738468b77562dad2cac43f5d428a9b25783b7",
+        "672ac622344d8e0ea5a55e63b5e5c2b0aad1e2dbe0c3d94d0e49cd117edd2208",
+        "76b1b0f609542bc5e7ed08e3aa4d1ad7fae672c7ac41faf1730fbced231f82d8",
+        "1f5b13521ca849150f7b23e6c1d2bd385b865815f69f9aaca707a7ec6d6cadcf",
+        "846857923e4828bfcccadcabdbcba7285eaeb9c4f5f724c984b098b363f7545b",
+        "34be782c1f6e8df49b0c69f7ebedbec4716a9bd20aa735df0688b9e45f1959e2",
+        "24f60c645ccaec49f27a3cc375cb6c587056964f82ce4565528a136e267b5579",
+        "e9d6e673578ffce1ef2ea51d7c2d18b11f16c74b64bff8d569a7561c1af1fcc1",
+        "bd4778edcbf218466c8bb328dddbf282bd28657d46c812c3be6384db44c346d4",
+        "0378a48e268e090314543f020eda2fa34844b1cd0add3f5addeabcc664c6713b",
+        "d0bc32cdd2155c5353cedd09fac286cc3790c836aff3c6fb9041315ecfdc805a",
+        "d41eb3e102c6c0adeef632b968c9841645856e60ef5a62579d7475262d32d572",
+        "454b24e6dd905ffadc8a59aff0737c7365330bb33afae984d91c48becdfac77b",
+        "862ca0a2a3cc1475e2805b94b5235a31ba09eca0db543575019e2152584b54b6",
+        "cea21757b92e8cb1d04a14a4a95afe3add5c4a461306ad3a0aeb05f0550279f2",
+        "8a92b217d5f1cd61a4c9feec901893a1b5df0ff9e0746a2fdd65989894f7b312",
+        "be7c813b70ab2b20a2a678d8d2fff1dc337ec7d6022f60612c56762269f3e0e2",
+        "7d498e5ad18217d2fb0b08c4c44c7e1056a94ffc2bde7207dd8e0cadfe6008f9",
+        "37192eafbd99b40a7f60375f3585fe986524e95739d018eae9799cec58e91291",
+        "8a36654577a19fa5a98272e9e492ef1e6906f9f2f105ad5ac7c6b8b6b24b4bd0",
+        "99c5c4457431e6085d640cf4b7f0ba7451459edd0b429cf7538cece4629a4001",
+        "7b5c9afa7a6302498d8b0b03fac1a251dd68c8cc98a7b12723d4ede3d128b152",
+        "708ff83ecdd4174f711f2fff4accbff98d5d2a7e0ec3f212bd2f500fab6fda92",
+        "b792d20e112efc9f45396c822cbf5fa89ded2c97aa9528213565b2db168df2f9",
+        "e4663bc4302801d7a64c88d0e197dd44cc1587a3dd6a3c1725938ddd2977d5d1",
+        "6c50fe717384936650e9d3c9ae7ecc4352e67be2784e9686f01042265f737d4a",
+        "bfb64e98e69176cc542929fcf87072909569862adbce66310ff5ece2102bd179",
+        "bceba7e5c5adff26b935359c8d7cbd12195c91dc2d5ef1190653915e13f2bfdc",
+        "a815cd4fdfcbe82331a9663f22dcdc6bcab666c648d5ed34fbf3f43e35f4892d",
+        "7525f15f867984f4ae3c74e4691de87a06bb2fcd5a6d6d8dcc0a1dfe45725055",
+        "b4ce287e346df91540a39b88d383916eb7cd0324dcb657986ee9db4136b04dd2",
+        "306dbc0a20013be676bf9bcd3f17f05b4e0fd5fd28ea01605c1c3c572e23dc20",
+        "0259e16390c7315036325af0328f4a71688b131311f5563f5d8f2e52352508ba",
+        "d5790e19989e0615d77fc0efe1f09d700654a83113f5effd5f8dc00d1f2a71ce",
+        "b89d00b298184456400a650a88f7d13d0a257ed44d2819cd7399d67357edfc64",
+        "3cfa76d5d4952f1ba647efb5bebf771700a43ae4e61b9da13c61e0ff3d2d4749",
+        "472be97900d2c3741d64fa6760a1f116ad263f8488e340da87003ac0af2a66c5",
+        "09aa4b607c2fa08b3667cb0e82f6952168bdf29f9c35f24c78bd5828fc592f70",
+        "27b7379ab33a22c6515d9f1bc8586e63403b71c1de9238bb62bdf017c08199b5",
+        "01ed0cf328389d3f82176743b0b266adcde805cfd98b86154b48705b26d6b0fa",
+        "794fbda704589aff96ebb62c467b7d7fa043a7d9871709fe844eeaa4be6deceb",
+        "d1a53a392f97fb12fe7f5c2d8a074e8bf1ebfac67398ef05be1a48f92037e5c6",
+        "1aac89088840bedb50d14c16985255e671e04a7c2262f7552fa6e678036aa26d",
+        "4d52989ce6bdd9e493a9f6ed65350ce9ed9a4c901cefc7ca6ba33f1410ca33e0",
+        "e947b6947a0af204e313eebdbd5df72c76963c0d0628956601cb0c9509329d4f",
+        "83e249aa6e547886616919cc5e3fb475b38af29dc1b2c59afa809402e84f0c30",
+        "56fc348b2500451d8a7d57c41df1526d9ae26b71909df47f87d5b5eaf563f4ca",
+        "b1df213a769b0bb493292ac2777bc187815a3f07a4ae981308947d447f81fcee",
+        "6961450d0e2826c4d5118469be6bc2f1b74ba6a20cc16b4f0bded45ecf7fd76d",
+        "efb6cdee634ff80818dad0fafe732070678da868e7a417cc29ba03b0a2a422fe",
+        "5b7154cf03bb5790a7c433abe2225f6267d5174dc22c115869fd5ee5f07e37c0",
+        "ccb14e00f3d2833afc3663e9607340c0e05e2066bd5561e72b0a9ea206693922",
+        "76d8d5eaebb8009677519e7a093322a7d54d45c620d44b167ac39e9b5d7262b2",
+        "4eead0bc09c35ca68ef1cd2d16cc7ca72849e1e7d52334bc2637b4aa77b42c83",
+        "5e51d466a3ea3950df5ba53e0220aa8569f79f0ac66da37a53815da543421b1e",
+        "e703f045820b8a2df80140b142f73965e24d4186fdeb018a23d266f8a935f92e",
+        "abd049cfe244ea9203db8803f6314df0005a5abfe8d07a76002ec0c693e109b1",
+        "2313df8d3d987aedcbe2775dddc16e5ff2deebe4bb620652e549fdf3478431c6",
+        "a0c1e06e8cfd60631de6df22f1891b41abdc970fe78c8002f31ae9e2fd38e8bd",
+        "c83c83dbdbe4d220fec017bbaa4465ed34d1731825172e656abca24434f02f77",
+        "e0bd9ec0a04cf07a8f242748ab0e5bcd21ea01e313bff8731d96605ff11aab0c",
+        "ff92dde730327ee1eb0afca8f3b96919bfebd410abf295c82726ade814e4a592",
+        "895c648bb519521c7e4bc37d15a98d5a189c39872728f0e4dcc9ede0031094ac",
+        "230042b2373db98a802fad68b973b2de4be9b34432b7f6ae2a101af545f5bde4",
+        "f2fbbf90925e549bf544ba194485abb0aed5611aa494130c65cdbf4af53b1fd5",
+        "81258d4819e81da6d21b894a6f2ccf09c1692f350b89e0e8bd04c930878f0adf",
+        "ceaeb970e9b0f467e2d452e15e02b8cfcbcd0b168cb942e684872e6499678302",
+        "51baf682a4db49f941f3b14258e248f47d16519e443b87a5243d536a50120023",
+        "f028649d6f68a67b5fa119bc30bbd38965a7431b4b7f0ef77fe731ced4aaca11",
+        "573063510ecfc89141f54ee9e33d7ffd20be2423ab7602c3a90f32a446ca6fc2",
+        "46a7c77987c48e127e4a6a1fc0d06c3972252ec01ed5de3932170278a8547b98",
+        "bccddb1408e679fb0f68fb9697b2ceb359f188b26bb534bb521dcadd1b0fa1a1",
+        "876b76383c35dad6a7ca7c5b3ede55079fa8babb2b4a2def6601e16caf21b2f7",
+        "9016f5188d69b3c906bb8270e9580080b40f42b3fb7a8a99ed87d3f836be1620",
+        "fa163efd4625fb7753dbb80c8cf48458b84ce1d5c2cfb5042bfafa0da3e83e00",
+        "3673ecd9a8cef6333defde76c61eb6f016eb86d5b5aa0b9e082b2b8b17908d48",
+        "c643a97f8477bced7e8a0c8df6491188d31cb656ab901253463339459ad4953f",
+        "ab9605d1f87e74ec933decc7efe447eb66fcd8c63ddc3bcd1f6a9b5b19781f13",
+        "65fedb888e28fea49a5fcc9ade883783a314b2c92feefadc6056841cb4ce66f6",
+        "f78875ebc084c795e4eabdaaf3a7fdcb1f005a23ba05bbe9cadea45c3f1a2fe6",
+        "11f2be0ffe89a77a9d08eb97217f04f1b7a2bb2d0efeab53a3fe4ba0f2b5ef60",
+        "f8cd6d11e89b6a5bb43be67886652826ace5ac70bd9909345d3e3ab3c8b7528a",
+        "1f48658218943894edac2d7b041136437cd9802c2e747a6dc99c49ed719ae615",
+        "8f36a89f800d05215dedf34644db43e0c12638583c33c8ba6e479a4cd8f7aee9",
+        "f434bbd0d10408aef656cd013e0a627d43448becd3d44c4217d1471392578090",
+        "1af9d1a33d6e7ee8d0f45d67fbc65af872bdda5ba165d4f1b196b53a32694a39",
+        "06b086af37c0f148f238334abc534e132cfbf7d9fac953378901df046bf75ac9",
+        "fc8c59a44ace02b875cda4c490a73d60151265baf32429f507773867620d21be",
+        "afe9fc7de7d75c3961e2121b00c27b0b026e6e20c300e45cbee932b943b11e36",
+        "8d67ee837224ba021a8089bfea4769b2cb5b81601fff610b5e01c5ccfe3fb3dc",
+        "767cc4b41456babe8258070fe00c3c6d65719e3d12e3c4d6f08c90347815c817",
+        "2c0a66bb66d60c3cb740a933f3f3ee4a8a273fff112f3b5e71f9f77566f0a239",
+        "387ddc329507b2e3d1c318106e3a51586475e7456686985b0f1258c70631cf45",
+        "c9a13fa46c7f2511fda91e7d311575d49c369137fe7f8fd3bac8fe5b79636feb",
+        "dba5cb15caba1d21a550d88e0ee5848617a6600cc1951368108804528916c6de",
+        "524987c883a48e7a99c77af5e063ba44ff6903c41247a09a1c54daaaff41ea42",
+        "146a630711f625b931cbd4997c9b9b782d2e534cddd38c5f4ece78efaac6b4c8",
+        "fb775f34d2e7a22135427a1ee5656d52a93bbf7f611b9d65984d66265f4f2dcc",
+        "2da5b927470b3cc7e6ace6573296dea0d43bec24cdd3dd6e0706f20518805921",
+        "bf72f1561496f9d218f49d6731676968e5fe50a8fbe2397b8ccade23e9c3378a",
+        "4626b3379d71a3f13599d262cd70f9adfd6b18407792f8ad1cd8c09d865f8363",
+        "cabb120e810ecbdb9105d9d0c74ce9e0dbf6f0a6b6cc41a65e7d349917751fba",
+        "f27b382bb19d53a13ed36ca692f3b8851090cb513c9ad06ec6ff15b25c258507",
+        "494e7f6621a902bb8921b6272f71add34364c21a4c7e1ed662ad82694dbe5e11",
+        "b0d1f6ed0ea82421f5375c294dfad1f2c7754c5bb16204a5549179d9e5c6dc6a",
+        "3b3854f14705512f9fce6e5ecb07d5b98bb8d5d82c1fdd48285b3f68c6325cff",
+        "a311f8c295f113248c2b43305528066c7c9ecb258aea192c2f973944196c1599",
+        "0aba7416a7e38fb9171afca8d893650fee65b47039b37123adc3583d2d1d05cc",
+        "34270b7c6110a005226f57d3eb4d46b5dd3ef3f356f73fb18277fa736c55e283",
+        "648ca7575bbb7a227fffe07e9e66472b78c7d20b10af14cd0bf555c012626ab7",
+        "7aabf43470d5c2cb6c18021487afddb68e39518901539b204d55c91132cacb30",
+        "bc3e2b102b051deccb98cf30162e411d4ad795fc6e765f9da37191c218bfc7de",
+        "2f370f07eee92425667c7f0d7bdefcb2593c3d3587459d597660e734e8f46ffc"
+      ]
+    },
     "candidate_votes_do_not_sum_to_valid_votes": {
       "count": 4,
       "examples": [
@@ -320,7 +1678,7 @@
         },
         {
           "source": "states/johor/1954 (source/1954-johor.csv)",
-          "detail": "Seat 7: candidate sum 10810, source valid votes 9809"
+          "detail": ": candidate sum 10810, source valid votes 9809"
         }
       ],
       "issues": [
@@ -358,10 +1716,10 @@
           "difference": -1
         },
         {
-          "fingerprint": "c727ee8cc6b699d75bd3e43b4cdbd76f1eb0e0a53c9a8d4ecb629881a4699417",
+          "fingerprint": "6d14cc76d6249652d8280de28393bcce73b5fa5b2f94615ff9c5badb820f6068",
           "type": "candidate_votes_do_not_sum_to_valid_votes",
           "source": "states/johor/1954 (source/1954-johor.csv)",
-          "code": "Seat 7",
+          "code": "",
           "name": "BATU PAHAT INLAND",
           "rowPosition": 7,
           "candidateVotesTotal": 10810,
@@ -373,7 +1731,7 @@
         "939b82be558d6ba4b147dd08711b79ce0fced53d828e807b08e3bf61a123ed27",
         "8c3d0a24acec1a1a55a02ffc547e274fab6d8a46d9bd24e36eee6a8e6c293dc7",
         "90ffcdf798aa12c7ae2e65f3ed370ddd628a910f4771efb12cdb38006920da59",
-        "c727ee8cc6b699d75bd3e43b4cdbd76f1eb0e0a53c9a8d4ecb629881a4699417"
+        "6d14cc76d6249652d8280de28393bcce73b5fa5b2f94615ff9c5badb820f6068"
       ]
     },
     "contested_candidate_votes_missing": {
@@ -381,15 +1739,15 @@
       "examples": [
         {
           "source": "states/selangor/1955 (source/1955-selangor.csv)",
-          "detail": "Seat 13: 4 of 4 candidate vote counts are missing"
+          "detail": ": 4 of 4 candidate vote counts are missing"
         }
       ],
       "issues": [
         {
-          "fingerprint": "ddd37baf1f7088d6318584ce567de02d9a604506f8c8ef738d0feb2018691cdb",
+          "fingerprint": "62667719eb1f2ead7fd8c51fcd75ec918fd569ce6bfe7a88fa5ab7dbbf3a4659",
           "type": "contested_candidate_votes_missing",
           "source": "states/selangor/1955 (source/1955-selangor.csv)",
-          "code": "Seat 13",
+          "code": "",
           "name": "SABAK BERNAM",
           "rowPosition": 13,
           "missingCount": 4,
@@ -397,7 +1755,7 @@
         }
       ],
       "fingerprints": [
-        "ddd37baf1f7088d6318584ce567de02d9a604506f8c8ef738d0feb2018691cdb"
+        "62667719eb1f2ead7fd8c51fcd75ec918fd569ce6bfe7a88fa5ab7dbbf3a4659"
       ]
     }
   },
@@ -472,13 +1830,14 @@
     "rawSourceFilesModified": false
   },
   "audit": {
-    "issueCount": 19,
-    "rowsWithFlags": 17,
+    "issueCount": 148,
+    "rowsWithFlags": 144,
     "flagCounts": {
       "candidate_votes_do_not_sum_to_valid_votes": 4,
       "contested_candidate_votes_missing": 1,
+      "missing_constituency_code": 124,
       "recorded_majority_differs_from_candidate_votes": 9,
-      "winner_is_not_top_vote_getter": 5
+      "winner_candidate_unresolved": 10
     }
   },
   "warningBaseline": {
@@ -487,10 +1846,11 @@
     "warningLimits": {
       "candidate_votes_do_not_sum_to_valid_votes": 4,
       "contested_candidate_votes_missing": 1,
+      "missing_constituency_code": 124,
       "recorded_majority_differs_from_candidate_votes": 9,
-      "winner_is_not_top_vote_getter": 5
+      "winner_candidate_unresolved": 10
     },
-    "fingerprintCategories": 4,
-    "fingerprintedIssues": 19
+    "fingerprintCategories": 5,
+    "fingerprintedIssues": 148
   }
 }

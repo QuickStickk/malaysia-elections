@@ -8,8 +8,8 @@
   "sourceUrl": null,
   "rows": [
     {
-      "id": "Seat 1",
-      "code": "Seat 1",
+      "id": "row-1",
+      "code": null,
       "name": "ALOR GAJAH WEST",
       "state": "MALACCA",
       "parentCode": "",
@@ -33,11 +33,16 @@
         }
       ],
       "year": 1955,
-      "auditFlags": []
+      "auditFlags": [
+        {
+          "type": "missing_constituency_code",
+          "internalId": "row-1"
+        }
+      ]
     },
     {
-      "id": "Seat 2",
-      "code": "Seat 2",
+      "id": "row-2",
+      "code": null,
       "name": "ALOR GAJAH EAST",
       "state": "MALACCA",
       "parentCode": "",
@@ -61,11 +66,16 @@
         }
       ],
       "year": 1955,
-      "auditFlags": []
+      "auditFlags": [
+        {
+          "type": "missing_constituency_code",
+          "internalId": "row-2"
+        }
+      ]
     },
     {
-      "id": "Seat 3",
-      "code": "Seat 3",
+      "id": "row-3",
+      "code": null,
       "name": "JASIN NORTH",
       "state": "MALACCA",
       "parentCode": "",
@@ -89,11 +99,16 @@
         }
       ],
       "year": 1955,
-      "auditFlags": []
+      "auditFlags": [
+        {
+          "type": "missing_constituency_code",
+          "internalId": "row-3"
+        }
+      ]
     },
     {
-      "id": "Seat 4",
-      "code": "Seat 4",
+      "id": "row-4",
+      "code": null,
       "name": "JASIN SOUTH",
       "state": "MALACCA",
       "parentCode": "",
@@ -117,11 +132,16 @@
         }
       ],
       "year": 1955,
-      "auditFlags": []
+      "auditFlags": [
+        {
+          "type": "missing_constituency_code",
+          "internalId": "row-4"
+        }
+      ]
     },
     {
-      "id": "Seat 5",
-      "code": "Seat 5",
+      "id": "row-5",
+      "code": null,
       "name": "WEST CENTRAL",
       "state": "MALACCA",
       "parentCode": "",
@@ -145,11 +165,16 @@
         }
       ],
       "year": 1955,
-      "auditFlags": []
+      "auditFlags": [
+        {
+          "type": "missing_constituency_code",
+          "internalId": "row-5"
+        }
+      ]
     },
     {
-      "id": "Seat 6",
-      "code": "Seat 6",
+      "id": "row-6",
+      "code": null,
       "name": "EAST CENTRAL",
       "state": "MALACCA",
       "parentCode": "",
@@ -173,11 +198,16 @@
         }
       ],
       "year": 1955,
-      "auditFlags": []
+      "auditFlags": [
+        {
+          "type": "missing_constituency_code",
+          "internalId": "row-6"
+        }
+      ]
     },
     {
-      "id": "Seat 7",
-      "code": "Seat 7",
+      "id": "row-7",
+      "code": null,
       "name": "WEST FORT",
       "state": "MALACCA",
       "parentCode": "",
@@ -201,11 +231,16 @@
         }
       ],
       "year": 1955,
-      "auditFlags": []
+      "auditFlags": [
+        {
+          "type": "missing_constituency_code",
+          "internalId": "row-7"
+        }
+      ]
     },
     {
-      "id": "Seat 8",
-      "code": "Seat 8",
+      "id": "row-8",
+      "code": null,
       "name": "EAST FORT",
       "state": "MALACCA",
       "parentCode": "",
@@ -229,7 +264,12 @@
         }
       ],
       "year": 1955,
-      "auditFlags": []
+      "auditFlags": [
+        {
+          "type": "missing_constituency_code",
+          "internalId": "row-8"
+        }
+      ]
     }
   ]
 }

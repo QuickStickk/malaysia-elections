@@ -1,8 +1,8 @@
 // App shell: URL state, pickers, and wiring between data, map and panels.
-import { esc, tally, tallyKey, normalizeName } from "./lib.js";
+import { esc, tally, tallyKey, normalizeName, migrateSeatId } from "./lib.js";
 import {
-  loadIndex, loadElection, loadSuccessors, applicableSuccessors, applySuccessors, loadTrends, loadBoundaryMeta, boundaryPlan, loadLayers,
-  joinSeats, compareElections,
+  loadIndex, loadElection, loadSuccessors, applicableSuccessors, loadTrends, loadStateTrends, loadBoundaryMeta, boundaryPlan, loadLayers,
+  joinSeats, compareSelected,
 } from "./data.js";
 import { createMap } from "./map.js";
 import { partyColour, inkOn } from "./palette.js";
@@ -12,6 +12,8 @@ import {
 import { buildTrend, trendSVG, trendTableHTML, trendColour } from "./trend.js";
 
 const $ = (id) => document.getElementById(id);
+/** Seats are identified by their internal id (the source code when it is unique, otherwise "row-N"). */
+const rowById = (id) => (id ? S.rows.find((r) => r.id === id) || S.rows.find((r) => r.code === id) : null);
 const S = {
   level: "federal", slug: null, year: null, cmp: null,
   mode: "group", view: "map", layout: "compact", tab: "results",
@@ -39,7 +41,7 @@ function parseHash() {
   out.view = params.get("view") === "grid" ? "grid" : "map";
   out.layout = params.get("layout") === "true" ? "true" : "compact";
   out.tab = params.get("tab") === "trend" ? "trend" : "results";
-  out.sel = params.get("sel");
+  out.sel = migrateSeatId(params.get("sel"));
   out.groups = new Set((params.get("g") || "").split("~").filter(Boolean));
   out.succ = params.get("succ") !== "0";
   out.q = params.get("q") || "";
@@ -176,16 +178,15 @@ function refresh() {
   const keys = new Set(S.result.entries.map((e) => e.key));
   S.groups = new Set([...S.groups].filter((k) => keys.has(k)));
   S.successors = [];
-  let before = S.compareRows;
-  if (before && S.mode === "group") {
+  if (S.compareRows && S.mode === "group") {
     S.successors = applicableSuccessors(S.successorList, {
       level: S.level, stateName: S.level === "state" ? stateOf().name : null,
       olderYear: Math.min(S.year, S.cmp), newerYear: Math.max(S.year, S.cmp) });
-    // only meaningful when the older election is the one being relabelled
-    if (S.cmp > S.year) S.successors = [];
-    if (S.succ) before = applySuccessors(before, S.successors);
   }
-  S.compare = before ? compareElections(S.level, S.rows, before, S.mode) : null;
+  S.compare = S.compareRows
+    ? compareSelected(S.level, S.rows, S.compareRows, S.mode, {
+      selectedYear: S.year, otherYear: S.cmp, successors: S.successors, useSuccessors: S.succ })
+    : null;
   renderBars();
   renderList();
   paintMap();
@@ -335,19 +336,19 @@ function paintMap() {
     const colour = partyColour(key);
     return { fill: colour, dim: S.groups.size > 0 && !S.groups.has(key), ink: inkOn(colour) };
   });
-  const row = S.sel && S.rows.find((r) => r.code === S.sel);
+  const row = rowById(S.sel);
   if (row) mapView.select(row);
 }
 
 // ----------------------------------------------------------------------- card
 
 function openCard(row, { from, zoom } = {}) {
-  S.sel = row.code;
+  S.sel = row.id;
   opener = from || document.activeElement;
   const prev = S.compare && S.compare.pairs.get(row);
   $("cardBody").innerHTML = cardHTML(row, { mode: S.mode, level: S.level, doc: S.doc, prev, prevYear: S.cmp });
   $("card").hidden = false;
-  $("seatList").querySelectorAll(".seat-row").forEach((b) => b.setAttribute("aria-current", String(b.dataset.code === S.sel)));
+  $("seatList").querySelectorAll(".seat-row").forEach((b) => b.setAttribute("aria-current", String(b.dataset.id === S.sel)));
   if (mapView) mapView.select(row, { zoom });
   $("cardTitle").tabIndex = -1;
   $("cardTitle").focus({ preventScroll: true });
@@ -355,7 +356,7 @@ function openCard(row, { from, zoom } = {}) {
 }
 
 function openFromState() {
-  const row = S.sel && S.rows.find((r) => r.code === S.sel);
+  const row = rowById(S.sel);
   if (row) {
     const prev = S.compare && S.compare.pairs.get(row);
     $("cardBody").innerHTML = cardHTML(row, { mode: S.mode, level: S.level, doc: S.doc, prev, prevYear: S.cmp });
@@ -386,13 +387,9 @@ async function renderTrend(token) {
       note = t.note;
       $("trendTitle").textContent = "Federal seats won over time";
     } else {
-      const entries = entriesOf();
-      const docs = await Promise.all(entries.map((e) => loadElection(e.file)));
-      elections = docs.map((d, i) => {
-        const r = tally(d.rows, "group");
-        return { year: entries[i].year, label: entries[i].label, seats: d.rows.length, counts: Object.fromEntries(r.entries.map((e) => [e.key, e.count])) };
-      });
-      note = "Seats won by coalition in each state election in the dataset. Constituency boundaries and the number of seats changed over time.";
+      const t = await loadStateTrends(stateOf().slug);
+      elections = t.elections.map((e) => ({ year: e.year, label: e.label, seats: e.seatCount, counts: { ...e.seatsByGroup } }));
+      note = t.note;
       $("trendTitle").textContent = `${stateOf().name} seats won over time`;
     }
     if (token !== undefined && token !== loadToken) return;
@@ -498,7 +495,7 @@ function wire() {
   $("seatList").addEventListener("click", (e) => {
     const b = e.target.closest(".seat-row");
     if (!b) return;
-    const row = S.rows.find((r) => r.code === b.dataset.code);
+    const row = S.rows.find((r) => r.id === b.dataset.id);
     if (row) openCard(row, { from: b });
   });
   $("changed").addEventListener("click", (e) => {
@@ -513,7 +510,7 @@ function wire() {
   document.addEventListener("keydown", (e) => { if (e.key === "Escape" && !$("card").hidden) closeCard(); });
   $("card").addEventListener("click", async (e) => {
     const action = e.target.closest("[data-action]")?.dataset.action;
-    const row = S.sel && S.rows.find((r) => r.code === S.sel);
+    const row = rowById(S.sel);
     if (!action || !row) return;
     if (action === "zoom") {
       if (S.view === "map" && !S.join) S.view = "grid";

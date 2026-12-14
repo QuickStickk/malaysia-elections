@@ -16,6 +16,7 @@ concurrency:
 
 jobs:
   checks:
+    # Builds _site once, tests it, and uploads that exact folder as the Pages artifact.
     uses: ./.github/workflows/ci.yml
 
   deploy:
@@ -25,15 +26,6 @@ jobs:
       name: github-pages
       url: ${{ steps.deployment.outputs.page_url }}
     steps:
-      - uses: actions/checkout@v4
-      - uses: actions/setup-python@v5
-        with:
-          python-version: "3.12"
-      - run: python scripts/build_boundaries.py
-      - run: python scripts/assemble_site.py
       - uses: actions/configure-pages@v5
-      - uses: actions/upload-pages-artifact@v3
-        with:
-          path: _site
       - id: deployment
         uses: actions/deploy-pages@v4

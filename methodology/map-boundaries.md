@@ -10,7 +10,7 @@ The upstream data lake publishes both GeoJSON and TopoJSON. The build pipeline d
 https://lake.electiondata.my/maps/delimitations/{region}_{year}_{type}.topojson
 ```
 
-where `type` is `parlimen` or `dun`. These source maps are marked CC0 by ElectionData.MY. The generated snapshots are content-hash named under `data/boundaries/assets/` and are copied into the Pages artifact. The application decodes TopoJSON locally before passing features to Leaflet.
+where `type` is `parlimen` or `dun`. These source maps are marked CC0 by ElectionData.MY. The generated snapshots are content-hash named under `data/boundaries/assets/` and are copied into the Pages artifact. The application decodes TopoJSON locally (`js/topo.js`) and draws it as SVG; there is no mapping library and no tile server.
 
 ### Parliamentary boundaries
 
@@ -30,9 +30,13 @@ The Federal map combines the relevant regional layers for the selected general-e
 | Sabah | 1966, 1974, 1984, 1994, 2003, 2019 |
 | Sarawak | 1968, 1977, 1987, 1996, 2005, 2015 |
 
-The shared explorer now handles all 13 states and loads the Peninsular, Sabah or Sarawak DUN vintage appropriate to the selected state and election year. The separate Sabah and Sarawak research pages remain available as supplementary deep dives, but no longer replace the common state-results interface.
+The shared explorer handles all 13 states and loads the Peninsular, Sabah or Sarawak DUN vintage appropriate to the selected state and election year.
 
 The boundary vintage schedule is stored in `data/boundaries/catalogue.json` so that the application does not hard-code a single modern map.
+
+## Regions and the Federal Territories
+
+Parliamentary results are joined per region. Kuala Lumpur and Putrajaya (written `WILAYAH PERSEKUTUAN <name>` in the sources) are audited with Peninsular Malaysia, and Labuan with Sabah. Earlier versions of the audit skipped these 118 federal rows. Kuala Lumpur and Putrajaya join cleanly. **Labuan has no shape in the Sabah layers**, so its seat is unmatched in all nine elections it appears in; it stays in the list and neutral on the map, and is recorded as a pinned exception.
 
 ## Join and historical-result rules
 
@@ -59,16 +63,23 @@ The catalogue's earliest Peninsular DUN layer is 1958, while selected state cont
 
 The listed vintages are digitised map layers, not proof that every feature can be joined to every results file. Historical codes, names and delimitation schedules vary. The map note reports how many polygons are directly joined; unmatched features are left neutral, and the original results remain available in the table.
 
+The join audit makes the real gaps visible. As of the last review (213 election/vintage checks, 8,878 result rows, 8,797 matched, 81 unmatched), the unmatched seats are: Labuan in nine federal elections; one Perlis 1959 seat; and, most significantly, **Sarawak's parliamentary seats in 1974 (10 of 24), 1986 (23 of 24), 1995 (12 of 27) and 2004 (26 of 28)**, where the results' seat numbering does not match the selected boundary vintage's. On those federal maps most of Sarawak is neutral, and the on-page note says how many results were joined. Fixing this needs a reviewed code crosswalk; it has not been done, and no names are guessed. All 81 are pinned in `data/boundaries/join-thresholds.json` so they cannot grow unnoticed.
+
 ## Boundary asset build and audit
 
-`scripts/build_boundaries.py` fetches every historical vintage listed in `data/boundaries/catalogue.json` as TopoJSON. It validates the topology structure, geometry types, arc references, required constituency identifiers and uniqueness constraints. It then checks the map joins used by the frontend for every imported federal and DUN election: normalized original codes are preferred, with only the documented 1955 federal and 1959/1964/1969 state exact-name fallbacks. Pre-1958 state proxy maps are intentionally not treated as election-result joins.
+`scripts/build_boundaries.py` fetches every historical vintage listed in `data/boundaries/catalogue.json` as TopoJSON. It validates the topology structure, arc references, required constituency identifiers and uniqueness constraints. Constituency layers may contain **only Polygon or MultiPolygon** geometry (the renderer draws nothing else); every ring must resolve its arcs, close, have at least four positions and a non-zero extent. Points and lines are rejected. It then checks the map joins used by the frontend for every imported federal and DUN election: normalized original codes are preferred, with only the documented 1955 federal and 1959/1964/1969 state exact-name fallbacks. Pre-1958 state proxy maps are intentionally not treated as election-result joins.
+
+### Election-specific join thresholds
+
+A single "at least one match" test would let a join collapse unnoticed, so every election/boundary-vintage combination is pinned in `data/boundaries/join-thresholds.json`: the vintage, the number of result rows, the minimum direct code matches and exact-name matches, and every result seat that has no shape, with a machine-generated category (`no_source_code`, `code_absent_from_boundary_vintage`, `code_shared_by_several_boundary_features`). The build fails when a combination is missing, a floor is breached, the vintage or row count changed without review, or a new seat goes unmatched. Improvements pass. Proxy layers are never counted as matches. The per-election table is printed on every run. The file is regenerated only with `--update-join-thresholds`, and its diff must be reviewed and explained like the warning baseline; the listed exceptions are observed gaps, not a claim that those seats are correctly unmatched.
+
+### Source lock
 
 The script verifies each downloaded file against the reviewed SHA-256 and feature-count entries in `data/boundaries/source-lock.json`; a new, missing or changed source asset fails the build. Use `python scripts/build_boundaries.py --update-lock` only as an intentional maintenance operation after inspecting the upstream changes. The script writes content-hash named files into `data/boundaries/assets/`, plus `assets-manifest.json` and `build-report.json`. These generated files are git-ignored, rebuilt locally with the script, and included in the deploy artifact. Consequently the browser loads geometry from the same GitHub Pages origin as the application; an upstream outage affects the next build, not visitors using an already deployed version. If the upstream source changes or is unavailable during a build, CI fails and the previous Pages deployment remains in place. The report records each source URL, SHA-256 digest, byte size, feature count, code coverage, every unmatched source seat and election-level join statistics.
 
 ## Runtime dependencies
 
-- Leaflet 1.9.4 (BSD-2-Clause) is vendored in `app/vendor/leaflet/`; no third-party script is loaded at runtime. Map tiles come from OpenStreetMap.
-- Base-map tiles are served by OpenStreetMap's standard tile service and are attributed in the map.
+- There are none: the site loads no third-party script, font, tile or CDN resource. Maps are drawn by a small SVG renderer in `js/map.js` from the locally decoded boundary files.
 - ElectionData.MY is a build-time source for CC0 TopoJSON boundary snapshots, not a browser runtime dependency.
 - Election result rows are precompiled into a consistent JSON schema by `scripts/build_data.py` before deployment.
 
@@ -81,6 +92,6 @@ Thevananthan, T., & Chacko, D. P. (2025). *The Malaysian Election Corpus (MECo):
 
 ## Singapore historical map coverage
 
-The 1963 Singapore election is available in the results table, but **verified 1963 electoral-division polygons have not yet been integrated**. The Singapore entry is explicitly excluded from the boundary join audit through `boundaryStatus: not_digitised`. Its map panel displays a contemporary geographic basemap only, with a prominent notice that no 1963 electoral divisions are drawn.
+The 1963 Singapore election is available in the results table, but **verified 1963 electoral-division polygons have not yet been integrated**. The Singapore entry is explicitly excluded from the boundary join audit through `boundaryStatus: not_digitised`. Its map panel shows a plain **seat grid** (one numbered tile per constituency, 51 in all) with a notice that no 1963 electoral divisions are drawn. No contemporary basemap or modern boundary is substituted.
 
 A georeferenced 1963 topographical map is not an electoral-boundary dataset. Similarly, today's Singapore electoral divisions cannot be used as proxies for 1963 seats: electoral boundaries and constituency names have changed. Neither is used to colour or join historical results. A future 1963 constituency layer must be sourced from an authoritative historical delimitation or Gazette plan, digitised and independently checked before it is enabled. Until that work is complete, every Singapore constituency remains accessible through the original-name results table without a polygon join.

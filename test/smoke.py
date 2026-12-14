@@ -88,6 +88,57 @@ def main() -> int:
         check(not errors, f"no console errors on Singapore: {errors}")
         page.close()
 
+        # source rows without a constituency code (1954/55 tables): shown honestly, selectable by internal id
+        page, errors = open_page("/state/johor/1954")
+        check(page.locator(".seat-row .code.missing").count() >= 1, "Johor 1954 marks seats with no source code")
+        check("Seat " not in page.locator("#seatList").inner_text(), "no synthetic 'Seat N' code is displayed")
+        page.click(".seat-row >> nth=0")
+        check(page.locator("#card").is_visible(), "a code-less seat opens its card")
+        sel = page.evaluate("new URLSearchParams(location.hash.split('?')[1] || '').get('sel')")
+        check(bool(sel) and sel.startswith("row-"), f"selection uses the internal id (got {sel!r})")
+        check(not errors, f"no console errors on Johor 1954: {errors}")
+        page.close()
+
+        # legacy 'Seat N' share links keep working
+        page, errors = open_page("/state/selangor/1955?sel=Seat%207")
+        page.wait_for_timeout(500)
+        check(page.locator("#card").is_visible(), "legacy Seat N link opens the matching seat")
+        check("row-7" in page.evaluate("location.hash"), "legacy id is migrated to row-7 in the URL")
+        check(not errors, f"no console errors on legacy link: {errors}")
+        page.close()
+
+        # comparing with a LATER election: same number of changed seats as the forward comparison
+        def changed_text(hash_):
+            pg, errs = open_page(hash_)
+            pg.wait_for_selector("#changed", state="attached", timeout=15000)
+            text = pg.locator("#changed").inner_text()
+            check(not errs, f"no console errors on {hash_}: {errs}")
+            pg.close()
+            return text
+        fwd = changed_text("/federal/2022?cmp=2018")
+        rev = changed_text("/federal/2018?cmp=2022")
+        import re as _re
+        check(_re.search(r"\d+", fwd) and _re.findall(r"\d+", fwd)[:1] == _re.findall(r"\d+", rev)[:1],
+              f"reverse comparison reports the same changed-seat count (forward {fwd[:60]!r}, reverse {rev[:60]!r})")
+
+        # party view and the seat grid
+        page, errors = open_page("/federal/2022?mode=party")
+        check(page.locator("button.bar").count() >= 8, "party view lists individual parties")
+        check(not errors, f"no console errors in party view: {errors}")
+        page.close()
+        page, errors = open_page("/federal/2022?view=grid")
+        check(page.locator(".map-svg .tile").count() >= 200, "grid view draws one tile per seat")
+        check(not errors, f"no console errors in grid view: {errors}")
+        page.close()
+
+        # documentation pages are real HTML (GitHub Pages serves .md as a download)
+        if (ROOT / "methodology" / "data-sources.html").is_file():
+            page = browser.new_page()
+            page.goto(base + "methodology/data-sources.html")
+            check(page.locator("h1").count() == 1, "rendered methodology page has a heading")
+            check(page.locator("a.back").count() == 1, "rendered docs link back to the map")
+            page.close()
+
         # phone width: no horizontal overflow
         page, errors = open_page("/federal/2018", width=390, height=800)
         overflow = page.evaluate("document.documentElement.scrollWidth > document.documentElement.clientWidth + 1")

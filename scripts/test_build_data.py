@@ -2,6 +2,8 @@ import unittest
 
 from build_data import (
     apply_source_corrections,
+    match_winner_candidate,
+    parse_number,
     audit_rows,
     canonical_state,
     parse_csv_text,
@@ -45,14 +47,15 @@ class NormalizerTests(unittest.TestCase):
         self.assertEqual(rows[0]["winnerParty"], "PAS")
         self.assertEqual(rows[0]["candidates"][0]["votes"], 60)
 
-    def test_missing_early_constituency_code_gets_stable_fallback(self):
+    def test_missing_source_code_is_not_disguised_as_a_code(self):
         source = (
             "UNIQUE CODE,STATE,STATE CONSTITUENCY NAME,WINNING PARTY,"
             "TOTAL ELECTORATE\n"
             ",JOHORE,JOHORE BAHRU CENTRAL,ALLIANCE - UMNO,6224\n"
         )
         rows = parse_csv_text(source, 1954, "state")
-        self.assertEqual(rows[0]["code"], "Seat 1")
+        self.assertIsNone(rows[0]["code"])
+        self.assertEqual(rows[0]["id"], "row-1")
         self.assertEqual(rows[0]["name"], "JOHORE BAHRU CENTRAL")
 
     def test_independent_label_and_state_aliases(self):
@@ -344,3 +347,171 @@ class Singapore1963SourceTests(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+
+
+HEADER = (
+    "UNIQUE CODE,STATE,STATE CONSTITUENCY CODE,STATE CONSTITUENCY NAME,WINNING PARTY,"
+    "TOTAL VALID VOTES,WINNING MAJORITY,TURNOUT (%),TOTAL ELECTORATE,"
+    "BN,BN CANDIDATE,BN VOTE,PH,PH CANDIDATE,PH VOTE,"
+    "INDEPENDENT (1),INDEPENDENT (1) CANDIDATE,INDEPENDENT (1) VOTE,"
+    "INDEPENDENT (2),INDEPENDENT (2) CANDIDATE,INDEPENDENT (2) VOTE\n"
+)
+
+
+def one_row(code="N.1", winner="BN - UMNO", bn="UMNO,BN-MAN,50", ph="PKR,PH-MAN,40",
+            ind1=",,", ind2=",,", valid="90", majority="10", turnout="80", electorate="200"):
+    return parse_csv_text(
+        HEADER + f"X,JOHOR,{code},SEAT ONE,{winner},{valid},{majority},{turnout},{electorate},"
+        f"{bn},{ph},{ind1},{ind2}\n",
+        2020, "state",
+    )
+
+
+class WinnerAttributionTests(unittest.TestCase):
+    def audit(self, rows):
+        warnings = {}
+        audit_rows(rows, "test", warnings)
+        return warnings
+
+    def test_unique_label_match_assigns_the_candidate(self):
+        rows = one_row()
+        self.assertEqual(rows[0]["winnerCandidate"], "BN-MAN")
+        self.assertNotIn("winner_candidate_unresolved", self.audit(rows))
+
+    def test_no_match_leaves_candidate_blank_and_flags_it(self):
+        rows = one_row(winner="PAS - PAS")
+        self.assertEqual(rows[0]["winnerCandidate"], "")
+        self.assertEqual(rows[0]["winner"], "PAS - PAS")
+        warnings = self.audit(rows)
+        self.assertEqual(warnings["winner_candidate_unresolved"]["issues"][0]["reason"], "no_match")
+
+    def test_candidate_with_most_votes_is_never_chosen_by_default(self):
+        # PH has more votes, but the source says the winner is PAS: no inference.
+        rows = one_row(winner="PAS - PAS", bn="UMNO,A,10", ph="PKR,B,80", valid="90")
+        self.assertEqual(rows[0]["winnerCandidate"], "")
+
+    def test_ambiguous_independents_are_not_resolved(self):
+        rows = one_row(winner="INDEPENDENT", bn="UMNO,A,10", ph="PKR,B,10",
+                       ind1="Independent,I-ONE,60", ind2="Independent,I-TWO,20", valid="100")
+        self.assertEqual(rows[0]["winnerCandidate"], "")
+        self.assertEqual(rows[0]["winnerParty"], "Independent")
+        warnings = self.audit(rows)
+        self.assertEqual(warnings["winner_candidate_unresolved"]["issues"][0]["reason"], "ambiguous")
+
+    def test_single_independent_matches(self):
+        rows = one_row(winner="INDEPENDENT", bn="UMNO,A,10", ph="PKR,B,10",
+                       ind1="Independent,I-ONE,60", valid="80")
+        self.assertEqual(rows[0]["winnerCandidate"], "I-ONE")
+
+    def test_party_part_of_label_picks_candidate_when_no_coalition_header(self):
+        winner, problem = match_winner_candidate(
+            "SF - LPM",
+            [{"name": "A", "party": "MCA", "coalition": "ALLIANCE", "votes": 5},
+             {"name": "B", "party": "LPM", "votes": 3}],
+        )
+        self.assertEqual(winner["name"], "B")
+        self.assertIsNone(problem)
+
+    def test_two_candidates_for_one_party_are_ambiguous(self):
+        winner, problem = match_winner_candidate(
+            "BN - UMNO",
+            [{"name": "A", "party": "UMNO", "coalition": "BN", "votes": 5},
+             {"name": "B", "party": "UMNO", "coalition": "BN", "votes": 3}],
+        )
+        self.assertIsNone(winner)
+        self.assertEqual(problem, "ambiguous")
+
+    def test_coalition_only_label_matches_the_one_coalition_candidate(self):
+        winner, problem = match_winner_candidate(
+            "BN", [{"name": "A", "party": "Not recorded", "coalition": "BN", "votes": 5},
+                   {"name": "B", "party": "PKR", "coalition": "PH", "votes": 3}])
+        self.assertEqual(winner["name"], "A")
+
+    def test_recorded_winner_with_fewer_votes_stays_visible(self):
+        rows = one_row(winner="BN - UMNO", bn="UMNO,BN-MAN,30", ph="PKR,PH-MAN,60", valid="90", majority="30")
+        self.assertEqual(rows[0]["winnerCandidate"], "BN-MAN")
+        warnings = self.audit(rows)
+        self.assertIn("winner_is_not_top_vote_getter", warnings)
+        self.assertNotIn("winner_candidate_unresolved", warnings)
+
+
+class ConstituencyIdentityTests(unittest.TestCase):
+    def two_rows(self, code_a, code_b):
+        body = ""
+        for index, code in enumerate((code_a, code_b), start=1):
+            body += (f"X,JOHOR,{code},SEAT {index},BN - UMNO,90,10,80,200,"
+                     "UMNO,A,50,PKR,B,40,,,,,,\n")
+        return parse_csv_text(HEADER + body, 1955, "state")
+
+    def test_real_codes_are_kept_and_used_as_ids(self):
+        rows = self.two_rows("N.1", "N.2")
+        self.assertEqual([r["code"] for r in rows], ["N.1", "N.2"])
+        self.assertEqual([r["id"] for r in rows], ["N.1", "N.2"])
+
+    def test_several_missing_codes_get_distinct_internal_ids_and_one_flag_each(self):
+        rows = self.two_rows("", "")
+        self.assertEqual([r["code"] for r in rows], [None, None])
+        self.assertEqual(len({r["id"] for r in rows}), 2)
+        warnings = {}
+        audit_rows(rows, "test", warnings)
+        self.assertEqual(warnings["missing_constituency_code"]["count"], 2)
+
+    def test_duplicate_source_codes_keep_the_code_but_get_unique_ids(self):
+        rows = self.two_rows("N.1", "N.1")
+        self.assertEqual([r["code"] for r in rows], ["N.1", "N.1"])
+        self.assertEqual(rows[0]["id"], "N.1")
+        self.assertNotEqual(rows[1]["id"], "N.1")
+        warnings = {}
+        audit_rows(rows, "test", warnings)
+        self.assertEqual(warnings["duplicate_constituency_code"]["count"], 1)
+
+    def test_internal_id_never_collides_with_a_real_code(self):
+        rows = self.two_rows("row-2", "")
+        self.assertEqual(len({r["id"] for r in rows}), 2)
+
+    def test_real_historical_files_keep_unique_ids_and_null_codes(self):
+        for name, year in (("1954-johor.csv", 1954), ("1955-selangor.csv", 1955)):
+            rows = read_csv_rows(ROOT / "data" / "states" / "source" / name, year, "state")
+            self.assertTrue(rows)
+            self.assertEqual(len({r["id"] for r in rows}), len(rows))
+            self.assertTrue(all(r["code"] is None for r in rows))
+            self.assertFalse(any(str(r["id"]).startswith("Seat ") for r in rows))
+
+
+class NumericParsingTests(unittest.TestCase):
+    def test_statuses(self):
+        self.assertEqual(parse_number("1,234"), (1234, "ok"))
+        self.assertEqual(parse_number("85.5%"), (85.5, "ok"))
+        self.assertEqual(parse_number(""), (None, "empty"))
+        self.assertEqual(parse_number("   "), (None, "empty"))
+        self.assertEqual(parse_number(None), (None, "empty"))
+        self.assertEqual(parse_number("N/A"), (None, "empty"))
+        self.assertEqual(parse_number("12x4"), (None, "malformed"))
+        self.assertEqual(parse_number("nan"), (None, "malformed"))
+        self.assertEqual(parse_number("inf"), (None, "malformed"))
+
+    def test_blank_fields_are_not_flagged(self):
+        rows = one_row(majority="", turnout="", electorate="")
+        warnings = {}
+        audit_rows(rows, "test", warnings)
+        self.assertNotIn("malformed_numeric_value", warnings)
+
+    def test_malformed_fields_are_flagged_with_field_and_original_value(self):
+        rows = one_row(majority="ten", bn="UMNO,BN-MAN,5O")
+        warnings = {}
+        audit_rows(rows, "test", warnings)
+        issues = warnings["malformed_numeric_value"]["issues"]
+        self.assertEqual({(i["field"], i["sourceValue"]) for i in issues},
+                         {("winning majority", "ten"), ("BN-MAN votes", "5O")})
+        self.assertIsNone(rows[0]["majority"])
+
+    def test_out_of_range_turnout_is_still_flagged(self):
+        rows = one_row(turnout="140")
+        warnings = {}
+        audit_rows(rows, "test", warnings)
+        self.assertIn("turnout_out_of_range", warnings)
+
+    def test_transient_parser_keys_do_not_reach_output(self):
+        rows = one_row(majority="ten", winner="PAS - PAS")
+        audit_rows(rows, "test", {})
+        self.assertFalse([k for k in rows[0] if k.startswith("_")])

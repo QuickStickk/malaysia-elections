@@ -8,15 +8,16 @@ const OTHER_COLOUR = "#aab4bf";
 /** elections: [{year, label, seats, counts: {group: n}}] oldest first. */
 export function buildTrend(elections, topN = 10) {
   const totals = new Map();
-  for (const e of elections) {
+  // Work on copies: callers keep their own election objects untouched.
+  elections = elections.map((e) => {
     const merged = {};
     for (const [label, n] of Object.entries(e.counts)) {
       const key = canonicalGroup(label);
       merged[key] = (merged[key] || 0) + n;
     }
-    e.counts = merged;
     for (const [k, n] of Object.entries(merged)) totals.set(k, (totals.get(k) || 0) + n);
-  }
+    return { ...e, counts: merged };
+  });
   // A group earns its own colour if it ever held 8% of the seats; everything
   // smaller is pooled so recent minor-but-real forces (PH, PSB) are not lost.
   const share = new Map();
