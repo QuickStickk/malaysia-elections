@@ -94,7 +94,9 @@ h2 { font-size: 15px; text-transform: uppercase; letter-spacing: .07em; color: v
 .coalition .verdict { font-size: 13px; font-weight: 600; }
 .coalition .verdict.ok { color: #1b8a4b; }
 .chip { display: inline-flex; align-items: center; gap: 6px; border-radius: 999px; padding: 2px 9px; font-size: 12px; font-weight: 600; background: var(--track); }
-.chip i, .legend i, .swatch { width: 10px; height: 10px; border-radius: 3px; display: inline-block; flex: none; }
+.chip i, .legend i, .swatch { width: 10px; height: 10px; border-radius: 3px; display: inline-block; flex: none; box-shadow: inset 0 0 0 1px rgba(20,32,43,.28); }
+.fill { box-shadow: inset 0 0 0 1px rgba(20,32,43,.18); }
+.code.missing { font-style: italic; opacity: .7; }
 .changed { margin-top: 14px; border-top: 1px solid var(--line); padding-top: 12px; font-size: 13px; }
 .changed .check { margin-bottom: 4px; }
 .changed p { margin-top: 10px; }
@@ -187,3 +189,11 @@ h2 { font-size: 15px; text-transform: uppercase; letter-spacing: .07em; color: v
   .pick { flex: 1 1 140px; }
   .stats { margin-left: 0; }
 }
+
+/* Rendered documentation pages */
+body.doc .back { margin-left: auto; font-size: 14px; }
+.doc-body { max-width: 780px; margin: 24px auto; padding: 0 16px 48px; line-height: 1.6; }
+.doc-body table { border-collapse: collapse; width: 100%; font-size: 14px; display: block; overflow-x: auto; }
+.doc-body th, .doc-body td { border: 1px solid var(--line, #d5dbe1); padding: 6px 10px; text-align: left; vertical-align: top; }
+.doc-body pre { overflow-x: auto; padding: 12px; background: rgba(127,127,127,.12); border-radius: 6px; }
+.doc-body code { font-size: .92em; }

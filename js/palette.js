@@ -43,16 +43,37 @@ export function partyColour(label) {
   return `hsl(${h} 38% 46%)`;
 }
 
-/** Black or white text, whichever reads better on the given colour. */
-export function inkOn(colour) {
-  const probe = parse(colour);
-  if (!probe) return "#fff";
-  const [r, g, b] = probe.map((v) => {
+export const KNOWN_COLOURS = Object.freeze({ ...KNOWN });
+
+const DARK_INK = "#14202b";
+const LIGHT_INK = "#ffffff";
+
+/** WCAG 2.x relative luminance of a colour string (hex or the hsl() fallback). */
+export function relativeLuminance(colour) {
+  const rgb = parse(colour);
+  if (!rgb) return null;
+  const [r, g, b] = rgb.map((v) => {
     const c = v / 255;
     return c <= 0.03928 ? c / 12.92 : ((c + 0.055) / 1.055) ** 2.4;
   });
-  const lum = 0.2126 * r + 0.7152 * g + 0.0722 * b;
-  return lum > 0.42 ? "#14202b" : "#ffffff";
+  return 0.2126 * r + 0.7152 * g + 0.0722 * b;
+}
+
+/** WCAG contrast ratio (1 to 21) between two colour strings, or null if either is unparseable. */
+export function contrastRatio(a, b) {
+  const la = relativeLuminance(a), lb = relativeLuminance(b);
+  if (la == null || lb == null) return null;
+  return (Math.max(la, lb) + 0.05) / (Math.min(la, lb) + 0.05);
+}
+
+/** The text colour with the better WCAG contrast on `colour`. Prefers the site's
+ *  dark ink; falls back to pure black if neither ink reaches 4.5:1. */
+export function inkOn(colour) {
+  const dark = contrastRatio(DARK_INK, colour), light = contrastRatio(LIGHT_INK, colour);
+  if (dark == null || light == null) return LIGHT_INK;
+  const best = dark >= light ? [DARK_INK, dark] : [LIGHT_INK, light];
+  if (best[1] >= 4.5) return best[0];
+  return (contrastRatio("#000000", colour) || 0) > best[1] ? "#000000" : best[0];
 }
 
 function parse(colour) {

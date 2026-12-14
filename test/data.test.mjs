@@ -119,3 +119,66 @@ test("TopoJSON: delta-encoded arcs, reversed arcs and transforms decode correctl
   assert.throws(() => featureCollection({ type: "Nope" }), /Topology/);
   assert.throws(() => featureCollection({ ...topo, objects: { o: { type: "Polygon", arcs: [[9]] } } }), /out of range/);
 });
+
+import { compareSelected } from "../js/data.js";
+
+const SARAWAK_SUCCESSOR = [{ from: "BN", to: "GPS", since: 2018, scope: { level: "state", state: "Sarawak" }, reason: "x" }];
+const SEATS_2016 = [
+  { name: "A", group: "BN", winnerParty: "PBB" }, { name: "B", group: "BN", winnerParty: "SUPP" },
+  { name: "C", group: "BN", winnerParty: "PBB" }, { name: "D", group: "PH", winnerParty: "PKR" },
+];
+const SEATS_2021 = [
+  { name: "A", group: "GPS", winnerParty: "PBB" }, { name: "B", group: "PH", winnerParty: "DAP" },
+  { name: "C", group: "GPS", winnerParty: "PBB" }, { name: "D", group: "PH", winnerParty: "PKR" },
+];
+const compareBoth = (opts = {}) => {
+  const base = { successors: SARAWAK_SUCCESSOR, useSuccessors: true, ...opts };
+  return {
+    forward: compareSelected("state", SEATS_2021, SEATS_2016, "group", { selectedYear: 2021, otherYear: 2016, ...base }),
+    reverse: compareSelected("state", SEATS_2016, SEATS_2021, "group", { selectedYear: 2016, otherYear: 2021, ...base }),
+  };
+};
+
+test("comparison gives the same changed seats whichever election is selected", () => {
+  const { forward, reverse } = compareBoth();
+  assert.equal(forward.changed.length, 1);
+  assert.equal(reverse.changed.length, forward.changed.length);
+  assert.equal(forward.comparable, 4);
+  assert.equal(reverse.comparable, forward.comparable);
+});
+
+test("changed seats always read older winner -> newer winner", () => {
+  const { forward, reverse } = compareBoth();
+  for (const c of [forward.changed[0], reverse.changed[0]]) {
+    assert.equal(c.from, "SUPP");
+    assert.equal(c.to, "DAP");
+    assert.equal(c.fromGroup, "GPS");   // BN relabelled to its successor, chronologically
+    assert.equal(c.toGroup, "PH");
+  }
+});
+
+test("changed[].row and pairs always belong to the selected election", () => {
+  const { forward, reverse } = compareBoth();
+  assert.ok(SEATS_2021.includes(forward.changed[0].row));
+  assert.equal(forward.changed[0].prev.name, "B");   // counterpart seat (a relabelled copy when successors apply)
+  assert.equal(forward.changed[0].prev._was, "BN");
+  assert.ok(SEATS_2016.includes(reverse.changed[0].row));
+  assert.ok(SEATS_2021.includes(reverse.changed[0].prev));
+  for (const row of SEATS_2016) assert.ok(reverse.pairs.has(row));
+  for (const row of SEATS_2021) assert.ok(forward.pairs.has(row));
+  assert.equal(reverse.pairs.get(SEATS_2016[1]), SEATS_2021[1]);
+});
+
+test("seat-count deltas are selected-minus-other and line up with the selected election's labels", () => {
+  const { forward, reverse } = compareBoth();
+  assert.deepEqual(forward.delta.get("GPS"), { now: 2, before: 3, diff: -1 });   // BN counted as GPS
+  assert.deepEqual(reverse.delta.get("BN"), { now: 3, before: 2, diff: 1 });     // 2016 bars are labelled BN
+  assert.equal(reverse.delta.get("GPS"), undefined);
+});
+
+test("successor relabelling can be switched off in either direction", () => {
+  const { forward, reverse } = compareBoth({ useSuccessors: false });
+  assert.deepEqual(forward.delta.get("GPS"), { now: 2, before: 0, diff: 2 });
+  assert.deepEqual(reverse.delta.get("BN"), { now: 3, before: 0, diff: 3 });
+  assert.equal(forward.changed.length, reverse.changed.length);
+});

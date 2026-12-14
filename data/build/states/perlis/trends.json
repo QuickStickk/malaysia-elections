@@ -1,0 +1,141 @@
+{
+  "schemaVersion": 1,
+  "state": "Perlis",
+  "note": "Seats won by coalition in each election in the dataset, computed from the imported rows. Constituency boundaries and the number of seats changed over time, so totals are not comparable seat-by-seat.",
+  "elections": [
+    {
+      "year": 1955,
+      "label": "1955 State Election",
+      "seatCount": 9,
+      "contestedSeats": 9,
+      "seatsByGroup": {
+        "ALLIANCE": 9
+      }
+    },
+    {
+      "year": 1959,
+      "label": "1959 State Election",
+      "seatCount": 12,
+      "contestedSeats": 12,
+      "seatsByGroup": {
+        "ALLIANCE": 12
+      }
+    },
+    {
+      "year": 1964,
+      "label": "1964 State Election",
+      "seatCount": 12,
+      "contestedSeats": 12,
+      "seatsByGroup": {
+        "ALLIANCE": 11,
+        "PMIP": 1
+      }
+    },
+    {
+      "year": 1969,
+      "label": "1969 State Election",
+      "seatCount": 12,
+      "contestedSeats": 12,
+      "seatsByGroup": {
+        "ALLIANCE": 11,
+        "PMIP": 1
+      }
+    },
+    {
+      "year": 1974,
+      "label": "1974 State Election",
+      "seatCount": 12,
+      "contestedSeats": 11,
+      "seatsByGroup": {
+        "BN": 12
+      }
+    },
+    {
+      "year": 1978,
+      "label": "1978 State Election",
+      "seatCount": 12,
+      "contestedSeats": 10,
+      "seatsByGroup": {
+        "BN": 12
+      }
+    },
+    {
+      "year": 1982,
+      "label": "1982 State Election",
+      "seatCount": 12,
+      "contestedSeats": 11,
+      "seatsByGroup": {
+        "BN": 11,
+        "PAS": 1
+      }
+    },
+    {
+      "year": 1986,
+      "label": "1986 State Election",
+      "seatCount": 14,
+      "contestedSeats": 14,
+      "seatsByGroup": {
+        "BN": 14
+      }
+    },
+    {
+      "year": 1990,
+      "label": "1990 State Election",
+      "seatCount": 14,
+      "contestedSeats": 14,
+      "seatsByGroup": {
+        "BN": 14
+      }
+    },
+    {
+      "year": 1995,
+      "label": "1995 State Election",
+      "seatCount": 15,
+      "contestedSeats": 15,
+      "seatsByGroup": {
+        "BN": 15
+      }
+    },
+    {
+      "year": 1999,
+      "label": "1999 State Election",
+      "seatCount": 15,
+      "contestedSeats": 15,
+      "seatsByGroup": {
+        "BN": 12,
+        "BA": 3
+      }
+    },
+    {
+      "year": 2013,
+      "label": "2013 State Election",
+      "seatCount": 15,
+      "contestedSeats": 15,
+      "seatsByGroup": {
+        "BN": 13,
+        "PR": 2
+      }
+    },
+    {
+      "year": 2018,
+      "label": "2018 State Election",
+      "seatCount": 15,
+      "contestedSeats": 15,
+      "seatsByGroup": {
+        "BN": 10,
+        "PH": 3,
+        "GS": 2
+      }
+    },
+    {
+      "year": 2022,
+      "label": "2022 State Election",
+      "seatCount": 15,
+      "contestedSeats": 15,
+      "seatsByGroup": {
+        "PN": 14,
+        "PH": 1
+      }
+    }
+  ]
+}

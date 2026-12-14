@@ -1,6 +1,6 @@
 // HTML renderers. Everything that comes from data goes through esc().
 import {
-  esc, fmt, pct, tallyKey, seatGroup, seatParty, auditMessages, candidateShare, majorityOf,
+  esc, fmt, pct, tallyKey, seatGroup, seatParty, auditMessages, candidateShare, majorityOf, safeUrl, codeText,
 } from "./lib.js";
 import { partyColour, inkOn } from "./palette.js";
 
@@ -88,8 +88,8 @@ export function seatRowsHTML(rows, mode, selectedCode, level) {
     const sub = level === "state"
       ? (row.parentName ? `${esc(row.parentName)} (${esc(row.parentCode)})` : "")
       : esc(row.state || "");
-    return `<li><button type="button" class="seat-row" data-code="${esc(row.code)}" aria-current="${row.code === selectedCode}">
-      <span class="code">${esc(row.code)}</span>
+    return `<li><button type="button" class="seat-row" data-id="${esc(row.id)}" aria-current="${row.id === selectedCode}">
+      <span class="code${row.code ? "" : " missing"}"${row.code ? "" : ' title="The source has no constituency code for this seat"'}>${esc(codeText(row))}</span>
       <span class="name">${esc(row.name)}${flagged ? `<span class="flag-badge" title="Source data flagged" aria-label="Source data flagged">!</span>` : ""}
         <span class="sub">${sub}</span></span>
       <span class="maj">${chip(key)}<br>${row.majority != null ? fmt(row.majority) : row.uncontested ? "unopposed" : "—"}</span>
@@ -108,7 +108,7 @@ export function cardHTML(row, { mode, level, doc, prev, prevYear }) {
   const notes = Array.isArray(row.correctionNotes) ? row.correctionNotes : [];
   const parent = level === "state" && row.parentName ? ` · in parliamentary seat ${esc(row.parentName)} (${esc(row.parentCode)})` : "";
   return `
-    <p class="sub">${esc(row.code)} · ${esc(row.state || doc.state || "")} · ${esc(doc.year)}${parent}</p>
+    <p class="sub">${esc(codeText(row))} · ${esc(row.state || doc.state || "")} · ${esc(doc.year)}${parent}</p>
     <h2 id="cardTitle">${esc(row.name)}</h2>
     <div class="winner" style="background:${colour};color:${ink}">
       <small>${row.uncontested ? "Won unopposed" : "Winner"}</small>
@@ -134,7 +134,11 @@ export function cardHTML(row, { mode, level, doc, prev, prevYear }) {
     ${messages.length ? `<div class="audit" role="note"><strong>Source-data audit</strong><ul>${messages.map((m) => `<li>${esc(m)}</li>`).join("")}</ul>
       <p>Values are shown exactly as the source supplies them; nothing is silently corrected.</p></div>` : ""}
     ${notes.length ? `<div class="correction" role="note"><strong>Documented correction</strong>${notes.map((n) => `<p>${esc(n.description || "")}</p>${
-      (n.sources || []).length ? `<ul>${n.sources.map((s) => `<li><a href="${esc(s.url)}" target="_blank" rel="noopener">${esc(s.label || s.url)}</a></li>`).join("")}</ul>` : ""}`).join("")}</div>` : ""}
+      (n.sources || []).length ? `<ul>${n.sources.map((s) => {
+        const href = safeUrl(s.url);
+        const label = esc(s.label || s.url || "");
+        return `<li>${href ? `<a href="${esc(href)}" target="_blank" rel="noopener noreferrer">${label}</a>` : label}</li>`;
+      }).join("")}</ul>` : ""}`).join("")}</div>` : ""}
     <div class="card-actions">
       <button type="button" class="btn primary" data-action="zoom">Show on map</button>
       <button type="button" class="btn" data-action="copy">Copy link</button>
@@ -144,6 +148,6 @@ export function cardHTML(row, { mode, level, doc, prev, prevYear }) {
 export function tooltipHTML(entry, mode) {
   const row = entry.row;
   if (!row) return `<b>${esc(entry.label)}</b><span>${esc(entry.code || "")}</span><span>No result joined to this shape</span>`;
-  return `<b>${esc(row.name)}</b><span>${esc(row.code)} · ${esc(tallyKey(row, mode))}</span>`
+  return `<b>${esc(row.name)}</b><span>${esc(codeText(row))} · ${esc(tallyKey(row, mode))}</span>`
     + `<span>${row.winnerCandidate ? esc(row.winnerCandidate) : ""}${row.majority != null ? " · majority " + fmt(row.majority) : ""}</span>`;
 }

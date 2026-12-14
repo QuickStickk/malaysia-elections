@@ -6,12 +6,18 @@ the browser needs: the app, the compiled data, the boundary snapshots and the do
 The preserved source CSVs stay in the repository but are not published.
 """
 import shutil
+import sys
 from pathlib import Path
+
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+from render_docs import page  # noqa: E402
 
 ROOT = Path(__file__).resolve().parent.parent
 OUT = ROOT / "_site"
 
-FILES = ["index.html", "README.md", "LICENSE", "DATA_LICENSE.md", ".nojekyll"]
+FILES = ["index.html", "LICENSE", ".nojekyll"]
+# Markdown docs are published as themed HTML (GitHub Pages with .nojekyll serves .md as a download).
+DOCS = {"README.md": "README.html", "DATA_LICENSE.md": "DATA_LICENSE.html"}
 DIRS = ["css", "js", "methodology"]
 DATA_FILES = ["successors.json", "source-corrections.json", "boundaries/catalogue.json",
               "boundaries/source-lock.json", "boundaries/assets-manifest.json"]
@@ -25,7 +31,12 @@ def main() -> None:
     for name in FILES:
         shutil.copy2(ROOT / name, OUT / name)
     for name in DIRS:
-        shutil.copytree(ROOT / name, OUT / name)
+        shutil.copytree(ROOT / name, OUT / name, ignore=shutil.ignore_patterns("*.md"))
+    for src_name, dest_name in DOCS.items():
+        (OUT / dest_name).write_text(page((ROOT / src_name).read_text(encoding="utf-8"), ""), encoding="utf-8")
+    for md in sorted((ROOT / "methodology").glob("*.md")):
+        (OUT / "methodology" / (md.stem + ".html")).write_text(
+            page(md.read_text(encoding="utf-8"), "../"), encoding="utf-8")
     for name in DATA_FILES:
         src = ROOT / "data" / name
         if not src.is_file():

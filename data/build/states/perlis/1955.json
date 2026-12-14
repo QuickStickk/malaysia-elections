@@ -8,8 +8,8 @@
   "sourceUrl": null,
   "rows": [
     {
-      "id": "Seat 1",
-      "code": "Seat 1",
+      "id": "row-1",
+      "code": null,
       "name": "KUALA PERLIS",
       "state": "PERLIS",
       "parentCode": "",
@@ -39,11 +39,16 @@
         }
       ],
       "year": 1955,
-      "auditFlags": []
+      "auditFlags": [
+        {
+          "type": "missing_constituency_code",
+          "internalId": "row-1"
+        }
+      ]
     },
     {
-      "id": "Seat 2",
-      "code": "Seat 2",
+      "id": "row-2",
+      "code": null,
       "name": "KANGAR",
       "state": "PERLIS",
       "parentCode": "",
@@ -73,11 +78,16 @@
         }
       ],
       "year": 1955,
-      "auditFlags": []
+      "auditFlags": [
+        {
+          "type": "missing_constituency_code",
+          "internalId": "row-2"
+        }
+      ]
     },
     {
-      "id": "Seat 3",
-      "code": "Seat 3",
+      "id": "row-3",
+      "code": null,
       "name": "SANGLANG",
       "state": "PERLIS",
       "parentCode": "",
@@ -107,11 +117,16 @@
         }
       ],
       "year": 1955,
-      "auditFlags": []
+      "auditFlags": [
+        {
+          "type": "missing_constituency_code",
+          "internalId": "row-3"
+        }
+      ]
     },
     {
-      "id": "Seat 4",
-      "code": "Seat 4",
+      "id": "row-4",
+      "code": null,
       "name": "PAYA",
       "state": "PERLIS",
       "parentCode": "",
@@ -141,11 +156,16 @@
         }
       ],
       "year": 1955,
-      "auditFlags": []
+      "auditFlags": [
+        {
+          "type": "missing_constituency_code",
+          "internalId": "row-4"
+        }
+      ]
     },
     {
-      "id": "Seat 5",
-      "code": "Seat 5",
+      "id": "row-5",
+      "code": null,
       "name": "MATA AYER",
       "state": "PERLIS",
       "parentCode": "",
@@ -175,11 +195,16 @@
         }
       ],
       "year": 1955,
-      "auditFlags": []
+      "auditFlags": [
+        {
+          "type": "missing_constituency_code",
+          "internalId": "row-5"
+        }
+      ]
     },
     {
-      "id": "Seat 6",
-      "code": "Seat 6",
+      "id": "row-6",
+      "code": null,
       "name": "BESERI/TITI TINGGI",
       "state": "PERLIS",
       "parentCode": "",
@@ -209,11 +234,16 @@
         }
       ],
       "year": 1955,
-      "auditFlags": []
+      "auditFlags": [
+        {
+          "type": "missing_constituency_code",
+          "internalId": "row-6"
+        }
+      ]
     },
     {
-      "id": "Seat 7",
-      "code": "Seat 7",
+      "id": "row-7",
+      "code": null,
       "name": "KURONG ANAI",
       "state": "PERLIS",
       "parentCode": "",
@@ -243,11 +273,16 @@
         }
       ],
       "year": 1955,
-      "auditFlags": []
+      "auditFlags": [
+        {
+          "type": "missing_constituency_code",
+          "internalId": "row-7"
+        }
+      ]
     },
     {
-      "id": "Seat 8",
-      "code": "Seat 8",
+      "id": "row-8",
+      "code": null,
       "name": "ARAU",
       "state": "PERLIS",
       "parentCode": "",
@@ -277,11 +312,16 @@
         }
       ],
       "year": 1955,
-      "auditFlags": []
+      "auditFlags": [
+        {
+          "type": "missing_constituency_code",
+          "internalId": "row-8"
+        }
+      ]
     },
     {
-      "id": "Seat 9",
-      "code": "Seat 9",
+      "id": "row-9",
+      "code": null,
       "name": "HUTAN AJI",
       "state": "PERLIS",
       "parentCode": "",
@@ -311,7 +351,12 @@
         }
       ],
       "year": 1955,
-      "auditFlags": []
+      "auditFlags": [
+        {
+          "type": "missing_constituency_code",
+          "internalId": "row-9"
+        }
+      ]
     }
   ]
 }

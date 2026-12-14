@@ -1,0 +1,147 @@
+{
+  "schemaVersion": 1,
+  "state": "Melaka",
+  "note": "Seats won by coalition in each election in the dataset, computed from the imported rows. Constituency boundaries and the number of seats changed over time, so totals are not comparable seat-by-seat.",
+  "elections": [
+    {
+      "year": 1955,
+      "label": "1955 State Election",
+      "seatCount": 8,
+      "contestedSeats": 0,
+      "seatsByGroup": {
+        "ALLIANCE": 8
+      }
+    },
+    {
+      "year": 1959,
+      "label": "1959 State Election",
+      "seatCount": 20,
+      "contestedSeats": 20,
+      "seatsByGroup": {
+        "ALLIANCE": 20
+      }
+    },
+    {
+      "year": 1964,
+      "label": "1964 State Election",
+      "seatCount": 20,
+      "contestedSeats": 20,
+      "seatsByGroup": {
+        "ALLIANCE": 18,
+        "SF": 2
+      }
+    },
+    {
+      "year": 1969,
+      "label": "1969 State Election",
+      "seatCount": 20,
+      "contestedSeats": 19,
+      "seatsByGroup": {
+        "ALLIANCE": 15,
+        "DAP": 4,
+        "GERAKAN": 1
+      }
+    },
+    {
+      "year": 1974,
+      "label": "1974 State Election",
+      "seatCount": 20,
+      "contestedSeats": 19,
+      "seatsByGroup": {
+        "BN": 16,
+        "DAP": 4
+      }
+    },
+    {
+      "year": 1978,
+      "label": "1978 State Election",
+      "seatCount": 20,
+      "contestedSeats": 18,
+      "seatsByGroup": {
+        "BN": 16,
+        "DAP": 4
+      }
+    },
+    {
+      "year": 1982,
+      "label": "1982 State Election",
+      "seatCount": 20,
+      "contestedSeats": 17,
+      "seatsByGroup": {
+        "BN": 18,
+        "DAP": 2
+      }
+    },
+    {
+      "year": 1986,
+      "label": "1986 State Election",
+      "seatCount": 20,
+      "contestedSeats": 20,
+      "seatsByGroup": {
+        "BN": 17,
+        "DAP": 3
+      }
+    },
+    {
+      "year": 1990,
+      "label": "1990 State Election",
+      "seatCount": 20,
+      "contestedSeats": 20,
+      "seatsByGroup": {
+        "BN": 17,
+        "GR": 3
+      }
+    },
+    {
+      "year": 1995,
+      "label": "1995 State Election",
+      "seatCount": 25,
+      "contestedSeats": 24,
+      "seatsByGroup": {
+        "BN": 22,
+        "DAP": 3
+      }
+    },
+    {
+      "year": 1999,
+      "label": "1999 State Election",
+      "seatCount": 25,
+      "contestedSeats": 25,
+      "seatsByGroup": {
+        "BN": 21,
+        "BA": 4
+      }
+    },
+    {
+      "year": 2013,
+      "label": "2013 State Election",
+      "seatCount": 28,
+      "contestedSeats": 28,
+      "seatsByGroup": {
+        "BN": 21,
+        "PR": 7
+      }
+    },
+    {
+      "year": 2018,
+      "label": "2018 State Election",
+      "seatCount": 28,
+      "contestedSeats": 28,
+      "seatsByGroup": {
+        "PH": 15,
+        "BN": 13
+      }
+    },
+    {
+      "year": 2026,
+      "label": "2026 State Election",
+      "seatCount": 28,
+      "contestedSeats": 28,
+      "seatsByGroup": {
+        "BN": 21,
+        "PH": 4,
+        "PN": 3
+      }
+    }
+  ]
+}

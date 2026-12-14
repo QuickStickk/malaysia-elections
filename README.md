@@ -29,8 +29,8 @@ python3 scripts/build_boundaries.py     # needs internet; writes data/boundaries
 |---|---|---|
 | Compile results | `python3 scripts/build_data.py` | `data/build/federal/*.json`, `data/build/states/<state>/*.json`, `validation-report.json` |
 | Catalogue for the pickers | `python3 scripts/build_index.py` | `data/build/index.json` |
-| Boundaries | `python3 scripts/build_boundaries.py` | `data/boundaries/assets/*.topojson` (git-ignored) |
-| Stage for Pages | `python3 scripts/assemble_site.py` | `_site/` |
+| Boundaries | `python3 scripts/build_boundaries.py` | `data/boundaries/assets/*.topojson` (git-ignored); audits geometry and per-election joins against `data/boundaries/join-thresholds.json` |
+| Stage for Pages | `python3 scripts/assemble_site.py` | `_site/` (docs rendered to HTML) |
 
 Source CSVs and migrated JSON live under `data/federal/source`, `data/states/source` and `data/states/history`. Field documentation: [methodology/data-schema.md](methodology/data-schema.md). Provenance: [methodology/data-sources.md](methodology/data-sources.md). Join rules between results and map shapes: [methodology/map-boundaries.md](methodology/map-boundaries.md).
 
@@ -42,7 +42,7 @@ To add an election: add its source file, register it in `data/federal/elections.
 python3 -B -m unittest discover -s scripts -p "test_*.py"    # data pipeline
 node --test test/*.test.mjs                                   # joins, tallies, comparison, TopoJSON
 python3 test/make_fixture_boundaries.py                       # SYNTHETIC shapes for offline UI work only
-python3 test/smoke.py                                         # headless-browser check (needs playwright)
+pip install -r requirements-dev.txt && python3 test/smoke.py _site   # headless-browser check (needs playwright and a Chromium)
 ```
 
 ## Honest limits
@@ -50,5 +50,5 @@ python3 test/smoke.py                                         # headless-browser
 - Results are **source imports, not audited official returns**. Seats the build flags show a visible warning on the seat card; nothing is silently corrected.
 - Boundaries changed between elections. Results are only drawn on a boundary layer in force at the time, by code, or by a documented exact-name rule for a few early years. Everything else stays grey, and the seat is still in the list.
 - "Won by a different party" compares seats whose name appears once in both elections; coalition renames do not count. A seat held by a party that changed its name will show as changed. This is a guide, not a count.
-- By-elections are not included. Sarawak's 2026 election is not in the dataset yet.
+- By-elections are not included. The 13th Sarawak state election (12 December 2026) is not in the dataset yet: no authoritative candidate-level data has been imported, and unofficial figures are not substituted.
 - Licensing of the source results is unresolved for some datasets; read [DATA_LICENSE.md](DATA_LICENSE.md) before reusing them.

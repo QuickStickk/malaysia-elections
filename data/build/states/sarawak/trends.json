@@ -1,0 +1,130 @@
+{
+  "schemaVersion": 1,
+  "state": "Sarawak",
+  "note": "Seats won by coalition in each election in the dataset, computed from the imported rows. Constituency boundaries and the number of seats changed over time, so totals are not comparable seat-by-seat.",
+  "elections": [
+    {
+      "year": 1969,
+      "label": "1969–1970 Sarawak State Election (first direct election)",
+      "seatCount": 48,
+      "contestedSeats": 48,
+      "seatsByGroup": {
+        "SARAWAK ALLIANCE": 15,
+        "SNAP": 12,
+        "SUPP": 12,
+        "PESAKA (1)": 8,
+        "Independent": 1
+      }
+    },
+    {
+      "year": 1979,
+      "label": "1979 Sarawak State Election",
+      "seatCount": 48,
+      "contestedSeats": 48,
+      "seatsByGroup": {
+        "BN": 45,
+        "Independent": 3
+      }
+    },
+    {
+      "year": 1983,
+      "label": "1983 Sarawak State Election",
+      "seatCount": 48,
+      "contestedSeats": 48,
+      "seatsByGroup": {
+        "BN": 30,
+        "SNAP": 8,
+        "PBDS": 6,
+        "Independent": 4
+      }
+    },
+    {
+      "year": 1987,
+      "label": "1987 Sarawak State Election",
+      "seatCount": 48,
+      "contestedSeats": 48,
+      "seatsByGroup": {
+        "BN": 28,
+        "PBDS": 15,
+        "PERMAS": 5
+      }
+    },
+    {
+      "year": 1991,
+      "label": "1991 Sarawak State Election",
+      "seatCount": 56,
+      "contestedSeats": 56,
+      "seatsByGroup": {
+        "BN": 49,
+        "PBDS": 7
+      }
+    },
+    {
+      "year": 1996,
+      "label": "1996 Sarawak State Election",
+      "seatCount": 62,
+      "contestedSeats": 62,
+      "seatsByGroup": {
+        "BN": 57,
+        "DAP": 3,
+        "Independent": 2
+      }
+    },
+    {
+      "year": 2001,
+      "label": "2001 Sarawak State Election",
+      "seatCount": 62,
+      "contestedSeats": 62,
+      "seatsByGroup": {
+        "BN": 60,
+        "DAP": 1,
+        "Independent": 1
+      }
+    },
+    {
+      "year": 2006,
+      "label": "2006 Sarawak State Election",
+      "seatCount": 71,
+      "contestedSeats": 71,
+      "seatsByGroup": {
+        "BN": 62,
+        "DAP": 6,
+        "Independent": 1,
+        "PKR": 1,
+        "SNAP": 1
+      }
+    },
+    {
+      "year": 2011,
+      "label": "2011 Sarawak State Election",
+      "seatCount": 71,
+      "contestedSeats": 71,
+      "seatsByGroup": {
+        "BN": 55,
+        "PR": 15,
+        "Independent": 1
+      }
+    },
+    {
+      "year": 2016,
+      "label": "2016 Sarawak State Election",
+      "seatCount": 82,
+      "contestedSeats": 82,
+      "seatsByGroup": {
+        "BN": 72,
+        "PH": 10
+      }
+    },
+    {
+      "year": 2021,
+      "label": "2021 Sarawak State Election",
+      "seatCount": 82,
+      "contestedSeats": 82,
+      "seatsByGroup": {
+        "GPS": 76,
+        "PSB": 4,
+        "PH": 2
+      }
+    }
+  ]
+}

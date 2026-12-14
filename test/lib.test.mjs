@@ -78,3 +78,86 @@ test("palette uses Wikipedia colours for the main coalitions", () => {
   assert.equal(partyColour("Independent"), "#DCDCDC");
   for (const v of Object.values(WIKIPEDIA)) assert.match(v, /^#[0-9A-F]{6}$/);
 });
+
+import { relativeLuminance, contrastRatio, KNOWN_COLOURS } from "../js/palette.js";
+import { safeUrl, bareSeatName, codeText, migrateSeatId } from "../js/lib.js";
+
+test("inkOn picks a text colour with at least 4.5:1 contrast on every known colour", () => {
+  for (const [name, colour] of Object.entries(KNOWN_COLOURS)) {
+    const ratio = contrastRatio(inkOn(colour), colour);
+    assert.ok(ratio >= 4.5, `${name} ${colour} -> ${inkOn(colour)} only ${ratio.toFixed(2)}:1`);
+  }
+});
+
+test("inkOn is accessible on the hash-derived fallback colours for every hue", () => {
+  for (let h = 0; h < 360; h++) {
+    const colour = `hsl(${h} 38% 46%)`;
+    assert.ok(contrastRatio(inkOn(colour), colour) >= 4.5, colour);
+  }
+});
+
+test("contrast maths matches WCAG reference values", () => {
+  assert.equal(Math.round(relativeLuminance("#ffffff") * 1000) / 1000, 1);
+  assert.equal(relativeLuminance("#000000"), 0);
+  assert.equal(Math.round(contrastRatio("#000000", "#ffffff")), 21);
+  assert.equal(contrastRatio("nonsense", "#fff"), null);
+  assert.equal(inkOn("not a colour"), "#ffffff");
+});
+
+test("every defined party colour is a valid hex and unknown parties get the documented fallback", () => {
+  for (const colour of Object.values(KNOWN_COLOURS)) assert.match(colour, /^#[0-9a-f]{6}$/i);
+  assert.match(partyColour("Some Brand New Party"), /^hsl\(\d+ 38% 46%\)$/);
+  assert.equal(partyColour("Some Brand New Party"), partyColour("some brand new party"));
+  assert.equal(partyColour("Not recorded"), NEUTRAL);
+});
+
+test("safeUrl only lets http(s) through", () => {
+  assert.equal(safeUrl("https://example.org/a?b=1"), "https://example.org/a?b=1");
+  assert.equal(safeUrl("http://example.org"), "http://example.org/");
+  assert.equal(safeUrl("javascript:alert(1)"), "");
+  assert.equal(safeUrl("JaVaScRiPt:alert(1)"), "");
+  assert.equal(safeUrl("data:text/html;base64,AAAA"), "");
+  assert.equal(safeUrl("//example.org"), "");
+  assert.equal(safeUrl("not a url"), "");
+  assert.equal(safeUrl(null), "");
+  assert.equal(safeUrl(undefined), "");
+});
+
+test("bareSeatName strips single-letter and legacy NO. prefixes like the Python build does", () => {
+  assert.equal(bareSeatName("N.12 TASIK BIRU"), "TASIK BIRU");
+  assert.equal(bareSeatName("P. 7 LANGKAWI"), "LANGKAWI");
+  assert.equal(bareSeatName("NO. 12 WELLESLEY NORTH"), "WELLESLEY NORTH");
+  assert.equal(bareSeatName("No 3 KANGAR"), "KANGAR");
+  assert.equal(bareSeatName("KOTA SENTOSA"), "KOTA SENTOSA");
+});
+
+test("regionOfState puts the Federal Territories in the right boundary family", () => {
+  assert.equal(regionOfState("W.P. KUALA LUMPUR"), "peninsular");
+  assert.equal(regionOfState("KUALA LUMPUR"), "peninsular");
+  assert.equal(regionOfState("W.P. PUTRAJAYA"), "peninsular");
+  assert.equal(regionOfState("PUTRAJAYA"), "peninsular");
+  assert.equal(regionOfState("W.P. LABUAN"), "sabah");
+  assert.equal(regionOfState("LABUAN"), "sabah");
+  assert.equal(regionOfState("Sarawak"), "sarawak");
+  assert.equal(regionOfState("Singapore"), "singapore");
+});
+
+test("seats without a source code read as 'no code' and legacy Seat N ids migrate", () => {
+  assert.equal(codeText({ code: null, id: "row-3" }), "no code");
+  assert.equal(codeText({ code: "N.01" }), "N.01");
+  assert.equal(migrateSeatId("Seat 3"), "row-3");
+  assert.equal(migrateSeatId("N.01"), "N.01");
+  assert.equal(migrateSeatId(null), null);
+});
+
+test("buildTrend does not mutate the elections it is given", () => {
+  const input = [
+    { year: 2016, label: "2016", seats: 10, counts: { BN: 7, "INDEPENDENT - KEY": 1, Independent: 2 } },
+    { year: 2021, label: "2021", seats: 10, counts: { GPS: 9, PH: 1 } },
+  ];
+  const snapshot = JSON.parse(JSON.stringify(input));
+  const out = buildTrend(input);
+  assert.deepEqual(input, snapshot);
+  assert.equal(out.columns[0].parts.Independent, 3);   // merged in the copy only
+  assert.notEqual(out.columns, input);
+});

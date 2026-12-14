@@ -21,6 +21,7 @@ export function fetchJSON(url) {
 export const loadIndex = () => fetchJSON("data/build/index.json");
 export const loadElection = (file) => fetchJSON("data/build/" + file);
 export const loadTrends = () => fetchJSON("data/build/federal/trends.json");
+export const loadStateTrends = (slug) => fetchJSON(`data/build/states/${slug}/trends.json`);
 export const loadSuccessors = () => fetchJSON("data/successors.json").catch(() => ({ successors: [] }));
 
 /** Successor entries that apply when comparing an older election with a newer one. */
@@ -222,4 +223,42 @@ export function compareElections(level, nowRows, beforeRows, mode = "group") {
     if (changedHands(row, prev)) changed.push({ row, prev, from: seatParty(prev), to: seatParty(row), fromGroup: seatGroup(prev), toGroup: seatGroup(row) });
   }
   return { delta, changed, pairs, comparable, nowSeats: nowRows.length, beforeSeats: beforeRows.length };
+}
+
+/**
+ * Compare the selected election with another one, in either direction.
+ *
+ * Everything chronological is resolved from the older to the newer election:
+ * successor labels are applied to the older rows, and each changed seat reports
+ * `from` (older winner) and `to` (newer winner). Everything the interface hangs
+ * on the selected election is expressed in the selected election's own terms:
+ * `delta` is selected-minus-other and lines up with the selected election's
+ * bars, and `changed[].row` / `pairs` keys are the selected election's seats
+ * (`prev` is the matching seat in the other election).
+ */
+export function compareSelected(level, selectedRows, otherRows, mode, { selectedYear, otherYear, successors = [], useSuccessors = true }) {
+  const selectedIsNewer = selectedYear > otherYear;
+  const olderRows = selectedIsNewer ? otherRows : selectedRows;
+  const newerRows = selectedIsNewer ? selectedRows : otherRows;
+  const relabel = mode === "group" && useSuccessors && successors.length > 0;
+  const olderUsed = relabel ? applySuccessors(olderRows, successors) : olderRows;
+  const chrono = compareElections(level, newerRows, olderUsed, mode);
+
+  let delta = chrono.delta;
+  if (!selectedIsNewer) {
+    // Express the counts in the selected (older) election's labels so they match its bars.
+    const reversed = successors.map((s) => ({ ...s, from: s.to, to: s.from }));
+    const newerInOlderLabels = relabel ? applySuccessors(newerRows, reversed) : newerRows;
+    const swapped = compareElections(level, newerInOlderLabels, olderRows, mode).delta;
+    delta = new Map([...swapped].map(([key, d]) => [key, { now: d.before, before: d.now, diff: -d.diff }]));
+  }
+
+  const original = new Map(olderUsed.map((row, i) => [row, olderRows[i]]));
+  const pairs = new Map();
+  for (const [newerRow, olderRow] of chrono.pairs) {
+    if (selectedIsNewer) pairs.set(newerRow, olderRow);
+    else pairs.set(original.get(olderRow) || olderRow, newerRow);
+  }
+  const changed = chrono.changed.map((c) => (selectedIsNewer ? c : { ...c, row: original.get(c.prev) || c.prev, prev: c.row }));
+  return { delta, changed, pairs, comparable: chrono.comparable, nowSeats: selectedRows.length, beforeSeats: otherRows.length };
 }

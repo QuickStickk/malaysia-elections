@@ -8,7 +8,7 @@
   "sourceUrl": null,
   "rows": [
     {
-      "id": "NO. 1",
+      "id": "row-137",
       "code": "NO. 1",
       "name": "JELAI",
       "state": "PAHANG",
@@ -42,7 +42,7 @@
       "auditFlags": []
     },
     {
-      "id": "NO. 2",
+      "id": "row-138",
       "code": "NO. 2",
       "name": "KUALA LIPIS",
       "state": "PAHANG",
@@ -82,7 +82,7 @@
       "auditFlags": []
     },
     {
-      "id": "NO. 3",
+      "id": "row-139",
       "code": "NO. 3",
       "name": "TANJONG BESAR",
       "state": "PAHANG",
@@ -116,7 +116,7 @@
       "auditFlags": []
     },
     {
-      "id": "NO. 4",
+      "id": "row-140",
       "code": "NO. 4",
       "name": "JERANTUT",
       "state": "PAHANG",
@@ -150,7 +150,7 @@
       "auditFlags": []
     },
     {
-      "id": "NO. 5",
+      "id": "row-141",
       "code": "NO. 5",
       "name": "CAMERON HIGHLANDS",
       "state": "PAHANG",
@@ -158,7 +158,7 @@
       "parentName": "RAUB",
       "winner": "INDEPENDENT",
       "group": "INDEPENDENT",
-      "winnerCandidate": "YONG HONG CHONG",
+      "winnerCandidate": "",
       "winnerParty": "Independent",
       "majority": 66,
       "turnout": 75.88,
@@ -187,10 +187,17 @@
         }
       ],
       "year": 1959,
-      "auditFlags": []
+      "auditFlags": [
+        {
+          "type": "winner_candidate_unresolved",
+          "reason": "ambiguous",
+          "sourceWinner": "INDEPENDENT",
+          "candidateCount": 3
+        }
+      ]
     },
     {
-      "id": "NO. 6",
+      "id": "row-142",
       "code": "NO. 6",
       "name": "DONG",
       "state": "PAHANG",
@@ -224,7 +231,7 @@
       "auditFlags": []
     },
     {
-      "id": "NO. 7",
+      "id": "row-143",
       "code": "NO. 7",
       "name": "BANDAR RAUB",
       "state": "PAHANG",
@@ -264,7 +271,7 @@
       "auditFlags": []
     },
     {
-      "id": "NO. 8",
+      "id": "row-144",
       "code": "NO. 8",
       "name": "TRAS",
       "state": "PAHANG",
@@ -304,7 +311,7 @@
       "auditFlags": []
     },
     {
-      "id": "NO. 9",
+      "id": "row-145",
       "code": "NO. 9",
       "name": "SABAI",
       "state": "PAHANG",
@@ -338,7 +345,7 @@
       "auditFlags": []
     },
     {
-      "id": "NO. 10",
+      "id": "row-146",
       "code": "NO. 10",
       "name": "BANDAR BENTONG",
       "state": "PAHANG",
@@ -366,7 +373,7 @@
       "auditFlags": []
     },
     {
-      "id": "NO. 11",
+      "id": "row-147",
       "code": "NO. 11",
       "name": "BENUS",
       "state": "PAHANG",
@@ -406,7 +413,7 @@
       "auditFlags": []
     },
     {
-      "id": "NO. 12",
+      "id": "row-148",
       "code": "NO. 12",
       "name": "MENTAKAB",
       "state": "PAHANG",
@@ -446,7 +453,7 @@
       "auditFlags": []
     },
     {
-      "id": "NO. 13",
+      "id": "row-149",
       "code": "NO. 13",
       "name": "CHENOR",
       "state": "PAHANG",
@@ -486,7 +493,7 @@
       "auditFlags": []
     },
     {
-      "id": "NO. 14",
+      "id": "row-150",
       "code": "NO. 14",
       "name": "TRIANG",
       "state": "PAHANG",
@@ -526,7 +533,7 @@
       "auditFlags": []
     },
     {
-      "id": "NO. 15",
+      "id": "row-151",
       "code": "NO. 15",
       "name": "KUALA SEMANTAN",
       "state": "PAHANG",
@@ -566,7 +573,7 @@
       "auditFlags": []
     },
     {
-      "id": "NO. 16",
+      "id": "row-152",
       "code": "NO. 16",
       "name": "JENDERAK",
       "state": "PAHANG",
@@ -600,7 +607,7 @@
       "auditFlags": []
     },
     {
-      "id": "NO. 17",
+      "id": "row-153",
       "code": "NO. 17",
       "name": "SANGGANG",
       "state": "PAHANG",
@@ -640,7 +647,7 @@
       "auditFlags": []
     },
     {
-      "id": "NO. 18",
+      "id": "row-154",
       "code": "NO. 18",
       "name": "TANAH PUTEH",
       "state": "PAHANG",
@@ -674,7 +681,7 @@
       "auditFlags": []
     },
     {
-      "id": "NO. 19",
+      "id": "row-155",
       "code": "NO. 19",
       "name": "TELOK SISEK",
       "state": "PAHANG",
@@ -708,7 +715,7 @@
       "auditFlags": []
     },
     {
-      "id": "NO. 20",
+      "id": "row-156",
       "code": "NO. 20",
       "name": "BESERAH",
       "state": "PAHANG",
@@ -742,7 +749,7 @@
       "auditFlags": []
     },
     {
-      "id": "NO. 21",
+      "id": "row-157",
       "code": "NO. 21",
       "name": "ULU KUANTAN",
       "state": "PAHANG",
@@ -782,7 +789,7 @@
       "auditFlags": []
     },
     {
-      "id": "NO. 22",
+      "id": "row-158",
       "code": "NO. 22",
       "name": "KUALA PAHANG",
       "state": "PAHANG",
@@ -822,7 +829,7 @@
       "auditFlags": []
     },
     {
-      "id": "NO. 23",
+      "id": "row-159",
       "code": "NO. 23",
       "name": "PAHANG TUA",
       "state": "PAHANG",
@@ -862,7 +869,7 @@
       "auditFlags": []
     },
     {
-      "id": "NO. 24",
+      "id": "row-160",
       "code": "NO. 24",
       "name": "ROMPIN",
       "state": "PAHANG",
