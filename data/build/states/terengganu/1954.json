@@ -1,0 +1,551 @@
+{
+  "schemaVersion": 1,
+  "level": "state",
+  "state": "Terengganu",
+  "year": 1954,
+  "source": "Tindak Malaysia — HISTORICAL-ELECTION-RESULTS",
+  "sourceFile": "source/1954-terengganu.csv",
+  "sourceUrl": null,
+  "rows": [
+    {
+      "id": "A.",
+      "code": "A.",
+      "name": "KUALA BESUT",
+      "state": "TRENGGANU",
+      "parentCode": "",
+      "parentName": "",
+      "winner": "ALLIANCE - UMNO",
+      "group": "ALLIANCE",
+      "winnerCandidate": "CHE' ABUL AZIZ BIN HUSSAIN, J.P",
+      "winnerParty": "UMNO",
+      "majority": 2778,
+      "turnout": 100,
+      "electorate": 5457,
+      "validVotes": 5278,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "CHE' ABUL AZIZ BIN HUSSAIN, J.P",
+          "party": "UMNO",
+          "votes": 3876,
+          "coalition": "ALLIANCE",
+          "sourcePartyLabel": "UMNO"
+        },
+        {
+          "name": "WAN ALI BIN JUSOH",
+          "party": "NEGARA",
+          "votes": 1098,
+          "sourcePartyLabel": "NEGARA"
+        },
+        {
+          "name": "TENGKU LELA SEGARA, J.P.",
+          "party": "Independent",
+          "votes": 304,
+          "sourcePartyLabel": "INDEPENDENT - CUP"
+        }
+      ],
+      "year": 1954,
+      "auditFlags": []
+    },
+    {
+      "id": "B.",
+      "code": "B.",
+      "name": "ULU BESUT",
+      "state": "TRENGGANU",
+      "parentCode": "",
+      "parentName": "",
+      "winner": "ALLIANCE - UMNO",
+      "group": "ALLIANCE",
+      "winnerCandidate": "CHE ZAINAL ABIDIN BIN MOHD. AMIN",
+      "winnerParty": "UMNO",
+      "majority": null,
+      "turnout": null,
+      "electorate": null,
+      "validVotes": null,
+      "uncontested": true,
+      "candidates": [
+        {
+          "name": "CHE ZAINAL ABIDIN BIN MOHD. AMIN",
+          "party": "UMNO",
+          "votes": null,
+          "coalition": "ALLIANCE",
+          "sourcePartyLabel": "UMNO"
+        }
+      ],
+      "year": 1954,
+      "auditFlags": []
+    },
+    {
+      "id": "C.",
+      "code": "C.",
+      "name": "SETIU",
+      "state": "TRENGGANU",
+      "parentCode": "",
+      "parentName": "",
+      "winner": "ALLIANCE - UMNO",
+      "group": "ALLIANCE",
+      "winnerCandidate": "CHE ISMAIL BIN YUSOF",
+      "winnerParty": "UMNO",
+      "majority": 4373,
+      "turnout": 74.77,
+      "electorate": 6876,
+      "validVotes": 4740,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "CHE ISMAIL BIN YUSOF",
+          "party": "UMNO",
+          "votes": 4501,
+          "coalition": "ALLIANCE",
+          "sourcePartyLabel": "UMNO"
+        },
+        {
+          "name": "CHE MOHAMED SALLEH BIN AHMAD",
+          "party": "NEGARA",
+          "votes": 128,
+          "sourcePartyLabel": "NEGARA"
+        },
+        {
+          "name": "CHE YUSOF BIN IDRIS",
+          "party": "Independent",
+          "votes": 111,
+          "sourcePartyLabel": "INDEPENDENT - HOE"
+        }
+      ],
+      "year": 1954,
+      "auditFlags": []
+    },
+    {
+      "id": "D.",
+      "code": "D.",
+      "name": "BANDAR KUALA TRENGGANU",
+      "state": "TRENGGANU",
+      "parentCode": "",
+      "parentName": "",
+      "winner": "ALLIANCE - UMNO",
+      "group": "ALLIANCE",
+      "winnerCandidate": "MAIDIN BIN MOHAMED IBRAHIM",
+      "winnerParty": "UMNO",
+      "majority": 837,
+      "turnout": 99.53,
+      "electorate": 2981,
+      "validVotes": 2907,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "MAIDIN BIN MOHAMED IBRAHIM",
+          "party": "UMNO",
+          "votes": 1872,
+          "coalition": "ALLIANCE",
+          "sourcePartyLabel": "UMNO"
+        },
+        {
+          "name": "SULAIMAN BIN ALI",
+          "party": "NEGARA",
+          "votes": 1035,
+          "sourcePartyLabel": "NEGARA"
+        }
+      ],
+      "year": 1954,
+      "auditFlags": []
+    },
+    {
+      "id": "E.",
+      "code": "E.",
+      "name": "LADANG",
+      "state": "TRENGGANU",
+      "parentCode": "",
+      "parentName": "",
+      "winner": "ALLIANCE - UMNO",
+      "group": "ALLIANCE",
+      "winnerCandidate": "CHE MUDA ABDULLAH",
+      "winnerParty": "UMNO",
+      "majority": 31,
+      "turnout": 95.97,
+      "electorate": 3374,
+      "validVotes": 3055,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "CHE MUDA ABDULLAH",
+          "party": "UMNO",
+          "votes": 1543,
+          "coalition": "ALLIANCE",
+          "sourcePartyLabel": "UMNO"
+        },
+        {
+          "name": "MOHD. ALI BIN HAJI AWANG OMAR",
+          "party": "NEGARA",
+          "votes": 1512,
+          "sourcePartyLabel": "NEGARA"
+        }
+      ],
+      "year": 1954,
+      "auditFlags": []
+    },
+    {
+      "id": "F.",
+      "code": "F.",
+      "name": "BUKIT BESAR",
+      "state": "TRENGGANU",
+      "parentCode": "",
+      "parentName": "",
+      "winner": "ALLIANCE - UMNO",
+      "group": "ALLIANCE",
+      "winnerCandidate": "WAN IBRAHIM BIN ALI",
+      "winnerParty": "UMNO",
+      "majority": 3159,
+      "turnout": 100,
+      "electorate": 4833,
+      "validVotes": 4657,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "WAN IBRAHIM BIN ALI",
+          "party": "UMNO",
+          "votes": 3908,
+          "coalition": "ALLIANCE",
+          "sourcePartyLabel": "UMNO"
+        },
+        {
+          "name": "CHE AWANG IBRAHIM BIN MOHAMED",
+          "party": "NEGARA",
+          "votes": 749,
+          "sourcePartyLabel": "NEGARA"
+        }
+      ],
+      "year": 1954,
+      "auditFlags": []
+    },
+    {
+      "id": "G.",
+      "code": "G.",
+      "name": "KUALA TRENGGANU UTARA",
+      "state": "TRENGGANU",
+      "parentCode": "",
+      "parentName": "",
+      "winner": "ALLIANCE - UMNO",
+      "group": "ALLIANCE",
+      "winnerCandidate": "CHE IBRAHIM FIKRI BIN MUHAMMAD",
+      "winnerParty": "UMNO",
+      "majority": 6017,
+      "turnout": 86.31,
+      "electorate": 10826,
+      "validVotes": 9089,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "CHE IBRAHIM FIKRI BIN MUHAMMAD",
+          "party": "UMNO",
+          "votes": 7553,
+          "coalition": "ALLIANCE",
+          "sourcePartyLabel": "UMNO"
+        },
+        {
+          "name": "HAJI ABAS BIN HAJI MUHAMMAD",
+          "party": "NEGARA",
+          "votes": 1536,
+          "sourcePartyLabel": "NEGARA"
+        }
+      ],
+      "year": 1954,
+      "auditFlags": []
+    },
+    {
+      "id": "H.",
+      "code": "H.",
+      "name": "KUALA TRENGGANU BARAT",
+      "state": "TRENGGANU",
+      "parentCode": "",
+      "parentName": "",
+      "winner": "ALLIANCE - UMNO",
+      "group": "ALLIANCE",
+      "winnerCandidate": "MOHAMED SAID BIN ABDULLAH",
+      "winnerParty": "UMNO",
+      "majority": 4926,
+      "turnout": 62.27,
+      "electorate": 9304,
+      "validVotes": 5696,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "MOHAMED SAID BIN ABDULLAH",
+          "party": "UMNO",
+          "votes": 5311,
+          "coalition": "ALLIANCE",
+          "sourcePartyLabel": "UMNO"
+        },
+        {
+          "name": "MOHAMED TAIB BIN HAJI ISMAIL",
+          "party": "NEGARA",
+          "votes": 385,
+          "sourcePartyLabel": "NEGARA"
+        }
+      ],
+      "year": 1954,
+      "auditFlags": []
+    },
+    {
+      "id": "J.",
+      "code": "J.",
+      "name": "KUALA TRENGGANU TENGAH",
+      "state": "TRENGGANU",
+      "parentCode": "",
+      "parentName": "",
+      "winner": "ALLIANCE - UMNO",
+      "group": "ALLIANCE",
+      "winnerCandidate": "CHE NGAH BIN HAJI ISMAIL",
+      "winnerParty": "UMNO",
+      "majority": 2729,
+      "turnout": 99.7,
+      "electorate": 3614,
+      "validVotes": 3493,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "CHE NGAH BIN HAJI ISMAIL",
+          "party": "UMNO",
+          "votes": 3111,
+          "coalition": "ALLIANCE",
+          "sourcePartyLabel": "UMNO"
+        },
+        {
+          "name": "WAN DAUD BIN HAJI WAN MAHMUD",
+          "party": "NEGARA",
+          "votes": 382,
+          "sourcePartyLabel": "NEGARA"
+        }
+      ],
+      "year": 1954,
+      "auditFlags": []
+    },
+    {
+      "id": "K.",
+      "code": "K.",
+      "name": "KUALA TRENGGANU SELATAN",
+      "state": "TRENGGANU",
+      "parentCode": "",
+      "parentName": "",
+      "winner": "ALLIANCE - UMNO",
+      "group": "ALLIANCE",
+      "winnerCandidate": "CHE ABDULLAH BIN ABDUL RAHMAN",
+      "winnerParty": "UMNO",
+      "majority": 3519,
+      "turnout": 100,
+      "electorate": 4841,
+      "validVotes": 4345,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "CHE ABDULLAH BIN ABDUL RAHMAN",
+          "party": "UMNO",
+          "votes": 3932,
+          "coalition": "ALLIANCE",
+          "sourcePartyLabel": "UMNO"
+        },
+        {
+          "name": "HAJI ALI BIN OMAR (DATO' BENTARA MUDA)",
+          "party": "Independent",
+          "votes": 413,
+          "sourcePartyLabel": "INDEPENDENT - BOTTLE"
+        }
+      ],
+      "year": 1954,
+      "auditFlags": []
+    },
+    {
+      "id": "L.",
+      "code": "L.",
+      "name": "ULU TRENGGANU",
+      "state": "TRENGGANU",
+      "parentCode": "",
+      "parentName": "",
+      "winner": "ALLIANCE - UMNO",
+      "group": "ALLIANCE",
+      "winnerCandidate": "CHE STIA BIN ABU BAKAR",
+      "winnerParty": "UMNO",
+      "majority": 1269,
+      "turnout": 92.96,
+      "electorate": 9245,
+      "validVotes": 7949,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "CHE STIA BIN ABU BAKAR",
+          "party": "UMNO",
+          "votes": 3578,
+          "coalition": "ALLIANCE",
+          "sourcePartyLabel": "UMNO"
+        },
+        {
+          "name": "CHE' MOHAMED BIN GHAIRAH",
+          "party": "NEGARA",
+          "votes": 81,
+          "sourcePartyLabel": "NEGARA"
+        },
+        {
+          "name": "CHE' ABDUL RAHMAN BIN KASSIM",
+          "party": "UMNO",
+          "votes": 2309,
+          "sourcePartyLabel": "UMNO"
+        },
+        {
+          "name": "CHE' ABDULLAH BIN IBRAHIM",
+          "party": "Independent",
+          "votes": 134,
+          "sourcePartyLabel": "INDEPENDENT - BICYCLE"
+        },
+        {
+          "name": "CHE' GHAZALI BIN MUDA",
+          "party": "Independent",
+          "votes": 270,
+          "sourcePartyLabel": "INDEPENDENT - CUP"
+        },
+        {
+          "name": "CHE' HARUN BIN PILUS",
+          "party": "Independent",
+          "votes": 479,
+          "sourcePartyLabel": "INDEPENDENT - MOTOR CAR"
+        },
+        {
+          "name": "CHE' OTHMAN BIN ISMAIL",
+          "party": "Independent",
+          "votes": 1098,
+          "sourcePartyLabel": "INDEPENDENT - HOE"
+        }
+      ],
+      "year": 1954,
+      "auditFlags": []
+    },
+    {
+      "id": "M.",
+      "code": "M.",
+      "name": "MARANG",
+      "state": "TRENGGANU",
+      "parentCode": "",
+      "parentName": "",
+      "winner": "ALLIANCE - UMNO",
+      "group": "ALLIANCE",
+      "winnerCandidate": "NORDIN BIN HAJI MOHAMAD",
+      "winnerParty": "UMNO",
+      "majority": 4282,
+      "turnout": 99.38,
+      "electorate": 4992,
+      "validVotes": 4594,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "NORDIN BIN HAJI MOHAMAD",
+          "party": "UMNO",
+          "votes": 4438,
+          "coalition": "ALLIANCE",
+          "sourcePartyLabel": "UMNO"
+        },
+        {
+          "name": "CHE ABDULLAH BIN AWANG",
+          "party": "Independent",
+          "votes": 156,
+          "sourcePartyLabel": "INDEPENDENT - MOTOR CAR"
+        }
+      ],
+      "year": 1954,
+      "auditFlags": []
+    },
+    {
+      "id": "N.",
+      "code": "N.",
+      "name": "DUNGUN",
+      "state": "TRENGGANU",
+      "parentCode": "",
+      "parentName": "",
+      "winner": "ALLIANCE - UMNO",
+      "group": "ALLIANCE",
+      "winnerCandidate": "MOHAMED TAIB SABRI BIN ABU BAKAR",
+      "winnerParty": "UMNO",
+      "majority": 5224,
+      "turnout": 99.76,
+      "electorate": 7212,
+      "validVotes": 6994,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "MOHAMED TAIB SABRI BIN ABU BAKAR",
+          "party": "UMNO",
+          "votes": 6109,
+          "coalition": "ALLIANCE",
+          "sourcePartyLabel": "UMNO"
+        },
+        {
+          "name": "ABU BAKAR BIN M. SALLEH",
+          "party": "NEGARA",
+          "votes": 885,
+          "sourcePartyLabel": "NEGARA"
+        }
+      ],
+      "year": 1954,
+      "auditFlags": []
+    },
+    {
+      "id": "O.",
+      "code": "O.",
+      "name": "PAKA AND KEMAMAN UTARA",
+      "state": "TRENGGANU",
+      "parentCode": "",
+      "parentName": "",
+      "winner": "ALLIANCE - UMNO",
+      "group": "ALLIANCE",
+      "winnerCandidate": "MOHAMED TAHA BIN EMBONG",
+      "winnerParty": "UMNO",
+      "majority": null,
+      "turnout": null,
+      "electorate": null,
+      "validVotes": null,
+      "uncontested": true,
+      "candidates": [
+        {
+          "name": "MOHAMED TAHA BIN EMBONG",
+          "party": "UMNO",
+          "votes": null,
+          "coalition": "ALLIANCE",
+          "sourcePartyLabel": "UMNO"
+        }
+      ],
+      "year": 1954,
+      "auditFlags": []
+    },
+    {
+      "id": "P.",
+      "code": "P.",
+      "name": "KEMAMAN SELATAN",
+      "state": "TRENGGANU",
+      "parentCode": "",
+      "parentName": "",
+      "winner": "ALLIANCE - UMNO",
+      "group": "ALLIANCE",
+      "winnerCandidate": "WAN YAHYA BIN HAJI WAN MOHAMED",
+      "winnerParty": "UMNO",
+      "majority": 3403,
+      "turnout": 100,
+      "electorate": 5828,
+      "validVotes": 5633,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "WAN YAHYA BIN HAJI WAN MOHAMED",
+          "party": "UMNO",
+          "votes": 4518,
+          "coalition": "ALLIANCE",
+          "sourcePartyLabel": "UMNO"
+        },
+        {
+          "name": "SYED AGIL BIN MAHUSAIN",
+          "party": "Independent",
+          "votes": 1115,
+          "sourcePartyLabel": "INDEPENDENT - SAW"
+        }
+      ],
+      "year": 1954,
+      "auditFlags": []
+    }
+  ]
+}

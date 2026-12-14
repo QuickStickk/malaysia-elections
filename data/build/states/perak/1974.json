@@ -1,0 +1,1703 @@
+{
+  "schemaVersion": 1,
+  "level": "state",
+  "state": "Perak",
+  "year": 1974,
+  "source": "Tindak Malaysia — HISTORICAL-ELECTION-RESULTS",
+  "sourceFile": "source/1974.csv",
+  "sourceUrl": null,
+  "rows": [
+    {
+      "id": "N.1",
+      "code": "N.1",
+      "name": "TEMENGOR",
+      "state": "PERAK",
+      "parentCode": "P.44",
+      "parentName": "GERIK",
+      "winner": "BN - UMNO",
+      "group": "BN",
+      "winnerCandidate": "WAN MOHAMED BIN WAN TEH",
+      "winnerParty": "UMNO",
+      "majority": null,
+      "turnout": null,
+      "electorate": 7690,
+      "validVotes": null,
+      "uncontested": true,
+      "candidates": [
+        {
+          "name": "WAN MOHAMED BIN WAN TEH",
+          "party": "UMNO",
+          "votes": null,
+          "coalition": "BN",
+          "sourcePartyLabel": "UMNO"
+        }
+      ],
+      "year": 1974,
+      "auditFlags": []
+    },
+    {
+      "id": "N.2",
+      "code": "N.2",
+      "name": "KENERING",
+      "state": "PERAK",
+      "parentCode": "P.44",
+      "parentName": "GERIK",
+      "winner": "BN - UMNO",
+      "group": "BN",
+      "winnerCandidate": "TAN SRI MOHAMAD GHAZALI BIN JAWI",
+      "winnerParty": "UMNO",
+      "majority": 5218,
+      "turnout": 80.14,
+      "electorate": 9590,
+      "validVotes": 7520,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "TAN SRI MOHAMAD GHAZALI BIN JAWI",
+          "party": "UMNO",
+          "votes": 6369,
+          "coalition": "BN",
+          "sourcePartyLabel": "UMNO"
+        },
+        {
+          "name": "ZAHARAH BINTI IBRAHIM",
+          "party": "DAP",
+          "votes": 1151,
+          "sourcePartyLabel": "DAP"
+        }
+      ],
+      "year": 1974,
+      "auditFlags": []
+    },
+    {
+      "id": "N.3",
+      "code": "N.3",
+      "name": "SELAMA",
+      "state": "PERAK",
+      "parentCode": "P.45",
+      "parentName": "LARUT",
+      "winner": "BN - UMNO",
+      "group": "BN",
+      "winnerCandidate": "ABDUL AZIZ BIN HAJI AMAD",
+      "winnerParty": "UMNO",
+      "majority": 2040,
+      "turnout": 72.36,
+      "electorate": 9757,
+      "validVotes": 6786,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "ABDUL AZIZ BIN HAJI AMAD",
+          "party": "UMNO",
+          "votes": 4413,
+          "coalition": "BN",
+          "sourcePartyLabel": "UMNO"
+        },
+        {
+          "name": "HJ. MOHAMAD ADNAN BIN HJ. MOHAMAD ARIFFIN",
+          "party": "Independent",
+          "votes": 2373,
+          "sourcePartyLabel": "INDEPENDENT - AEROPLANE"
+        }
+      ],
+      "year": 1974,
+      "auditFlags": []
+    },
+    {
+      "id": "N.4",
+      "code": "N.4",
+      "name": "BATU KURAU",
+      "state": "PERAK",
+      "parentCode": "P.45",
+      "parentName": "LARUT",
+      "winner": "BN - UMNO",
+      "group": "BN",
+      "winnerCandidate": "TAJUDIN BIN ALI",
+      "winnerParty": "UMNO",
+      "majority": 5352,
+      "turnout": 76.25,
+      "electorate": 11257,
+      "validVotes": 8118,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "TAJUDIN BIN ALI",
+          "party": "UMNO",
+          "votes": 6735,
+          "coalition": "BN",
+          "sourcePartyLabel": "UMNO"
+        },
+        {
+          "name": "ABDUL RAHMAN BIN LEMBUT",
+          "party": "KITA",
+          "votes": 1383,
+          "sourcePartyLabel": "KITA"
+        }
+      ],
+      "year": 1974,
+      "auditFlags": []
+    },
+    {
+      "id": "N.5",
+      "code": "N.5",
+      "name": "SIMPANG LIMA",
+      "state": "PERAK",
+      "parentCode": "P.46",
+      "parentName": "PARIT BUNTAR",
+      "winner": "BN - UMNO",
+      "group": "BN",
+      "winnerCandidate": "ISMAIL ABDUL RAUF",
+      "winnerParty": "UMNO",
+      "majority": 1652,
+      "turnout": 72.66,
+      "electorate": 15306,
+      "validVotes": 10298,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "ISMAIL ABDUL RAUF",
+          "party": "UMNO",
+          "votes": 5975,
+          "coalition": "BN",
+          "sourcePartyLabel": "UMNO"
+        },
+        {
+          "name": "KADIR BIN HAJI IDRIS",
+          "party": "Independent",
+          "votes": 4323,
+          "sourcePartyLabel": "INDEPENDENT - KEY"
+        }
+      ],
+      "year": 1974,
+      "auditFlags": []
+    },
+    {
+      "id": "N.6",
+      "code": "N.6",
+      "name": "KUALA KURAU",
+      "state": "PERAK",
+      "parentCode": "P.46",
+      "parentName": "PARIT BUNTAR",
+      "winner": "BN - UMNO",
+      "group": "BN",
+      "winnerCandidate": "ZAKARIA JOHOR ALI",
+      "winnerParty": "UMNO",
+      "majority": 1913,
+      "turnout": 73.87,
+      "electorate": 17470,
+      "validVotes": 11951,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "ZAKARIA JOHOR ALI",
+          "party": "UMNO",
+          "votes": 6932,
+          "coalition": "BN",
+          "sourcePartyLabel": "UMNO"
+        },
+        {
+          "name": "SEMANGUM @ SUAIB BIN HARUN",
+          "party": "Independent",
+          "votes": 5019,
+          "sourcePartyLabel": "INDEPENDENT - BUS"
+        }
+      ],
+      "year": 1974,
+      "auditFlags": []
+    },
+    {
+      "id": "N.7",
+      "code": "N.7",
+      "name": "ALOR PONGSU",
+      "state": "PERAK",
+      "parentCode": "P.47",
+      "parentName": "BAGAN SERAI",
+      "winner": "BN - UMNO",
+      "group": "BN",
+      "winnerCandidate": "MASUD BIN UNTOI",
+      "winnerParty": "UMNO",
+      "majority": null,
+      "turnout": null,
+      "electorate": 17997,
+      "validVotes": null,
+      "uncontested": true,
+      "candidates": [
+        {
+          "name": "MASUD BIN UNTOI",
+          "party": "UMNO",
+          "votes": null,
+          "coalition": "BN",
+          "sourcePartyLabel": "UMNO"
+        }
+      ],
+      "year": 1974,
+      "auditFlags": []
+    },
+    {
+      "id": "N.8",
+      "code": "N.8",
+      "name": "GUNONG SEMANGGOL",
+      "state": "PERAK",
+      "parentCode": "P.47",
+      "parentName": "BAGAN SERAI",
+      "winner": "BN - PAS",
+      "group": "BN",
+      "winnerCandidate": "BAHARUDDIN BIN HJ. LATIF",
+      "winnerParty": "PAS",
+      "majority": null,
+      "turnout": null,
+      "electorate": 13120,
+      "validVotes": null,
+      "uncontested": true,
+      "candidates": [
+        {
+          "name": "BAHARUDDIN BIN HJ. LATIF",
+          "party": "PAS",
+          "votes": null,
+          "coalition": "BN",
+          "sourcePartyLabel": "PAS"
+        }
+      ],
+      "year": 1974,
+      "auditFlags": []
+    },
+    {
+      "id": "N.9",
+      "code": "N.9",
+      "name": "LINTANG",
+      "state": "PERAK",
+      "parentCode": "P.48",
+      "parentName": "SUNGAI SIPUT",
+      "winner": "BN - UMNO",
+      "group": "BN",
+      "winnerCandidate": "MOHAMAED BASHIR H. M. BAHARI",
+      "winnerParty": "UMNO",
+      "majority": 4073,
+      "turnout": 75.53,
+      "electorate": 11153,
+      "validVotes": 8204,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "MOHAMAED BASHIR H. M. BAHARI",
+          "party": "UMNO",
+          "votes": 6042,
+          "coalition": "BN",
+          "sourcePartyLabel": "UMNO"
+        },
+        {
+          "name": "M. MANIAM",
+          "party": "PEKEMAS",
+          "votes": 193,
+          "sourcePartyLabel": "PEKEMAS"
+        },
+        {
+          "name": "ZAINUDDIN BIN ITAM ABDUL SAMAD",
+          "party": "DAP",
+          "votes": 1969,
+          "sourcePartyLabel": "DAP"
+        }
+      ],
+      "year": 1974,
+      "auditFlags": []
+    },
+    {
+      "id": "N.10",
+      "code": "N.10",
+      "name": "JALONG",
+      "state": "PERAK",
+      "parentCode": "P.48",
+      "parentName": "SUNGAI SIPUT",
+      "winner": "DAP",
+      "group": "DAP",
+      "winnerCandidate": "NGAN SIONG HING",
+      "winnerParty": "DAP",
+      "majority": 3275,
+      "turnout": 79.58,
+      "electorate": 13183,
+      "validVotes": 10093,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "SOO HOW YIN",
+          "party": "PPP",
+          "votes": 3029,
+          "coalition": "BN",
+          "sourcePartyLabel": "PPP"
+        },
+        {
+          "name": "NGAN SIONG HING",
+          "party": "DAP",
+          "votes": 6304,
+          "sourcePartyLabel": "DAP"
+        },
+        {
+          "name": "BALAKRISHNAN S/O KANNAN",
+          "party": "Independent",
+          "votes": 439,
+          "sourcePartyLabel": "INDEPENDENT - BICYCLE"
+        },
+        {
+          "name": "R. C. M. RAYAN",
+          "party": "Independent",
+          "votes": 321,
+          "sourcePartyLabel": "INDEPENDENT - CANDLE"
+        }
+      ],
+      "year": 1974,
+      "auditFlags": []
+    },
+    {
+      "id": "N.11",
+      "code": "N.11",
+      "name": "KAMUNTING",
+      "state": "PERAK",
+      "parentCode": "P.49",
+      "parentName": "TAIPING",
+      "winner": "BN - MCA",
+      "group": "BN",
+      "winnerCandidate": "CHEONG KIM FOONG",
+      "winnerParty": "MCA",
+      "majority": 3478,
+      "turnout": 73.85,
+      "electorate": 12745,
+      "validVotes": 8816,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "CHEONG KIM FOONG",
+          "party": "MCA",
+          "votes": 5868,
+          "coalition": "BN",
+          "sourcePartyLabel": "MCA"
+        },
+        {
+          "name": "CHOE SOE LENG",
+          "party": "PEKEMAS",
+          "votes": 331,
+          "sourcePartyLabel": "PEKEMAS"
+        },
+        {
+          "name": "CHEROSE BIN HAJI ABUDLLAH",
+          "party": "DAP",
+          "votes": 2390,
+          "sourcePartyLabel": "DAP"
+        },
+        {
+          "name": "HAJI HARUN BIN MUSA",
+          "party": "Independent",
+          "votes": 227,
+          "sourcePartyLabel": "INDEPENDENT"
+        }
+      ],
+      "year": 1974,
+      "auditFlags": []
+    },
+    {
+      "id": "N.12",
+      "code": "N.12",
+      "name": "KELIAN PAUH",
+      "state": "PERAK",
+      "parentCode": "P.49",
+      "parentName": "TAIPING",
+      "winner": "DAP",
+      "group": "DAP",
+      "winnerCandidate": "LIM ENG CHUAN",
+      "winnerParty": "DAP",
+      "majority": 1772,
+      "turnout": 76.86,
+      "electorate": 23574,
+      "validVotes": 17591,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "HEW CHAI KEE",
+          "party": "MCA",
+          "votes": 7452,
+          "coalition": "BN",
+          "sourcePartyLabel": "MCA"
+        },
+        {
+          "name": "TAN KOK KONG",
+          "party": "PEKEMAS",
+          "votes": 632,
+          "sourcePartyLabel": "PEKEMAS"
+        },
+        {
+          "name": "LIM ENG CHUAN",
+          "party": "DAP",
+          "votes": 9224,
+          "sourcePartyLabel": "DAP"
+        },
+        {
+          "name": "NG HOE HUN",
+          "party": "Independent",
+          "votes": 283,
+          "sourcePartyLabel": "INDEPENDENT"
+        }
+      ],
+      "year": 1974,
+      "auditFlags": []
+    },
+    {
+      "id": "N.13",
+      "code": "N.13",
+      "name": "CHANGKAT JERING",
+      "state": "PERAK",
+      "parentCode": "P.50",
+      "parentName": "MATANG",
+      "winner": "BN - GERAKAN",
+      "group": "BN",
+      "winnerCandidate": "ANG CHIN WAH",
+      "winnerParty": "GERAKAN",
+      "majority": 3263,
+      "turnout": 72.39,
+      "electorate": 15014,
+      "validVotes": 10237,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "ANG CHIN WAH",
+          "party": "GERAKAN",
+          "votes": 5861,
+          "coalition": "BN",
+          "sourcePartyLabel": "GERAKAN"
+        },
+        {
+          "name": "CHEW CHONG LENG",
+          "party": "PEKEMAS",
+          "votes": 282,
+          "sourcePartyLabel": "PEKEMAS"
+        },
+        {
+          "name": "MOHD. FADLAN BIN YAHAYA",
+          "party": "DAP",
+          "votes": 2598,
+          "sourcePartyLabel": "DAP"
+        },
+        {
+          "name": "CHUAH CHONG HEE",
+          "party": "Independent",
+          "votes": 1496,
+          "sourcePartyLabel": "INDEPENDENT - CANDLE"
+        }
+      ],
+      "year": 1974,
+      "auditFlags": []
+    },
+    {
+      "id": "N.14",
+      "code": "N.14",
+      "name": "BUKIT GANTANG",
+      "state": "PERAK",
+      "parentCode": "P.50",
+      "parentName": "MATANG",
+      "winner": "BN - UMNO",
+      "group": "BN",
+      "winnerCandidate": "AHMAD BIN MANSOR",
+      "winnerParty": "UMNO",
+      "majority": 3348,
+      "turnout": 70.2,
+      "electorate": 11879,
+      "validVotes": 7925,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "AHMAD BIN MANSOR",
+          "party": "UMNO",
+          "votes": 4755,
+          "coalition": "BN",
+          "sourcePartyLabel": "UMNO"
+        },
+        {
+          "name": "KHAIRUDDIN BIN MAT YIT",
+          "party": "PEKEMAS",
+          "votes": 258,
+          "sourcePartyLabel": "PEKEMAS"
+        },
+        {
+          "name": "AHMAD BIN BAKAR",
+          "party": "DAP",
+          "votes": 1407,
+          "sourcePartyLabel": "DAP"
+        },
+        {
+          "name": "NG HOE SOON",
+          "party": "KITA",
+          "votes": 441,
+          "sourcePartyLabel": "KITA"
+        },
+        {
+          "name": "AHMAD BIDAWI B. HJ. IBRAHIM",
+          "party": "Independent",
+          "votes": 1064,
+          "sourcePartyLabel": "INDEPENDENT - BOOK"
+        }
+      ],
+      "year": 1974,
+      "auditFlags": []
+    },
+    {
+      "id": "N.15",
+      "code": "N.15",
+      "name": "LENGGONG",
+      "state": "PERAK",
+      "parentCode": "P.51",
+      "parentName": "PADANG RENGAS",
+      "winner": "BN - UMNO",
+      "group": "BN",
+      "winnerCandidate": "SUDIN BIN HAJI MAT PIAH",
+      "winnerParty": "UMNO",
+      "majority": 5787,
+      "turnout": 81.17,
+      "electorate": 11356,
+      "validVotes": 9085,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "SUDIN BIN HAJI MAT PIAH",
+          "party": "UMNO",
+          "votes": 7436,
+          "coalition": "BN",
+          "sourcePartyLabel": "UMNO"
+        },
+        {
+          "name": "FONG CHENG WEE",
+          "party": "DAP",
+          "votes": 1649,
+          "sourcePartyLabel": "DAP"
+        }
+      ],
+      "year": 1974,
+      "auditFlags": []
+    },
+    {
+      "id": "N.16",
+      "code": "N.16",
+      "name": "LUBOK MERBAU",
+      "state": "PERAK",
+      "parentCode": "P.51",
+      "parentName": "PADANG RENGAS",
+      "winner": "BN - PAS",
+      "group": "BN",
+      "winnerCandidate": "MOHAMED BIN HAJI JUNID",
+      "winnerParty": "PAS",
+      "majority": 5216,
+      "turnout": 74.24,
+      "electorate": 11339,
+      "validVotes": 8192,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "MOHAMED BIN HAJI JUNID",
+          "party": "PAS",
+          "votes": 6704,
+          "coalition": "BN",
+          "sourcePartyLabel": "PAS"
+        },
+        {
+          "name": "ABDUL KARIM BIN LAN",
+          "party": "DAP",
+          "votes": 1488,
+          "sourcePartyLabel": "DAP"
+        }
+      ],
+      "year": 1974,
+      "auditFlags": []
+    },
+    {
+      "id": "N.17",
+      "code": "N.17",
+      "name": "BUKIT CHANDAN",
+      "state": "PERAK",
+      "parentCode": "P.52",
+      "parentName": "KUALA KANGSAR",
+      "winner": "BN - UMNO",
+      "group": "BN",
+      "winnerCandidate": "HAJI AHMAD ZAINAL",
+      "winnerParty": "UMNO",
+      "majority": 2316,
+      "turnout": 68.42,
+      "electorate": 14305,
+      "validVotes": 9355,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "HAJI AHMAD ZAINAL",
+          "party": "UMNO",
+          "votes": 5424,
+          "coalition": "BN",
+          "sourcePartyLabel": "UMNO"
+        },
+        {
+          "name": "ABDUL RAFFOR BIN ABD. HAMID",
+          "party": "PEKEMAS",
+          "votes": 823,
+          "sourcePartyLabel": "PEKEMAS"
+        },
+        {
+          "name": "KUAN BOON HOOI",
+          "party": "DAP",
+          "votes": 3108,
+          "sourcePartyLabel": "DAP"
+        }
+      ],
+      "year": 1974,
+      "auditFlags": []
+    },
+    {
+      "id": "N.18",
+      "code": "N.18",
+      "name": "MANONG",
+      "state": "PERAK",
+      "parentCode": "P.52",
+      "parentName": "KUALA KANGSAR",
+      "winner": "BN - UMNO",
+      "group": "BN",
+      "winnerCandidate": "SHAFIE BIN MAT SAMAN",
+      "winnerParty": "UMNO",
+      "majority": 2764,
+      "turnout": 70.55,
+      "electorate": 7151,
+      "validVotes": 4728,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "SHAFIE BIN MAT SAMAN",
+          "party": "UMNO",
+          "votes": 3425,
+          "coalition": "BN",
+          "sourcePartyLabel": "UMNO"
+        },
+        {
+          "name": "HAJI FATHIL KHALID",
+          "party": "PEKEMAS",
+          "votes": 661,
+          "sourcePartyLabel": "PEKEMAS"
+        },
+        {
+          "name": "MOHAMAD NOOR BIN NASIR",
+          "party": "DAP",
+          "votes": 642,
+          "sourcePartyLabel": "DAP"
+        }
+      ],
+      "year": 1974,
+      "auditFlags": []
+    },
+    {
+      "id": "N.19",
+      "code": "N.19",
+      "name": "CHEMOR",
+      "state": "PERAK",
+      "parentCode": "P.53",
+      "parentName": "KINTA",
+      "winner": "BN - PPP",
+      "group": "BN",
+      "winnerCandidate": "YAP BOON EN",
+      "winnerParty": "PPP",
+      "majority": 555,
+      "turnout": 74.56,
+      "electorate": 24346,
+      "validVotes": 17484,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "YAP BOON EN",
+          "party": "PPP",
+          "votes": 7839,
+          "coalition": "BN",
+          "sourcePartyLabel": "PPP"
+        },
+        {
+          "name": "V. HARIKRISHNAN",
+          "party": "PEKEMAS",
+          "votes": 490,
+          "sourcePartyLabel": "PEKEMAS"
+        },
+        {
+          "name": "POON SOO HAR",
+          "party": "DAP",
+          "votes": 7284,
+          "sourcePartyLabel": "DAP"
+        },
+        {
+          "name": "SAMSUDIN BIN HARUN",
+          "party": "Independent",
+          "votes": 1339,
+          "sourcePartyLabel": "INDEPENDENT - BUS"
+        },
+        {
+          "name": "CHONG SIN CHAN",
+          "party": "Independent",
+          "votes": 532,
+          "sourcePartyLabel": "INDEPENDENT - KEY"
+        }
+      ],
+      "year": 1974,
+      "auditFlags": []
+    },
+    {
+      "id": "N.20",
+      "code": "N.20",
+      "name": "GOPENG",
+      "state": "PERAK",
+      "parentCode": "P.53",
+      "parentName": "KINTA",
+      "winner": "DAP",
+      "group": "DAP",
+      "winnerCandidate": "P. PATTO",
+      "winnerParty": "DAP",
+      "majority": 818,
+      "turnout": 79.26,
+      "electorate": 22317,
+      "validVotes": 16840,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "S. R. CHANDRAN",
+          "party": "PPP",
+          "votes": 6681,
+          "coalition": "BN",
+          "sourcePartyLabel": "PPP"
+        },
+        {
+          "name": "SHAHARUDDIN DAHALAN",
+          "party": "PEKEMAS",
+          "votes": 582,
+          "sourcePartyLabel": "PEKEMAS"
+        },
+        {
+          "name": "P. PATTO",
+          "party": "DAP",
+          "votes": 7499,
+          "sourcePartyLabel": "DAP"
+        },
+        {
+          "name": "CHOY CHOOI YOOI @ TSAI CHOOI YOOI",
+          "party": "Independent",
+          "votes": 1428,
+          "sourcePartyLabel": "INDEPENDENT - BICYCLE"
+        },
+        {
+          "name": "IBRAHIM BIN MOHAMED YUSOF",
+          "party": "Independent",
+          "votes": 650,
+          "sourcePartyLabel": "INDEPENDENT - KEY"
+        }
+      ],
+      "year": 1974,
+      "auditFlags": []
+    },
+    {
+      "id": "N.21",
+      "code": "N.21",
+      "name": "GUNTONG",
+      "state": "PERAK",
+      "parentCode": "P.54",
+      "parentName": "IPOH",
+      "winner": "DAP",
+      "group": "DAP",
+      "winnerCandidate": "MOHD. SALLEH BIN NAKHODA ITAM",
+      "winnerParty": "DAP",
+      "majority": 1578,
+      "turnout": 77.49,
+      "electorate": 23097,
+      "validVotes": 17252,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "KHONG KOK YAT",
+          "party": "PPP",
+          "votes": 7299,
+          "coalition": "BN",
+          "sourcePartyLabel": "PPP"
+        },
+        {
+          "name": "C. R. SEGARAN",
+          "party": "PEKEMAS",
+          "votes": 392,
+          "sourcePartyLabel": "PEKEMAS"
+        },
+        {
+          "name": "MOHD. SALLEH BIN NAKHODA ITAM",
+          "party": "DAP",
+          "votes": 8877,
+          "sourcePartyLabel": "DAP"
+        },
+        {
+          "name": "TOO JOON HING",
+          "party": "Independent",
+          "votes": 684,
+          "sourcePartyLabel": "INDEPENDENT - KEY"
+        }
+      ],
+      "year": 1974,
+      "auditFlags": []
+    },
+    {
+      "id": "N.22",
+      "code": "N.22",
+      "name": "KEPAYANG",
+      "state": "PERAK",
+      "parentCode": "P.54",
+      "parentName": "IPOH",
+      "winner": "DAP",
+      "group": "DAP",
+      "winnerCandidate": "LIM CHO HOCK",
+      "winnerParty": "DAP",
+      "majority": 8585,
+      "turnout": 82.15,
+      "electorate": 24965,
+      "validVotes": 19701,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "CHAN YOON OON",
+          "party": "PPP",
+          "votes": 5558,
+          "coalition": "BN",
+          "sourcePartyLabel": "PPP"
+        },
+        {
+          "name": "LIM CHO HOCK",
+          "party": "DAP",
+          "votes": 14143,
+          "sourcePartyLabel": "DAP"
+        }
+      ],
+      "year": 1974,
+      "auditFlags": []
+    },
+    {
+      "id": "N.23",
+      "code": "N.23",
+      "name": "PASIR PUTEH",
+      "state": "PERAK",
+      "parentCode": "P.55",
+      "parentName": "MENGLEMBU",
+      "winner": "DAP",
+      "group": "DAP",
+      "winnerCandidate": "DAING IBRAHIM BIN OTHMAN",
+      "winnerParty": "DAP",
+      "majority": 4709,
+      "turnout": 75.27,
+      "electorate": 26207,
+      "validVotes": 19171,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "FOO KUAN SZE",
+          "party": "PPP",
+          "votes": 6718,
+          "coalition": "BN",
+          "sourcePartyLabel": "PPP"
+        },
+        {
+          "name": "DAING IBRAHIM BIN OTHMAN",
+          "party": "DAP",
+          "votes": 11427,
+          "sourcePartyLabel": "DAP"
+        },
+        {
+          "name": "CHONG KING TONG",
+          "party": "Independent",
+          "votes": 1026,
+          "sourcePartyLabel": "INDEPENDENT - KEY"
+        }
+      ],
+      "year": 1974,
+      "auditFlags": []
+    },
+    {
+      "id": "N.24",
+      "code": "N.24",
+      "name": "KUALA PARI",
+      "state": "PERAK",
+      "parentCode": "P.55",
+      "parentName": "MENGLEMBU",
+      "winner": "DAP",
+      "group": "DAP",
+      "winnerCandidate": "LIM NYIT SIN",
+      "winnerParty": "DAP",
+      "majority": 4700,
+      "turnout": 77.35,
+      "electorate": 22831,
+      "validVotes": 16961,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "S. P. SEENIVASAGAM",
+          "party": "PPP",
+          "votes": 5819,
+          "coalition": "BN",
+          "sourcePartyLabel": "PPP"
+        },
+        {
+          "name": "LIM NYIT SIN",
+          "party": "DAP",
+          "votes": 10519,
+          "sourcePartyLabel": "DAP"
+        },
+        {
+          "name": "LEE FOK CHON",
+          "party": "Independent",
+          "votes": 623,
+          "sourcePartyLabel": "INDEPENDENT - KEY"
+        }
+      ],
+      "year": 1974,
+      "auditFlags": []
+    },
+    {
+      "id": "N.25",
+      "code": "N.25",
+      "name": "PENGKALAN BAHARU",
+      "state": "PERAK",
+      "parentCode": "P.56",
+      "parentName": "BERUAS",
+      "winner": "BN - UMNO",
+      "group": "BN",
+      "winnerCandidate": "ABD. MALIK BIN AHMAD",
+      "winnerParty": "UMNO",
+      "majority": 1812,
+      "turnout": 74.98,
+      "electorate": 10034,
+      "validVotes": 7099,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "ABD. MALIK BIN AHMAD",
+          "party": "UMNO",
+          "votes": 3783,
+          "coalition": "BN",
+          "sourcePartyLabel": "UMNO"
+        },
+        {
+          "name": "ZAINUDDIN B. HAJI ARIS",
+          "party": "PEKEMAS",
+          "votes": 347,
+          "sourcePartyLabel": "PEKEMAS"
+        },
+        {
+          "name": "LING LEONG KWONG",
+          "party": "DAP",
+          "votes": 998,
+          "sourcePartyLabel": "DAP"
+        },
+        {
+          "name": "KATHIRGAMER",
+          "party": "Independent",
+          "votes": 1971,
+          "sourcePartyLabel": "INDEPENDENT - BOOK"
+        }
+      ],
+      "year": 1974,
+      "auditFlags": []
+    },
+    {
+      "id": "N.26",
+      "code": "N.26",
+      "name": "PANTAI REMIS",
+      "state": "PERAK",
+      "parentCode": "P.56",
+      "parentName": "BERUAS",
+      "winner": "DAP",
+      "group": "DAP",
+      "winnerCandidate": "YOUNG HEOW CHOO",
+      "winnerParty": "DAP",
+      "majority": 1039,
+      "turnout": 75.08,
+      "electorate": 13016,
+      "validVotes": 9226,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "YEOH ENG CHAI",
+          "party": "MCA",
+          "votes": 2996,
+          "coalition": "BN",
+          "sourcePartyLabel": "MCA"
+        },
+        {
+          "name": "TEOH HOI SIM",
+          "party": "PEKEMAS",
+          "votes": 510,
+          "sourcePartyLabel": "PEKEMAS"
+        },
+        {
+          "name": "YOUNG HEOW CHOO",
+          "party": "DAP",
+          "votes": 4035,
+          "sourcePartyLabel": "DAP"
+        },
+        {
+          "name": "TAN KEE CHEW",
+          "party": "Independent",
+          "votes": 1412,
+          "sourcePartyLabel": "INDEPENDENT - BUS"
+        },
+        {
+          "name": "LAM KAM WAH",
+          "party": "Independent",
+          "votes": 273,
+          "sourcePartyLabel": "INDEPENDENT - BOOK"
+        }
+      ],
+      "year": 1974,
+      "auditFlags": []
+    },
+    {
+      "id": "N.27",
+      "code": "N.27",
+      "name": "BELANJA",
+      "state": "PERAK",
+      "parentCode": "P.57",
+      "parentName": "PARIT",
+      "winner": "BN - UMNO",
+      "group": "BN",
+      "winnerCandidate": "HISAN BIN IBRAHIM",
+      "winnerParty": "UMNO",
+      "majority": 2916,
+      "turnout": 78.49,
+      "electorate": 14311,
+      "validVotes": 10810,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "HISAN BIN IBRAHIM",
+          "party": "UMNO",
+          "votes": 6375,
+          "coalition": "BN",
+          "sourcePartyLabel": "UMNO"
+        },
+        {
+          "name": "MOHD. DAHAM BIN KHATIB",
+          "party": "PEKEMAS",
+          "votes": 294,
+          "sourcePartyLabel": "PEKEMAS"
+        },
+        {
+          "name": "YOW KWAN TAI",
+          "party": "DAP",
+          "votes": 3459,
+          "sourcePartyLabel": "DAP"
+        },
+        {
+          "name": "ABDUL KADIR B. SOHOR",
+          "party": "Independent",
+          "votes": 682,
+          "sourcePartyLabel": "INDEPENDENT - KEY"
+        }
+      ],
+      "year": 1974,
+      "auditFlags": []
+    },
+    {
+      "id": "N.28",
+      "code": "N.28",
+      "name": "BOTA",
+      "state": "PERAK",
+      "parentCode": "P.57",
+      "parentName": "PARIT",
+      "winner": "BN - PAS",
+      "group": "BN",
+      "winnerCandidate": "ABDUL LATIF BIN HAJI MAT LAPIM",
+      "winnerParty": "PAS",
+      "majority": 2772,
+      "turnout": 75.57,
+      "electorate": 15209,
+      "validVotes": 10924,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "ABDUL LATIF BIN HAJI MAT LAPIM",
+          "party": "PAS",
+          "votes": 5657,
+          "coalition": "BN",
+          "sourcePartyLabel": "PAS"
+        },
+        {
+          "name": "HONG MOY KING",
+          "party": "DAP",
+          "votes": 2019,
+          "sourcePartyLabel": "DAP"
+        },
+        {
+          "name": "MAHMUD BIN ZAINAL ABIDIN",
+          "party": "Independent",
+          "votes": 2885,
+          "sourcePartyLabel": "INDEPENDENT - TRACTOR"
+        },
+        {
+          "name": "MOHAMAD YATIM BIN YACOB",
+          "party": "Independent",
+          "votes": 363,
+          "sourcePartyLabel": "INDEPENDENT - CANDLE"
+        }
+      ],
+      "year": 1974,
+      "auditFlags": []
+    },
+    {
+      "id": "N.29",
+      "code": "N.29",
+      "name": "TANJONG TUALANG",
+      "state": "PERAK",
+      "parentCode": "P.58",
+      "parentName": "BATU GAJAH",
+      "winner": "BN - MCA",
+      "group": "BN",
+      "winnerCandidate": "CHEONG KAI FU",
+      "winnerParty": "MCA",
+      "majority": 3251,
+      "turnout": 77.47,
+      "electorate": 17295,
+      "validVotes": 12904,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "CHEONG KAI FU",
+          "party": "MCA",
+          "votes": 7511,
+          "coalition": "BN",
+          "sourcePartyLabel": "MCA"
+        },
+        {
+          "name": "T. C. CHOONG",
+          "party": "PEKEMAS",
+          "votes": 1133,
+          "sourcePartyLabel": "PEKEMAS"
+        },
+        {
+          "name": "LEE KAK HOI",
+          "party": "DAP",
+          "votes": 4260,
+          "sourcePartyLabel": "DAP"
+        }
+      ],
+      "year": 1974,
+      "auditFlags": []
+    },
+    {
+      "id": "N.30",
+      "code": "N.30",
+      "name": "KAMPAR",
+      "state": "PERAK",
+      "parentCode": "P.58",
+      "parentName": "BATU GAJAH",
+      "winner": "DAP",
+      "group": "DAP",
+      "winnerCandidate": "CHAN HENG WOH",
+      "winnerParty": "DAP",
+      "majority": 3592,
+      "turnout": 80.5,
+      "electorate": 19141,
+      "validVotes": 14879,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "CHEANG POH KAU",
+          "party": "MCA",
+          "votes": 5347,
+          "coalition": "BN",
+          "sourcePartyLabel": "MCA"
+        },
+        {
+          "name": "CHOO HON SEONG",
+          "party": "PEKEMAS",
+          "votes": 593,
+          "sourcePartyLabel": "PEKEMAS"
+        },
+        {
+          "name": "CHAN HENG WOH",
+          "party": "DAP",
+          "votes": 8939,
+          "sourcePartyLabel": "DAP"
+        }
+      ],
+      "year": 1974,
+      "auditFlags": []
+    },
+    {
+      "id": "N.31",
+      "code": "N.31",
+      "name": "TAPAH",
+      "state": "PERAK",
+      "parentCode": "P.59",
+      "parentName": "BATANG PADANG",
+      "winner": "BN - MCA",
+      "group": "BN",
+      "winnerCandidate": "LIM YOON YOOK",
+      "winnerParty": "MCA",
+      "majority": 1067,
+      "turnout": 80.58,
+      "electorate": 12250,
+      "validVotes": 9229,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "LIM YOON YOOK",
+          "party": "MCA",
+          "votes": 5034,
+          "coalition": "BN",
+          "sourcePartyLabel": "MCA"
+        },
+        {
+          "name": "CHOO YUE KAIM",
+          "party": "PEKEMAS",
+          "votes": 228,
+          "sourcePartyLabel": "PEKEMAS"
+        },
+        {
+          "name": "LOH JEE MEE",
+          "party": "DAP",
+          "votes": 3967,
+          "sourcePartyLabel": "DAP"
+        }
+      ],
+      "year": 1974,
+      "auditFlags": []
+    },
+    {
+      "id": "N.32",
+      "code": "N.32",
+      "name": "CHENDERIANG",
+      "state": "PERAK",
+      "parentCode": "P.59",
+      "parentName": "BATANG PADANG",
+      "winner": "BN - UMNO",
+      "group": "BN",
+      "winnerCandidate": "MUNAH BINTI LEBAI ABDUL RAFFAR",
+      "winnerParty": "UMNO",
+      "majority": 1550,
+      "turnout": 74.85,
+      "electorate": 10251,
+      "validVotes": 6960,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "MUNAH BINTI LEBAI ABDUL RAFFAR",
+          "party": "UMNO",
+          "votes": 4255,
+          "coalition": "BN",
+          "sourcePartyLabel": "UMNO"
+        },
+        {
+          "name": "IBRAHIM BIN SINGGEH",
+          "party": "DAP",
+          "votes": 2705,
+          "sourcePartyLabel": "DAP"
+        }
+      ],
+      "year": 1974,
+      "auditFlags": []
+    },
+    {
+      "id": "N.33",
+      "code": "N.33",
+      "name": "SITIAWAN",
+      "state": "PERAK",
+      "parentCode": "P.60",
+      "parentName": "LUMUT",
+      "winner": "BN - MIC",
+      "group": "BN",
+      "winnerCandidate": "R. SHANMUGAVELOO",
+      "winnerParty": "MIC",
+      "majority": 1172,
+      "turnout": 75.6,
+      "electorate": 15210,
+      "validVotes": 10900,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "R. SHANMUGAVELOO",
+          "party": "MIC",
+          "votes": 5663,
+          "coalition": "BN",
+          "sourcePartyLabel": "MIC"
+        },
+        {
+          "name": "SIEW KOH MEE",
+          "party": "DAP",
+          "votes": 4491,
+          "sourcePartyLabel": "DAP"
+        },
+        {
+          "name": "DING KONG LING",
+          "party": "Independent",
+          "votes": 746,
+          "sourcePartyLabel": "INDEPENDENT - WAU"
+        }
+      ],
+      "year": 1974,
+      "auditFlags": []
+    },
+    {
+      "id": "N.34",
+      "code": "N.34",
+      "name": "PANGKOR",
+      "state": "PERAK",
+      "parentCode": "P.60",
+      "parentName": "LUMUT",
+      "winner": "DAP",
+      "group": "DAP",
+      "winnerCandidate": "PHUNG TEIK HUA",
+      "winnerParty": "DAP",
+      "majority": 840,
+      "turnout": 75.17,
+      "electorate": 12919,
+      "validVotes": 9209,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "CHONG CHIEN CHANG",
+          "party": "GERAKAN",
+          "votes": 3221,
+          "coalition": "BN",
+          "sourcePartyLabel": "GERAKAN"
+        },
+        {
+          "name": "PHUNG TEIK HUA",
+          "party": "DAP",
+          "votes": 4061,
+          "sourcePartyLabel": "DAP"
+        },
+        {
+          "name": "WONG TING SENG",
+          "party": "Independent",
+          "votes": 1927,
+          "sourcePartyLabel": "INDEPENDENT - TIGER"
+        }
+      ],
+      "year": 1974,
+      "auditFlags": []
+    },
+    {
+      "id": "N.35",
+      "code": "N.35",
+      "name": "KAMPONG GAJAH",
+      "state": "PERAK",
+      "parentCode": "P.61",
+      "parentName": "HILIR PERAK",
+      "winner": "BN - UMNO",
+      "group": "BN",
+      "winnerCandidate": "SAPIAN BIN MAT SAM",
+      "winnerParty": "UMNO",
+      "majority": 3948,
+      "turnout": 70.7,
+      "electorate": 13373,
+      "validVotes": 8505,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "SAPIAN BIN MAT SAM",
+          "party": "UMNO",
+          "votes": 5763,
+          "coalition": "BN",
+          "sourcePartyLabel": "UMNO"
+        },
+        {
+          "name": "MOHD RUS BIN JAAFAR",
+          "party": "PEKEMAS",
+          "votes": 464,
+          "sourcePartyLabel": "PEKEMAS"
+        },
+        {
+          "name": "OSMAN BIN ABU BAKAR",
+          "party": "Independent",
+          "votes": 1815,
+          "sourcePartyLabel": "INDEPENDENT - WAU"
+        },
+        {
+          "name": "BEDON BIN NGAH",
+          "party": "Independent",
+          "votes": 463,
+          "sourcePartyLabel": "INDEPENDENT - CANDLE"
+        }
+      ],
+      "year": 1974,
+      "auditFlags": []
+    },
+    {
+      "id": "N.36",
+      "code": "N.36",
+      "name": "SUNGAI MANIK",
+      "state": "PERAK",
+      "parentCode": "P.61",
+      "parentName": "HILIR PERAK",
+      "winner": "BN - UMNO",
+      "group": "BN",
+      "winnerCandidate": "MOHAMAED YUSOF B. MAIDIN",
+      "winnerParty": "UMNO",
+      "majority": 4023,
+      "turnout": 71.79,
+      "electorate": 13800,
+      "validVotes": 9039,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "MOHAMAED YUSOF B. MAIDIN",
+          "party": "UMNO",
+          "votes": 5931,
+          "coalition": "BN",
+          "sourcePartyLabel": "UMNO"
+        },
+        {
+          "name": "ABDUL LATIF BIN NASAIN",
+          "party": "PEKEMAS",
+          "votes": 1200,
+          "sourcePartyLabel": "PEKEMAS"
+        },
+        {
+          "name": "ABDUL MANAFF BIN HAJI ABDUL SAMAD",
+          "party": "DAP",
+          "votes": 1908,
+          "sourcePartyLabel": "DAP"
+        }
+      ],
+      "year": 1974,
+      "auditFlags": []
+    },
+    {
+      "id": "N.37",
+      "code": "N.37",
+      "name": "PASIR BEDAMAR",
+      "state": "PERAK",
+      "parentCode": "P.62",
+      "parentName": "TELOK ANSON",
+      "winner": "DAP",
+      "group": "DAP",
+      "winnerCandidate": "THEE AH KOW @ THEE YOU MIN",
+      "winnerParty": "DAP",
+      "majority": 1855,
+      "turnout": 72.95,
+      "electorate": 17236,
+      "validVotes": 11875,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "K. RAMASAMY",
+          "party": "PPP",
+          "votes": 4688,
+          "coalition": "BN",
+          "sourcePartyLabel": "PPP"
+        },
+        {
+          "name": "MICHAEL THEAM PANG FAY",
+          "party": "PEKEMAS",
+          "votes": 644,
+          "sourcePartyLabel": "PEKEMAS"
+        },
+        {
+          "name": "THEE AH KOW @ THEE YOU MIN",
+          "party": "DAP",
+          "votes": 6543,
+          "sourcePartyLabel": "DAP"
+        }
+      ],
+      "year": 1974,
+      "auditFlags": []
+    },
+    {
+      "id": "N.38",
+      "code": "N.38",
+      "name": "CHANGKAT JONG",
+      "state": "PERAK",
+      "parentCode": "P.62",
+      "parentName": "TELOK ANSON",
+      "winner": "BN - UMNO",
+      "group": "BN",
+      "winnerCandidate": "DARUS BIN MOHD. SAID",
+      "winnerParty": "UMNO",
+      "majority": 2477,
+      "turnout": 70.64,
+      "electorate": 9929,
+      "validVotes": 6644,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "DARUS BIN MOHD. SAID",
+          "party": "UMNO",
+          "votes": 4339,
+          "coalition": "BN",
+          "sourcePartyLabel": "UMNO"
+        },
+        {
+          "name": "HARUN @ AHMAD B. HAJI SALLEH",
+          "party": "PEKEMAS",
+          "votes": 443,
+          "sourcePartyLabel": "PEKEMAS"
+        },
+        {
+          "name": "ALAGA A/L KANDASAMY",
+          "party": "DAP",
+          "votes": 1862,
+          "sourcePartyLabel": "DAP"
+        }
+      ],
+      "year": 1974,
+      "auditFlags": []
+    },
+    {
+      "id": "N.39",
+      "code": "N.39",
+      "name": "BIDOR",
+      "state": "PERAK",
+      "parentCode": "P.63",
+      "parentName": "TANJONG MALIM",
+      "winner": "BN - PPP",
+      "group": "BN",
+      "winnerCandidate": "CHIN KEE SEONG",
+      "winnerParty": "PPP",
+      "majority": 1206,
+      "turnout": 77.6,
+      "electorate": 13308,
+      "validVotes": 9833,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "CHIN KEE SEONG",
+          "party": "PPP",
+          "votes": 5374,
+          "coalition": "BN",
+          "sourcePartyLabel": "PPP"
+        },
+        {
+          "name": "CHONG AH YIN @ CHOW SEE CHAN",
+          "party": "PEKEMAS",
+          "votes": 291,
+          "sourcePartyLabel": "PEKEMAS"
+        },
+        {
+          "name": "KONG HOI LAM",
+          "party": "DAP",
+          "votes": 4168,
+          "sourcePartyLabel": "DAP"
+        }
+      ],
+      "year": 1974,
+      "auditFlags": []
+    },
+    {
+      "id": "N.40",
+      "code": "N.40",
+      "name": "SLIM",
+      "state": "PERAK",
+      "parentCode": "P.63",
+      "parentName": "TANJONG MALIM",
+      "winner": "BN - UMNO",
+      "group": "BN",
+      "winnerCandidate": "R. M. IDRIS AL-HAJ",
+      "winnerParty": "UMNO",
+      "majority": 3917,
+      "turnout": 73.14,
+      "electorate": 13363,
+      "validVotes": 9324,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "R. M. IDRIS AL-HAJ",
+          "party": "UMNO",
+          "votes": 6453,
+          "coalition": "BN",
+          "sourcePartyLabel": "UMNO"
+        },
+        {
+          "name": "MOHD YUSOF BIN LEBAI TAIB",
+          "party": "PEKEMAS",
+          "votes": 335,
+          "sourcePartyLabel": "PEKEMAS"
+        },
+        {
+          "name": "ABU SAMEH MAJED",
+          "party": "DAP",
+          "votes": 2536,
+          "sourcePartyLabel": "DAP"
+        }
+      ],
+      "year": 1974,
+      "auditFlags": []
+    },
+    {
+      "id": "N.41",
+      "code": "N.41",
+      "name": "RUNGKUP",
+      "state": "PERAK",
+      "parentCode": "P.64",
+      "parentName": "BAGAN DATOK",
+      "winner": "BN - UMNO",
+      "group": "BN",
+      "winnerCandidate": "MOHAMAD YAACOB BIN HAJI MOHAMAD",
+      "winnerParty": "UMNO",
+      "majority": 7423,
+      "turnout": 73.48,
+      "electorate": 15507,
+      "validVotes": 10328,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "MOHAMAD YAACOB BIN HAJI MOHAMAD",
+          "party": "UMNO",
+          "votes": 8621,
+          "coalition": "BN",
+          "sourcePartyLabel": "UMNO"
+        },
+        {
+          "name": "IBRAHIM KARIM",
+          "party": "PEKEMAS",
+          "votes": 509,
+          "sourcePartyLabel": "PEKEMAS"
+        },
+        {
+          "name": "ABDUL KARIM BIN ZAKARIA",
+          "party": "DAP",
+          "votes": 1198,
+          "sourcePartyLabel": "DAP"
+        }
+      ],
+      "year": 1974,
+      "auditFlags": []
+    },
+    {
+      "id": "N.42",
+      "code": "N.42",
+      "name": "HUTAN MELINTANG",
+      "state": "PERAK",
+      "parentCode": "P.64",
+      "parentName": "BAGAN DATOK",
+      "winner": "BN - UMNO",
+      "group": "BN",
+      "winnerCandidate": "RADZIAH BT. MARAHUDIN",
+      "winnerParty": "UMNO",
+      "majority": 4856,
+      "turnout": 65.14,
+      "electorate": 12764,
+      "validVotes": 7324,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "RADZIAH BT. MARAHUDIN",
+          "party": "UMNO",
+          "votes": 5849,
+          "coalition": "BN",
+          "sourcePartyLabel": "UMNO"
+        },
+        {
+          "name": "MOHAMAD B. NGAH",
+          "party": "PEKEMAS",
+          "votes": 482,
+          "sourcePartyLabel": "PEKEMAS"
+        },
+        {
+          "name": "GOVINDARAJU S/O SAMI NAIDU",
+          "party": "DAP",
+          "votes": 993,
+          "sourcePartyLabel": "DAP"
+        }
+      ],
+      "year": 1974,
+      "auditFlags": []
+    }
+  ]
+}

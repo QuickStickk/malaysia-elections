@@ -1,0 +1,454 @@
+{
+  "schemaVersion": 1,
+  "level": "state",
+  "state": "Perlis",
+  "year": 1982,
+  "source": "Tindak Malaysia — HISTORICAL-ELECTION-RESULTS",
+  "sourceFile": "source/1982.csv",
+  "sourceUrl": null,
+  "rows": [
+    {
+      "id": "N.1",
+      "code": "N.1",
+      "name": "TITI TINGGI",
+      "state": "PERLIS",
+      "parentCode": "P.1",
+      "parentName": "KANGAR",
+      "winner": "BN - MCA",
+      "group": "BN",
+      "winnerCandidate": "NG ENG TOON @ GOH ENG TOON",
+      "winnerParty": "MCA",
+      "majority": 2115,
+      "turnout": 72.63,
+      "electorate": 6234,
+      "validVotes": 4398,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "NG ENG TOON @ GOH ENG TOON",
+          "party": "MCA",
+          "votes": 2908,
+          "coalition": "BN",
+          "sourcePartyLabel": "MCA"
+        },
+        {
+          "name": "LIEW SIH YANG",
+          "party": "DAP",
+          "votes": 697,
+          "sourcePartyLabel": "DAP"
+        },
+        {
+          "name": "MD. SALLEH BIN YUSOP",
+          "party": "PAS",
+          "votes": 793,
+          "sourcePartyLabel": "PAS"
+        }
+      ],
+      "year": 1982,
+      "auditFlags": []
+    },
+    {
+      "id": "N.2",
+      "code": "N.2",
+      "name": "CHUPING",
+      "state": "PERLIS",
+      "parentCode": "P.1",
+      "parentName": "KANGAR",
+      "winner": "BN - UMNO",
+      "group": "BN",
+      "winnerCandidate": "SHAARI BIN JUSOH",
+      "winnerParty": "UMNO",
+      "majority": 1622,
+      "turnout": 78.54,
+      "electorate": 7779,
+      "validVotes": 5932,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "SHAARI BIN JUSOH",
+          "party": "UMNO",
+          "votes": 3777,
+          "coalition": "BN",
+          "sourcePartyLabel": "UMNO"
+        },
+        {
+          "name": "MUSTAFFA BIN AHMAD",
+          "party": "PAS",
+          "votes": 2155,
+          "sourcePartyLabel": "PAS"
+        }
+      ],
+      "year": 1982,
+      "auditFlags": []
+    },
+    {
+      "id": "N.3",
+      "code": "N.3",
+      "name": "BINTONG",
+      "state": "PERLIS",
+      "parentCode": "P.1",
+      "parentName": "KANGAR",
+      "winner": "PAS",
+      "group": "PAS",
+      "winnerCandidate": "SHUIB BIN HAJI MOHAMAD",
+      "winnerParty": "PAS",
+      "majority": null,
+      "turnout": null,
+      "electorate": 6498,
+      "validVotes": null,
+      "uncontested": true,
+      "candidates": [
+        {
+          "name": "SHUIB BIN HAJI MOHAMAD",
+          "party": "PAS",
+          "votes": null,
+          "sourcePartyLabel": "PAS"
+        }
+      ],
+      "year": 1982,
+      "auditFlags": []
+    },
+    {
+      "id": "N.4",
+      "code": "N.4",
+      "name": "BANDAR KANGAR",
+      "state": "PERLIS",
+      "parentCode": "P.1",
+      "parentName": "KANGAR",
+      "winner": "BN - MCA",
+      "group": "BN",
+      "winnerCandidate": "LEE KIM CHENG",
+      "winnerParty": "MCA",
+      "majority": 1481,
+      "turnout": 74.65,
+      "electorate": 8912,
+      "validVotes": 6509,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "LEE KIM CHENG",
+          "party": "MCA",
+          "votes": 3701,
+          "coalition": "BN",
+          "sourcePartyLabel": "MCA"
+        },
+        {
+          "name": "LAI YU CHAI",
+          "party": "DAP",
+          "votes": 76,
+          "sourcePartyLabel": "DAP"
+        },
+        {
+          "name": "ZAKERIA @ BAKRI BIN HASHIM",
+          "party": "PAS",
+          "votes": 2220,
+          "sourcePartyLabel": "PAS"
+        },
+        {
+          "name": "BALDEV SINGH @ BALDEV SINGH BHAR A/L GURCHARN SINGH",
+          "party": "Independent",
+          "votes": 143,
+          "sourcePartyLabel": "INDEPENDENT"
+        },
+        {
+          "name": "HENG TICK MING",
+          "party": "Independent",
+          "votes": 266,
+          "sourcePartyLabel": "INDEPENDENT"
+        },
+        {
+          "name": "ABDULLAH BIN HUSIN",
+          "party": "Independent",
+          "votes": 37,
+          "sourcePartyLabel": "INDEPENDENT"
+        },
+        {
+          "name": "KAMARUDIN BIN ABDUL RAHIM",
+          "party": "Independent",
+          "votes": 66,
+          "sourcePartyLabel": "INDEPENDENT"
+        }
+      ],
+      "year": 1982,
+      "auditFlags": []
+    },
+    {
+      "id": "N.5",
+      "code": "N.5",
+      "name": "PAYA",
+      "state": "PERLIS",
+      "parentCode": "P.1",
+      "parentName": "KANGAR",
+      "winner": "BN - UMNO",
+      "group": "BN",
+      "winnerCandidate": "TAIB BIN ISMAIL",
+      "winnerParty": "UMNO",
+      "majority": 715,
+      "turnout": 76.58,
+      "electorate": 7354,
+      "validVotes": 5467,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "TAIB BIN ISMAIL",
+          "party": "UMNO",
+          "votes": 3091,
+          "coalition": "BN",
+          "sourcePartyLabel": "UMNO"
+        },
+        {
+          "name": "AHMAD BIN L. IBRAHIM",
+          "party": "PAS",
+          "votes": 2376,
+          "sourcePartyLabel": "PAS"
+        }
+      ],
+      "year": 1982,
+      "auditFlags": []
+    },
+    {
+      "id": "N.6",
+      "code": "N.6",
+      "name": "ORAN",
+      "state": "PERLIS",
+      "parentCode": "P.1",
+      "parentName": "KANGAR",
+      "winner": "BN - UMNO",
+      "group": "BN",
+      "winnerCandidate": "ALI BIN AHMAD",
+      "winnerParty": "UMNO",
+      "majority": 1962,
+      "turnout": 80.79,
+      "electorate": 5206,
+      "validVotes": 4090,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "ALI BIN AHMAD",
+          "party": "UMNO",
+          "votes": 3026,
+          "coalition": "BN",
+          "sourcePartyLabel": "UMNO"
+        },
+        {
+          "name": "BAKAR BIN ISMAIL",
+          "party": "PAS",
+          "votes": 1064,
+          "sourcePartyLabel": "PAS"
+        }
+      ],
+      "year": 1982,
+      "auditFlags": []
+    },
+    {
+      "id": "N.7",
+      "code": "N.7",
+      "name": "KUALA PERLIS",
+      "state": "PERLIS",
+      "parentCode": "P.2",
+      "parentName": "ARAU",
+      "winner": "BN - UMNO",
+      "group": "BN",
+      "winnerCandidate": "AHMAD BIN OSMAN",
+      "winnerParty": "UMNO",
+      "majority": 1574,
+      "turnout": 76.46,
+      "electorate": 6118,
+      "validVotes": 4548,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "AHMAD BIN OSMAN",
+          "party": "UMNO",
+          "votes": 3061,
+          "coalition": "BN",
+          "sourcePartyLabel": "UMNO"
+        },
+        {
+          "name": "DIN BIN SAAID",
+          "party": "PAS",
+          "votes": 1487,
+          "sourcePartyLabel": "PAS"
+        }
+      ],
+      "year": 1982,
+      "auditFlags": []
+    },
+    {
+      "id": "N.8",
+      "code": "N.8",
+      "name": "KAYANG",
+      "state": "PERLIS",
+      "parentCode": "P.2",
+      "parentName": "ARAU",
+      "winner": "BN - UMNO",
+      "group": "BN",
+      "winnerCandidate": "TALIB BIN ALI",
+      "winnerParty": "UMNO",
+      "majority": 912,
+      "turnout": 75.74,
+      "electorate": 6096,
+      "validVotes": 4524,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "TALIB BIN ALI",
+          "party": "UMNO",
+          "votes": 2718,
+          "coalition": "BN",
+          "sourcePartyLabel": "UMNO"
+        },
+        {
+          "name": "HUSSEIN BIN ABDULLAH",
+          "party": "PAS",
+          "votes": 1806,
+          "sourcePartyLabel": "PAS"
+        }
+      ],
+      "year": 1982,
+      "auditFlags": []
+    },
+    {
+      "id": "N.9",
+      "code": "N.9",
+      "name": "UTAN AJI",
+      "state": "PERLIS",
+      "parentCode": "P.2",
+      "parentName": "ARAU",
+      "winner": "BN - UMNO",
+      "group": "BN",
+      "winnerCandidate": "IDRUS BIN KASSIM",
+      "winnerParty": "UMNO",
+      "majority": 1456,
+      "turnout": 79.55,
+      "electorate": 5947,
+      "validVotes": 4602,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "IDRUS BIN KASSIM",
+          "party": "UMNO",
+          "votes": 3029,
+          "coalition": "BN",
+          "sourcePartyLabel": "UMNO"
+        },
+        {
+          "name": "MAHAMOOD BIN HAJI MOHAMAD NOOR",
+          "party": "PAS",
+          "votes": 1573,
+          "sourcePartyLabel": "PAS"
+        }
+      ],
+      "year": 1982,
+      "auditFlags": []
+    },
+    {
+      "id": "N.10",
+      "code": "N.10",
+      "name": "BANDAR ARAU",
+      "state": "PERLIS",
+      "parentCode": "P.2",
+      "parentName": "ARAU",
+      "winner": "BN - UMNO",
+      "group": "BN",
+      "winnerCandidate": "SYED AHMAD BIN SYED ALWI",
+      "winnerParty": "UMNO",
+      "majority": 1430,
+      "turnout": 70.86,
+      "electorate": 6417,
+      "validVotes": 4440,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "SYED AHMAD BIN SYED ALWI",
+          "party": "UMNO",
+          "votes": 2935,
+          "coalition": "BN",
+          "sourcePartyLabel": "UMNO"
+        },
+        {
+          "name": "AHMAD BIN SALLEH",
+          "party": "PAS",
+          "votes": 1505,
+          "sourcePartyLabel": "PAS"
+        }
+      ],
+      "year": 1982,
+      "auditFlags": []
+    },
+    {
+      "id": "N.11",
+      "code": "N.11",
+      "name": "KURONG ANAI",
+      "state": "PERLIS",
+      "parentCode": "P.2",
+      "parentName": "ARAU",
+      "winner": "BN - UMNO",
+      "group": "BN",
+      "winnerCandidate": "ABU BAKAR BIN HJ. AHMAD",
+      "winnerParty": "UMNO",
+      "majority": 1006,
+      "turnout": 77.95,
+      "electorate": 6575,
+      "validVotes": 5019,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "ABU BAKAR BIN HJ. AHMAD",
+          "party": "UMNO",
+          "votes": 2927,
+          "coalition": "BN",
+          "sourcePartyLabel": "UMNO"
+        },
+        {
+          "name": "HALIM @ OMAR BIN ISMAIL",
+          "party": "PAS",
+          "votes": 1921,
+          "sourcePartyLabel": "PAS"
+        },
+        {
+          "name": "JUSOH BIN MAN",
+          "party": "Independent",
+          "votes": 171,
+          "sourcePartyLabel": "INDEPENDENT"
+        }
+      ],
+      "year": 1982,
+      "auditFlags": []
+    },
+    {
+      "id": "N.12",
+      "code": "N.12",
+      "name": "SANGLANG",
+      "state": "PERLIS",
+      "parentCode": "P.2",
+      "parentName": "ARAU",
+      "winner": "BN - UMNO",
+      "group": "BN",
+      "winnerCandidate": "SAAD @ MD. ZAIN BIN HAMZAH",
+      "winnerParty": "UMNO",
+      "majority": 467,
+      "turnout": 80.38,
+      "electorate": 5882,
+      "validVotes": 4487,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "SAAD @ MD. ZAIN BIN HAMZAH",
+          "party": "UMNO",
+          "votes": 2477,
+          "coalition": "BN",
+          "sourcePartyLabel": "UMNO"
+        },
+        {
+          "name": "HARUN BIN OTHMAN",
+          "party": "PAS",
+          "votes": 2010,
+          "sourcePartyLabel": "PAS"
+        }
+      ],
+      "year": 1982,
+      "auditFlags": []
+    }
+  ]
+}

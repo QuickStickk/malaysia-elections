@@ -1,0 +1,1337 @@
+{
+  "schemaVersion": 1,
+  "level": "state",
+  "state": "Negeri Sembilan",
+  "year": 2023,
+  "source": "Tindak Malaysia — HISTORICAL-ELECTION-RESULTS",
+  "sourceFile": "source/2023.csv",
+  "sourceUrl": null,
+  "rows": [
+    {
+      "id": "N.01",
+      "code": "N.01",
+      "name": "CHENNAH",
+      "state": "NEGERI SEMBILAN",
+      "parentCode": "P.126",
+      "parentName": "JELEBU",
+      "winner": "PH - DAP",
+      "group": "PH",
+      "winnerCandidate": "LOKE SIEW FOOK",
+      "winnerParty": "DAP",
+      "majority": 2200,
+      "turnout": 66.68,
+      "electorate": 14554,
+      "validVotes": 9576,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "LOKE SIEW FOOK",
+          "party": "DAP",
+          "votes": 5888,
+          "coalition": "PH",
+          "sourcePartyLabel": "DAP"
+        },
+        {
+          "name": "ROSMADI BIN ARIF",
+          "party": "PPBM",
+          "votes": 3688,
+          "coalition": "PN",
+          "sourcePartyLabel": "PPBM"
+        }
+      ],
+      "year": 2023,
+      "auditFlags": []
+    },
+    {
+      "id": "N.02",
+      "code": "N.02",
+      "name": "PERTANG",
+      "state": "NEGERI SEMBILAN",
+      "parentCode": "P.126",
+      "parentName": "JELEBU",
+      "winner": "BN - UMNO",
+      "group": "BN",
+      "winnerCandidate": "JALALUDDIN BIN ALIAS",
+      "winnerParty": "UMNO",
+      "majority": 2790,
+      "turnout": 66.47,
+      "electorate": 12897,
+      "validVotes": 8478,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "JALALUDDIN BIN ALIAS",
+          "party": "UMNO",
+          "votes": 5634,
+          "coalition": "BN",
+          "sourcePartyLabel": "UMNO"
+        },
+        {
+          "name": "CIKGU AMIR",
+          "party": "PAS",
+          "votes": 2844,
+          "coalition": "PN",
+          "sourcePartyLabel": "PAS"
+        }
+      ],
+      "year": 2023,
+      "auditFlags": []
+    },
+    {
+      "id": "N.03",
+      "code": "N.03",
+      "name": "SUNGAI LUI",
+      "state": "NEGERI SEMBILAN",
+      "parentCode": "P.126",
+      "parentName": "JELEBU",
+      "winner": "BN - UMNO",
+      "group": "BN",
+      "winnerCandidate": "MOHD. RAZI BIN MOHD. ALI",
+      "winnerParty": "UMNO",
+      "majority": 535,
+      "turnout": 67.39,
+      "electorate": 20206,
+      "validVotes": 13343,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "MOHD. RAZI BIN MOHD. ALI",
+          "party": "UMNO",
+          "votes": 6939,
+          "coalition": "BN",
+          "sourcePartyLabel": "UMNO"
+        },
+        {
+          "name": "NORDIN HASIM",
+          "party": "PAS",
+          "votes": 6404,
+          "coalition": "PN",
+          "sourcePartyLabel": "PAS"
+        }
+      ],
+      "year": 2023,
+      "auditFlags": []
+    },
+    {
+      "id": "N.04",
+      "code": "N.04",
+      "name": "KLAWANG",
+      "state": "NEGERI SEMBILAN",
+      "parentCode": "P.126",
+      "parentName": "JELEBU",
+      "winner": "PH - AMANAH",
+      "group": "PH",
+      "winnerCandidate": "BAKRI SAWIR",
+      "winnerParty": "AMANAH",
+      "majority": 577,
+      "turnout": 68.93,
+      "electorate": 13163,
+      "validVotes": 8983,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "BAKRI SAWIR",
+          "party": "AMANAH",
+          "votes": 4598,
+          "coalition": "PH",
+          "sourcePartyLabel": "AMANAH"
+        },
+        {
+          "name": "DANNI RAIS",
+          "party": "PPBM",
+          "votes": 4021,
+          "coalition": "PN",
+          "sourcePartyLabel": "PPBM"
+        },
+        {
+          "name": "ANGAH SAIFUL",
+          "party": "Independent",
+          "votes": 364,
+          "sourcePartyLabel": "INDEPENDENT - PEN"
+        }
+      ],
+      "year": 2023,
+      "auditFlags": []
+    },
+    {
+      "id": "N.05",
+      "code": "N.05",
+      "name": "SERTING",
+      "state": "NEGERI SEMBILAN",
+      "parentCode": "P.127",
+      "parentName": "JEMPOL",
+      "winner": "PN - PAS",
+      "group": "PN",
+      "winnerCandidate": "USTAZ FAIRUZ",
+      "winnerParty": "PAS",
+      "majority": 843,
+      "turnout": 65.89,
+      "electorate": 30287,
+      "validVotes": 19781,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "MUHAMAD ZAMRI OMAR",
+          "party": "UMNO",
+          "votes": 9469,
+          "coalition": "BN",
+          "sourcePartyLabel": "UMNO"
+        },
+        {
+          "name": "USTAZ FAIRUZ",
+          "party": "PAS",
+          "votes": 10312,
+          "coalition": "PN",
+          "sourcePartyLabel": "PAS"
+        }
+      ],
+      "year": 2023,
+      "auditFlags": []
+    },
+    {
+      "id": "N.06",
+      "code": "N.06",
+      "name": "PALONG",
+      "state": "NEGERI SEMBILAN",
+      "parentCode": "P.127",
+      "parentName": "JEMPOL",
+      "winner": "BN - UMNO",
+      "group": "BN",
+      "winnerCandidate": "MUSTAPHA BIN NAGOOR",
+      "winnerParty": "UMNO",
+      "majority": 564,
+      "turnout": 65.8,
+      "electorate": 23494,
+      "validVotes": 15316,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "MUSTAPHA BIN NAGOOR",
+          "party": "UMNO",
+          "votes": 7940,
+          "coalition": "BN",
+          "sourcePartyLabel": "UMNO"
+        },
+        {
+          "name": "NOOR AZUAN",
+          "party": "PPBM",
+          "votes": 7376,
+          "coalition": "PN",
+          "sourcePartyLabel": "PPBM"
+        }
+      ],
+      "year": 2023,
+      "auditFlags": []
+    },
+    {
+      "id": "N.07",
+      "code": "N.07",
+      "name": "JERAM PADANG",
+      "state": "NEGERI SEMBILAN",
+      "parentCode": "P.127",
+      "parentName": "JEMPOL",
+      "winner": "BN - UMNO",
+      "group": "BN",
+      "winnerCandidate": "MOHD ZAIDY ABDUL KADIR",
+      "winnerParty": "UMNO",
+      "majority": 693,
+      "turnout": 63.42,
+      "electorate": 16332,
+      "validVotes": 10231,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "MOHD ZAIDY ABDUL KADIR",
+          "party": "UMNO",
+          "votes": 5462,
+          "coalition": "BN",
+          "sourcePartyLabel": "UMNO"
+        },
+        {
+          "name": "SURASH A/L SREENIVASAN",
+          "party": "PPBM",
+          "votes": 4769,
+          "coalition": "PN",
+          "sourcePartyLabel": "PPBM"
+        }
+      ],
+      "year": 2023,
+      "auditFlags": []
+    },
+    {
+      "id": "N.08",
+      "code": "N.08",
+      "name": "BAHAU",
+      "state": "NEGERI SEMBILAN",
+      "parentCode": "P.127",
+      "parentName": "JEMPOL",
+      "winner": "PH - DAP",
+      "group": "PH",
+      "winnerCandidate": "TEO KOK SEONG",
+      "winnerParty": "DAP",
+      "majority": 8408,
+      "turnout": 60.6,
+      "electorate": 25769,
+      "validVotes": 15470,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "TEO KOK SEONG",
+          "party": "DAP",
+          "votes": 11939,
+          "coalition": "PH",
+          "sourcePartyLabel": "DAP"
+        },
+        {
+          "name": "P. M. KUMAR",
+          "party": "PAS",
+          "votes": 3531,
+          "coalition": "PN",
+          "sourcePartyLabel": "PAS"
+        }
+      ],
+      "year": 2023,
+      "auditFlags": []
+    },
+    {
+      "id": "N.09",
+      "code": "N.09",
+      "name": "LENGGENG",
+      "state": "NEGERI SEMBILAN",
+      "parentCode": "P.128",
+      "parentName": "SEREMBAN",
+      "winner": "BN - UMNO",
+      "group": "BN",
+      "winnerCandidate": "HJ ASNA",
+      "winnerParty": "UMNO",
+      "majority": 685,
+      "turnout": 73.08,
+      "electorate": 27386,
+      "validVotes": 19799,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "HJ ASNA",
+          "party": "UMNO",
+          "votes": 10040,
+          "coalition": "BN",
+          "sourcePartyLabel": "UMNO"
+        },
+        {
+          "name": "HAJI FADLI CHE ME",
+          "party": "PAS",
+          "votes": 9355,
+          "coalition": "PN",
+          "sourcePartyLabel": "PAS"
+        },
+        {
+          "name": "ZUL AZKI MAT SULOP",
+          "party": "Independent",
+          "votes": 404,
+          "sourcePartyLabel": "INDEPENDENT - BOOK"
+        }
+      ],
+      "year": 2023,
+      "auditFlags": []
+    },
+    {
+      "id": "N.10",
+      "code": "N.10",
+      "name": "NILAI",
+      "state": "NEGERI SEMBILAN",
+      "parentCode": "P.128",
+      "parentName": "SEREMBAN",
+      "winner": "PH - DAP",
+      "group": "PH",
+      "winnerCandidate": "J ARUL KUMAR",
+      "winnerParty": "DAP",
+      "majority": 10889,
+      "turnout": 68.99,
+      "electorate": 42168,
+      "validVotes": 28864,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "J ARUL KUMAR",
+          "party": "DAP",
+          "votes": 19133,
+          "coalition": "PH",
+          "sourcePartyLabel": "DAP"
+        },
+        {
+          "name": "GAN CHEE BIOW",
+          "party": "PPBM",
+          "votes": 8244,
+          "coalition": "PN",
+          "sourcePartyLabel": "PPBM"
+        },
+        {
+          "name": "OMAR BIN MOHD ISA",
+          "party": "Independent",
+          "votes": 1430,
+          "sourcePartyLabel": "INDEPENDENT - KEY"
+        },
+        {
+          "name": "YESSU",
+          "party": "Independent",
+          "votes": 57,
+          "sourcePartyLabel": "INDEPENDENT - CANOE"
+        }
+      ],
+      "year": 2023,
+      "auditFlags": []
+    },
+    {
+      "id": "N.11",
+      "code": "N.11",
+      "name": "LOBAK",
+      "state": "NEGERI SEMBILAN",
+      "parentCode": "P.128",
+      "parentName": "SEREMBAN",
+      "winner": "PH - DAP",
+      "group": "PH",
+      "winnerCandidate": "CHEW SEH YONG",
+      "winnerParty": "DAP",
+      "majority": 13504,
+      "turnout": 66.06,
+      "electorate": 23193,
+      "validVotes": 15210,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "CHEW SEH YONG",
+          "party": "DAP",
+          "votes": 14357,
+          "coalition": "PH",
+          "sourcePartyLabel": "DAP"
+        },
+        {
+          "name": "NG SOON LEAN",
+          "party": "GERAKAN",
+          "votes": 853,
+          "coalition": "PN",
+          "sourcePartyLabel": "GERAKAN"
+        }
+      ],
+      "year": 2023,
+      "auditFlags": []
+    },
+    {
+      "id": "N.12",
+      "code": "N.12",
+      "name": "TEMIANG",
+      "state": "NEGERI SEMBILAN",
+      "parentCode": "P.128",
+      "parentName": "SEREMBAN",
+      "winner": "PH - DAP",
+      "group": "PH",
+      "winnerCandidate": "NG CHIN TSAI",
+      "winnerParty": "DAP",
+      "majority": 3068,
+      "turnout": 69.31,
+      "electorate": 13085,
+      "validVotes": 8992,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "NG CHIN TSAI",
+          "party": "DAP",
+          "votes": 5710,
+          "coalition": "PH",
+          "sourcePartyLabel": "DAP"
+        },
+        {
+          "name": "CHUA ENG PU",
+          "party": "GERAKAN",
+          "votes": 2642,
+          "coalition": "PN",
+          "sourcePartyLabel": "GERAKAN"
+        },
+        {
+          "name": "QUSYAIRY AHMAD",
+          "party": "MUDA",
+          "votes": 640,
+          "sourcePartyLabel": "MUDA"
+        }
+      ],
+      "year": 2023,
+      "auditFlags": []
+    },
+    {
+      "id": "N.13",
+      "code": "N.13",
+      "name": "SIKAMAT",
+      "state": "NEGERI SEMBILAN",
+      "parentCode": "P.128",
+      "parentName": "SEREMBAN",
+      "winner": "PH - PKR",
+      "group": "PH",
+      "winnerCandidate": "AMINUDDIN HARUN",
+      "winnerParty": "PKR",
+      "majority": 2662,
+      "turnout": 72.49,
+      "electorate": 32343,
+      "validVotes": 23220,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "AMINUDDIN HARUN",
+          "party": "PKR",
+          "votes": 12730,
+          "coalition": "PH",
+          "sourcePartyLabel": "PKR"
+        },
+        {
+          "name": "RAIHAN HILAL",
+          "party": "PPBM",
+          "votes": 10068,
+          "coalition": "PN",
+          "sourcePartyLabel": "PPBM"
+        },
+        {
+          "name": "BUJANG BIN ABU",
+          "party": "Independent",
+          "votes": 83,
+          "sourcePartyLabel": "INDEPENDENT - GLASSES"
+        },
+        {
+          "name": "MOHAMMED HAFIZ (TOK MERAH)",
+          "party": "Independent",
+          "votes": 339,
+          "sourcePartyLabel": "INDEPENDENT - HOUSE"
+        }
+      ],
+      "year": 2023,
+      "auditFlags": []
+    },
+    {
+      "id": "N.14",
+      "code": "N.14",
+      "name": "AMPANGAN",
+      "state": "NEGERI SEMBILAN",
+      "parentCode": "P.128",
+      "parentName": "SEREMBAN",
+      "winner": "PH - PKR",
+      "group": "PH",
+      "winnerCandidate": "TENGKU ZAMRAH BINTI TENGKU SULAIMAN",
+      "winnerParty": "PKR",
+      "majority": 329,
+      "turnout": 71.28,
+      "electorate": 20992,
+      "validVotes": 14858,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "TENGKU ZAMRAH BINTI TENGKU SULAIMAN",
+          "party": "PKR",
+          "votes": 6054,
+          "coalition": "PH",
+          "sourcePartyLabel": "PKR"
+        },
+        {
+          "name": "MUHAMMAD GHAZALI BIN ZAINAL ABIDIN",
+          "party": "PPBM",
+          "votes": 5725,
+          "coalition": "PN",
+          "sourcePartyLabel": "PPBM"
+        },
+        {
+          "name": "DATO' DR MOHAMAD RAFIE BIN AB MALEK",
+          "party": "Independent",
+          "votes": 3079,
+          "sourcePartyLabel": "INDEPENDENT - TREE"
+        }
+      ],
+      "year": 2023,
+      "auditFlags": []
+    },
+    {
+      "id": "N.15",
+      "code": "N.15",
+      "name": "JUASSEH",
+      "state": "NEGERI SEMBILAN",
+      "parentCode": "P.129",
+      "parentName": "KUALA PILAH",
+      "winner": "BN - UMNO",
+      "group": "BN",
+      "winnerCandidate": "PUAN SRI BIBI SHARLIZA",
+      "winnerParty": "UMNO",
+      "majority": 78,
+      "turnout": 68.03,
+      "electorate": 13408,
+      "validVotes": 9020,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "PUAN SRI BIBI SHARLIZA",
+          "party": "UMNO",
+          "votes": 4549,
+          "coalition": "BN",
+          "sourcePartyLabel": "UMNO"
+        },
+        {
+          "name": "EDDIN SYAZLEE BIN SHITH",
+          "party": "PPBM",
+          "votes": 4471,
+          "coalition": "PN",
+          "sourcePartyLabel": "PPBM"
+        }
+      ],
+      "year": 2023,
+      "auditFlags": []
+    },
+    {
+      "id": "N.16",
+      "code": "N.16",
+      "name": "SERI MENANTI",
+      "state": "NEGERI SEMBILAN",
+      "parentCode": "P.129",
+      "parentName": "KUALA PILAH",
+      "winner": "BN - UMNO",
+      "group": "BN",
+      "winnerCandidate": "USTAZ SUFIAN MARADZI",
+      "winnerParty": "UMNO",
+      "majority": 370,
+      "turnout": 70.96,
+      "electorate": 10045,
+      "validVotes": 7052,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "USTAZ SUFIAN MARADZI",
+          "party": "UMNO",
+          "votes": 3711,
+          "coalition": "BN",
+          "sourcePartyLabel": "UMNO"
+        },
+        {
+          "name": "JAMALI BIN SALAM",
+          "party": "PPBM",
+          "votes": 3341,
+          "coalition": "PN",
+          "sourcePartyLabel": "PPBM"
+        }
+      ],
+      "year": 2023,
+      "auditFlags": []
+    },
+    {
+      "id": "N.17",
+      "code": "N.17",
+      "name": "SENALING",
+      "state": "NEGERI SEMBILAN",
+      "parentCode": "P.129",
+      "parentName": "KUALA PILAH",
+      "winner": "BN - UMNO",
+      "group": "BN",
+      "winnerCandidate": "ISMAIL LASIM",
+      "winnerParty": "UMNO",
+      "majority": 662,
+      "turnout": 69.31,
+      "electorate": 9886,
+      "validVotes": 6786,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "ISMAIL LASIM",
+          "party": "UMNO",
+          "votes": 3724,
+          "coalition": "BN",
+          "sourcePartyLabel": "UMNO"
+        },
+        {
+          "name": "AMRINA BINTI MOHD KHALID",
+          "party": "PPBM",
+          "votes": 3062,
+          "coalition": "PN",
+          "sourcePartyLabel": "PPBM"
+        }
+      ],
+      "year": 2023,
+      "auditFlags": []
+    },
+    {
+      "id": "N.18",
+      "code": "N.18",
+      "name": "PILAH",
+      "state": "NEGERI SEMBILAN",
+      "parentCode": "P.129",
+      "parentName": "KUALA PILAH",
+      "winner": "PH - PKR",
+      "group": "PH",
+      "winnerCandidate": "NOORZUNITA BEGUM MOHD IBRAHIM",
+      "winnerParty": "PKR",
+      "majority": 1079,
+      "turnout": 64.96,
+      "electorate": 17692,
+      "validVotes": 11365,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "NOORZUNITA BEGUM MOHD IBRAHIM",
+          "party": "PKR",
+          "votes": 6222,
+          "coalition": "PH",
+          "sourcePartyLabel": "PKR"
+        },
+        {
+          "name": "CIKGU RAFIEI",
+          "party": "PAS",
+          "votes": 5143,
+          "coalition": "PN",
+          "sourcePartyLabel": "PAS"
+        }
+      ],
+      "year": 2023,
+      "auditFlags": []
+    },
+    {
+      "id": "N.19",
+      "code": "N.19",
+      "name": "JOHOL",
+      "state": "NEGERI SEMBILAN",
+      "parentCode": "P.129",
+      "parentName": "KUALA PILAH",
+      "winner": "BN - UMNO",
+      "group": "BN",
+      "winnerCandidate": "HJ SAIFUL YAZAN SULAIMAN",
+      "winnerParty": "UMNO",
+      "majority": 2117,
+      "turnout": 68.32,
+      "electorate": 12313,
+      "validVotes": 8339,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "HJ SAIFUL YAZAN SULAIMAN",
+          "party": "UMNO",
+          "votes": 5228,
+          "coalition": "BN",
+          "sourcePartyLabel": "UMNO"
+        },
+        {
+          "name": "HJ KAMARUDIN TAHIR",
+          "party": "PAS",
+          "votes": 3111,
+          "coalition": "PN",
+          "sourcePartyLabel": "PAS"
+        }
+      ],
+      "year": 2023,
+      "auditFlags": []
+    },
+    {
+      "id": "N.20",
+      "code": "N.20",
+      "name": "LABU",
+      "state": "NEGERI SEMBILAN",
+      "parentCode": "P.130",
+      "parentName": "RASAH",
+      "winner": "PN - PPBM",
+      "group": "PN",
+      "winnerCandidate": "ANIP ABU BAKER",
+      "winnerParty": "PPBM",
+      "majority": 1640,
+      "turnout": 71.77,
+      "electorate": 30478,
+      "validVotes": 21682,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "HJ ISMAIL BIN AHMAD",
+          "party": "PKR",
+          "votes": 10021,
+          "coalition": "PH",
+          "sourcePartyLabel": "PKR"
+        },
+        {
+          "name": "ANIP ABU BAKER",
+          "party": "PPBM",
+          "votes": 11661,
+          "coalition": "PN",
+          "sourcePartyLabel": "PPBM"
+        }
+      ],
+      "year": 2023,
+      "auditFlags": []
+    },
+    {
+      "id": "N.21",
+      "code": "N.21",
+      "name": "BUKIT KEPAYANG",
+      "state": "NEGERI SEMBILAN",
+      "parentCode": "P.130",
+      "parentName": "RASAH",
+      "winner": "PH - DAP",
+      "group": "PH",
+      "winnerCandidate": "NICOLE TAN LEE KOON",
+      "winnerParty": "DAP",
+      "majority": 19684,
+      "turnout": 66.33,
+      "electorate": 46229,
+      "validVotes": 30489,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "NICOLE TAN LEE KOON",
+          "party": "DAP",
+          "votes": 24626,
+          "coalition": "PH",
+          "sourcePartyLabel": "DAP"
+        },
+        {
+          "name": "SUBRAMANIAM A/L PURUSHOTHAMA",
+          "party": "PPBM",
+          "votes": 4942,
+          "coalition": "PN",
+          "sourcePartyLabel": "PPBM"
+        },
+        {
+          "name": "AHMAD ZAMALI MOHAMAD",
+          "party": "Independent",
+          "votes": 921,
+          "sourcePartyLabel": "INDEPENDENT - SPECTACLES"
+        }
+      ],
+      "year": 2023,
+      "auditFlags": []
+    },
+    {
+      "id": "N.22",
+      "code": "N.22",
+      "name": "RAHANG",
+      "state": "NEGERI SEMBILAN",
+      "parentCode": "P.130",
+      "parentName": "RASAH",
+      "winner": "PH - DAP",
+      "group": "PH",
+      "winnerCandidate": "SIAU MEOW KONG",
+      "winnerParty": "DAP",
+      "majority": 6432,
+      "turnout": 66.77,
+      "electorate": 20182,
+      "validVotes": 13304,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "SIAU MEOW KONG",
+          "party": "DAP",
+          "votes": 9868,
+          "coalition": "PH",
+          "sourcePartyLabel": "DAP"
+        },
+        {
+          "name": "LEE BOON SHIN",
+          "party": "GERAKAN",
+          "votes": 3436,
+          "coalition": "PN",
+          "sourcePartyLabel": "GERAKAN"
+        }
+      ],
+      "year": 2023,
+      "auditFlags": []
+    },
+    {
+      "id": "N.23",
+      "code": "N.23",
+      "name": "MAMBAU",
+      "state": "NEGERI SEMBILAN",
+      "parentCode": "P.130",
+      "parentName": "RASAH",
+      "winner": "PH - DAP",
+      "group": "PH",
+      "winnerCandidate": "YAP YEW WENG",
+      "winnerParty": "DAP",
+      "majority": 14940,
+      "turnout": 67.2,
+      "electorate": 28952,
+      "validVotes": 19301,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "YAP YEW WENG",
+          "party": "DAP",
+          "votes": 17039,
+          "coalition": "PH",
+          "sourcePartyLabel": "DAP"
+        },
+        {
+          "name": "SATHES KUMAR NILAMEHAM",
+          "party": "PAS",
+          "votes": 2099,
+          "coalition": "PN",
+          "sourcePartyLabel": "PAS"
+        },
+        {
+          "name": "KUMARAVEL A/L RAMIAH",
+          "party": "Independent",
+          "votes": 163,
+          "sourcePartyLabel": "INDEPENDENT - HOE"
+        }
+      ],
+      "year": 2023,
+      "auditFlags": []
+    },
+    {
+      "id": "N.24",
+      "code": "N.24",
+      "name": "SEREMBAN JAYA",
+      "state": "NEGERI SEMBILAN",
+      "parentCode": "P.130",
+      "parentName": "RASAH",
+      "winner": "PH - DAP",
+      "group": "PH",
+      "winnerCandidate": "P.GUNA",
+      "winnerParty": "DAP",
+      "majority": 12703,
+      "turnout": 67.09,
+      "electorate": 32290,
+      "validVotes": 21457,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "P.GUNA",
+          "party": "DAP",
+          "votes": 17080,
+          "coalition": "PH",
+          "sourcePartyLabel": "DAP"
+        },
+        {
+          "name": "GARY LEE",
+          "party": "GERAKAN",
+          "votes": 4377,
+          "coalition": "PN",
+          "sourcePartyLabel": "GERAKAN"
+        }
+      ],
+      "year": 2023,
+      "auditFlags": []
+    },
+    {
+      "id": "N.25",
+      "code": "N.25",
+      "name": "PAROI",
+      "state": "NEGERI SEMBILAN",
+      "parentCode": "P.131",
+      "parentName": "REMBAU",
+      "winner": "PN - PAS",
+      "group": "PN",
+      "winnerCandidate": "HJ KAMAROL RIDZUAN",
+      "winnerParty": "PAS",
+      "majority": 5539,
+      "turnout": 71.62,
+      "electorate": 60704,
+      "validVotes": 43085,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "NORWANI AHMAT",
+          "party": "AMANAH",
+          "votes": 18301,
+          "coalition": "PH",
+          "sourcePartyLabel": "AMANAH"
+        },
+        {
+          "name": "HJ KAMAROL RIDZUAN",
+          "party": "PAS",
+          "votes": 23840,
+          "coalition": "PN",
+          "sourcePartyLabel": "PAS"
+        },
+        {
+          "name": "SYAKIR FITRI",
+          "party": "Independent",
+          "votes": 944,
+          "sourcePartyLabel": "INDEPENDENT - TREE"
+        }
+      ],
+      "year": 2023,
+      "auditFlags": []
+    },
+    {
+      "id": "N.26",
+      "code": "N.26",
+      "name": "CHEMBONG",
+      "state": "NEGERI SEMBILAN",
+      "parentCode": "P.131",
+      "parentName": "REMBAU",
+      "winner": "BN - UMNO",
+      "group": "BN",
+      "winnerCandidate": "DATO' HAJI ZAIFULBAHRI BIN HAJI IDRIS",
+      "winnerParty": "UMNO",
+      "majority": 4335,
+      "turnout": 71.76,
+      "electorate": 25625,
+      "validVotes": 18187,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "DATO' HAJI ZAIFULBAHRI BIN HAJI IDRIS",
+          "party": "UMNO",
+          "votes": 11261,
+          "coalition": "BN",
+          "sourcePartyLabel": "UMNO"
+        },
+        {
+          "name": "BAKLY BIN BABA",
+          "party": "PPBM",
+          "votes": 6926,
+          "coalition": "PN",
+          "sourcePartyLabel": "PPBM"
+        }
+      ],
+      "year": 2023,
+      "auditFlags": []
+    },
+    {
+      "id": "N.27",
+      "code": "N.27",
+      "name": "RANTAU",
+      "state": "NEGERI SEMBILAN",
+      "parentCode": "P.131",
+      "parentName": "REMBAU",
+      "winner": "BN - UMNO",
+      "group": "BN",
+      "winnerCandidate": "TOK MAT",
+      "winnerParty": "UMNO",
+      "majority": 10280,
+      "turnout": 72.47,
+      "electorate": 32890,
+      "validVotes": 23634,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "TOK MAT",
+          "party": "UMNO",
+          "votes": 16957,
+          "coalition": "BN",
+          "sourcePartyLabel": "UMNO"
+        },
+        {
+          "name": "ROZMAL BIN MALAKAN",
+          "party": "PAS",
+          "votes": 6677,
+          "coalition": "PN",
+          "sourcePartyLabel": "PAS"
+        }
+      ],
+      "year": 2023,
+      "auditFlags": []
+    },
+    {
+      "id": "N.28",
+      "code": "N.28",
+      "name": "KOTA",
+      "state": "NEGERI SEMBILAN",
+      "parentCode": "P.131",
+      "parentName": "REMBAU",
+      "winner": "BN - UMNO",
+      "group": "BN",
+      "winnerCandidate": "SUHAIMI BIN AINI",
+      "winnerParty": "UMNO",
+      "majority": 135,
+      "turnout": 71.01,
+      "electorate": 16510,
+      "validVotes": 11603,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "SUHAIMI BIN AINI",
+          "party": "UMNO",
+          "votes": 5869,
+          "coalition": "BN",
+          "sourcePartyLabel": "UMNO"
+        },
+        {
+          "name": "SHUKRI BIN SHUKOR",
+          "party": "PPBM",
+          "votes": 5734,
+          "coalition": "PN",
+          "sourcePartyLabel": "PPBM"
+        }
+      ],
+      "year": 2023,
+      "auditFlags": []
+    },
+    {
+      "id": "N.29",
+      "code": "N.29",
+      "name": "CHUAH",
+      "state": "NEGERI SEMBILAN",
+      "parentCode": "P.132",
+      "parentName": "PORT DICKSON",
+      "winner": "PH - PKR",
+      "group": "PH",
+      "winnerCandidate": "YEW BOON LYE",
+      "winnerParty": "PKR",
+      "majority": 6298,
+      "turnout": 67.3,
+      "electorate": 15095,
+      "validVotes": 10046,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "YEW BOON LYE",
+          "party": "PKR",
+          "votes": 8172,
+          "coalition": "PH",
+          "sourcePartyLabel": "PKR"
+        },
+        {
+          "name": "TANG JAY SON",
+          "party": "GERAKAN",
+          "votes": 1874,
+          "coalition": "PN",
+          "sourcePartyLabel": "GERAKAN"
+        }
+      ],
+      "year": 2023,
+      "auditFlags": []
+    },
+    {
+      "id": "N.30",
+      "code": "N.30",
+      "name": "LUKUT",
+      "state": "NEGERI SEMBILAN",
+      "parentCode": "P.132",
+      "parentName": "PORT DICKSON",
+      "winner": "PH - DAP",
+      "group": "PH",
+      "winnerCandidate": "CHOO KEN HWA",
+      "winnerParty": "DAP",
+      "majority": 10135,
+      "turnout": 64.98,
+      "electorate": 26806,
+      "validVotes": 17257,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "CHOO KEN HWA",
+          "party": "DAP",
+          "votes": 13696,
+          "coalition": "PH",
+          "sourcePartyLabel": "DAP"
+        },
+        {
+          "name": "S. RAGU",
+          "party": "PAS",
+          "votes": 3561,
+          "coalition": "PN",
+          "sourcePartyLabel": "PAS"
+        }
+      ],
+      "year": 2023,
+      "auditFlags": []
+    },
+    {
+      "id": "N.31",
+      "code": "N.31",
+      "name": "BAGAN PINANG",
+      "state": "NEGERI SEMBILAN",
+      "parentCode": "P.132",
+      "parentName": "PORT DICKSON",
+      "winner": "PN - PAS",
+      "group": "PN",
+      "winnerCandidate": "USTAZ FATAH",
+      "winnerParty": "PAS",
+      "majority": 3426,
+      "turnout": 75.68,
+      "electorate": 27790,
+      "validVotes": 18416,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "NAJIB TAN SRI ISA",
+          "party": "UMNO",
+          "votes": 7495,
+          "coalition": "BN",
+          "sourcePartyLabel": "UMNO"
+        },
+        {
+          "name": "USTAZ FATAH",
+          "party": "PAS",
+          "votes": 10921,
+          "coalition": "PN",
+          "sourcePartyLabel": "PAS"
+        }
+      ],
+      "year": 2023,
+      "auditFlags": []
+    },
+    {
+      "id": "N.32",
+      "code": "N.32",
+      "name": "LINGGI",
+      "state": "NEGERI SEMBILAN",
+      "parentCode": "P.132",
+      "parentName": "PORT DICKSON",
+      "winner": "BN - UMNO",
+      "group": "BN",
+      "winnerCandidate": "DATUK MOHD FAIZAL RAMLI",
+      "winnerParty": "UMNO",
+      "majority": 1461,
+      "turnout": 70.31,
+      "electorate": 20696,
+      "validVotes": 14203,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "DATUK MOHD FAIZAL RAMLI",
+          "party": "UMNO",
+          "votes": 7832,
+          "coalition": "BN",
+          "sourcePartyLabel": "UMNO"
+        },
+        {
+          "name": "ZAMRI BIN MD SAID",
+          "party": "PPBM",
+          "votes": 6371,
+          "coalition": "PN",
+          "sourcePartyLabel": "PPBM"
+        }
+      ],
+      "year": 2023,
+      "auditFlags": []
+    },
+    {
+      "id": "N.33",
+      "code": "N.33",
+      "name": "SRI TANJUNG",
+      "state": "NEGERI SEMBILAN",
+      "parentCode": "P.132",
+      "parentName": "PORT DICKSON",
+      "winner": "PH - PKR",
+      "group": "PH",
+      "winnerCandidate": "DR.RAJA",
+      "winnerParty": "PKR",
+      "majority": 3996,
+      "turnout": 64.84,
+      "electorate": 19431,
+      "validVotes": 12482,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "DR.RAJA",
+          "party": "PKR",
+          "votes": 8239,
+          "coalition": "PH",
+          "sourcePartyLabel": "PKR"
+        },
+        {
+          "name": "ZABIDI BIN ARIFFIN",
+          "party": "PPBM",
+          "votes": 4243,
+          "coalition": "PN",
+          "sourcePartyLabel": "PPBM"
+        }
+      ],
+      "year": 2023,
+      "auditFlags": []
+    },
+    {
+      "id": "N.34",
+      "code": "N.34",
+      "name": "GEMAS",
+      "state": "NEGERI SEMBILAN",
+      "parentCode": "P.133",
+      "parentName": "TAMPIN",
+      "winner": "PN - PPBM",
+      "group": "PN",
+      "winnerCandidate": "HAJI RIDZUAN AHMAD",
+      "winnerParty": "PPBM",
+      "majority": 3120,
+      "turnout": 68.99,
+      "electorate": 29648,
+      "validVotes": 20186,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "ABD RAZAK BIN AB SAID",
+          "party": "UMNO",
+          "votes": 8533,
+          "coalition": "BN",
+          "sourcePartyLabel": "UMNO"
+        },
+        {
+          "name": "HAJI RIDZUAN AHMAD",
+          "party": "PPBM",
+          "votes": 11653,
+          "coalition": "PN",
+          "sourcePartyLabel": "PPBM"
+        }
+      ],
+      "year": 2023,
+      "auditFlags": []
+    },
+    {
+      "id": "N.35",
+      "code": "N.35",
+      "name": "GEMENCHEH",
+      "state": "NEGERI SEMBILAN",
+      "parentCode": "P.133",
+      "parentName": "TAMPIN",
+      "winner": "BN - UMNO",
+      "group": "BN",
+      "winnerCandidate": "SUHAIMIZAN BIZAR (HAI)",
+      "winnerParty": "UMNO",
+      "majority": 2434,
+      "turnout": 63.08,
+      "electorate": 24602,
+      "validVotes": 15376,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "SUHAIMIZAN BIZAR (HAI)",
+          "party": "UMNO",
+          "votes": 8905,
+          "coalition": "BN",
+          "sourcePartyLabel": "UMNO"
+        },
+        {
+          "name": "USTAZ TENGKU",
+          "party": "PAS",
+          "votes": 6471,
+          "coalition": "PN",
+          "sourcePartyLabel": "PAS"
+        }
+      ],
+      "year": 2023,
+      "auditFlags": []
+    },
+    {
+      "id": "N.36",
+      "code": "N.36",
+      "name": "REPAH",
+      "state": "NEGERI SEMBILAN",
+      "parentCode": "P.133",
+      "parentName": "TAMPIN",
+      "winner": "PH - DAP",
+      "group": "PH",
+      "winnerCandidate": "VEERAPAN A/L SUPERAMANIAM",
+      "winnerParty": "DAP",
+      "majority": 5950,
+      "turnout": 63.32,
+      "electorate": 27284,
+      "validVotes": 17064,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "VEERAPAN A/L SUPERAMANIAM",
+          "party": "DAP",
+          "votes": 11507,
+          "coalition": "PH",
+          "sourcePartyLabel": "DAP"
+        },
+        {
+          "name": "ELAINE YONG LI YI",
+          "party": "GERAKAN",
+          "votes": 5557,
+          "coalition": "PN",
+          "sourcePartyLabel": "GERAKAN"
+        }
+      ],
+      "year": 2023,
+      "auditFlags": []
+    }
+  ]
+}

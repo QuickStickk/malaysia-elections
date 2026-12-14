@@ -1,0 +1,1577 @@
+{
+  "schemaVersion": 1,
+  "level": "state",
+  "state": "Kelantan",
+  "year": 2013,
+  "source": "Tindak Malaysia — HISTORICAL-ELECTION-RESULTS",
+  "sourceFile": "source/2013.csv",
+  "sourceUrl": null,
+  "rows": [
+    {
+      "id": "N.01",
+      "code": "N.01",
+      "name": "PENGKALAN KUBOR",
+      "state": "KELANTAN",
+      "parentCode": "P.019",
+      "parentName": "TUMPAT",
+      "winner": "BN - UMNO",
+      "group": "BN",
+      "winnerCandidate": "DATO HAJI DI",
+      "winnerParty": "UMNO",
+      "majority": 1736,
+      "turnout": 79.08,
+      "electorate": 24097,
+      "validVotes": 18677,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "DATO HAJI DI",
+          "party": "UMNO",
+          "votes": 10174,
+          "coalition": "BN",
+          "sourcePartyLabel": "UMNO"
+        },
+        {
+          "name": "PROF. MADYA SAHARUN",
+          "party": "PKR",
+          "votes": 8438,
+          "sourcePartyLabel": "PKR"
+        },
+        {
+          "name": "IZAT BUKHARY",
+          "party": "Independent",
+          "votes": 65,
+          "sourcePartyLabel": "INDEPENDENT - PEN"
+        }
+      ],
+      "year": 2013,
+      "auditFlags": []
+    },
+    {
+      "id": "N.02",
+      "code": "N.02",
+      "name": "KELABORAN",
+      "state": "KELANTAN",
+      "parentCode": "P.019",
+      "parentName": "TUMPAT",
+      "winner": "PR - PAS",
+      "group": "PR",
+      "winnerCandidate": "ZAKI HJ IBRAHIM",
+      "winnerParty": "PAS",
+      "majority": 2103,
+      "turnout": 83.1,
+      "electorate": 22180,
+      "validVotes": 18093,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "WAN NAPI",
+          "party": "UMNO",
+          "votes": 7995,
+          "coalition": "BN",
+          "sourcePartyLabel": "UMNO"
+        },
+        {
+          "name": "ZAKI HJ IBRAHIM",
+          "party": "PAS",
+          "votes": 10098,
+          "sourcePartyLabel": "PAS"
+        }
+      ],
+      "year": 2013,
+      "auditFlags": []
+    },
+    {
+      "id": "N.03",
+      "code": "N.03",
+      "name": "PASIR PEKAN",
+      "state": "KELANTAN",
+      "parentCode": "P.019",
+      "parentName": "TUMPAT",
+      "winner": "PR - PAS",
+      "group": "PR",
+      "winnerCandidate": "USTAZ MAD",
+      "winnerParty": "PAS",
+      "majority": 5644,
+      "turnout": 86.05,
+      "electorate": 26854,
+      "validVotes": 22764,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "KAK CHIK",
+          "party": "UMNO",
+          "votes": 8560,
+          "coalition": "BN",
+          "sourcePartyLabel": "UMNO"
+        },
+        {
+          "name": "USTAZ MAD",
+          "party": "PAS",
+          "votes": 14204,
+          "sourcePartyLabel": "PAS"
+        }
+      ],
+      "year": 2013,
+      "auditFlags": []
+    },
+    {
+      "id": "N.04",
+      "code": "N.04",
+      "name": "WAKAF BHARU",
+      "state": "KELANTAN",
+      "parentCode": "P.019",
+      "parentName": "TUMPAT",
+      "winner": "PR - PAS",
+      "group": "PR",
+      "winnerCandidate": "DATO' HJ CHE LAH MAT NAWI",
+      "winnerParty": "PAS",
+      "majority": 978,
+      "turnout": 87.72,
+      "electorate": 25501,
+      "validVotes": 22052,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "DATUK ROSDI",
+          "party": "UMNO",
+          "votes": 10537,
+          "coalition": "BN",
+          "sourcePartyLabel": "UMNO"
+        },
+        {
+          "name": "DATO' HJ CHE LAH MAT NAWI",
+          "party": "PAS",
+          "votes": 11515,
+          "sourcePartyLabel": "PAS"
+        }
+      ],
+      "year": 2013,
+      "auditFlags": []
+    },
+    {
+      "id": "N.05",
+      "code": "N.05",
+      "name": "KIJANG",
+      "state": "KELANTAN",
+      "parentCode": "P.020",
+      "parentName": "PENGKALAN CHEPA",
+      "winner": "PR - PAS",
+      "group": "PR",
+      "winnerCandidate": "KAK UBAI",
+      "winnerParty": "PAS",
+      "majority": 5143,
+      "turnout": 84.77,
+      "electorate": 19329,
+      "validVotes": 16121,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "HJ. ZALUZI",
+          "party": "UMNO",
+          "votes": 5489,
+          "coalition": "BN",
+          "sourcePartyLabel": "UMNO"
+        },
+        {
+          "name": "KAK UBAI",
+          "party": "PAS",
+          "votes": 10632,
+          "sourcePartyLabel": "PAS"
+        }
+      ],
+      "year": 2013,
+      "auditFlags": []
+    },
+    {
+      "id": "N.06",
+      "code": "N.06",
+      "name": "CHEMPAKA",
+      "state": "KELANTAN",
+      "parentCode": "P.020",
+      "parentName": "PENGKALAN CHEPA",
+      "winner": "PR - PAS",
+      "group": "PR",
+      "winnerCandidate": "TUAN GURU DATO' HAJI NIK ABDUL AZIZ",
+      "winnerParty": "PAS",
+      "majority": 6500,
+      "turnout": 86.19,
+      "electorate": 21364,
+      "validVotes": 18120,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "TOK GAWO MAN",
+          "party": "UMNO",
+          "votes": 5810,
+          "coalition": "BN",
+          "sourcePartyLabel": "UMNO"
+        },
+        {
+          "name": "TUAN GURU DATO' HAJI NIK ABDUL AZIZ",
+          "party": "PAS",
+          "votes": 12310,
+          "sourcePartyLabel": "PAS"
+        }
+      ],
+      "year": 2013,
+      "auditFlags": []
+    },
+    {
+      "id": "N.07",
+      "code": "N.07",
+      "name": "PANCHOR",
+      "state": "KELANTAN",
+      "parentCode": "P.020",
+      "parentName": "PENGKALAN CHEPA",
+      "winner": "PR - PAS",
+      "group": "PR",
+      "winnerCandidate": "DATO' NIK AMAR",
+      "winnerParty": "PAS",
+      "majority": 5036,
+      "turnout": 85.12,
+      "electorate": 23716,
+      "validVotes": 19898,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "CHE ROSLI",
+          "party": "UMNO",
+          "votes": 7431,
+          "coalition": "BN",
+          "sourcePartyLabel": "UMNO"
+        },
+        {
+          "name": "DATO' NIK AMAR",
+          "party": "PAS",
+          "votes": 12467,
+          "sourcePartyLabel": "PAS"
+        }
+      ],
+      "year": 2013,
+      "auditFlags": []
+    },
+    {
+      "id": "N.08",
+      "code": "N.08",
+      "name": "TANJONG MAS",
+      "state": "KELANTAN",
+      "parentCode": "P.021",
+      "parentName": "KOTA BHARU",
+      "winner": "PR - PAS",
+      "group": "PR",
+      "winnerCandidate": "KAK ANI",
+      "winnerParty": "PAS",
+      "majority": 8521,
+      "turnout": 81.82,
+      "electorate": 27514,
+      "validVotes": 22253,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "KANIDY OMAR",
+          "party": "UMNO",
+          "votes": 6866,
+          "coalition": "BN",
+          "sourcePartyLabel": "UMNO"
+        },
+        {
+          "name": "KAK ANI",
+          "party": "PAS",
+          "votes": 15387,
+          "sourcePartyLabel": "PAS"
+        }
+      ],
+      "year": 2013,
+      "auditFlags": []
+    },
+    {
+      "id": "N.09",
+      "code": "N.09",
+      "name": "KOTA LAMA",
+      "state": "KELANTAN",
+      "parentCode": "P.021",
+      "parentName": "KOTA BHARU",
+      "winner": "PR - PAS",
+      "group": "PR",
+      "winnerCandidate": "DATO HJ. ANUAR TAN",
+      "winnerParty": "PAS",
+      "majority": 6618,
+      "turnout": 79.29,
+      "electorate": 28248,
+      "validVotes": 22072,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "TAN KEN TEN",
+          "party": "MCA",
+          "votes": 7651,
+          "coalition": "BN",
+          "sourcePartyLabel": "MCA"
+        },
+        {
+          "name": "DATO HJ. ANUAR TAN",
+          "party": "PAS",
+          "votes": 14269,
+          "sourcePartyLabel": "PAS"
+        },
+        {
+          "name": "MOHD ZAKIMAN BIN ABU BAKAR",
+          "party": "Independent",
+          "votes": 152,
+          "sourcePartyLabel": "INDEPENDENT - BOOK"
+        }
+      ],
+      "year": 2013,
+      "auditFlags": []
+    },
+    {
+      "id": "N.10",
+      "code": "N.10",
+      "name": "BUNUT PAYONG",
+      "state": "KELANTAN",
+      "parentCode": "P.021",
+      "parentName": "KOTA BHARU",
+      "winner": "PR - PAS",
+      "group": "PR",
+      "winnerCandidate": "DR RAMLI",
+      "winnerParty": "PAS",
+      "majority": 5792,
+      "turnout": 83.77,
+      "electorate": 25506,
+      "validVotes": 21102,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "USTAZ MOHD. FAKHRURAZI",
+          "party": "UMNO",
+          "votes": 7655,
+          "coalition": "BN",
+          "sourcePartyLabel": "UMNO"
+        },
+        {
+          "name": "DR RAMLI",
+          "party": "PAS",
+          "votes": 13447,
+          "sourcePartyLabel": "PAS"
+        }
+      ],
+      "year": 2013,
+      "auditFlags": []
+    },
+    {
+      "id": "N.11",
+      "code": "N.11",
+      "name": "TENDONG",
+      "state": "KELANTAN",
+      "parentCode": "P.022",
+      "parentName": "PASIR MAS",
+      "winner": "PR - PAS",
+      "group": "PR",
+      "winnerCandidate": "ROZI MUHAMAD",
+      "winnerParty": "PAS",
+      "majority": 978,
+      "turnout": 85.28,
+      "electorate": 21281,
+      "validVotes": 17816,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "DATUK HJ HANAFI HJ MAMAT",
+          "party": "UMNO",
+          "votes": 8419,
+          "coalition": "BN",
+          "sourcePartyLabel": "UMNO"
+        },
+        {
+          "name": "ROZI MUHAMAD",
+          "party": "PAS",
+          "votes": 9397,
+          "sourcePartyLabel": "PAS"
+        }
+      ],
+      "year": 2013,
+      "auditFlags": []
+    },
+    {
+      "id": "N.12",
+      "code": "N.12",
+      "name": "PENGKALAN PASIR",
+      "state": "KELANTAN",
+      "parentCode": "P.022",
+      "parentName": "PASIR MAS",
+      "winner": "PR - PAS",
+      "group": "PR",
+      "winnerCandidate": "HJ. HANIFA AHMAD",
+      "winnerParty": "PAS",
+      "majority": 4715,
+      "turnout": 82.17,
+      "electorate": 27327,
+      "validVotes": 22081,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "UST TUAN ANUWA",
+          "party": "UMNO",
+          "votes": 8683,
+          "coalition": "BN",
+          "sourcePartyLabel": "UMNO"
+        },
+        {
+          "name": "HJ. HANIFA AHMAD",
+          "party": "PAS",
+          "votes": 13398,
+          "sourcePartyLabel": "PAS"
+        }
+      ],
+      "year": 2013,
+      "auditFlags": []
+    },
+    {
+      "id": "N.13",
+      "code": "N.13",
+      "name": "CHETOK",
+      "state": "KELANTAN",
+      "parentCode": "P.022",
+      "parentName": "PASIR MAS",
+      "winner": "PR - PAS",
+      "group": "PR",
+      "winnerCandidate": "ABDUL HALIM BIN ABDUL RAHMAN",
+      "winnerParty": "PAS",
+      "majority": 1985,
+      "turnout": 83.77,
+      "electorate": 23357,
+      "validVotes": 19171,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "AIMI HJ. JUSOH",
+          "party": "UMNO",
+          "votes": 8593,
+          "coalition": "BN",
+          "sourcePartyLabel": "UMNO"
+        },
+        {
+          "name": "ABDUL HALIM BIN ABDUL RAHMAN",
+          "party": "PAS",
+          "votes": 10578,
+          "sourcePartyLabel": "PAS"
+        }
+      ],
+      "year": 2013,
+      "auditFlags": []
+    },
+    {
+      "id": "N.14",
+      "code": "N.14",
+      "name": "MERANTI",
+      "state": "KELANTAN",
+      "parentCode": "P.023",
+      "parentName": "RANTAU PANJANG",
+      "winner": "PR - PAS",
+      "group": "PR",
+      "winnerCandidate": "US DATO' HJ NASSURUDDIN HJ DAUD",
+      "winnerParty": "PAS",
+      "majority": 3933,
+      "turnout": 80.78,
+      "electorate": 16528,
+      "validVotes": 13111,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "USTAZ AFANDI",
+          "party": "UMNO",
+          "votes": 4589,
+          "coalition": "BN",
+          "sourcePartyLabel": "UMNO"
+        },
+        {
+          "name": "US DATO' HJ NASSURUDDIN HJ DAUD",
+          "party": "PAS",
+          "votes": 8522,
+          "sourcePartyLabel": "PAS"
+        }
+      ],
+      "year": 2013,
+      "auditFlags": []
+    },
+    {
+      "id": "N.15",
+      "code": "N.15",
+      "name": "GUAL PERIOK",
+      "state": "KELANTAN",
+      "parentCode": "P.023",
+      "parentName": "RANTAU PANJANG",
+      "winner": "PR - PAS",
+      "group": "PR",
+      "winnerCandidate": "USTAZ MAT CIKGU AWANG",
+      "winnerParty": "PAS",
+      "majority": 615,
+      "turnout": 75.34,
+      "electorate": 21387,
+      "validVotes": 15833,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "DATO SHAARI",
+          "party": "UMNO",
+          "votes": 7609,
+          "coalition": "BN",
+          "sourcePartyLabel": "UMNO"
+        },
+        {
+          "name": "USTAZ MAT CIKGU AWANG",
+          "party": "PAS",
+          "votes": 8224,
+          "sourcePartyLabel": "PAS"
+        }
+      ],
+      "year": 2013,
+      "auditFlags": []
+    },
+    {
+      "id": "N.16",
+      "code": "N.16",
+      "name": "BUKIT TUKU",
+      "state": "KELANTAN",
+      "parentCode": "P.023",
+      "parentName": "RANTAU PANJANG",
+      "winner": "PR - PAS",
+      "group": "PR",
+      "winnerCandidate": "ABD. RASUL",
+      "winnerParty": "PAS",
+      "majority": 879,
+      "turnout": 83.19,
+      "electorate": 14988,
+      "validVotes": 12259,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "DATUK ZAIN",
+          "party": "UMNO",
+          "votes": 5690,
+          "coalition": "BN",
+          "sourcePartyLabel": "UMNO"
+        },
+        {
+          "name": "ABD. RASUL",
+          "party": "PAS",
+          "votes": 6569,
+          "sourcePartyLabel": "PAS"
+        }
+      ],
+      "year": 2013,
+      "auditFlags": []
+    },
+    {
+      "id": "N.17",
+      "code": "N.17",
+      "name": "SALOR",
+      "state": "KELANTAN",
+      "parentCode": "P.024",
+      "parentName": "KUBANG KERIAN",
+      "winner": "PR - PAS",
+      "group": "PR",
+      "winnerCandidate": "DATO HUSAM",
+      "winnerParty": "PAS",
+      "majority": 3683,
+      "turnout": 85.16,
+      "electorate": 20011,
+      "validVotes": 16779,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "DATUK NOORDIN",
+          "party": "UMNO",
+          "votes": 6548,
+          "coalition": "BN",
+          "sourcePartyLabel": "UMNO"
+        },
+        {
+          "name": "DATO HUSAM",
+          "party": "PAS",
+          "votes": 10231,
+          "sourcePartyLabel": "PAS"
+        }
+      ],
+      "year": 2013,
+      "auditFlags": []
+    },
+    {
+      "id": "N.18",
+      "code": "N.18",
+      "name": "PASIR TUMBOH",
+      "state": "KELANTAN",
+      "parentCode": "P.024",
+      "parentName": "KUBANG KERIAN",
+      "winner": "PR - PAS",
+      "group": "PR",
+      "winnerCandidate": "UST. MAN",
+      "winnerParty": "PAS",
+      "majority": 4501,
+      "turnout": 84.57,
+      "electorate": 18518,
+      "validVotes": 15443,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "USTAZ HJ. SYAMSUL AL HAFIZ",
+          "party": "UMNO",
+          "votes": 5471,
+          "coalition": "BN",
+          "sourcePartyLabel": "UMNO"
+        },
+        {
+          "name": "UST. MAN",
+          "party": "PAS",
+          "votes": 9972,
+          "sourcePartyLabel": "PAS"
+        }
+      ],
+      "year": 2013,
+      "auditFlags": []
+    },
+    {
+      "id": "N.19",
+      "code": "N.19",
+      "name": "DEMIT",
+      "state": "KELANTAN",
+      "parentCode": "P.024",
+      "parentName": "KUBANG KERIAN",
+      "winner": "PR - PAS",
+      "group": "PR",
+      "winnerCandidate": "HAJJAH MUMTAZ",
+      "winnerParty": "PAS",
+      "majority": 8581,
+      "turnout": 83.41,
+      "electorate": 26861,
+      "validVotes": 22023,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "WAN MOHD NAZI BIN WAN HAMAT",
+          "party": "UMNO",
+          "votes": 6721,
+          "coalition": "BN",
+          "sourcePartyLabel": "UMNO"
+        },
+        {
+          "name": "HAJJAH MUMTAZ",
+          "party": "PAS",
+          "votes": 15302,
+          "sourcePartyLabel": "PAS"
+        }
+      ],
+      "year": 2013,
+      "auditFlags": []
+    },
+    {
+      "id": "N.20",
+      "code": "N.20",
+      "name": "TAWANG",
+      "state": "KELANTAN",
+      "parentCode": "P.025",
+      "parentName": "BACHOK",
+      "winner": "PR - PAS",
+      "group": "PR",
+      "winnerCandidate": "USTAZ HASSAN",
+      "winnerParty": "PAS",
+      "majority": 3112,
+      "turnout": 88.36,
+      "electorate": 27585,
+      "validVotes": 24014,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "HAJI ZAIN",
+          "party": "UMNO",
+          "votes": 10451,
+          "coalition": "BN",
+          "sourcePartyLabel": "UMNO"
+        },
+        {
+          "name": "USTAZ HASSAN",
+          "party": "PAS",
+          "votes": 13563,
+          "sourcePartyLabel": "PAS"
+        }
+      ],
+      "year": 2013,
+      "auditFlags": []
+    },
+    {
+      "id": "N.21",
+      "code": "N.21",
+      "name": "PERUPOK",
+      "state": "KELANTAN",
+      "parentCode": "P.025",
+      "parentName": "BACHOK",
+      "winner": "PR - PAS",
+      "group": "PR",
+      "winnerCandidate": "HAJI HUZAIMY",
+      "winnerParty": "PAS",
+      "majority": 1488,
+      "turnout": 87.92,
+      "electorate": 26913,
+      "validVotes": 23252,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "DATO' MUHAMMAD ZAIDI BIN SIDEK",
+          "party": "UMNO",
+          "votes": 10882,
+          "coalition": "BN",
+          "sourcePartyLabel": "UMNO"
+        },
+        {
+          "name": "HAJI HUZAIMY",
+          "party": "PAS",
+          "votes": 12370,
+          "sourcePartyLabel": "PAS"
+        }
+      ],
+      "year": 2013,
+      "auditFlags": []
+    },
+    {
+      "id": "N.22",
+      "code": "N.22",
+      "name": "JELAWAT",
+      "state": "KELANTAN",
+      "parentCode": "P.025",
+      "parentName": "BACHOK",
+      "winner": "PR - PAS",
+      "group": "PR",
+      "winnerCandidate": "CIKGU AZIZ",
+      "winnerParty": "PAS",
+      "majority": 102,
+      "turnout": 87.76,
+      "electorate": 27068,
+      "validVotes": 23342,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "DATO DR ILIAS BIN HUSAIN",
+          "party": "UMNO",
+          "votes": 11620,
+          "coalition": "BN",
+          "sourcePartyLabel": "UMNO"
+        },
+        {
+          "name": "CIKGU AZIZ",
+          "party": "PAS",
+          "votes": 11722,
+          "sourcePartyLabel": "PAS"
+        }
+      ],
+      "year": 2013,
+      "auditFlags": []
+    },
+    {
+      "id": "N.23",
+      "code": "N.23",
+      "name": "MELOR",
+      "state": "KELANTAN",
+      "parentCode": "P.026",
+      "parentName": "KETEREH",
+      "winner": "PR - PAS",
+      "group": "PR",
+      "winnerCandidate": "DR. YUSNAN",
+      "winnerParty": "PAS",
+      "majority": 2489,
+      "turnout": 86.06,
+      "electorate": 22094,
+      "validVotes": 18691,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "CIKGU MAN",
+          "party": "UMNO",
+          "votes": 8101,
+          "coalition": "BN",
+          "sourcePartyLabel": "UMNO"
+        },
+        {
+          "name": "DR. YUSNAN",
+          "party": "PAS",
+          "votes": 10590,
+          "sourcePartyLabel": "PAS"
+        }
+      ],
+      "year": 2013,
+      "auditFlags": []
+    },
+    {
+      "id": "N.24",
+      "code": "N.24",
+      "name": "KADOK",
+      "state": "KELANTAN",
+      "parentCode": "P.026",
+      "parentName": "KETEREH",
+      "winner": "PR - PAS",
+      "group": "PR",
+      "winnerCandidate": "HJ. AZAMI",
+      "winnerParty": "PAS",
+      "majority": 3097,
+      "turnout": 86.01,
+      "electorate": 17107,
+      "validVotes": 14409,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "HJ. BASRI",
+          "party": "UMNO",
+          "votes": 5656,
+          "coalition": "BN",
+          "sourcePartyLabel": "UMNO"
+        },
+        {
+          "name": "HJ. AZAMI",
+          "party": "PAS",
+          "votes": 8753,
+          "sourcePartyLabel": "PAS"
+        }
+      ],
+      "year": 2013,
+      "auditFlags": []
+    },
+    {
+      "id": "N.25",
+      "code": "N.25",
+      "name": "KOK LANAS",
+      "state": "KELANTAN",
+      "parentCode": "P.026",
+      "parentName": "KETEREH",
+      "winner": "BN - UMNO",
+      "group": "BN",
+      "winnerCandidate": "DATUK HJ. ALWI",
+      "winnerParty": "UMNO",
+      "majority": 169,
+      "turnout": 87.67,
+      "electorate": 23016,
+      "validVotes": 19911,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "DATUK HJ. ALWI",
+          "party": "UMNO",
+          "votes": 10040,
+          "coalition": "BN",
+          "sourcePartyLabel": "UMNO"
+        },
+        {
+          "name": "USTAZ NIK",
+          "party": "PAS",
+          "votes": 9871,
+          "sourcePartyLabel": "PAS"
+        }
+      ],
+      "year": 2013,
+      "auditFlags": []
+    },
+    {
+      "id": "N.26",
+      "code": "N.26",
+      "name": "BUKIT PANAU",
+      "state": "KELANTAN",
+      "parentCode": "P.027",
+      "parentName": "TANAH MERAH",
+      "winner": "PR - PAS",
+      "group": "PR",
+      "winnerCandidate": "DATO' HJ ABDUL FATTAH",
+      "winnerParty": "PAS",
+      "majority": 3740,
+      "turnout": 84.6,
+      "electorate": 27405,
+      "validVotes": 22844,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "USTAZ HAJI BAHARUDIN",
+          "party": "UMNO",
+          "votes": 9552,
+          "coalition": "BN",
+          "sourcePartyLabel": "UMNO"
+        },
+        {
+          "name": "DATO' HJ ABDUL FATTAH",
+          "party": "PAS",
+          "votes": 13292,
+          "sourcePartyLabel": "PAS"
+        }
+      ],
+      "year": 2013,
+      "auditFlags": []
+    },
+    {
+      "id": "N.27",
+      "code": "N.27",
+      "name": "GUAL IPOH",
+      "state": "KELANTAN",
+      "parentCode": "P.027",
+      "parentName": "TANAH MERAH",
+      "winner": "BN - UMNO",
+      "group": "BN",
+      "winnerCandidate": "CIKGU BAKRI",
+      "winnerParty": "UMNO",
+      "majority": 1404,
+      "turnout": 86.38,
+      "electorate": 16423,
+      "validVotes": 13974,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "CIKGU BAKRI",
+          "party": "UMNO",
+          "votes": 7689,
+          "coalition": "BN",
+          "sourcePartyLabel": "UMNO"
+        },
+        {
+          "name": "CIKGU WAN YUSOFF",
+          "party": "PAS",
+          "votes": 6285,
+          "sourcePartyLabel": "PAS"
+        }
+      ],
+      "year": 2013,
+      "auditFlags": []
+    },
+    {
+      "id": "N.28",
+      "code": "N.28",
+      "name": "KEMAHANG",
+      "state": "KELANTAN",
+      "parentCode": "P.027",
+      "parentName": "TANAH MERAH",
+      "winner": "PR - PAS",
+      "group": "PR",
+      "winnerCandidate": "MEJ (B) DATO HJ NIZAM",
+      "winnerParty": "PAS",
+      "majority": 1436,
+      "turnout": 87.71,
+      "electorate": 14409,
+      "validVotes": 12470,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "CIKGU DAYANG",
+          "party": "UMNO",
+          "votes": 5517,
+          "coalition": "BN",
+          "sourcePartyLabel": "UMNO"
+        },
+        {
+          "name": "MEJ (B) DATO HJ NIZAM",
+          "party": "PAS",
+          "votes": 6953,
+          "sourcePartyLabel": "PAS"
+        }
+      ],
+      "year": 2013,
+      "auditFlags": []
+    },
+    {
+      "id": "N.29",
+      "code": "N.29",
+      "name": "SELISING",
+      "state": "KELANTAN",
+      "parentCode": "P.028",
+      "parentName": "PASIR PUTEH",
+      "winner": "BN - UMNO",
+      "group": "BN",
+      "winnerCandidate": "ZUL ALI",
+      "winnerParty": "UMNO",
+      "majority": 107,
+      "turnout": 86.53,
+      "electorate": 18058,
+      "validVotes": 15337,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "ZUL ALI",
+          "party": "UMNO",
+          "votes": 7662,
+          "coalition": "BN",
+          "sourcePartyLabel": "UMNO"
+        },
+        {
+          "name": "USTAZ SAIPUL",
+          "party": "PAS",
+          "votes": 7555,
+          "sourcePartyLabel": "PAS"
+        },
+        {
+          "name": "IBRAHIM BIN ISMAIL",
+          "party": "Independent",
+          "votes": 120,
+          "sourcePartyLabel": "INDEPENDENT - KEY"
+        }
+      ],
+      "year": 2013,
+      "auditFlags": []
+    },
+    {
+      "id": "N.30",
+      "code": "N.30",
+      "name": "LIMBONGAN",
+      "state": "KELANTAN",
+      "parentCode": "P.028",
+      "parentName": "PASIR PUTEH",
+      "winner": "PR - PAS",
+      "group": "PR",
+      "winnerCandidate": "USTAZ NAZLAN",
+      "winnerParty": "PAS",
+      "majority": 1042,
+      "turnout": 84.96,
+      "electorate": 23827,
+      "validVotes": 19918,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "HAJI RUJHAN SALLEH",
+          "party": "UMNO",
+          "votes": 9438,
+          "coalition": "BN",
+          "sourcePartyLabel": "UMNO"
+        },
+        {
+          "name": "USTAZ NAZLAN",
+          "party": "PAS",
+          "votes": 10480,
+          "sourcePartyLabel": "PAS"
+        }
+      ],
+      "year": 2013,
+      "auditFlags": []
+    },
+    {
+      "id": "N.31",
+      "code": "N.31",
+      "name": "SEMERAK",
+      "state": "KELANTAN",
+      "parentCode": "P.028",
+      "parentName": "PASIR PUTEH",
+      "winner": "BN - UMNO",
+      "group": "BN",
+      "winnerCandidate": "CIKGU AWI CIKGU ADEK",
+      "winnerParty": "UMNO",
+      "majority": 985,
+      "turnout": 88.29,
+      "electorate": 18269,
+      "validVotes": 15903,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "CIKGU AWI CIKGU ADEK",
+          "party": "UMNO",
+          "votes": 8444,
+          "coalition": "BN",
+          "sourcePartyLabel": "UMNO"
+        },
+        {
+          "name": "WAN HASSAN",
+          "party": "PAS",
+          "votes": 7459,
+          "sourcePartyLabel": "PAS"
+        }
+      ],
+      "year": 2013,
+      "auditFlags": []
+    },
+    {
+      "id": "N.32",
+      "code": "N.32",
+      "name": "GAAL",
+      "state": "KELANTAN",
+      "parentCode": "P.028",
+      "parentName": "PASIR PUTEH",
+      "winner": "PR - PAS",
+      "group": "PR",
+      "winnerCandidate": "CIKGU TUAN LAN",
+      "winnerParty": "PAS",
+      "majority": 302,
+      "turnout": 88.38,
+      "electorate": 16105,
+      "validVotes": 14054,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "PAK DA WAN",
+          "party": "UMNO",
+          "votes": 6876,
+          "coalition": "BN",
+          "sourcePartyLabel": "UMNO"
+        },
+        {
+          "name": "CIKGU TUAN LAN",
+          "party": "PAS",
+          "votes": 7178,
+          "sourcePartyLabel": "PAS"
+        }
+      ],
+      "year": 2013,
+      "auditFlags": []
+    },
+    {
+      "id": "N.33",
+      "code": "N.33",
+      "name": "PULAI CHONDONG",
+      "state": "KELANTAN",
+      "parentCode": "P.029",
+      "parentName": "MACHANG",
+      "winner": "PR - PAS",
+      "group": "PR",
+      "winnerCandidate": "ZULKIFLI BIN MAMAT",
+      "winnerParty": "PAS",
+      "majority": 919,
+      "turnout": 86.9,
+      "electorate": 18875,
+      "validVotes": 16173,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "USTAZ HALIM",
+          "party": "UMNO",
+          "votes": 7627,
+          "coalition": "BN",
+          "sourcePartyLabel": "UMNO"
+        },
+        {
+          "name": "ZULKIFLI BIN MAMAT",
+          "party": "PAS",
+          "votes": 8546,
+          "sourcePartyLabel": "PAS"
+        }
+      ],
+      "year": 2013,
+      "auditFlags": []
+    },
+    {
+      "id": "N.34",
+      "code": "N.34",
+      "name": "TEMANGAN",
+      "state": "KELANTAN",
+      "parentCode": "P.029",
+      "parentName": "MACHANG",
+      "winner": "PR - PAS",
+      "group": "PR",
+      "winnerCandidate": "DATO' DR. MOHAMED FADZLI DATO' HASSAN",
+      "winnerParty": "PAS",
+      "majority": 1085,
+      "turnout": 86.97,
+      "electorate": 17966,
+      "validVotes": 15431,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "CIKGU MIE",
+          "party": "UMNO",
+          "votes": 7173,
+          "coalition": "BN",
+          "sourcePartyLabel": "UMNO"
+        },
+        {
+          "name": "DATO' DR. MOHAMED FADZLI DATO' HASSAN",
+          "party": "PAS",
+          "votes": 8258,
+          "sourcePartyLabel": "PAS"
+        }
+      ],
+      "year": 2013,
+      "auditFlags": []
+    },
+    {
+      "id": "N.35",
+      "code": "N.35",
+      "name": "KEMUNING",
+      "state": "KELANTAN",
+      "parentCode": "P.029",
+      "parentName": "MACHANG",
+      "winner": "PR - PAS",
+      "group": "PR",
+      "winnerCandidate": "USTAZ LI",
+      "winnerParty": "PAS",
+      "majority": 1034,
+      "turnout": 86.42,
+      "electorate": 22385,
+      "validVotes": 19064,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "ERIANDI",
+          "party": "UMNO",
+          "votes": 9015,
+          "coalition": "BN",
+          "sourcePartyLabel": "UMNO"
+        },
+        {
+          "name": "USTAZ LI",
+          "party": "PAS",
+          "votes": 10049,
+          "sourcePartyLabel": "PAS"
+        }
+      ],
+      "year": 2013,
+      "auditFlags": []
+    },
+    {
+      "id": "N.36",
+      "code": "N.36",
+      "name": "BUKIT BUNGA",
+      "state": "KELANTAN",
+      "parentCode": "P.030",
+      "parentName": "JELI",
+      "winner": "BN - UMNO",
+      "group": "BN",
+      "winnerCandidate": "MOHD ADHAN BIN KECHIK",
+      "winnerParty": "UMNO",
+      "majority": 1533,
+      "turnout": 84.61,
+      "electorate": 16609,
+      "validVotes": 13851,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "MOHD ADHAN BIN KECHIK",
+          "party": "UMNO",
+          "votes": 7692,
+          "coalition": "BN",
+          "sourcePartyLabel": "UMNO"
+        },
+        {
+          "name": "ABANG LI PAK TEH ROJAK",
+          "party": "PAS",
+          "votes": 6159,
+          "sourcePartyLabel": "PAS"
+        }
+      ],
+      "year": 2013,
+      "auditFlags": []
+    },
+    {
+      "id": "N.37",
+      "code": "N.37",
+      "name": "AIR LANAS",
+      "state": "KELANTAN",
+      "parentCode": "P.030",
+      "parentName": "JELI",
+      "winner": "BN - UMNO",
+      "group": "BN",
+      "winnerCandidate": "DATO' PA",
+      "winnerParty": "UMNO",
+      "majority": 47,
+      "turnout": 89.06,
+      "electorate": 15007,
+      "validVotes": 13163,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "DATO' PA",
+          "party": "UMNO",
+          "votes": 6605,
+          "coalition": "BN",
+          "sourcePartyLabel": "UMNO"
+        },
+        {
+          "name": "USTAZ LAH",
+          "party": "PAS",
+          "votes": 6558,
+          "sourcePartyLabel": "PAS"
+        }
+      ],
+      "year": 2013,
+      "auditFlags": []
+    },
+    {
+      "id": "N.38",
+      "code": "N.38",
+      "name": "KUALA BALAH",
+      "state": "KELANTAN",
+      "parentCode": "P.030",
+      "parentName": "JELI",
+      "winner": "BN - UMNO",
+      "group": "BN",
+      "winnerCandidate": "ABDUL AZIZ BIN DERASHID",
+      "winnerParty": "UMNO",
+      "majority": 2076,
+      "turnout": 90.05,
+      "electorate": 11608,
+      "validVotes": 10270,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "ABDUL AZIZ BIN DERASHID",
+          "party": "UMNO",
+          "votes": 6173,
+          "coalition": "BN",
+          "sourcePartyLabel": "UMNO"
+        },
+        {
+          "name": "RAMLAN BIN MAT",
+          "party": "PKR",
+          "votes": 4097,
+          "sourcePartyLabel": "PKR"
+        }
+      ],
+      "year": 2013,
+      "auditFlags": []
+    },
+    {
+      "id": "N.39",
+      "code": "N.39",
+      "name": "MENGKEBANG",
+      "state": "KELANTAN",
+      "parentCode": "P.031",
+      "parentName": "KUALA KRAI",
+      "winner": "PR - PAS",
+      "group": "PR",
+      "winnerCandidate": "USTAZ LATIFF",
+      "winnerParty": "PAS",
+      "majority": 1072,
+      "turnout": 88.56,
+      "electorate": 17674,
+      "validVotes": 15398,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "HJ. AZIZZUDDIN",
+          "party": "UMNO",
+          "votes": 7163,
+          "coalition": "BN",
+          "sourcePartyLabel": "UMNO"
+        },
+        {
+          "name": "USTAZ LATIFF",
+          "party": "PAS",
+          "votes": 8235,
+          "sourcePartyLabel": "PAS"
+        }
+      ],
+      "year": 2013,
+      "auditFlags": []
+    },
+    {
+      "id": "N.40",
+      "code": "N.40",
+      "name": "GUCHIL",
+      "state": "KELANTAN",
+      "parentCode": "P.031",
+      "parentName": "KUALA KRAI",
+      "winner": "PR - PKR",
+      "group": "PR",
+      "winnerCandidate": "CIKGU ROSLAN",
+      "winnerParty": "PKR",
+      "majority": 492,
+      "turnout": 82.14,
+      "electorate": 19088,
+      "validVotes": 15297,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "DATUK HAJI SAPEIA BIN NIK YUSOF",
+          "party": "UMNO",
+          "votes": 7311,
+          "coalition": "BN",
+          "sourcePartyLabel": "UMNO"
+        },
+        {
+          "name": "CIKGU ROSLAN",
+          "party": "PKR",
+          "votes": 7803,
+          "sourcePartyLabel": "PKR"
+        },
+        {
+          "name": "BUSTAMAN YAACOB",
+          "party": "Independent",
+          "votes": 146,
+          "sourcePartyLabel": "INDEPENDENT - KEY"
+        },
+        {
+          "name": "PAK LONG CHE SIN KAMPUNG BATU BALAI",
+          "party": "Independent",
+          "votes": 37,
+          "sourcePartyLabel": "INDEPENDENT - AEROPLANE"
+        }
+      ],
+      "year": 2013,
+      "auditFlags": []
+    },
+    {
+      "id": "N.41",
+      "code": "N.41",
+      "name": "MANEK URAI",
+      "state": "KELANTAN",
+      "parentCode": "P.031",
+      "parentName": "KUALA KRAI",
+      "winner": "PR - PAS",
+      "group": "PR",
+      "winnerCandidate": "ABE UJI",
+      "winnerParty": "PAS",
+      "majority": 1633,
+      "turnout": 89.23,
+      "electorate": 15879,
+      "validVotes": 13971,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "ABE JALAL",
+          "party": "UMNO",
+          "votes": 6169,
+          "coalition": "BN",
+          "sourcePartyLabel": "UMNO"
+        },
+        {
+          "name": "ABE UJI",
+          "party": "PAS",
+          "votes": 7802,
+          "sourcePartyLabel": "PAS"
+        }
+      ],
+      "year": 2013,
+      "auditFlags": []
+    },
+    {
+      "id": "N.42",
+      "code": "N.42",
+      "name": "DABONG",
+      "state": "KELANTAN",
+      "parentCode": "P.031",
+      "parentName": "KUALA KRAI",
+      "winner": "BN - UMNO",
+      "group": "BN",
+      "winnerCandidate": "DATO' RAMZI AB RAHMAN",
+      "winnerParty": "UMNO",
+      "majority": 229,
+      "turnout": 87.42,
+      "electorate": 10460,
+      "validVotes": 8995,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "DATO' RAMZI AB RAHMAN",
+          "party": "UMNO",
+          "votes": 4612,
+          "coalition": "BN",
+          "sourcePartyLabel": "UMNO"
+        },
+        {
+          "name": "TOK IMAM KU ZAKI",
+          "party": "PAS",
+          "votes": 4383,
+          "sourcePartyLabel": "PAS"
+        }
+      ],
+      "year": 2013,
+      "auditFlags": []
+    },
+    {
+      "id": "N.43",
+      "code": "N.43",
+      "name": "NENGGIRI",
+      "state": "KELANTAN",
+      "parentCode": "P.032",
+      "parentName": "GUA MUSANG",
+      "winner": "BN - UMNO",
+      "group": "BN",
+      "winnerCandidate": "YUSOFF",
+      "winnerParty": "UMNO",
+      "majority": 3849,
+      "turnout": 87.74,
+      "electorate": 11572,
+      "validVotes": 9827,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "YUSOFF",
+          "party": "UMNO",
+          "votes": 6654,
+          "coalition": "BN",
+          "sourcePartyLabel": "UMNO"
+        },
+        {
+          "name": "MD AZIHAN",
+          "party": "PKR",
+          "votes": 2805,
+          "sourcePartyLabel": "PKR"
+        },
+        {
+          "name": "ABDUL AZIZ BIN MOHAMED",
+          "party": "Independent",
+          "votes": 368,
+          "sourcePartyLabel": "INDEPENDENT - KEY"
+        }
+      ],
+      "year": 2013,
+      "auditFlags": []
+    },
+    {
+      "id": "N.44",
+      "code": "N.44",
+      "name": "PALOH",
+      "state": "KELANTAN",
+      "parentCode": "P.032",
+      "parentName": "GUA MUSANG",
+      "winner": "BN - UMNO",
+      "group": "BN",
+      "winnerCandidate": "DATO' LA",
+      "winnerParty": "UMNO",
+      "majority": 3937,
+      "turnout": 88.23,
+      "electorate": 13642,
+      "validVotes": 11757,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "DATO' LA",
+          "party": "UMNO",
+          "votes": 7847,
+          "coalition": "BN",
+          "sourcePartyLabel": "UMNO"
+        },
+        {
+          "name": "AMRAN GHANI",
+          "party": "PKR",
+          "votes": 3910,
+          "sourcePartyLabel": "PKR"
+        }
+      ],
+      "year": 2013,
+      "auditFlags": []
+    },
+    {
+      "id": "N.45",
+      "code": "N.45",
+      "name": "GALAS",
+      "state": "KELANTAN",
+      "parentCode": "P.032",
+      "parentName": "GUA MUSANG",
+      "winner": "BN - UMNO",
+      "group": "BN",
+      "winnerCandidate": "AB AZIZ YUSOFF",
+      "winnerParty": "UMNO",
+      "majority": 1301,
+      "turnout": 86.27,
+      "electorate": 14962,
+      "validVotes": 12611,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "AB AZIZ YUSOFF",
+          "party": "UMNO",
+          "votes": 6956,
+          "coalition": "BN",
+          "sourcePartyLabel": "UMNO"
+        },
+        {
+          "name": "USTAZ LAH",
+          "party": "PAS",
+          "votes": 5655,
+          "sourcePartyLabel": "PAS"
+        }
+      ],
+      "year": 2013,
+      "auditFlags": []
+    }
+  ]
+}

@@ -1,0 +1,4445 @@
+{
+  "schemaVersion": 1,
+  "level": "state",
+  "state": "Sabah",
+  "year": 2020,
+  "source": "SRonaldooo/sabah-election-atlas (migrated source data)",
+  "sourceFile": "history/sabah.json",
+  "sourceUrl": null,
+  "rows": [
+    {
+      "code": "N.01",
+      "name": "BANGGI",
+      "state": "Sabah",
+      "parentCode": "P.167",
+      "parentName": "KUDAT",
+      "winner": "WARISAN PLUS - WARISAN",
+      "group": "WARISAN",
+      "winnerCandidate": "MOHAMMAD BIN MOHAMARIN",
+      "winnerParty": "WARISAN",
+      "majority": 703,
+      "turnout": 66.72,
+      "electorate": 5961,
+      "validVotes": 3864,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "MOHAMMAD BIN MOHAMARIN",
+          "party": "WARISAN",
+          "coalition": "WARISAN PLUS",
+          "votes": 1773
+        },
+        {
+          "name": "AKRAM BIN ISMAIL",
+          "party": "UMNO",
+          "coalition": "BN",
+          "votes": 1070
+        },
+        {
+          "name": "KAMRI BIN KAIL",
+          "party": "PCS",
+          "coalition": "PCS",
+          "votes": 523
+        },
+        {
+          "name": "DATU AMIR KAHAR BIN DATU MUSTAPHA",
+          "party": "Independent",
+          "coalition": "INDEPENDENT - TREE",
+          "votes": 261
+        },
+        {
+          "name": "MIASIN BIN NUSIRI",
+          "party": "Independent",
+          "coalition": "INDEPENDENT - KEY",
+          "votes": 178
+        },
+        {
+          "name": "SALBIN BIN MUKSIN",
+          "party": "USNO",
+          "coalition": "USNO",
+          "votes": 48
+        },
+        {
+          "name": "ABDUL AZIZ BIN AMIR BANGSAH",
+          "party": "PPRS",
+          "coalition": "PPRS",
+          "votes": 11
+        }
+      ],
+      "year": 2020,
+      "originalId": "P.167_N.1",
+      "mappedCodes": [
+        "N.01"
+      ],
+      "auditFlags": []
+    },
+    {
+      "code": "N.02",
+      "name": "BENGKOKA",
+      "state": "Sabah",
+      "parentCode": "P.167",
+      "parentName": "KUDAT",
+      "winner": "BN - UMNO",
+      "group": "BN",
+      "winnerCandidate": "HARUN BIN DURABI",
+      "winnerParty": "UMNO",
+      "majority": 1337,
+      "turnout": 69.94,
+      "electorate": 11543,
+      "validVotes": 7935,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "HARUN BIN DURABI",
+          "party": "UMNO",
+          "coalition": "BN",
+          "votes": 2538
+        },
+        {
+          "name": "JUNSIM RUMUNZING",
+          "party": "UPKO",
+          "coalition": "WARISAN PLUS",
+          "votes": 1201
+        },
+        {
+          "name": "MAKLIN MASIAU",
+          "party": "Independent",
+          "coalition": "INDEPENDENT - TREE",
+          "votes": 1149
+        },
+        {
+          "name": "DR. SAMUIL MOPUN",
+          "party": "PBS",
+          "coalition": "PBS",
+          "votes": 898
+        },
+        {
+          "name": "PRANSOL TIYING",
+          "party": "Independent",
+          "coalition": "INDEPENDENT - CHAIR",
+          "votes": 731
+        },
+        {
+          "name": "AKIAN BIN AH KIEW",
+          "party": "Independent",
+          "coalition": "INDEPENDENT - BOOK",
+          "votes": 576
+        },
+        {
+          "name": "MARY E DUMPANGOL @ AMINAH AMBROSE",
+          "party": "Independent",
+          "coalition": "INDEPENDENT - CLOCK",
+          "votes": 399
+        },
+        {
+          "name": "OMAR BIN JALUN",
+          "party": "USNO",
+          "coalition": "USNO",
+          "votes": 174
+        },
+        {
+          "name": "JOSE BIN MODSINUPU",
+          "party": "PCS",
+          "coalition": "PCS",
+          "votes": 159
+        },
+        {
+          "name": "SOTIJIN BIN JUHUI",
+          "party": "PGRS",
+          "coalition": "PGRS",
+          "votes": 91
+        },
+        {
+          "name": "RITA CHAM",
+          "party": "PPRS",
+          "coalition": "PPRS",
+          "votes": 19
+        }
+      ],
+      "year": 2020,
+      "originalId": "P.167_N.2",
+      "mappedCodes": [
+        "N.02"
+      ],
+      "auditFlags": []
+    },
+    {
+      "code": "N.03",
+      "name": "PITAS",
+      "state": "Sabah",
+      "parentCode": "P.167",
+      "parentName": "KUDAT",
+      "winner": "INDEPENDENT - KEY",
+      "group": "Independent",
+      "winnerCandidate": "RUDDY AWAH",
+      "winnerParty": "Independent",
+      "majority": 559,
+      "turnout": 68.48,
+      "electorate": 10928,
+      "validVotes": 7270,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "RUDDY AWAH",
+          "party": "Independent",
+          "coalition": "INDEPENDENT - KEY",
+          "votes": 2918
+        },
+        {
+          "name": "SUFIAN BIN ABD KARIM",
+          "party": "UMNO",
+          "coalition": "BN",
+          "votes": 2359
+        },
+        {
+          "name": "SHARIFF AZMAN",
+          "party": "WARISAN",
+          "coalition": "WARISAN PLUS",
+          "votes": 1565
+        },
+        {
+          "name": "SH SAHAR BIN SH ADING",
+          "party": "PCS",
+          "coalition": "PCS",
+          "votes": 314
+        },
+        {
+          "name": "ILASAM BIN NURKASIM",
+          "party": "USNO",
+          "coalition": "USNO",
+          "votes": 114
+        }
+      ],
+      "year": 2020,
+      "originalId": "P.167_N.3",
+      "mappedCodes": [
+        "N.03"
+      ],
+      "auditFlags": []
+    },
+    {
+      "code": "N.04",
+      "name": "TANJONG KAPOR",
+      "state": "Sabah",
+      "parentCode": "P.167",
+      "parentName": "KUDAT",
+      "winner": "WARISAN PLUS - WARISAN",
+      "group": "WARISAN",
+      "winnerCandidate": "CHONG CHEN BIN",
+      "winnerParty": "WARISAN",
+      "majority": 1879,
+      "turnout": 62.72,
+      "electorate": 23700,
+      "validVotes": 14457,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "CHONG CHEN BIN",
+          "party": "WARISAN",
+          "coalition": "WARISAN PLUS",
+          "votes": 7206
+        },
+        {
+          "name": "NORLIZAH BINTI GURAHMAN",
+          "party": "PPBM",
+          "coalition": "PN",
+          "votes": 5327
+        },
+        {
+          "name": "CHIN KEE YONG",
+          "party": "LDP",
+          "coalition": "LDP",
+          "votes": 1492
+        },
+        {
+          "name": "SHAWN DAVEY ROBERT LEE",
+          "party": "PCS",
+          "coalition": "PCS",
+          "votes": 221
+        },
+        {
+          "name": "AWANG KARIM BIN ABDUL KADIR",
+          "party": "USNO",
+          "coalition": "USNO",
+          "votes": 211
+        }
+      ],
+      "year": 2020,
+      "originalId": "P.167_N.4",
+      "mappedCodes": [
+        "N.04"
+      ],
+      "auditFlags": []
+    },
+    {
+      "code": "N.05",
+      "name": "MATUNGGONG",
+      "state": "Sabah",
+      "parentCode": "P.168",
+      "parentName": "KOTA MARUDU",
+      "winner": "PBS",
+      "group": "PBS",
+      "winnerCandidate": "JULITA MOJUNGKI",
+      "winnerParty": "PBS",
+      "majority": 1510,
+      "turnout": 66.78,
+      "electorate": 17111,
+      "validVotes": 11176,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "JULITA MOJUNGKI",
+          "party": "PBS",
+          "coalition": "PBS",
+          "votes": 4369
+        },
+        {
+          "name": "RICHARD KASTUM",
+          "party": "PBRS",
+          "coalition": "BN",
+          "votes": 2859
+        },
+        {
+          "name": "SAZALYE DONOL BIN ABDULLAH",
+          "party": "PKR",
+          "coalition": "WARISAN PLUS",
+          "votes": 1680
+        },
+        {
+          "name": "DR. PAUL PORODONG",
+          "party": "Independent",
+          "coalition": "INDEPENDENT - TREE",
+          "votes": 1069
+        },
+        {
+          "name": "SARAPIN BIN MAGANA",
+          "party": "PCS",
+          "coalition": "PCS",
+          "votes": 843
+        },
+        {
+          "name": "HIBIN BIN MASALIN",
+          "party": "PGRS",
+          "coalition": "PGRS",
+          "votes": 223
+        },
+        {
+          "name": "RONALD BIN TAMPASOK",
+          "party": "Independent",
+          "coalition": "INDEPENDENT - TRACTOR",
+          "votes": 82
+        },
+        {
+          "name": "JOSEFF EMMANUEL",
+          "party": "Independent",
+          "coalition": "INDEPENDENT - CLOCK",
+          "votes": 51
+        }
+      ],
+      "year": 2020,
+      "originalId": "P.168_N.5",
+      "mappedCodes": [
+        "N.05"
+      ],
+      "auditFlags": []
+    },
+    {
+      "code": "N.06",
+      "name": "BANDAU",
+      "state": "Sabah",
+      "parentCode": "P.168",
+      "parentName": "KOTA MARUDU",
+      "winner": "PN - PPBM",
+      "group": "PN",
+      "winnerCandidate": "DATUK WETROM BAHANDA",
+      "winnerParty": "PPBM",
+      "majority": 3363,
+      "turnout": 68.2,
+      "electorate": 14615,
+      "validVotes": 9706,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "DATUK WETROM BAHANDA",
+          "party": "PPBM",
+          "coalition": "PN",
+          "votes": 5863
+        },
+        {
+          "name": "MAJAMIS BIN TIMBONG",
+          "party": "WARISAN",
+          "coalition": "WARISAN PLUS",
+          "votes": 2500
+        },
+        {
+          "name": "WEBLEY DISIM",
+          "party": "PCS",
+          "coalition": "PCS",
+          "votes": 477
+        },
+        {
+          "name": "AZAHARI BIN AMIT",
+          "party": "USNO",
+          "coalition": "USNO",
+          "votes": 477
+        },
+        {
+          "name": "RAPHAEL BIUN",
+          "party": "LDP",
+          "coalition": "LDP",
+          "votes": 331
+        },
+        {
+          "name": "DELLY SURAG @ TOLOK",
+          "party": "Independent",
+          "coalition": "INDEPENDENT - KEY",
+          "votes": 58
+        }
+      ],
+      "year": 2020,
+      "originalId": "P.168_N.6",
+      "mappedCodes": [
+        "N.06"
+      ],
+      "auditFlags": []
+    },
+    {
+      "code": "N.07",
+      "name": "TANDEK",
+      "state": "Sabah",
+      "parentCode": "P.168",
+      "parentName": "KOTA MARUDU",
+      "winner": "PBS",
+      "group": "PBS",
+      "winnerCandidate": "HENDRUS ANDING",
+      "winnerParty": "PBS",
+      "majority": 1432,
+      "turnout": 66.3,
+      "electorate": 15971,
+      "validVotes": 10297,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "HENDRUS ANDING",
+          "party": "PBS",
+          "coalition": "PBS",
+          "votes": 3796
+        },
+        {
+          "name": "ANITA BARANTING",
+          "party": "Independent",
+          "coalition": "INDEPENDENT - TREE",
+          "votes": 2364
+        },
+        {
+          "name": "PADIS MAJINGKIN",
+          "party": "UPKO",
+          "coalition": "WARISAN PLUS",
+          "votes": 1986
+        },
+        {
+          "name": "YILLSON YANGGUN",
+          "party": "PBRS",
+          "coalition": "BN",
+          "votes": 1520
+        },
+        {
+          "name": "ANDY VILLSON",
+          "party": "PCS",
+          "coalition": "PCS",
+          "votes": 395
+        },
+        {
+          "name": "LIENSIN @ DANNY LEINSIN LIMPAKAN",
+          "party": "LDP",
+          "coalition": "LDP",
+          "votes": 236
+        }
+      ],
+      "year": 2020,
+      "originalId": "P.168_N.7",
+      "mappedCodes": [
+        "N.07"
+      ],
+      "auditFlags": []
+    },
+    {
+      "code": "N.08",
+      "name": "PINTASAN",
+      "state": "Sabah",
+      "parentCode": "P.169",
+      "parentName": "KOTA BELUD",
+      "winner": "PN - PPBM",
+      "group": "PN",
+      "winnerCandidate": "FAIRUZ RENDDAN",
+      "winnerParty": "PPBM",
+      "majority": 84,
+      "turnout": 77.25,
+      "electorate": 10867,
+      "validVotes": 8238,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "FAIRUZ RENDDAN",
+          "party": "PPBM",
+          "coalition": "PN",
+          "votes": 2744
+        },
+        {
+          "name": "PANDIKAR AMIN BIN MULIA",
+          "party": "USNO",
+          "coalition": "USNO",
+          "votes": 2660
+        },
+        {
+          "name": "MOHD SAFIAN BIN SALUDIN",
+          "party": "WARISAN",
+          "coalition": "WARISAN PLUS",
+          "votes": 1816
+        },
+        {
+          "name": "DATUK ALMUDIN BIN KAIDA",
+          "party": "Independent",
+          "coalition": "INDEPENDENT - HOUSE",
+          "votes": 780
+        },
+        {
+          "name": "PADLAN BIN SAMAD",
+          "party": "PCS",
+          "coalition": "PCS",
+          "votes": 188
+        },
+        {
+          "name": "ROSLAN BIN MAYAHMAN",
+          "party": "PPRS",
+          "coalition": "PPRS",
+          "votes": 50
+        }
+      ],
+      "year": 2020,
+      "originalId": "P.169_N.8",
+      "mappedCodes": [
+        "N.08"
+      ],
+      "auditFlags": []
+    },
+    {
+      "code": "N.09",
+      "name": "TEMPASUK",
+      "state": "Sabah",
+      "parentCode": "P.169",
+      "parentName": "KOTA BELUD",
+      "winner": "BN - UMNO",
+      "group": "BN",
+      "winnerCandidate": "MOHD ARSAD BIN BISTARI",
+      "winnerParty": "UMNO",
+      "majority": 1685,
+      "turnout": 76.06,
+      "electorate": 11996,
+      "validVotes": 8908,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "MOHD ARSAD BIN BISTARI",
+          "party": "UMNO",
+          "coalition": "BN",
+          "votes": 4040
+        },
+        {
+          "name": "DATUK MUSBAH JAMLI",
+          "party": "Independent",
+          "coalition": "INDEPENDENT - TRACTOR",
+          "votes": 2355
+        },
+        {
+          "name": "MUSTAPHA @ MOHD YUNUS BIN SAKMUD",
+          "party": "PKR",
+          "coalition": "WARISAN PLUS",
+          "votes": 1852
+        },
+        {
+          "name": "AMZA @ HAMZAH BIN SUNDANG",
+          "party": "USNO",
+          "coalition": "USNO",
+          "votes": 471
+        },
+        {
+          "name": "ABD. ALIF BIN SAIBEH",
+          "party": "PCS",
+          "coalition": "PCS",
+          "votes": 133
+        },
+        {
+          "name": "KANUL GINDOL",
+          "party": "PGRS",
+          "coalition": "PGRS",
+          "votes": 57
+        }
+      ],
+      "year": 2020,
+      "originalId": "P.169_N.9",
+      "mappedCodes": [
+        "N.09"
+      ],
+      "auditFlags": []
+    },
+    {
+      "code": "N.10",
+      "name": "USUKAN",
+      "state": "Sabah",
+      "parentCode": "P.169",
+      "parentName": "KOTA BELUD",
+      "winner": "BN - UMNO",
+      "group": "BN",
+      "winnerCandidate": "SALLEH SAID KERUAK",
+      "winnerParty": "UMNO",
+      "majority": 4298,
+      "turnout": 76.71,
+      "electorate": 16883,
+      "validVotes": 12683,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "SALLEH SAID KERUAK",
+          "party": "UMNO",
+          "coalition": "BN",
+          "votes": 8280
+        },
+        {
+          "name": "CIKGU ABDUL BAHKRIN BIN MOHD YUSOF",
+          "party": "WARISAN",
+          "coalition": "WARISAN PLUS",
+          "votes": 3982
+        },
+        {
+          "name": "DATU MOHD NAZARUDDIN 13 BIN DATU TIGA BELAS",
+          "party": "PCS",
+          "coalition": "PCS",
+          "votes": 421
+        }
+      ],
+      "year": 2020,
+      "originalId": "P.169_N.10",
+      "mappedCodes": [
+        "N.10"
+      ],
+      "auditFlags": []
+    },
+    {
+      "code": "N.11",
+      "name": "KADAMAIAN",
+      "state": "Sabah",
+      "parentCode": "P.169",
+      "parentName": "KOTA BELUD",
+      "winner": "WARISAN PLUS - UPKO",
+      "group": "WARISAN",
+      "winnerCandidate": "EWON BENEDICK",
+      "winnerParty": "UPKO",
+      "majority": 3459,
+      "turnout": 75.59,
+      "electorate": 17968,
+      "validVotes": 13360,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "EWON BENEDICK",
+          "party": "UPKO",
+          "coalition": "WARISAN PLUS",
+          "votes": 6823
+        },
+        {
+          "name": "DEMIS BIN RUMANTI",
+          "party": "PBS",
+          "coalition": "PBS",
+          "votes": 3364
+        },
+        {
+          "name": "DUANIS MOGIRONG @ DJUANIS",
+          "party": "PBRS",
+          "coalition": "BN",
+          "votes": 2050
+        },
+        {
+          "name": "DR.BETING GILING @ JOSHUA",
+          "party": "PCS",
+          "coalition": "PCS",
+          "votes": 799
+        },
+        {
+          "name": "LEDUNING BIN LENGIK @ ERNEST",
+          "party": "LDP",
+          "coalition": "LDP",
+          "votes": 223
+        },
+        {
+          "name": "RAITING @ MOHD FARHAN",
+          "party": "Independent",
+          "coalition": "INDEPENDENT - BOOK",
+          "votes": 101
+        }
+      ],
+      "year": 2020,
+      "originalId": "P.169_N.11",
+      "mappedCodes": [
+        "N.11"
+      ],
+      "auditFlags": []
+    },
+    {
+      "code": "N.12",
+      "name": "SULAMAN",
+      "state": "Sabah",
+      "parentCode": "P.170",
+      "parentName": "TUARAN",
+      "winner": "PN - PPBM",
+      "group": "PN",
+      "winnerCandidate": "DATUK SERI PANGLIMA HAJI HAJIJI BIN HAJI NOOR",
+      "winnerParty": "PPBM",
+      "majority": 3099,
+      "turnout": 78.34,
+      "electorate": 11711,
+      "validVotes": 8992,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "DATUK SERI PANGLIMA HAJI HAJIJI BIN HAJI NOOR",
+          "party": "PPBM",
+          "coalition": "PN",
+          "votes": 5919
+        },
+        {
+          "name": "DATUK ALIASGAR BIN BASRI",
+          "party": "WARISAN",
+          "coalition": "WARISAN PLUS",
+          "votes": 2820
+        },
+        {
+          "name": "REKAN BIN HUSSIEN",
+          "party": "PCS",
+          "coalition": "PCS",
+          "votes": 253
+        }
+      ],
+      "year": 2020,
+      "originalId": "P.170_N.12",
+      "mappedCodes": [
+        "N.12"
+      ],
+      "auditFlags": []
+    },
+    {
+      "code": "N.13",
+      "name": "PANTAI DALIT",
+      "state": "Sabah",
+      "parentCode": "P.170",
+      "parentName": "TUARAN",
+      "winner": "BN - UMNO",
+      "group": "BN",
+      "winnerCandidate": "JASNIH BIN DAYA",
+      "winnerParty": "UMNO",
+      "majority": 3794,
+      "turnout": 74.73,
+      "electorate": 15091,
+      "validVotes": 10949,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "JASNIH BIN DAYA",
+          "party": "UMNO",
+          "coalition": "BN",
+          "votes": 6868
+        },
+        {
+          "name": "RAKAM SIJIM",
+          "party": "WARISAN",
+          "coalition": "WARISAN PLUS",
+          "votes": 3074
+        },
+        {
+          "name": "MUHAMAD AMIRUL AMIN",
+          "party": "PCS",
+          "coalition": "PCS",
+          "votes": 269
+        },
+        {
+          "name": "JOHAN JAHID",
+          "party": "Independent",
+          "coalition": "INDEPENDENT - HORSE",
+          "votes": 244
+        },
+        {
+          "name": "PETER PIKUL",
+          "party": "Independent",
+          "coalition": "INDEPENDENT - BOOK",
+          "votes": 236
+        },
+        {
+          "name": "RUSDI BIN SAELIH",
+          "party": "LDP",
+          "coalition": "LDP",
+          "votes": 138
+        },
+        {
+          "name": "MATBEE @ MATBEH BIN ISMAIL",
+          "party": "USNO",
+          "coalition": "USNO",
+          "votes": 74
+        },
+        {
+          "name": "AWIL BIN KAMSARI",
+          "party": "PGRS",
+          "coalition": "PGRS",
+          "votes": 46
+        }
+      ],
+      "year": 2020,
+      "originalId": "P.170_N.13",
+      "mappedCodes": [
+        "N.13"
+      ],
+      "auditFlags": []
+    },
+    {
+      "code": "N.14",
+      "name": "TAMPARULI",
+      "state": "Sabah",
+      "parentCode": "P.170",
+      "parentName": "TUARAN",
+      "winner": "PBS",
+      "group": "PBS",
+      "winnerCandidate": "JAHID JAHIM",
+      "winnerParty": "PBS",
+      "majority": 3517,
+      "turnout": 70.8,
+      "electorate": 16597,
+      "validVotes": 11547,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "JAHID JAHIM",
+          "party": "PBS",
+          "coalition": "PBS",
+          "votes": 6843
+        },
+        {
+          "name": "ALIJUS @ MOHD ALI BIN SIPIL",
+          "party": "PKR",
+          "coalition": "WARISAN PLUS",
+          "votes": 3326
+        },
+        {
+          "name": "DENIS GIMPAH",
+          "party": "PCS",
+          "coalition": "PCS",
+          "votes": 1001
+        },
+        {
+          "name": "RAYMOND ALFRED @JENRY",
+          "party": "LDP",
+          "coalition": "LDP",
+          "votes": 377
+        }
+      ],
+      "year": 2020,
+      "originalId": "P.170_N.14",
+      "mappedCodes": [
+        "N.14"
+      ],
+      "auditFlags": []
+    },
+    {
+      "code": "N.15",
+      "name": "KIULU",
+      "state": "Sabah",
+      "parentCode": "P.170",
+      "parentName": "TUARAN",
+      "winner": "PBS",
+      "group": "PBS",
+      "winnerCandidate": "JONISTON BANGKUAI",
+      "winnerParty": "PBS",
+      "majority": 1221,
+      "turnout": 71.81,
+      "electorate": 10887,
+      "validVotes": 7716,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "JONISTON BANGKUAI",
+          "party": "PBS",
+          "coalition": "PBS",
+          "votes": 4007
+        },
+        {
+          "name": "WILFRED MADIUS TANGAU",
+          "party": "UPKO",
+          "coalition": "WARISAN PLUS",
+          "votes": 2786
+        },
+        {
+          "name": "ANDAU BIN YASUN @ BRUNO",
+          "party": "PCS",
+          "coalition": "PCS",
+          "votes": 363
+        },
+        {
+          "name": "ROZYLYN @ ROSALYN BINTI GELUNU",
+          "party": "LDP",
+          "coalition": "LDP",
+          "votes": 274
+        },
+        {
+          "name": "DOMINIC YASUN",
+          "party": "Independent",
+          "coalition": "INDEPENDENT - CHAIR",
+          "votes": 266
+        },
+        {
+          "name": "JOLIANIS BIN LAMPOG",
+          "party": "Independent",
+          "coalition": "INDEPENDENT - KEY",
+          "votes": 20
+        }
+      ],
+      "year": 2020,
+      "originalId": "P.170_N.15",
+      "mappedCodes": [
+        "N.15"
+      ],
+      "auditFlags": []
+    },
+    {
+      "code": "N.16",
+      "name": "KARAMBUNAI",
+      "state": "Sabah",
+      "parentCode": "P.171",
+      "parentName": "SEPANGGAR",
+      "winner": "BN - UMNO",
+      "group": "BN",
+      "winnerCandidate": "YAKUB KHAN",
+      "winnerParty": "UMNO",
+      "majority": 16,
+      "turnout": 63.73,
+      "electorate": 19560,
+      "validVotes": 12087,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "YAKUB KHAN",
+          "party": "UMNO",
+          "coalition": "BN",
+          "votes": 5180
+        },
+        {
+          "name": "AHMAD JAIS BIN OTONG",
+          "party": "WARISAN",
+          "coalition": "WARISAN PLUS",
+          "votes": 5164
+        },
+        {
+          "name": "MARAJOH BIN UNDING",
+          "party": "LDP",
+          "coalition": "LDP",
+          "votes": 1053
+        },
+        {
+          "name": "DAYANGKU AYESHA HUMAIRA BINTI AK OTHMAN SHAH",
+          "party": "PCS",
+          "coalition": "PCS",
+          "votes": 315
+        },
+        {
+          "name": "NERUDIN LUDAH",
+          "party": "PGRS",
+          "coalition": "PGRS",
+          "votes": 285
+        },
+        {
+          "name": "IBRAHIM BIN LINGGAM",
+          "party": "USNO",
+          "coalition": "USNO",
+          "votes": 90
+        }
+      ],
+      "year": 2020,
+      "originalId": "P.171_N.16",
+      "mappedCodes": [
+        "N.16"
+      ],
+      "auditFlags": []
+    },
+    {
+      "code": "N.17",
+      "name": "DARAU",
+      "state": "Sabah",
+      "parentCode": "P.171",
+      "parentName": "SEPANGGAR",
+      "winner": "WARISAN PLUS - WARISAN",
+      "group": "WARISAN",
+      "winnerCandidate": "AZHAR BIN MATUSSIN",
+      "winnerParty": "WARISAN",
+      "majority": 562,
+      "turnout": 66.88,
+      "electorate": 18350,
+      "validVotes": 11928,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "AZHAR BIN MATUSSIN",
+          "party": "WARISAN",
+          "coalition": "WARISAN PLUS",
+          "votes": 5805
+        },
+        {
+          "name": "JUMAT BIN IDRIS",
+          "party": "UMNO",
+          "coalition": "BN",
+          "votes": 5243
+        },
+        {
+          "name": "SUMALI @ MARINO BIN AHMAD",
+          "party": "LDP",
+          "coalition": "LDP",
+          "votes": 322
+        },
+        {
+          "name": "HJ ANSARI ABDULLAH",
+          "party": "PCS",
+          "coalition": "PCS",
+          "votes": 280
+        },
+        {
+          "name": "LALIMAN BIN KEMAD",
+          "party": "USNO",
+          "coalition": "USNO",
+          "votes": 244
+        },
+        {
+          "name": "DASIM @ RICKY BIN JIKAH",
+          "party": "PGRS",
+          "coalition": "PGRS",
+          "votes": 34
+        }
+      ],
+      "year": 2020,
+      "originalId": "P.171_N.17",
+      "mappedCodes": [
+        "N.17"
+      ],
+      "auditFlags": []
+    },
+    {
+      "code": "N.18",
+      "name": "INANAM",
+      "state": "Sabah",
+      "parentCode": "P.171",
+      "parentName": "SEPANGGAR",
+      "winner": "WARISAN PLUS - PKR",
+      "group": "WARISAN",
+      "winnerCandidate": "PETO GALIM",
+      "winnerParty": "PKR",
+      "majority": 5638,
+      "turnout": 66.4,
+      "electorate": 26035,
+      "validVotes": 16890,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "PETO GALIM",
+          "party": "PKR",
+          "coalition": "WARISAN PLUS",
+          "votes": 8586
+        },
+        {
+          "name": "WILLIAM MAJINBON",
+          "party": "PBS",
+          "coalition": "PBS",
+          "votes": 2948
+        },
+        {
+          "name": "KENNY CHUA TECK HO",
+          "party": "Independent",
+          "coalition": "INDEPENDENT - CHAIR",
+          "votes": 2346
+        },
+        {
+          "name": "CHONG KAH KIAT",
+          "party": "LDP",
+          "coalition": "LDP",
+          "votes": 1606
+        },
+        {
+          "name": "GOH FAH SHUN @ FRANCIS GOH",
+          "party": "PGRS",
+          "coalition": "PGRS",
+          "votes": 362
+        },
+        {
+          "name": "REGINA LIM @ HOW",
+          "party": "PCS",
+          "coalition": "PCS",
+          "votes": 291
+        },
+        {
+          "name": "ACHMAD NOORASYRUL BIN NOORTAIP",
+          "party": "Independent",
+          "coalition": "INDEPENDENT - TREE",
+          "votes": 286
+        },
+        {
+          "name": "TERENCE TSEN",
+          "party": "ANAK NEGERI",
+          "coalition": "ANAK NEGERI",
+          "votes": 255
+        },
+        {
+          "name": "MOHD HARDY ABDULLAH @ ZORO YUKON",
+          "party": "USNO",
+          "coalition": "USNO",
+          "votes": 156
+        },
+        {
+          "name": "GEORGE NGUI",
+          "party": "Independent",
+          "coalition": "INDEPENDENT - KEY",
+          "votes": 54
+        }
+      ],
+      "year": 2020,
+      "originalId": "P.171_N.18",
+      "mappedCodes": [
+        "N.18"
+      ],
+      "auditFlags": []
+    },
+    {
+      "code": "N.19",
+      "name": "LIKAS",
+      "state": "Sabah",
+      "parentCode": "P.172",
+      "parentName": "KOTA KINABALU",
+      "winner": "WARISAN PLUS - DAP",
+      "group": "WARISAN",
+      "winnerCandidate": "TAN LEE FATT",
+      "winnerParty": "DAP",
+      "majority": 7517,
+      "turnout": 63.97,
+      "electorate": 14934,
+      "validVotes": 9467,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "TAN LEE FATT",
+          "party": "DAP",
+          "coalition": "WARISAN PLUS",
+          "votes": 8173
+        },
+        {
+          "name": "DR CHANG KEE YING",
+          "party": "MCA",
+          "coalition": "BN",
+          "votes": 656
+        },
+        {
+          "name": "SIM FUI",
+          "party": "LDP",
+          "coalition": "LDP",
+          "votes": 276
+        },
+        {
+          "name": "LU SIAU WEE",
+          "party": "PCS",
+          "coalition": "PCS",
+          "votes": 164
+        },
+        {
+          "name": "CHIA CHUI KET MELANIE",
+          "party": "Independent",
+          "coalition": "INDEPENDENT - TREE",
+          "votes": 95
+        },
+        {
+          "name": "DANIEL ISAAC HOONG",
+          "party": "USNO",
+          "coalition": "USNO",
+          "votes": 81
+        },
+        {
+          "name": "CHONG CHEE VUI",
+          "party": "PPRS",
+          "coalition": "PPRS",
+          "votes": 22
+        }
+      ],
+      "year": 2020,
+      "originalId": "P.172_N.19",
+      "mappedCodes": [
+        "N.19"
+      ],
+      "auditFlags": []
+    },
+    {
+      "code": "N.20",
+      "name": "API-API",
+      "state": "Sabah",
+      "parentCode": "P.172",
+      "parentName": "KOTA KINABALU",
+      "winner": "WARISAN PLUS - PKR",
+      "group": "WARISAN",
+      "winnerCandidate": "CHRISTINA LIEW",
+      "winnerParty": "PKR",
+      "majority": 5347,
+      "turnout": 61.96,
+      "electorate": 19149,
+      "validVotes": 11499,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "CHRISTINA LIEW",
+          "party": "PKR",
+          "coalition": "WARISAN PLUS",
+          "votes": 7796
+        },
+        {
+          "name": "DR YEE MOH CHAI",
+          "party": "PBS",
+          "coalition": "PBS",
+          "votes": 2449
+        },
+        {
+          "name": "PANG YUK MING",
+          "party": "PCS",
+          "coalition": "PCS",
+          "votes": 431
+        },
+        {
+          "name": "CHIN SU PHIN",
+          "party": "LDP",
+          "coalition": "LDP",
+          "votes": 317
+        },
+        {
+          "name": "LO YAU FOH",
+          "party": "PPRS",
+          "coalition": "PPRS",
+          "votes": 280
+        },
+        {
+          "name": "CHONG TZE KIUN",
+          "party": "PGRS",
+          "coalition": "PGRS",
+          "votes": 97
+        },
+        {
+          "name": "SIM SIE HONG",
+          "party": "Independent",
+          "coalition": "INDEPENDENT - TREE",
+          "votes": 72
+        },
+        {
+          "name": "NG CHUN SUA",
+          "party": "Independent",
+          "coalition": "INDEPENDENT - CHAIR",
+          "votes": 41
+        },
+        {
+          "name": "MARCEL JUDE",
+          "party": "Independent",
+          "coalition": "INDEPENDENT - TELEPHONE",
+          "votes": 16
+        }
+      ],
+      "year": 2020,
+      "originalId": "P.172_N.20",
+      "mappedCodes": [
+        "N.20"
+      ],
+      "auditFlags": []
+    },
+    {
+      "code": "N.21",
+      "name": "LUYANG",
+      "state": "Sabah",
+      "parentCode": "P.172",
+      "parentName": "KOTA KINABALU",
+      "winner": "WARISAN PLUS - DAP",
+      "group": "WARISAN",
+      "winnerCandidate": "PHOONG JIN ZHE",
+      "winnerParty": "DAP",
+      "majority": 14521,
+      "turnout": 67.14,
+      "electorate": 25775,
+      "validVotes": 17127,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "PHOONG JIN ZHE",
+          "party": "DAP",
+          "coalition": "WARISAN PLUS",
+          "votes": 15510
+        },
+        {
+          "name": "GEE TIEN SIONG",
+          "party": "SAPP",
+          "coalition": "PN",
+          "votes": 989
+        },
+        {
+          "name": "DATUK ANTHONY LINGGIAN @ CHONG YUK KEN JP",
+          "party": "LDP",
+          "coalition": "LDP",
+          "votes": 279
+        },
+        {
+          "name": "WILSON CHANG KHAI SIM",
+          "party": "PCS",
+          "coalition": "PCS",
+          "votes": 190
+        },
+        {
+          "name": "CHIN LING LING",
+          "party": "Independent",
+          "coalition": "INDEPENDENT - TREE",
+          "votes": 97
+        },
+        {
+          "name": "HIEW KING CHEU",
+          "party": "PGRS",
+          "coalition": "PGRS",
+          "votes": 62
+        }
+      ],
+      "year": 2020,
+      "originalId": "P.172_N.21",
+      "mappedCodes": [
+        "N.21"
+      ],
+      "auditFlags": []
+    },
+    {
+      "code": "N.22",
+      "name": "TANJUNG ARU",
+      "state": "Sabah",
+      "parentCode": "P.173",
+      "parentName": "PUTATAN",
+      "winner": "WARISAN PLUS - WARISAN",
+      "group": "WARISAN",
+      "winnerCandidate": "JUNZ WONG",
+      "winnerParty": "WARISAN",
+      "majority": 3147,
+      "turnout": 66.12,
+      "electorate": 14941,
+      "validVotes": 9421,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "JUNZ WONG",
+          "party": "WARISAN",
+          "coalition": "WARISAN PLUS",
+          "votes": 5685
+        },
+        {
+          "name": "MOHD REDUAN AKLEE",
+          "party": "UMNO",
+          "coalition": "BN",
+          "votes": 2538
+        },
+        {
+          "name": "IR. EDWARD YONG OUI FAH",
+          "party": "PBS",
+          "coalition": "PBS",
+          "votes": 647
+        },
+        {
+          "name": "NORAN ADDY BIN SUKIRAN",
+          "party": "PCS",
+          "coalition": "PCS",
+          "votes": 241
+        },
+        {
+          "name": "IBRAHIM BIN OKK MOHD LAIMAN DIKI",
+          "party": "LDP",
+          "coalition": "LDP",
+          "votes": 179
+        },
+        {
+          "name": "SHAFFIC BIN RISAIB SHAH",
+          "party": "USNO",
+          "coalition": "USNO",
+          "votes": 88
+        },
+        {
+          "name": "RIZAWANI FIONA HENG",
+          "party": "PGRS",
+          "coalition": "PGRS",
+          "votes": 25
+        },
+        {
+          "name": "JAN CHOW YEE FAH",
+          "party": "Independent",
+          "coalition": "INDEPENDENT - TREE",
+          "votes": 18
+        }
+      ],
+      "year": 2020,
+      "originalId": "P.173_N.22",
+      "mappedCodes": [
+        "N.22"
+      ],
+      "auditFlags": []
+    },
+    {
+      "code": "N.23",
+      "name": "PETAGAS",
+      "state": "Sabah",
+      "parentCode": "P.173",
+      "parentName": "PUTATAN",
+      "winner": "WARISAN PLUS - WARISAN",
+      "group": "WARISAN",
+      "winnerCandidate": "AWANG AHMAD SAH",
+      "winnerParty": "WARISAN",
+      "majority": 261,
+      "turnout": 69.33,
+      "electorate": 13763,
+      "validVotes": 9067,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "AWANG AHMAD SAH",
+          "party": "WARISAN",
+          "coalition": "WARISAN PLUS",
+          "votes": 4125
+        },
+        {
+          "name": "ARSIT BIN SEDI@SIDIK",
+          "party": "PPBM",
+          "coalition": "PN",
+          "votes": 3864
+        },
+        {
+          "name": "PAUL NOINTIEN",
+          "party": "Independent",
+          "coalition": "INDEPENDENT - KEY",
+          "votes": 572
+        },
+        {
+          "name": "AHMAD FARID BIN SAINURI",
+          "party": "PCS",
+          "coalition": "PCS",
+          "votes": 355
+        },
+        {
+          "name": "JECKY LETTONG @ THADDEUS JACK",
+          "party": "LDP",
+          "coalition": "LDP",
+          "votes": 118
+        },
+        {
+          "name": "MOHAMAD BIN KULAT",
+          "party": "PGRS",
+          "coalition": "PGRS",
+          "votes": 33
+        }
+      ],
+      "year": 2020,
+      "originalId": "P.173_N.23",
+      "mappedCodes": [
+        "N.23"
+      ],
+      "auditFlags": []
+    },
+    {
+      "code": "N.24",
+      "name": "TANJUNG KERAMAT",
+      "state": "Sabah",
+      "parentCode": "P.173",
+      "parentName": "PUTATAN",
+      "winner": "BN - UMNO",
+      "group": "BN",
+      "winnerCandidate": "IR. SHAHELMEY YAHYA",
+      "winnerParty": "UMNO",
+      "majority": 1124,
+      "turnout": 65.99,
+      "electorate": 14350,
+      "validVotes": 8878,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "IR. SHAHELMEY YAHYA",
+          "party": "UMNO",
+          "coalition": "BN",
+          "votes": 4594
+        },
+        {
+          "name": "ROSDY BIN WASLI",
+          "party": "PAN",
+          "coalition": "WARISAN PLUS",
+          "votes": 3470
+        },
+        {
+          "name": "IRA UZAIR",
+          "party": "PCS",
+          "coalition": "PCS",
+          "votes": 363
+        },
+        {
+          "name": "FAEZAH IBNU",
+          "party": "LDP",
+          "coalition": "LDP",
+          "votes": 329
+        },
+        {
+          "name": "MOHD.SALLEH BIN LAMSIN",
+          "party": "USNO",
+          "coalition": "USNO",
+          "votes": 122
+        }
+      ],
+      "year": 2020,
+      "originalId": "P.173_N.24",
+      "mappedCodes": [
+        "N.24"
+      ],
+      "auditFlags": []
+    },
+    {
+      "code": "N.25",
+      "name": "KAPAYAN",
+      "state": "Sabah",
+      "parentCode": "P.174",
+      "parentName": "PENAMPANG",
+      "winner": "WARISAN PLUS - DAP",
+      "group": "WARISAN",
+      "winnerCandidate": "JANNIE LASIMBANG",
+      "winnerParty": "DAP",
+      "majority": 13163,
+      "turnout": 65.84,
+      "electorate": 30034,
+      "validVotes": 19447,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "JANNIE LASIMBANG",
+          "party": "DAP",
+          "coalition": "WARISAN PLUS",
+          "votes": 15052
+        },
+        {
+          "name": "LU YEN TUNG",
+          "party": "MCA",
+          "coalition": "BN",
+          "votes": 1889
+        },
+        {
+          "name": "STEPHEN JACOB JIMBANGAN",
+          "party": "PGRS",
+          "coalition": "PGRS",
+          "votes": 892
+        },
+        {
+          "name": "DR. EDWIN @ JACK BOSI",
+          "party": "PBS",
+          "coalition": "PBS",
+          "votes": 803
+        },
+        {
+          "name": "YONG WUI CHUNG",
+          "party": "LDP",
+          "coalition": "LDP",
+          "votes": 428
+        },
+        {
+          "name": "CHUA JUAN SHIUH",
+          "party": "PCS",
+          "coalition": "PCS",
+          "votes": 325
+        },
+        {
+          "name": "CHEW SHUNG SENG",
+          "party": "Independent",
+          "coalition": "INDEPENDENT - TREE",
+          "votes": 58
+        }
+      ],
+      "year": 2020,
+      "originalId": "P.174_N.25",
+      "mappedCodes": [
+        "N.25"
+      ],
+      "auditFlags": []
+    },
+    {
+      "code": "N.26",
+      "name": "MOYOG",
+      "state": "Sabah",
+      "parentCode": "P.174",
+      "parentName": "PENAMPANG",
+      "winner": "WARISAN PLUS - WARISAN",
+      "group": "WARISAN",
+      "winnerCandidate": "DARELL LEIKING",
+      "winnerParty": "WARISAN",
+      "majority": 5935,
+      "turnout": 70.06,
+      "electorate": 19465,
+      "validVotes": 13427,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "DARELL LEIKING",
+          "party": "WARISAN",
+          "coalition": "WARISAN PLUS",
+          "votes": 8437
+        },
+        {
+          "name": "JOE SULEIMAN",
+          "party": "STAR",
+          "coalition": "PN",
+          "votes": 2502
+        },
+        {
+          "name": "JOHN CHRYSO BIN MASABAL",
+          "party": "PBS",
+          "coalition": "PBS",
+          "votes": 1175
+        },
+        {
+          "name": "WILLIAM SAMPIL",
+          "party": "PCS",
+          "coalition": "PCS",
+          "votes": 975
+        },
+        {
+          "name": "MARCEL ANNOL",
+          "party": "LDP",
+          "coalition": "LDP",
+          "votes": 185
+        },
+        {
+          "name": "VINSON LOIJON @ PATRICK",
+          "party": "PPRS",
+          "coalition": "PPRS",
+          "votes": 82
+        },
+        {
+          "name": "ROBERT RICHARD FOO",
+          "party": "Independent",
+          "coalition": "INDEPENDENT - KEY",
+          "votes": 71
+        }
+      ],
+      "year": 2020,
+      "originalId": "P.174_N.26",
+      "mappedCodes": [
+        "N.26"
+      ],
+      "auditFlags": []
+    },
+    {
+      "code": "N.27",
+      "name": "LIMBAHAU",
+      "state": "Sabah",
+      "parentCode": "P.175",
+      "parentName": "PAPAR",
+      "winner": "WARISAN PLUS - WARISAN",
+      "group": "WARISAN",
+      "winnerCandidate": "JUIL NUATIM",
+      "winnerParty": "WARISAN",
+      "majority": 2523,
+      "turnout": 72.67,
+      "electorate": 12739,
+      "validVotes": 9093,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "JUIL NUATIM",
+          "party": "WARISAN",
+          "coalition": "WARISAN PLUS",
+          "votes": 5194
+        },
+        {
+          "name": "DATUK JOHNNY MOSITUN",
+          "party": "PBS",
+          "coalition": "PBS",
+          "votes": 2671
+        },
+        {
+          "name": "CORNELIUS FREDERICK @ MICHAEL FJ SULIP",
+          "party": "LDP",
+          "coalition": "LDP",
+          "votes": 473
+        },
+        {
+          "name": "LAURENCE ONJUMAN",
+          "party": "Independent",
+          "coalition": "INDEPENDENT - CHAIR",
+          "votes": 354
+        },
+        {
+          "name": "AUBREY G SHAM",
+          "party": "PCS",
+          "coalition": "PCS",
+          "votes": 249
+        },
+        {
+          "name": "PIUS BIN LOKIOM",
+          "party": "Independent",
+          "coalition": "INDEPENDENT - KEY",
+          "votes": 64
+        },
+        {
+          "name": "SUSANNA JAINIM JARIS",
+          "party": "USNO",
+          "coalition": "USNO",
+          "votes": 54
+        },
+        {
+          "name": "EVELYN JUNE CHARLIE",
+          "party": "PGRS",
+          "coalition": "PGRS",
+          "votes": 34
+        }
+      ],
+      "year": 2020,
+      "originalId": "P.175_N.27",
+      "mappedCodes": [
+        "N.27"
+      ],
+      "auditFlags": []
+    },
+    {
+      "code": "N.28",
+      "name": "KAWANG",
+      "state": "Sabah",
+      "parentCode": "P.175",
+      "parentName": "PAPAR",
+      "winner": "PN - PPBM",
+      "group": "PN",
+      "winnerCandidate": "DATUK GULAMHAIDAR @ YUSOF BIN KHAN BAHADAR",
+      "winnerParty": "PPBM",
+      "majority": 5094,
+      "turnout": 74.28,
+      "electorate": 14932,
+      "validVotes": 10874,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "DATUK GULAMHAIDAR @ YUSOF BIN KHAN BAHADAR",
+          "party": "PPBM",
+          "coalition": "PN",
+          "votes": 7747
+        },
+        {
+          "name": "MUSLI BIN SAPAN @ MUSHAFIEN",
+          "party": "WARISAN",
+          "coalition": "WARISAN PLUS",
+          "votes": 2653
+        },
+        {
+          "name": "ABDUL RAHIM HJ. LASSIM",
+          "party": "PCS",
+          "coalition": "PCS",
+          "votes": 192
+        },
+        {
+          "name": "AWANG ARIP BIN NASIB @ AG ARIF BIN NASIP",
+          "party": "USNO",
+          "coalition": "USNO",
+          "votes": 163
+        },
+        {
+          "name": "JANRYWINE J LUSIN",
+          "party": "LDP",
+          "coalition": "LDP",
+          "votes": 119
+        }
+      ],
+      "year": 2020,
+      "originalId": "P.175_N.28",
+      "mappedCodes": [
+        "N.28"
+      ],
+      "auditFlags": []
+    },
+    {
+      "code": "N.29",
+      "name": "PANTAI MANIS",
+      "state": "Sabah",
+      "parentCode": "P.175",
+      "parentName": "PAPAR",
+      "winner": "BN - UMNO",
+      "group": "BN",
+      "winnerCandidate": "MOHD TAMIN @ TAMIN BIN ZAINAL",
+      "winnerParty": "UMNO",
+      "majority": 686,
+      "turnout": 73.31,
+      "electorate": 14322,
+      "validVotes": 10323,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "MOHD TAMIN @ TAMIN BIN ZAINAL",
+          "party": "UMNO",
+          "coalition": "BN",
+          "votes": 5116
+        },
+        {
+          "name": "YAHIYA BIN AG KAHAR",
+          "party": "WARISAN",
+          "coalition": "WARISAN PLUS",
+          "votes": 4430
+        },
+        {
+          "name": "FAUZI BIN IBRAHIM",
+          "party": "PCS",
+          "coalition": "PCS",
+          "votes": 499
+        },
+        {
+          "name": "AG DAMIT @ AG SAHZAIN PG ABD RAZAK",
+          "party": "USNO",
+          "coalition": "USNO",
+          "votes": 151
+        },
+        {
+          "name": "MAZRECA JOHN",
+          "party": "LDP",
+          "coalition": "LDP",
+          "votes": 127
+        }
+      ],
+      "year": 2020,
+      "originalId": "P.175_N.29",
+      "mappedCodes": [
+        "N.29"
+      ],
+      "auditFlags": []
+    },
+    {
+      "code": "N.30",
+      "name": "BONGAWAN",
+      "state": "Sabah",
+      "parentCode": "P.176",
+      "parentName": "KIMANIS",
+      "winner": "WARISAN PLUS - WARISAN",
+      "group": "WARISAN",
+      "winnerCandidate": "DAUD BIN YUSOF",
+      "winnerParty": "WARISAN",
+      "majority": 1802,
+      "turnout": 77.94,
+      "electorate": 16735,
+      "validVotes": 12778,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "DAUD BIN YUSOF",
+          "party": "WARISAN",
+          "coalition": "WARISAN PLUS",
+          "votes": 5400
+        },
+        {
+          "name": "ANIFAH AMAN",
+          "party": "PCS",
+          "coalition": "PCS",
+          "votes": 3598
+        },
+        {
+          "name": "HJ AG SYAIRIN",
+          "party": "UMNO",
+          "coalition": "BN",
+          "votes": 3548
+        },
+        {
+          "name": "MOHD AZREE BIN ABD GHANI",
+          "party": "LDP",
+          "coalition": "LDP",
+          "votes": 232
+        }
+      ],
+      "year": 2020,
+      "originalId": "P.176_N.30",
+      "mappedCodes": [
+        "N.30"
+      ],
+      "auditFlags": []
+    },
+    {
+      "code": "N.31",
+      "name": "MEMBAKUT",
+      "state": "Sabah",
+      "parentCode": "P.176",
+      "parentName": "KIMANIS",
+      "winner": "PN - PPBM",
+      "group": "PN",
+      "winnerCandidate": "MOHD ARIFIN BIN MOHD ARIF",
+      "winnerParty": "PPBM",
+      "majority": 3421,
+      "turnout": 77.99,
+      "electorate": 13617,
+      "validVotes": 10482,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "MOHD ARIFIN BIN MOHD ARIF",
+          "party": "PPBM",
+          "coalition": "PN",
+          "votes": 6363
+        },
+        {
+          "name": "MOHD. KAMARUDDIN BIN ABD. HAMID",
+          "party": "WARISAN",
+          "coalition": "WARISAN PLUS",
+          "votes": 2942
+        },
+        {
+          "name": "AG DURAMIN TAFA",
+          "party": "Independent",
+          "coalition": "INDEPENDENT - FISH",
+          "votes": 588
+        },
+        {
+          "name": "SAAT BIN AG. DAMIT",
+          "party": "PCS",
+          "coalition": "PCS",
+          "votes": 526
+        },
+        {
+          "name": "SENIATI BIN ABD GHANI",
+          "party": "USNO",
+          "coalition": "USNO",
+          "votes": 63
+        }
+      ],
+      "year": 2020,
+      "originalId": "P.176_N.31",
+      "mappedCodes": [
+        "N.31"
+      ],
+      "auditFlags": []
+    },
+    {
+      "code": "N.32",
+      "name": "KLIAS",
+      "state": "Sabah",
+      "parentCode": "P.177",
+      "parentName": "BEAUFORT",
+      "winner": "PN - PPBM",
+      "group": "PN",
+      "winnerCandidate": "DATUK ISNIN HJ.ALIASNIH",
+      "winnerParty": "PPBM",
+      "majority": 3901,
+      "turnout": 68.41,
+      "electorate": 16905,
+      "validVotes": 11203,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "DATUK ISNIN HJ.ALIASNIH",
+          "party": "PPBM",
+          "coalition": "PN",
+          "votes": 6711
+        },
+        {
+          "name": "ABDUL RAHMAN BIN MD YAKUB",
+          "party": "PKR",
+          "coalition": "WARISAN PLUS",
+          "votes": 2810
+        },
+        {
+          "name": "ABDULLAH BIN OKIN",
+          "party": "PCS",
+          "coalition": "PCS",
+          "votes": 1419
+        },
+        {
+          "name": "AMSIR BIN DANI",
+          "party": "USNO",
+          "coalition": "USNO",
+          "votes": 122
+        },
+        {
+          "name": "JISMIT BIN JAPONG",
+          "party": "Independent",
+          "coalition": "INDEPENDENT - TREE",
+          "votes": 86
+        },
+        {
+          "name": "MAKSIT BIN SAIDI",
+          "party": "PGRS",
+          "coalition": "PGRS",
+          "votes": 55
+        }
+      ],
+      "year": 2020,
+      "originalId": "P.177_N.32",
+      "mappedCodes": [
+        "N.32"
+      ],
+      "auditFlags": []
+    },
+    {
+      "code": "N.33",
+      "name": "KUALA PENYU",
+      "state": "Sabah",
+      "parentCode": "P.177",
+      "parentName": "BEAUFORT",
+      "winner": "PN - PPBM",
+      "group": "PN",
+      "winnerCandidate": "LIMUS BIN JURY",
+      "winnerParty": "PPBM",
+      "majority": 3273,
+      "turnout": 78.24,
+      "electorate": 16396,
+      "validVotes": 12589,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "LIMUS BIN JURY",
+          "party": "PPBM",
+          "coalition": "PN",
+          "votes": 6256
+        },
+        {
+          "name": "NELSON W. ANGANG",
+          "party": "UPKO",
+          "coalition": "WARISAN PLUS",
+          "votes": 2983
+        },
+        {
+          "name": "MOHD FADZLEE LEE ABDULLAH @ CHUN LEE",
+          "party": "Independent",
+          "coalition": "INDEPENDENT - BOOK",
+          "votes": 2947
+        },
+        {
+          "name": "CECILIA JOMPIUH",
+          "party": "PCS",
+          "coalition": "PCS",
+          "votes": 181
+        },
+        {
+          "name": "JEPRI BIN MAPAT",
+          "party": "LDP",
+          "coalition": "LDP",
+          "votes": 138
+        },
+        {
+          "name": "PARIJIK @ FREDZEX BIN BAGANG",
+          "party": "PGRS",
+          "coalition": "PGRS",
+          "votes": 84
+        }
+      ],
+      "year": 2020,
+      "originalId": "P.177_N.33",
+      "mappedCodes": [
+        "N.33"
+      ],
+      "auditFlags": []
+    },
+    {
+      "code": "N.34",
+      "name": "LUMADAN",
+      "state": "Sabah",
+      "parentCode": "P.178",
+      "parentName": "SIPITANG",
+      "winner": "PBS",
+      "group": "PBS",
+      "winnerCandidate": "RUSLAN MUHARAM",
+      "winnerParty": "PBS",
+      "majority": 364,
+      "turnout": 73.19,
+      "electorate": 15044,
+      "validVotes": 10564,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "RUSLAN MUHARAM",
+          "party": "PBS",
+          "coalition": "PBS",
+          "votes": 3650
+        },
+        {
+          "name": "KAMARLIN BIN OMBI",
+          "party": "UMNO",
+          "coalition": "BN",
+          "votes": 3286
+        },
+        {
+          "name": "AG. KU ZAIDI BIN PG. WAHAB",
+          "party": "WARISAN",
+          "coalition": "WARISAN PLUS",
+          "votes": 2859
+        },
+        {
+          "name": "ALI DAD FAZAL ELAHI",
+          "party": "USNO",
+          "coalition": "USNO",
+          "votes": 254
+        },
+        {
+          "name": "MALIK BIN UNSAT @ JAHARI",
+          "party": "PCS",
+          "coalition": "PCS",
+          "votes": 231
+        },
+        {
+          "name": "JOHARI BIN MOHD DUN",
+          "party": "PPRS",
+          "coalition": "PPRS",
+          "votes": 135
+        },
+        {
+          "name": "DAYANG AEZZY BINTI LIMAN",
+          "party": "HR",
+          "coalition": "HR",
+          "votes": 59
+        },
+        {
+          "name": "MOHD SAIDI BIN MANAN",
+          "party": "Independent",
+          "coalition": "INDEPENDENT - CHAIR",
+          "votes": 46
+        },
+        {
+          "name": "SAHLIH BIN SIRIN",
+          "party": "PGRS",
+          "coalition": "PGRS",
+          "votes": 44
+        }
+      ],
+      "year": 2020,
+      "originalId": "P.178_N.34",
+      "mappedCodes": [
+        "N.34"
+      ],
+      "auditFlags": []
+    },
+    {
+      "code": "N.35",
+      "name": "SINDUMIN",
+      "state": "Sabah",
+      "parentCode": "P.178",
+      "parentName": "SIPITANG",
+      "winner": "WARISAN PLUS - WARISAN",
+      "group": "WARISAN",
+      "winnerCandidate": "DATUK DR YUSOF",
+      "winnerParty": "WARISAN",
+      "majority": 424,
+      "turnout": 67.41,
+      "electorate": 16762,
+      "validVotes": 11061,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "DATUK DR YUSOF",
+          "party": "WARISAN",
+          "coalition": "WARISAN PLUS",
+          "votes": 5415
+        },
+        {
+          "name": "SANI BIN MIASIN",
+          "party": "UMNO",
+          "coalition": "BN",
+          "votes": 4991
+        },
+        {
+          "name": "MANSHUR @ MANSHOR BIN OKK MOHD YASSIN",
+          "party": "USNO",
+          "coalition": "USNO",
+          "votes": 365
+        },
+        {
+          "name": "DANIEL GAING @ GEORGE DANIEL",
+          "party": "LDP",
+          "coalition": "LDP",
+          "votes": 142
+        },
+        {
+          "name": "JAEBEH @ JAYBEE BIN BUAYA @ BUAYIE",
+          "party": "PCS",
+          "coalition": "PCS",
+          "votes": 114
+        },
+        {
+          "name": "ARIFIN BIN HARITH",
+          "party": "PGRS",
+          "coalition": "PGRS",
+          "votes": 34
+        }
+      ],
+      "year": 2020,
+      "originalId": "P.178_N.35",
+      "mappedCodes": [
+        "N.35"
+      ],
+      "auditFlags": []
+    },
+    {
+      "code": "N.36",
+      "name": "KUNDASANG",
+      "state": "Sabah",
+      "parentCode": "P.179",
+      "parentName": "RANAU",
+      "winner": "PBS",
+      "group": "PBS",
+      "winnerCandidate": "DR. JOACHIM GUNSALAM",
+      "winnerParty": "PBS",
+      "majority": 1422,
+      "turnout": 68.2,
+      "electorate": 14986,
+      "validVotes": 9994,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "DR. JOACHIM GUNSALAM",
+          "party": "PBS",
+          "coalition": "PBS",
+          "votes": 4332
+        },
+        {
+          "name": "SIRIMAN HJ. BASIR",
+          "party": "WARISAN",
+          "coalition": "WARISAN PLUS",
+          "votes": 2910
+        },
+        {
+          "name": "EWON BIN EBIN",
+          "party": "PCS",
+          "coalition": "PCS",
+          "votes": 2384
+        },
+        {
+          "name": "JEAFRY GOH KAUTAH",
+          "party": "LDP",
+          "coalition": "LDP",
+          "votes": 293
+        },
+        {
+          "name": "OSMAN MARAJIN",
+          "party": "PGRS",
+          "coalition": "PGRS",
+          "votes": 75
+        }
+      ],
+      "year": 2020,
+      "originalId": "P.179_N.36",
+      "mappedCodes": [
+        "N.36"
+      ],
+      "auditFlags": []
+    },
+    {
+      "code": "N.37",
+      "name": "KARANAAN",
+      "state": "Sabah",
+      "parentCode": "P.179",
+      "parentName": "RANAU",
+      "winner": "PN - PPBM",
+      "group": "PN",
+      "winnerCandidate": "DATUK MASIDI BIN MANJUN @ MASDI",
+      "winnerParty": "PPBM",
+      "majority": 4814,
+      "turnout": 68.69,
+      "electorate": 13425,
+      "validVotes": 9086,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "DATUK MASIDI BIN MANJUN @ MASDI",
+          "party": "PPBM",
+          "coalition": "PN",
+          "votes": 6696
+        },
+        {
+          "name": "AWASI GANIE @ YASIN BIN ABDUL GHANI",
+          "party": "WARISAN",
+          "coalition": "WARISAN PLUS",
+          "votes": 1882
+        },
+        {
+          "name": "HADZRUL MASNIN",
+          "party": "PCS",
+          "coalition": "PCS",
+          "votes": 434
+        },
+        {
+          "name": "MD TAJUDDIN BIN SADI",
+          "party": "USNO",
+          "coalition": "USNO",
+          "votes": 74
+        }
+      ],
+      "year": 2020,
+      "originalId": "P.179_N.37",
+      "mappedCodes": [
+        "N.37"
+      ],
+      "auditFlags": []
+    },
+    {
+      "code": "N.38",
+      "name": "PAGINATAN",
+      "state": "Sabah",
+      "parentCode": "P.179",
+      "parentName": "RANAU",
+      "winner": "PN - STAR",
+      "group": "PN",
+      "winnerCandidate": "ABIDIN BIN MADINGKIR",
+      "winnerParty": "STAR",
+      "majority": 1323,
+      "turnout": 70.75,
+      "electorate": 15410,
+      "validVotes": 10612,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "ABIDIN BIN MADINGKIR",
+          "party": "STAR",
+          "coalition": "PN",
+          "votes": 3783
+        },
+        {
+          "name": "JEMADI @ JUNAIDI BIN SAHAT",
+          "party": "UMNO",
+          "coalition": "BN",
+          "votes": 2460
+        },
+        {
+          "name": "ARTHUR SEN SIONG CHOO @ SIN SIONG CHOI",
+          "party": "PBS",
+          "coalition": "PBS",
+          "votes": 1588
+        },
+        {
+          "name": "GEORGINA GEORGE",
+          "party": "UPKO",
+          "coalition": "WARISAN PLUS",
+          "votes": 1245
+        },
+        {
+          "name": "AMRU BIN ABD KADIR",
+          "party": "PCS",
+          "coalition": "PCS",
+          "votes": 905
+        },
+        {
+          "name": "DATUK HENRYNUS AMIN",
+          "party": "ANAK NEGERI",
+          "coalition": "ANAK NEGERI",
+          "votes": 349
+        },
+        {
+          "name": "LIONG SUN MIN @ SUN MIN BIN LIMATOK",
+          "party": "LDP",
+          "coalition": "LDP",
+          "votes": 118
+        },
+        {
+          "name": "KAMIL BIN KASIBUN",
+          "party": "USNO",
+          "coalition": "USNO",
+          "votes": 112
+        },
+        {
+          "name": "BENSIN @ BINSIN BIN DANI",
+          "party": "PGRS",
+          "coalition": "PGRS",
+          "votes": 52
+        }
+      ],
+      "year": 2020,
+      "originalId": "P.179_N.38",
+      "mappedCodes": [
+        "N.38"
+      ],
+      "auditFlags": []
+    },
+    {
+      "code": "N.39",
+      "name": "TAMBUNAN",
+      "state": "Sabah",
+      "parentCode": "P.180",
+      "parentName": "KENINGAU",
+      "winner": "PN - STAR",
+      "group": "PN",
+      "winnerCandidate": "DATUK DR. JEFFREY G. KITINGAN",
+      "winnerParty": "STAR",
+      "majority": 6792,
+      "turnout": 70.96,
+      "electorate": 16511,
+      "validVotes": 11555,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "DATUK DR. JEFFREY G. KITINGAN",
+          "party": "STAR",
+          "coalition": "PN",
+          "votes": 8691
+        },
+        {
+          "name": "LAURENTIUS NAYAN AMBU",
+          "party": "UPKO",
+          "coalition": "WARISAN PLUS",
+          "votes": 1899
+        },
+        {
+          "name": "SILVERIUS BRUNO",
+          "party": "PBS",
+          "coalition": "PBS",
+          "votes": 439
+        },
+        {
+          "name": "DAMIAN MARCUS PODTUNG",
+          "party": "PCS",
+          "coalition": "PCS",
+          "votes": 326
+        },
+        {
+          "name": "NORDIN BIN JAINI @ ZAINI",
+          "party": "PGRS",
+          "coalition": "PGRS",
+          "votes": 140
+        },
+        {
+          "name": "JIMMY PALIKAT",
+          "party": "Independent",
+          "coalition": "INDEPENDENT - TREE",
+          "votes": 60
+        }
+      ],
+      "year": 2020,
+      "originalId": "P.180_N.39",
+      "mappedCodes": [
+        "N.39"
+      ],
+      "auditFlags": []
+    },
+    {
+      "code": "N.40",
+      "name": "BINGKOR",
+      "state": "Sabah",
+      "parentCode": "P.180",
+      "parentName": "KENINGAU",
+      "winner": "PN - STAR",
+      "group": "PN",
+      "winnerCandidate": "ROBERT TAWIK",
+      "winnerParty": "STAR",
+      "majority": 5070,
+      "turnout": 67.12,
+      "electorate": 17828,
+      "validVotes": 11771,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "ROBERT TAWIK",
+          "party": "STAR",
+          "coalition": "PN",
+          "votes": 7891
+        },
+        {
+          "name": "PETER SAILI",
+          "party": "DAP",
+          "coalition": "WARISAN PLUS",
+          "votes": 2821
+        },
+        {
+          "name": "ALPHONSUS BIN FELIX",
+          "party": "PCS",
+          "coalition": "PCS",
+          "votes": 447
+        },
+        {
+          "name": "PETER JINO ALLION",
+          "party": "PBS",
+          "coalition": "PBS",
+          "votes": 298
+        },
+        {
+          "name": "JULIUS FAVIANUS",
+          "party": "LDP",
+          "coalition": "LDP",
+          "votes": 210
+        },
+        {
+          "name": "ENGAH BIN SINTAN @ DAHLAN BIN ABDULLAH",
+          "party": "USNO",
+          "coalition": "USNO",
+          "votes": 104
+        }
+      ],
+      "year": 2020,
+      "originalId": "P.180_N.40",
+      "mappedCodes": [
+        "N.40"
+      ],
+      "auditFlags": []
+    },
+    {
+      "code": "N.41",
+      "name": "LIAWAN",
+      "state": "Sabah",
+      "parentCode": "P.180",
+      "parentName": "KENINGAU",
+      "winner": "PN - STAR",
+      "group": "PN",
+      "winnerCandidate": "ANNUAR AYUB @ BANAND",
+      "winnerParty": "STAR",
+      "majority": 641,
+      "turnout": 69.01,
+      "electorate": 17446,
+      "validVotes": 11831,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "ANNUAR AYUB @ BANAND",
+          "party": "STAR",
+          "coalition": "PN",
+          "votes": 4628
+        },
+        {
+          "name": "RASININ BIN KOUTIS @ KAUTIS",
+          "party": "WARISAN",
+          "coalition": "WARISAN PLUS",
+          "votes": 3987
+        },
+        {
+          "name": "DATUK JAKE NOINTIN",
+          "party": "Independent",
+          "coalition": "INDEPENDENT - KEY",
+          "votes": 1835
+        },
+        {
+          "name": "DANIEL KINSIK",
+          "party": "PBS",
+          "coalition": "PBS",
+          "votes": 1084
+        },
+        {
+          "name": "MAZLAN BIN ABDUL LATIFF",
+          "party": "PCS",
+          "coalition": "PCS",
+          "votes": 209
+        },
+        {
+          "name": "YATIN KUKUNG",
+          "party": "LDP",
+          "coalition": "LDP",
+          "votes": 45
+        },
+        {
+          "name": "LEONG CHAU CHU",
+          "party": "USNO",
+          "coalition": "USNO",
+          "votes": 43
+        }
+      ],
+      "year": 2020,
+      "originalId": "P.180_N.41",
+      "mappedCodes": [
+        "N.41"
+      ],
+      "auditFlags": []
+    },
+    {
+      "code": "N.42",
+      "name": "MELALAP",
+      "state": "Sabah",
+      "parentCode": "P.181",
+      "parentName": "TENOM",
+      "winner": "WARISAN PLUS - WARISAN",
+      "group": "WARISAN",
+      "winnerCandidate": "PETER ANTHONY",
+      "winnerParty": "WARISAN",
+      "majority": 1719,
+      "turnout": 75.79,
+      "electorate": 13993,
+      "validVotes": 10453,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "PETER ANTHONY",
+          "party": "WARISAN",
+          "coalition": "WARISAN PLUS",
+          "votes": 5245
+        },
+        {
+          "name": "JAMAWI JAAFAR",
+          "party": "UMNO",
+          "coalition": "BN",
+          "votes": 3526
+        },
+        {
+          "name": "DATUK SERI RADIN MALLEH",
+          "party": "PBS",
+          "coalition": "PBS",
+          "votes": 1359
+        },
+        {
+          "name": "APIANG BIN SAUSUN",
+          "party": "PCS",
+          "coalition": "PCS",
+          "votes": 268
+        },
+        {
+          "name": "SAZALI BIN JUSTI",
+          "party": "USNO",
+          "coalition": "USNO",
+          "votes": 32
+        },
+        {
+          "name": "MASDIN BIN TUMAS",
+          "party": "LDP",
+          "coalition": "LDP",
+          "votes": 23
+        }
+      ],
+      "year": 2020,
+      "originalId": "P.181_N.42",
+      "mappedCodes": [
+        "N.42"
+      ],
+      "auditFlags": []
+    },
+    {
+      "code": "N.43",
+      "name": "KEMABONG",
+      "state": "Sabah",
+      "parentCode": "P.181",
+      "parentName": "TENOM",
+      "winner": "INDEPENDENT - MANGOSTEEN",
+      "group": "Independent",
+      "winnerCandidate": "RUBIN BIN BALANG",
+      "winnerParty": "Independent",
+      "majority": 1012,
+      "turnout": 74.61,
+      "electorate": 15086,
+      "validVotes": 10952,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "RUBIN BIN BALANG",
+          "party": "Independent",
+          "coalition": "INDEPENDENT - MANGOSTEEN",
+          "votes": 4214
+        },
+        {
+          "name": "LUCAS UMBUL",
+          "party": "UPKO",
+          "coalition": "WARISAN PLUS",
+          "votes": 3202
+        },
+        {
+          "name": "RAIME BIN UNGGI",
+          "party": "UMNO",
+          "coalition": "BN",
+          "votes": 2966
+        },
+        {
+          "name": "JUSTER BIN PETER",
+          "party": "LDP",
+          "coalition": "LDP",
+          "votes": 268
+        },
+        {
+          "name": "TAY JIN KIONG @ ALFRED",
+          "party": "PCS",
+          "coalition": "PCS",
+          "votes": 229
+        },
+        {
+          "name": "RAINUS BIN SAGULAU",
+          "party": "USNO",
+          "coalition": "USNO",
+          "votes": 73
+        }
+      ],
+      "year": 2020,
+      "originalId": "P.181_N.43",
+      "mappedCodes": [
+        "N.43"
+      ],
+      "auditFlags": []
+    },
+    {
+      "code": "N.44",
+      "name": "TULID",
+      "state": "Sabah",
+      "parentCode": "P.182",
+      "parentName": "PENSIANGAN",
+      "winner": "PN - STAR",
+      "group": "PN",
+      "winnerCandidate": "FLOVIA NG",
+      "winnerParty": "STAR",
+      "majority": 544,
+      "turnout": 77.42,
+      "electorate": 8910,
+      "validVotes": 6776,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "FLOVIA NG",
+          "party": "STAR",
+          "coalition": "PN",
+          "votes": 2267
+        },
+        {
+          "name": "MATUSIN BOWIE",
+          "party": "PBRS",
+          "coalition": "BN",
+          "votes": 1723
+        },
+        {
+          "name": "MUDI BIN DUBING",
+          "party": "WARISAN",
+          "coalition": "WARISAN PLUS",
+          "votes": 1589
+        },
+        {
+          "name": "SUMAN YASAMBUN",
+          "party": "PBS",
+          "coalition": "PBS",
+          "votes": 720
+        },
+        {
+          "name": "MATUSIN BIN TIMAM",
+          "party": "PCS",
+          "coalition": "PCS",
+          "votes": 356
+        },
+        {
+          "name": "MOHAMAD KHAIRY BIN ABDULLAH",
+          "party": "USNO",
+          "coalition": "USNO",
+          "votes": 69
+        },
+        {
+          "name": "DAHALAN @ ULIN BIN ABDULLAH @ AMIL",
+          "party": "LDP",
+          "coalition": "LDP",
+          "votes": 52
+        }
+      ],
+      "year": 2020,
+      "originalId": "P.182_N.44",
+      "mappedCodes": [
+        "N.44"
+      ],
+      "auditFlags": []
+    },
+    {
+      "code": "N.45",
+      "name": "SOOK",
+      "state": "Sabah",
+      "parentCode": "P.182",
+      "parentName": "PENSIANGAN",
+      "winner": "PN - STAR",
+      "group": "PN",
+      "winnerCandidate": "ELLRON BIN ANGIN",
+      "winnerParty": "STAR",
+      "majority": 1232,
+      "turnout": 74.47,
+      "electorate": 10397,
+      "validVotes": 7609,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "ELLRON BIN ANGIN",
+          "party": "STAR",
+          "coalition": "PN",
+          "votes": 3554
+        },
+        {
+          "name": "RAYMOND AHUAR",
+          "party": "PKR",
+          "coalition": "WARISAN PLUS",
+          "votes": 2322
+        },
+        {
+          "name": "BONEPES BEEN",
+          "party": "PBRS",
+          "coalition": "BN",
+          "votes": 1535
+        },
+        {
+          "name": "ANING BIN ANSAWANG",
+          "party": "LDP",
+          "coalition": "LDP",
+          "votes": 110
+        },
+        {
+          "name": "REBECCA TAIMIN",
+          "party": "PCS",
+          "coalition": "PCS",
+          "votes": 88
+        }
+      ],
+      "year": 2020,
+      "originalId": "P.182_N.45",
+      "mappedCodes": [
+        "N.45"
+      ],
+      "auditFlags": []
+    },
+    {
+      "code": "N.46",
+      "name": "NABAWAN",
+      "state": "Sabah",
+      "parentCode": "P.182",
+      "parentName": "PENSIANGAN",
+      "winner": "PN - PPBM",
+      "group": "PN",
+      "winnerCandidate": "DATUK ABD. GHANI MOHD. YASSIN",
+      "winnerParty": "PPBM",
+      "majority": 2238,
+      "turnout": 68.71,
+      "electorate": 12475,
+      "validVotes": 8381,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "DATUK ABD. GHANI MOHD. YASSIN",
+          "party": "PPBM",
+          "coalition": "PN",
+          "votes": 4688
+        },
+        {
+          "name": "ALBERT AGUIR",
+          "party": "UPKO",
+          "coalition": "WARISAN PLUS",
+          "votes": 2450
+        },
+        {
+          "name": "AMPALUS @ ROBERT SANARON",
+          "party": "PCS",
+          "coalition": "PCS",
+          "votes": 1115
+        },
+        {
+          "name": "MAIKOL BIN AMPUAS",
+          "party": "Independent",
+          "coalition": "INDEPENDENT - CANOE",
+          "votes": 128
+        }
+      ],
+      "year": 2020,
+      "originalId": "P.182_N.46",
+      "mappedCodes": [
+        "N.46"
+      ],
+      "auditFlags": []
+    },
+    {
+      "code": "N.47",
+      "name": "TELUPID",
+      "state": "Sabah",
+      "parentCode": "P.183",
+      "parentName": "BELURAN",
+      "winner": "PBS",
+      "group": "PBS",
+      "winnerCandidate": "JONNYBONE J KURUM",
+      "winnerParty": "PBS",
+      "majority": 685,
+      "turnout": 69.59,
+      "electorate": 7862,
+      "validVotes": 5358,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "JONNYBONE J KURUM",
+          "party": "PBS",
+          "coalition": "PBS",
+          "votes": 2266
+        },
+        {
+          "name": "FELIX JOSEPH SITIN",
+          "party": "UPKO",
+          "coalition": "WARISAN PLUS",
+          "votes": 1581
+        },
+        {
+          "name": "ABDUL WAHAB BIN ABDUL GHANI",
+          "party": "UMNO",
+          "coalition": "BN",
+          "votes": 1389
+        },
+        {
+          "name": "JINGKOI BIN LUNA",
+          "party": "PCS",
+          "coalition": "PCS",
+          "votes": 68
+        },
+        {
+          "name": "TAKUN B. LADAS @ MOHD JOHAN SUALAN MADINAL",
+          "party": "LDP",
+          "coalition": "LDP",
+          "votes": 54
+        }
+      ],
+      "year": 2020,
+      "originalId": "P.183_N.47",
+      "mappedCodes": [
+        "N.47"
+      ],
+      "auditFlags": []
+    },
+    {
+      "code": "N.48",
+      "name": "SUGUT",
+      "state": "Sabah",
+      "parentCode": "P.183",
+      "parentName": "BELURAN",
+      "winner": "BN - UMNO",
+      "group": "BN",
+      "winnerCandidate": "DATUK JAMES RATIB",
+      "winnerParty": "UMNO",
+      "majority": 1664,
+      "turnout": 65.64,
+      "electorate": 11712,
+      "validVotes": 7443,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "DATUK JAMES RATIB",
+          "party": "UMNO",
+          "coalition": "BN",
+          "votes": 4308
+        },
+        {
+          "name": "NORSABRINA BINTI JAPAR",
+          "party": "WARISAN",
+          "coalition": "WARISAN PLUS",
+          "votes": 2644
+        },
+        {
+          "name": "RAZAK ALLEXSIUS KONTUNI",
+          "party": "LDP",
+          "coalition": "LDP",
+          "votes": 178
+        },
+        {
+          "name": "RAIMON LANJAT",
+          "party": "PCS",
+          "coalition": "PCS",
+          "votes": 124
+        },
+        {
+          "name": "KAMARUDDIN BIN JAMIL",
+          "party": "PPRS",
+          "coalition": "PPRS",
+          "votes": 86
+        },
+        {
+          "name": "UNDANG BIN JALANG",
+          "party": "Independent",
+          "coalition": "INDEPENDENT - BOOK",
+          "votes": 65
+        },
+        {
+          "name": "JUBIN BIN TULAWI",
+          "party": "USNO",
+          "coalition": "USNO",
+          "votes": 38
+        }
+      ],
+      "year": 2020,
+      "originalId": "P.183_N.48",
+      "mappedCodes": [
+        "N.48"
+      ],
+      "auditFlags": []
+    },
+    {
+      "code": "N.49",
+      "name": "LABUK",
+      "state": "Sabah",
+      "parentCode": "P.183",
+      "parentName": "BELURAN",
+      "winner": "PN - PPBM",
+      "group": "PN",
+      "winnerCandidate": "SAMAD BIN JAMBRI",
+      "winnerParty": "PPBM",
+      "majority": 1208,
+      "turnout": 66.5,
+      "electorate": 8952,
+      "validVotes": 5858,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "SAMAD BIN JAMBRI",
+          "party": "PPBM",
+          "coalition": "PN",
+          "votes": 2701
+        },
+        {
+          "name": "DENNIS T. RANTAU",
+          "party": "UPKO",
+          "coalition": "WARISAN PLUS",
+          "votes": 1493
+        },
+        {
+          "name": "ABDUL RAHMAN BIN KONGKAWANG",
+          "party": "Independent",
+          "coalition": "INDEPENDENT - KEY",
+          "votes": 1441
+        },
+        {
+          "name": "FIDELIS K. MICHAEL",
+          "party": "PCS",
+          "coalition": "PCS",
+          "votes": 115
+        },
+        {
+          "name": "SH. SUHAIMI BIN SH. MIASIN",
+          "party": "USNO",
+          "coalition": "USNO",
+          "votes": 108
+        }
+      ],
+      "year": 2020,
+      "originalId": "P.183_N.49",
+      "mappedCodes": [
+        "N.49"
+      ],
+      "auditFlags": []
+    },
+    {
+      "code": "N.50",
+      "name": "GUM-GUM",
+      "state": "Sabah",
+      "parentCode": "P.184",
+      "parentName": "LIBARAN",
+      "winner": "WARISAN PLUS - WARISAN",
+      "group": "WARISAN",
+      "winnerCandidate": "ARUNARNSIN BIN TAIB",
+      "winnerParty": "WARISAN",
+      "majority": 269,
+      "turnout": 65.79,
+      "electorate": 12474,
+      "validVotes": 8009,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "ARUNARNSIN BIN TAIB",
+          "party": "WARISAN",
+          "coalition": "WARISAN PLUS",
+          "votes": 3140
+        },
+        {
+          "name": "SUHAIMI BIN NASIR",
+          "party": "UMNO",
+          "coalition": "BN",
+          "votes": 2871
+        },
+        {
+          "name": "YUNUS BIN NURDIN",
+          "party": "Independent",
+          "coalition": "INDEPENDENT - ELEPHANT",
+          "votes": 1690
+        },
+        {
+          "name": "UNDANG BIN TUMPONG",
+          "party": "PCS",
+          "coalition": "PCS",
+          "votes": 172
+        },
+        {
+          "name": "JAINUDIN BIN BERAHIM",
+          "party": "LDP",
+          "coalition": "LDP",
+          "votes": 113
+        },
+        {
+          "name": "RIDUAN BIN SAMPAI",
+          "party": "PPRS",
+          "coalition": "PPRS",
+          "votes": 23
+        }
+      ],
+      "year": 2020,
+      "originalId": "P.184_N.50",
+      "mappedCodes": [
+        "N.50"
+      ],
+      "auditFlags": []
+    },
+    {
+      "code": "N.51",
+      "name": "SUNGAI MANILA",
+      "state": "Sabah",
+      "parentCode": "P.184",
+      "parentName": "LIBARAN",
+      "winner": "BN - UMNO",
+      "group": "BN",
+      "winnerCandidate": "MOKRAN BIN INGKAT",
+      "winnerParty": "UMNO",
+      "majority": 1417,
+      "turnout": 66.65,
+      "electorate": 12761,
+      "validVotes": 8245,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "MOKRAN BIN INGKAT",
+          "party": "UMNO",
+          "coalition": "BN",
+          "votes": 4585
+        },
+        {
+          "name": "MAHMUD BIN SUDIN",
+          "party": "WARISAN",
+          "coalition": "WARISAN PLUS",
+          "votes": 3168
+        },
+        {
+          "name": "SAHIDZAN BIN AG SALLEH",
+          "party": "PCS",
+          "coalition": "PCS",
+          "votes": 191
+        },
+        {
+          "name": "K ZULKIPLI @ K ZULKIFLI BIN HARRITH",
+          "party": "USNO",
+          "coalition": "USNO",
+          "votes": 111
+        },
+        {
+          "name": "M D ANUAR BIN MA YUSUF",
+          "party": "LDP",
+          "coalition": "LDP",
+          "votes": 100
+        },
+        {
+          "name": "MOHD ARSHAD BIN ABDUL",
+          "party": "PPRS",
+          "coalition": "PPRS",
+          "votes": 90
+        }
+      ],
+      "year": 2020,
+      "originalId": "P.184_N.51",
+      "mappedCodes": [
+        "N.51"
+      ],
+      "auditFlags": []
+    },
+    {
+      "code": "N.52",
+      "name": "SUNGAI SIBUGA",
+      "state": "Sabah",
+      "parentCode": "P.184",
+      "parentName": "LIBARAN",
+      "winner": "BN - UMNO",
+      "group": "BN",
+      "winnerCandidate": "HJ MOHAMAD HAMSAN",
+      "winnerParty": "UMNO",
+      "majority": 1538,
+      "turnout": 63.36,
+      "electorate": 23308,
+      "validVotes": 14318,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "HJ MOHAMAD HAMSAN",
+          "party": "UMNO",
+          "coalition": "BN",
+          "votes": 7545
+        },
+        {
+          "name": "ARMANI BINTI MAHIRUDDIN",
+          "party": "WARISAN",
+          "coalition": "WARISAN PLUS",
+          "votes": 6007
+        },
+        {
+          "name": "IRWANSHAH BIN MUSTAPA",
+          "party": "PCS",
+          "coalition": "PCS",
+          "votes": 526
+        },
+        {
+          "name": "KEMELLIA BINTI HASAN",
+          "party": "LDP",
+          "coalition": "LDP",
+          "votes": 126
+        },
+        {
+          "name": "MOHD JAIN BIN ALIUDDIN",
+          "party": "PPRS",
+          "coalition": "PPRS",
+          "votes": 114
+        }
+      ],
+      "year": 2020,
+      "originalId": "P.184_N.52",
+      "mappedCodes": [
+        "N.52"
+      ],
+      "auditFlags": []
+    },
+    {
+      "code": "N.53",
+      "name": "SEKONG",
+      "state": "Sabah",
+      "parentCode": "P.185",
+      "parentName": "BATU SAPI",
+      "winner": "WARISAN PLUS - WARISAN",
+      "group": "WARISAN",
+      "winnerCandidate": "CIKGU ALIAS BIN SANI",
+      "winnerParty": "WARISAN",
+      "majority": 1599,
+      "turnout": 65.13,
+      "electorate": 17054,
+      "validVotes": 10780,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "CIKGU ALIAS BIN SANI",
+          "party": "WARISAN",
+          "coalition": "WARISAN PLUS",
+          "votes": 5937
+        },
+        {
+          "name": "HAZULIZAH MOHD DANI",
+          "party": "UMNO",
+          "coalition": "BN",
+          "votes": 4338
+        },
+        {
+          "name": "SITTI NURUL AIN SAHIDAH BT PITTING",
+          "party": "PCS",
+          "coalition": "PCS",
+          "votes": 253
+        },
+        {
+          "name": "MOHD FAZIL BIN AJAK",
+          "party": "LDP",
+          "coalition": "LDP",
+          "votes": 102
+        },
+        {
+          "name": "ABIDIN BIN SUKOR",
+          "party": "PPRS",
+          "coalition": "PPRS",
+          "votes": 87
+        },
+        {
+          "name": "SARAN BIN JUMDAIL",
+          "party": "USNO",
+          "coalition": "USNO",
+          "votes": 63
+        }
+      ],
+      "year": 2020,
+      "originalId": "P.185_N.53",
+      "mappedCodes": [
+        "N.53"
+      ],
+      "auditFlags": []
+    },
+    {
+      "code": "N.54",
+      "name": "KARAMUNTING",
+      "state": "Sabah",
+      "parentCode": "P.185",
+      "parentName": "BATU SAPI",
+      "winner": "WARISAN PLUS - WARISAN",
+      "group": "WARISAN",
+      "winnerCandidate": "HIEW VUN ZIN",
+      "winnerParty": "WARISAN",
+      "majority": 2479,
+      "turnout": 63.71,
+      "electorate": 15896,
+      "validVotes": 9690,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "HIEW VUN ZIN",
+          "party": "WARISAN",
+          "coalition": "WARISAN PLUS",
+          "votes": 5694
+        },
+        {
+          "name": "CHEW KOK WOH",
+          "party": "MCA",
+          "coalition": "BN",
+          "votes": 3215
+        },
+        {
+          "name": "ADAM CHAL",
+          "party": "USNO",
+          "coalition": "USNO",
+          "votes": 306
+        },
+        {
+          "name": "KONG NYUK THOU",
+          "party": "PBS",
+          "coalition": "PBS",
+          "votes": 235
+        },
+        {
+          "name": "HA CHEUN HOO",
+          "party": "LDP",
+          "coalition": "LDP",
+          "votes": 129
+        },
+        {
+          "name": "LOO MUN YEW",
+          "party": "PCS",
+          "coalition": "PCS",
+          "votes": 81
+        },
+        {
+          "name": "LEE TIANG YONG @ LEE CHEE UI",
+          "party": "PPRS",
+          "coalition": "PPRS",
+          "votes": 30
+        }
+      ],
+      "year": 2020,
+      "originalId": "P.185_N.54",
+      "mappedCodes": [
+        "N.54"
+      ],
+      "auditFlags": []
+    },
+    {
+      "code": "N.55",
+      "name": "ELOPURA",
+      "state": "Sabah",
+      "parentCode": "P.186",
+      "parentName": "SANDAKAN",
+      "winner": "WARISAN PLUS - DAP",
+      "group": "WARISAN",
+      "winnerCandidate": "CALVIN CHONG",
+      "winnerParty": "DAP",
+      "majority": 7683,
+      "turnout": 58.15,
+      "electorate": 25794,
+      "validVotes": 14769,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "CALVIN CHONG",
+          "party": "DAP",
+          "coalition": "WARISAN PLUS",
+          "votes": 10871
+        },
+        {
+          "name": "CHAN BOON THIAN",
+          "party": "MCA",
+          "coalition": "BN",
+          "votes": 3188
+        },
+        {
+          "name": "CHONG THIEN MING",
+          "party": "LDP",
+          "coalition": "LDP",
+          "votes": 226
+        },
+        {
+          "name": "KHAIRIAH @ SITI KHAIRIAH BINTI S.MOHD",
+          "party": "USNO",
+          "coalition": "USNO",
+          "votes": 224
+        },
+        {
+          "name": "VOO MIN GIN",
+          "party": "PCS",
+          "coalition": "PCS",
+          "votes": 167
+        },
+        {
+          "name": "PAK ANDI @ MOHD SAINI",
+          "party": "PPRS",
+          "coalition": "PPRS",
+          "votes": 93
+        }
+      ],
+      "year": 2020,
+      "originalId": "P.186_N.55",
+      "mappedCodes": [
+        "N.55"
+      ],
+      "auditFlags": []
+    },
+    {
+      "code": "N.56",
+      "name": "TANJONG PAPAT",
+      "state": "Sabah",
+      "parentCode": "P.186",
+      "parentName": "SANDAKAN",
+      "winner": "WARISAN PLUS - DAP",
+      "group": "WARISAN",
+      "winnerCandidate": "POON MING FUNG @ FRANKIE",
+      "winnerParty": "DAP",
+      "majority": 3743,
+      "turnout": 62,
+      "electorate": 14287,
+      "validVotes": 8676,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "POON MING FUNG @ FRANKIE",
+          "party": "DAP",
+          "coalition": "WARISAN PLUS",
+          "votes": 5900
+        },
+        {
+          "name": "KEN YONG",
+          "party": "SAPP",
+          "coalition": "PN",
+          "votes": 2157
+        },
+        {
+          "name": "MOHD YUNUS BIN APIL",
+          "party": "USNO",
+          "coalition": "USNO",
+          "votes": 345
+        },
+        {
+          "name": "NORAINI BINTI SULONG",
+          "party": "Independent",
+          "coalition": "INDEPENDENT - AIRPLANE",
+          "votes": 98
+        },
+        {
+          "name": "CHUNG YU SENG",
+          "party": "PCS",
+          "coalition": "PCS",
+          "votes": 79
+        },
+        {
+          "name": "LAM JIN DAK",
+          "party": "LDP",
+          "coalition": "LDP",
+          "votes": 62
+        },
+        {
+          "name": "JAMAL BIN ALI",
+          "party": "PPRS",
+          "coalition": "PPRS",
+          "votes": 35
+        }
+      ],
+      "year": 2020,
+      "originalId": "P.186_N.56",
+      "mappedCodes": [
+        "N.56"
+      ],
+      "auditFlags": []
+    },
+    {
+      "code": "N.57",
+      "name": "KUAMUT",
+      "state": "Sabah",
+      "parentCode": "P.187",
+      "parentName": "KINABATANGAN",
+      "winner": "INDEPENDENT - KEY",
+      "group": "Independent",
+      "winnerCandidate": "MASIUNG BANAH",
+      "winnerParty": "Independent",
+      "majority": 978,
+      "turnout": 74.6,
+      "electorate": 9854,
+      "validVotes": 7164,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "MASIUNG BANAH",
+          "party": "Independent",
+          "coalition": "INDEPENDENT - KEY",
+          "votes": 2802
+        },
+        {
+          "name": "BENSON INGGAM",
+          "party": "UPKO",
+          "coalition": "WARISAN PLUS",
+          "votes": 1824
+        },
+        {
+          "name": "JUHARI BIN JANAN",
+          "party": "UMNO",
+          "coalition": "BN",
+          "votes": 1547
+        },
+        {
+          "name": "MOHD MEZSI NG ABDULLAH",
+          "party": "PCS",
+          "coalition": "PCS",
+          "votes": 721
+        },
+        {
+          "name": "DR. ATIONG BIN TITUH",
+          "party": "PGRS",
+          "coalition": "PGRS",
+          "votes": 270
+        }
+      ],
+      "year": 2020,
+      "originalId": "P.187_N.57",
+      "mappedCodes": [
+        "N.57"
+      ],
+      "auditFlags": []
+    },
+    {
+      "code": "N.58",
+      "name": "LAMAG",
+      "state": "Sabah",
+      "parentCode": "P.187",
+      "parentName": "KINABATANGAN",
+      "winner": "BN - UMNO",
+      "group": "BN",
+      "winnerCandidate": "BUNG MOKTAR BIN RADIN",
+      "winnerParty": "UMNO",
+      "majority": 661,
+      "turnout": 70.77,
+      "electorate": 8159,
+      "validVotes": 5614,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "BUNG MOKTAR BIN RADIN",
+          "party": "UMNO",
+          "coalition": "BN",
+          "votes": 3035
+        },
+        {
+          "name": "MOHD ISMAIL HJ AYOB",
+          "party": "WARISAN",
+          "coalition": "WARISAN PLUS",
+          "votes": 2374
+        },
+        {
+          "name": "JUNNY @ KARUAK BIN ABDULLAH",
+          "party": "Independent",
+          "coalition": "INDEPENDENT - PEN",
+          "votes": 73
+        },
+        {
+          "name": "RAZMAN BIN MAYAH",
+          "party": "PCS",
+          "coalition": "PCS",
+          "votes": 71
+        },
+        {
+          "name": "SAIRIN ABD.RAHMAN",
+          "party": "PPRS",
+          "coalition": "PPRS",
+          "votes": 61
+        }
+      ],
+      "year": 2020,
+      "originalId": "P.187_N.58",
+      "mappedCodes": [
+        "N.58"
+      ],
+      "auditFlags": []
+    },
+    {
+      "code": "N.59",
+      "name": "SUKAU",
+      "state": "Sabah",
+      "parentCode": "P.187",
+      "parentName": "KINABATANGAN",
+      "winner": "BN - UMNO",
+      "group": "BN",
+      "winnerCandidate": "JAFRY ARIFFIN",
+      "winnerParty": "UMNO",
+      "majority": 2129,
+      "turnout": 64.72,
+      "electorate": 10810,
+      "validVotes": 6760,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "JAFRY ARIFFIN",
+          "party": "UMNO",
+          "coalition": "BN",
+          "votes": 3763
+        },
+        {
+          "name": "AMRAH BIN LIWANGSA",
+          "party": "WARISAN",
+          "coalition": "WARISAN PLUS",
+          "votes": 1634
+        },
+        {
+          "name": "DATUK SADDI HAJI ABDUL RAHMAN",
+          "party": "Independent",
+          "coalition": "INDEPENDENT - TREE",
+          "votes": 1228
+        },
+        {
+          "name": "MALAYA BIN KASURAH",
+          "party": "PCS",
+          "coalition": "PCS",
+          "votes": 94
+        },
+        {
+          "name": "DATO` JAKARIAH BIN JANIT",
+          "party": "PGRS",
+          "coalition": "PGRS",
+          "votes": 41
+        }
+      ],
+      "year": 2020,
+      "originalId": "P.187_N.59",
+      "mappedCodes": [
+        "N.59"
+      ],
+      "auditFlags": []
+    },
+    {
+      "code": "N.60",
+      "name": "TUNGKU",
+      "state": "Sabah",
+      "parentCode": "P.188",
+      "parentName": "LAHAD DATU",
+      "winner": "WARISAN PLUS - WARISAN",
+      "group": "WARISAN",
+      "winnerCandidate": "ASSAFFAL @ SAMSUL KAMAL BIN P. ALIAN",
+      "winnerParty": "WARISAN",
+      "majority": 268,
+      "turnout": 59.6,
+      "electorate": 13255,
+      "validVotes": 7715,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "ASSAFFAL @ SAMSUL KAMAL BIN P. ALIAN",
+          "party": "WARISAN",
+          "coalition": "WARISAN PLUS",
+          "votes": 3792
+        },
+        {
+          "name": "MOMEN @ ABD MOMEN BIN ANCHAI @ ANGHAI",
+          "party": "UMNO",
+          "coalition": "BN",
+          "votes": 3524
+        },
+        {
+          "name": "JUMAAT BIN ANWAR",
+          "party": "Independent",
+          "coalition": "INDEPENDENT - CHAIR",
+          "votes": 154
+        },
+        {
+          "name": "JANI BIN KULMEN",
+          "party": "PCS",
+          "coalition": "PCS",
+          "votes": 142
+        },
+        {
+          "name": "MOHAMMAD BIN SIDAM",
+          "party": "USNO",
+          "coalition": "USNO",
+          "votes": 79
+        },
+        {
+          "name": "AMIL BANGSA BIN AMIL AHSAN",
+          "party": "PKS",
+          "coalition": "PKS",
+          "votes": 24
+        }
+      ],
+      "year": 2020,
+      "originalId": "P.188_N.60",
+      "mappedCodes": [
+        "N.60"
+      ],
+      "auditFlags": []
+    },
+    {
+      "code": "N.61",
+      "name": "SEGAMA",
+      "state": "Sabah",
+      "parentCode": "P.188",
+      "parentName": "LAHAD DATU",
+      "winner": "WARISAN PLUS - WARISAN",
+      "group": "WARISAN",
+      "winnerCandidate": "MOHAMADDIN BIN KETAPI",
+      "winnerParty": "WARISAN",
+      "majority": 2168,
+      "turnout": 58.09,
+      "electorate": 16575,
+      "validVotes": 9280,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "MOHAMADDIN BIN KETAPI",
+          "party": "WARISAN",
+          "coalition": "WARISAN PLUS",
+          "votes": 4864
+        },
+        {
+          "name": "ALJEN BIN JOHNNY",
+          "party": "PPBM",
+          "coalition": "PN",
+          "votes": 2696
+        },
+        {
+          "name": "KAMARUDIN BIN MOHMAD CHINKI",
+          "party": "PCS",
+          "coalition": "PCS",
+          "votes": 570
+        },
+        {
+          "name": "KAMIS BIN BURHAN",
+          "party": "Independent",
+          "coalition": "INDEPENDENT - CHAIR",
+          "votes": 510
+        },
+        {
+          "name": "SAHIDIN BIN RABAHA",
+          "party": "PPRS",
+          "coalition": "PPRS",
+          "votes": 399
+        },
+        {
+          "name": "BASRI ABD GAPAR",
+          "party": "PGRS",
+          "coalition": "PGRS",
+          "votes": 135
+        },
+        {
+          "name": "NICHOLAS VOO VUNE KETT",
+          "party": "LDP",
+          "coalition": "LDP",
+          "votes": 67
+        },
+        {
+          "name": "JIKAMISAH BINTI ABDUL SALAM",
+          "party": "USNO",
+          "coalition": "USNO",
+          "votes": 39
+        }
+      ],
+      "year": 2020,
+      "originalId": "P.188_N.61",
+      "mappedCodes": [
+        "N.61"
+      ],
+      "auditFlags": []
+    },
+    {
+      "code": "N.62",
+      "name": "SILAM",
+      "state": "Sabah",
+      "parentCode": "P.188",
+      "parentName": "LAHAD DATU",
+      "winner": "WARISAN PLUS - WARISAN",
+      "group": "WARISAN",
+      "winnerCandidate": "DUMI BIN PG. MASDAL",
+      "winnerParty": "WARISAN",
+      "majority": 1542,
+      "turnout": 55.58,
+      "electorate": 17395,
+      "validVotes": 9386,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "DUMI BIN PG. MASDAL",
+          "party": "WARISAN",
+          "coalition": "WARISAN PLUS",
+          "votes": 5200
+        },
+        {
+          "name": "HJ ABDUL HAKIM BIN HJ GULAM HASSAN @ HJ MUDA",
+          "party": "PPBM",
+          "coalition": "PN",
+          "votes": 3658
+        },
+        {
+          "name": "MATUSIN BIN SUNSANG",
+          "party": "PCS",
+          "coalition": "PCS",
+          "votes": 196
+        },
+        {
+          "name": "ERWAN BIN JOHAN",
+          "party": "PPRS",
+          "coalition": "PPRS",
+          "votes": 156
+        },
+        {
+          "name": "AHMAD BIN TIONG @ BABA",
+          "party": "PGRS",
+          "coalition": "PGRS",
+          "votes": 122
+        },
+        {
+          "name": "MOHAMMAD HAMDAN BIN ABDULLAH",
+          "party": "USNO",
+          "coalition": "USNO",
+          "votes": 54
+        }
+      ],
+      "year": 2020,
+      "originalId": "P.188_N.62",
+      "mappedCodes": [
+        "N.62"
+      ],
+      "auditFlags": []
+    },
+    {
+      "code": "N.63",
+      "name": "KUNAK",
+      "state": "Sabah",
+      "parentCode": "P.188",
+      "parentName": "LAHAD DATU",
+      "winner": "WARISAN PLUS - WARISAN",
+      "group": "WARISAN",
+      "winnerCandidate": "NORAZLINAH BINTI ARIF",
+      "winnerParty": "WARISAN",
+      "majority": 589,
+      "turnout": 55.57,
+      "electorate": 14641,
+      "validVotes": 7936,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "NORAZLINAH BINTI ARIF",
+          "party": "WARISAN",
+          "coalition": "WARISAN PLUS",
+          "votes": 3861
+        },
+        {
+          "name": "HALID BIN HARUN",
+          "party": "UMNO",
+          "coalition": "BN",
+          "votes": 3272
+        },
+        {
+          "name": "NUR AINI BINTI ABDUL RAHMAN",
+          "party": "LDP",
+          "coalition": "LDP",
+          "votes": 404
+        },
+        {
+          "name": "HASBI BIN SARIAT",
+          "party": "PGRS",
+          "coalition": "PGRS",
+          "votes": 290
+        },
+        {
+          "name": "MOHD AZMAN @ ABDUL SAMAD BIN ASIMAN",
+          "party": "PCS",
+          "coalition": "PCS",
+          "votes": 77
+        },
+        {
+          "name": "UTOH JOEHANN BIN ANGKIE",
+          "party": "USNO",
+          "coalition": "USNO",
+          "votes": 32
+        }
+      ],
+      "year": 2020,
+      "originalId": "P.188_N.63",
+      "mappedCodes": [
+        "N.63"
+      ],
+      "auditFlags": []
+    },
+    {
+      "code": "N.64",
+      "name": "SULABAYAN",
+      "state": "Sabah",
+      "parentCode": "P.189",
+      "parentName": "SEMPORNA",
+      "winner": "WARISAN PLUS - WARISAN",
+      "group": "WARISAN",
+      "winnerCandidate": "JAUJAN BIN SAMBAKONG",
+      "winnerParty": "WARISAN",
+      "majority": 3245,
+      "turnout": 61.28,
+      "electorate": 14012,
+      "validVotes": 8324,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "JAUJAN BIN SAMBAKONG",
+          "party": "WARISAN",
+          "coalition": "WARISAN PLUS",
+          "votes": 5747
+        },
+        {
+          "name": "ABDUL MANAN BIN INDANAN",
+          "party": "UMNO",
+          "coalition": "BN",
+          "votes": 2502
+        },
+        {
+          "name": "ALAHUDDIN BIN MOHD. SARAH",
+          "party": "PCS",
+          "coalition": "PCS",
+          "votes": 75
+        }
+      ],
+      "year": 2020,
+      "originalId": "P.189_N.64",
+      "mappedCodes": [
+        "N.64"
+      ],
+      "auditFlags": []
+    },
+    {
+      "code": "N.65",
+      "name": "SENALLANG",
+      "state": "Sabah",
+      "parentCode": "P.189",
+      "parentName": "SEMPORNA",
+      "winner": "WARISAN PLUS - WARISAN",
+      "group": "WARISAN",
+      "winnerCandidate": "MOHD SHAFIE BIN APDAL",
+      "winnerParty": "WARISAN",
+      "majority": 4631,
+      "turnout": 58.92,
+      "electorate": 14336,
+      "validVotes": 8246,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "MOHD SHAFIE BIN APDAL",
+          "party": "WARISAN",
+          "coalition": "WARISAN PLUS",
+          "votes": 6363
+        },
+        {
+          "name": "NORAZMAN HJ. UTOH NAIN",
+          "party": "PPBM",
+          "coalition": "PN",
+          "votes": 1732
+        },
+        {
+          "name": "MOHAMMAD RAMZAN BIN ABDUL WAHAB",
+          "party": "USNO",
+          "coalition": "USNO",
+          "votes": 61
+        },
+        {
+          "name": "MADJALIS KK LAIS",
+          "party": "PCS",
+          "coalition": "PCS",
+          "votes": 51
+        },
+        {
+          "name": "D. PG. AHMAD BIN DATU ALI ALAM",
+          "party": "PPRS",
+          "coalition": "PPRS",
+          "votes": 39
+        }
+      ],
+      "year": 2020,
+      "originalId": "P.189_N.65",
+      "mappedCodes": [
+        "N.65"
+      ],
+      "auditFlags": []
+    },
+    {
+      "code": "N.66",
+      "name": "BUGAYA",
+      "state": "Sabah",
+      "parentCode": "P.189",
+      "parentName": "SEMPORNA",
+      "winner": "WARISAN PLUS - WARISAN",
+      "group": "WARISAN",
+      "winnerCandidate": "MANIS MUKA BINTI HJ. MOHD DARAH",
+      "winnerParty": "WARISAN",
+      "majority": 6005,
+      "turnout": 58.39,
+      "electorate": 20267,
+      "validVotes": 11495,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "MANIS MUKA BINTI HJ. MOHD DARAH",
+          "party": "WARISAN",
+          "coalition": "WARISAN PLUS",
+          "votes": 8557
+        },
+        {
+          "name": "MOHD DAUD BIN TAMPOKONG",
+          "party": "PPBM",
+          "coalition": "PN",
+          "votes": 2552
+        },
+        {
+          "name": "JIHEK BIN BASANU",
+          "party": "PCS",
+          "coalition": "PCS",
+          "votes": 115
+        },
+        {
+          "name": "AHMAD BIN HJ KENAJAAN",
+          "party": "USNO",
+          "coalition": "USNO",
+          "votes": 99
+        },
+        {
+          "name": "RASIDAN BIN ABD LATIFF",
+          "party": "Independent",
+          "coalition": "INDEPENDENT - KEY",
+          "votes": 92
+        },
+        {
+          "name": "TARAJI BIN JAMDI",
+          "party": "PPRS",
+          "coalition": "PPRS",
+          "votes": 49
+        },
+        {
+          "name": "ABDUL JAN BIN MUAMMIL @ ABDUL JIM",
+          "party": "Independent",
+          "coalition": "INDEPENDENT - FISH",
+          "votes": 31
+        }
+      ],
+      "year": 2020,
+      "originalId": "P.189_N.66",
+      "mappedCodes": [
+        "N.66"
+      ],
+      "auditFlags": []
+    },
+    {
+      "code": "N.67",
+      "name": "BALUNG",
+      "state": "Sabah",
+      "parentCode": "P.190",
+      "parentName": "TAWAU",
+      "winner": "BN - UMNO",
+      "group": "BN",
+      "winnerCandidate": "HAMILD @ HAMID BIN AWANG",
+      "winnerParty": "UMNO",
+      "majority": 580,
+      "turnout": 55.37,
+      "electorate": 14600,
+      "validVotes": 7917,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "HAMILD @ HAMID BIN AWANG",
+          "party": "UMNO",
+          "coalition": "BN",
+          "votes": 3524
+        },
+        {
+          "name": "ANDI RUS DIANA BT ANDI PALADJARENG",
+          "party": "WARISAN",
+          "coalition": "WARISAN PLUS",
+          "votes": 2944
+        },
+        {
+          "name": "ARIFFIN BIN KASSIM IBONG",
+          "party": "HR",
+          "coalition": "HR",
+          "votes": 1213
+        },
+        {
+          "name": "ABDUL HAMID BIN DAMANG",
+          "party": "PCS",
+          "coalition": "PCS",
+          "votes": 110
+        },
+        {
+          "name": "CYRIL ALOYSIUS",
+          "party": "LDP",
+          "coalition": "LDP",
+          "votes": 67
+        },
+        {
+          "name": "LABOSA @ GHAZALI BIN JAKILAN",
+          "party": "USNO",
+          "coalition": "USNO",
+          "votes": 33
+        },
+        {
+          "name": "ABU BAKAR BIN JAMBUAN @ OMAR",
+          "party": "PGRS",
+          "coalition": "PGRS",
+          "votes": 26
+        }
+      ],
+      "year": 2020,
+      "originalId": "P.190_N.67",
+      "mappedCodes": [
+        "N.67"
+      ],
+      "auditFlags": []
+    },
+    {
+      "code": "N.68",
+      "name": "APAS",
+      "state": "Sabah",
+      "parentCode": "P.190",
+      "parentName": "TAWAU",
+      "winner": "PN - PPBM",
+      "group": "PN",
+      "winnerCandidate": "NIZAM BIN DATUK ABU BAKAR TITINGAN",
+      "winnerParty": "PPBM",
+      "majority": 2049,
+      "turnout": 56.39,
+      "electorate": 19378,
+      "validVotes": 10724,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "NIZAM BIN DATUK ABU BAKAR TITINGAN",
+          "party": "PPBM",
+          "coalition": "PN",
+          "votes": 6252
+        },
+        {
+          "name": "AMRULLAH @ AMBRULLAH BIN KAMAL",
+          "party": "WARISAN",
+          "coalition": "WARISAN PLUS",
+          "votes": 4203
+        },
+        {
+          "name": "DATUK INDAL",
+          "party": "PCS",
+          "coalition": "PCS",
+          "votes": 186
+        },
+        {
+          "name": "MOHD SAYADI BIN BAKAL",
+          "party": "USNO",
+          "coalition": "USNO",
+          "votes": 83
+        }
+      ],
+      "year": 2020,
+      "originalId": "P.190_N.68",
+      "mappedCodes": [
+        "N.68"
+      ],
+      "auditFlags": []
+    },
+    {
+      "code": "N.69",
+      "name": "SRI TANJONG",
+      "state": "Sabah",
+      "parentCode": "P.190",
+      "parentName": "TAWAU",
+      "winner": "WARISAN PLUS - DAP",
+      "group": "WARISAN",
+      "winnerCandidate": "JUSTIN WONG YUNG BIN",
+      "winnerParty": "DAP",
+      "majority": 8880,
+      "turnout": 55.84,
+      "electorate": 26493,
+      "validVotes": 14559,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "JUSTIN WONG YUNG BIN",
+          "party": "DAP",
+          "coalition": "WARISAN PLUS",
+          "votes": 11150
+        },
+        {
+          "name": "FUNG LEN FUI",
+          "party": "STAR",
+          "coalition": "PN",
+          "votes": 2270
+        },
+        {
+          "name": "YAPP YIN HOAU",
+          "party": "HR",
+          "coalition": "HR",
+          "votes": 568
+        },
+        {
+          "name": "LIM TING KHAI",
+          "party": "LDP",
+          "coalition": "LDP",
+          "votes": 276
+        },
+        {
+          "name": "WONG SU VUI",
+          "party": "PGRS",
+          "coalition": "PGRS",
+          "votes": 117
+        },
+        {
+          "name": "KOUR KEN-KEAT",
+          "party": "PCS",
+          "coalition": "PCS",
+          "votes": 80
+        },
+        {
+          "name": "CHUNG YAW VUI",
+          "party": "Independent",
+          "coalition": "INDEPENDENT - CLOCK",
+          "votes": 52
+        },
+        {
+          "name": "RICKY PANG SIAU CHERN",
+          "party": "PPRS",
+          "coalition": "PPRS",
+          "votes": 46
+        }
+      ],
+      "year": 2020,
+      "originalId": "P.190_N.69",
+      "mappedCodes": [
+        "N.69"
+      ],
+      "auditFlags": []
+    },
+    {
+      "code": "N.70",
+      "name": "KUKUSAN",
+      "state": "Sabah",
+      "parentCode": "P.191",
+      "parentName": "KALABAKAN",
+      "winner": "WARISAN PLUS - WARISAN",
+      "group": "WARISAN",
+      "winnerCandidate": "RINA HJ. JAINAL",
+      "winnerParty": "WARISAN",
+      "majority": 10,
+      "turnout": 53.97,
+      "electorate": 12640,
+      "validVotes": 6664,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "RINA HJ. JAINAL",
+          "party": "WARISAN",
+          "coalition": "WARISAN PLUS",
+          "votes": 2834
+        },
+        {
+          "name": "CHAYA BINTI SULAIMAN",
+          "party": "UMNO",
+          "coalition": "BN",
+          "votes": 2824
+        },
+        {
+          "name": "WONG JIN SOON",
+          "party": "HR",
+          "coalition": "HR",
+          "votes": 796
+        },
+        {
+          "name": "ISMAIL IDRIS @ PAKCIK.EL",
+          "party": "USNO",
+          "coalition": "USNO",
+          "votes": 80
+        },
+        {
+          "name": "TAUFIK BIN MUIN",
+          "party": "PCS",
+          "coalition": "PCS",
+          "votes": 75
+        },
+        {
+          "name": "ROSDIANSA BIN MOHD NOOR",
+          "party": "PPRS",
+          "coalition": "PPRS",
+          "votes": 34
+        },
+        {
+          "name": "LEE BOON KING",
+          "party": "PGRS",
+          "coalition": "PGRS",
+          "votes": 21
+        }
+      ],
+      "year": 2020,
+      "originalId": "P.191_N.70",
+      "mappedCodes": [
+        "N.70"
+      ],
+      "auditFlags": []
+    },
+    {
+      "code": "N.71",
+      "name": "TANJUNG BATU",
+      "state": "Sabah",
+      "parentCode": "P.191",
+      "parentName": "KALABAKAN",
+      "winner": "BN - UMNO",
+      "group": "BN",
+      "winnerCandidate": "ANDI MUHAMMAD SURYADY BIN BANDY",
+      "winnerParty": "UMNO",
+      "majority": 2123,
+      "turnout": 52.5,
+      "electorate": 14875,
+      "validVotes": 7616,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "ANDI MUHAMMAD SURYADY BIN BANDY",
+          "party": "UMNO",
+          "coalition": "BN",
+          "votes": 4728
+        },
+        {
+          "name": "MOHD AFSAR BIN ABD LATIF",
+          "party": "WARISAN",
+          "coalition": "WARISAN PLUS",
+          "votes": 2605
+        },
+        {
+          "name": "RUDY BIN NURDIN",
+          "party": "PCS",
+          "coalition": "PCS",
+          "votes": 130
+        },
+        {
+          "name": "KAMSHARI @ JOHARI IBRAHIM",
+          "party": "PPRS",
+          "coalition": "PPRS",
+          "votes": 79
+        },
+        {
+          "name": "ZULKIFLI BIN AHMAD",
+          "party": "USNO",
+          "coalition": "USNO",
+          "votes": 58
+        },
+        {
+          "name": "ASMARI @ NAS BIN UDOH",
+          "party": "Independent",
+          "coalition": "INDEPENDENT - TRACTOR",
+          "votes": 16
+        }
+      ],
+      "year": 2020,
+      "originalId": "P.191_N.71",
+      "mappedCodes": [
+        "N.71"
+      ],
+      "auditFlags": []
+    },
+    {
+      "code": "N.72",
+      "name": "MEROTAI",
+      "state": "Sabah",
+      "parentCode": "P.191",
+      "parentName": "KALABAKAN",
+      "winner": "WARISAN PLUS - WARISAN",
+      "group": "WARISAN",
+      "winnerCandidate": "SARIFUDDIN HATA",
+      "winnerParty": "WARISAN",
+      "majority": 1587,
+      "turnout": 57.69,
+      "electorate": 14973,
+      "validVotes": 8484,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "SARIFUDDIN HATA",
+          "party": "WARISAN",
+          "coalition": "WARISAN PLUS",
+          "votes": 4058
+        },
+        {
+          "name": "MOHAMAD JALANI BIN CHACHU",
+          "party": "PPBM",
+          "coalition": "PN",
+          "votes": 2471
+        },
+        {
+          "name": "LIEW YUN FAH",
+          "party": "HR",
+          "coalition": "HR",
+          "votes": 1779
+        },
+        {
+          "name": "ABDULLAH BIN PALILE",
+          "party": "PCS",
+          "coalition": "PCS",
+          "votes": 86
+        },
+        {
+          "name": "HAFEEZATUL HALIMAH BINTI MOHAMAD",
+          "party": "USNO",
+          "coalition": "USNO",
+          "votes": 60
+        },
+        {
+          "name": "SHIM NYAT YUN",
+          "party": "LDP",
+          "coalition": "LDP",
+          "votes": 30
+        }
+      ],
+      "year": 2020,
+      "originalId": "P.191_N.72",
+      "mappedCodes": [
+        "N.72"
+      ],
+      "auditFlags": []
+    },
+    {
+      "code": "N.73",
+      "name": "SEBATIK",
+      "state": "Sabah",
+      "parentCode": "P.191",
+      "parentName": "KALABAKAN",
+      "winner": "WARISAN PLUS - WARISAN",
+      "group": "WARISAN",
+      "winnerCandidate": "HASSAN A GANI PG AMIR",
+      "winnerParty": "WARISAN",
+      "majority": 522,
+      "turnout": 60.64,
+      "electorate": 10131,
+      "validVotes": 5978,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "HASSAN A GANI PG AMIR",
+          "party": "WARISAN",
+          "coalition": "WARISAN PLUS",
+          "votes": 2665
+        },
+        {
+          "name": "DATUK HJ ABD MUIS HJ PICHO",
+          "party": "PPBM",
+          "coalition": "PN",
+          "votes": 2143
+        },
+        {
+          "name": "ABDUL SAMAT BIN AKUI",
+          "party": "PCS",
+          "coalition": "PCS",
+          "votes": 504
+        },
+        {
+          "name": "HASSAN BIN IBRAHIM",
+          "party": "USNO",
+          "coalition": "USNO",
+          "votes": 253
+        },
+        {
+          "name": "MOHD BALBIR BIN ARJAN",
+          "party": "Independent",
+          "coalition": "INDEPENDENT - KEY",
+          "votes": 183
+        },
+        {
+          "name": "BAHARUDDIN BIN BASRIE",
+          "party": "PPRS",
+          "coalition": "PPRS",
+          "votes": 140
+        },
+        {
+          "name": "JUHURAN BIN KALMIN",
+          "party": "Independent",
+          "coalition": "INDEPENDENT - TREE",
+          "votes": 90
+        }
+      ],
+      "year": 2020,
+      "originalId": "P.191_N.73",
+      "mappedCodes": [
+        "N.73"
+      ],
+      "auditFlags": []
+    }
+  ]
+}

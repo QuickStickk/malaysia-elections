@@ -1,0 +1,793 @@
+{
+  "schemaVersion": 1,
+  "level": "state",
+  "state": "Melaka",
+  "year": 1964,
+  "source": "Tindak Malaysia — HISTORICAL-ELECTION-RESULTS",
+  "sourceFile": "source/1964.csv",
+  "sourceUrl": null,
+  "rows": [
+    {
+      "id": "S. 1",
+      "code": "S. 1",
+      "name": "TANJONG KLING",
+      "state": "MALACCA",
+      "parentCode": "P. 85",
+      "parentName": "MALACCA TENGAH",
+      "winner": "ALLIANCE - UMNO",
+      "group": "ALLIANCE",
+      "winnerCandidate": "A. GHAFAR BIN BABA",
+      "winnerParty": "UMNO",
+      "majority": 3185,
+      "turnout": 83.95,
+      "electorate": 5920,
+      "validVotes": 4825,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "A. GHAFAR BIN BABA",
+          "party": "UMNO",
+          "votes": 3834,
+          "coalition": "ALLIANCE",
+          "sourcePartyLabel": "UMNO"
+        },
+        {
+          "name": "MANAH BIN MOHD",
+          "party": "PRM",
+          "votes": 649,
+          "sourcePartyLabel": "PRM"
+        },
+        {
+          "name": "MUHAMMAD NOR BIN NOORDIN",
+          "party": "PMIP",
+          "votes": 342,
+          "sourcePartyLabel": "PMIP"
+        }
+      ],
+      "year": 1964,
+      "auditFlags": []
+    },
+    {
+      "id": "S. 2",
+      "code": "S. 2",
+      "name": "BUKIT RAMBAI",
+      "state": "MALACCA",
+      "parentCode": "P. 85",
+      "parentName": "MALACCA TENGAH",
+      "winner": "ALLIANCE - UMNO",
+      "group": "ALLIANCE",
+      "winnerCandidate": "HASSAN BIN MANSOR",
+      "winnerParty": "UMNO",
+      "majority": 1977,
+      "turnout": 82.86,
+      "electorate": 5630,
+      "validVotes": 4505,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "HASSAN BIN MANSOR",
+          "party": "UMNO",
+          "votes": 3194,
+          "coalition": "ALLIANCE",
+          "sourcePartyLabel": "UMNO"
+        },
+        {
+          "name": "SYED TAHAR BIN JAFFAR",
+          "party": "PRM",
+          "votes": 1217,
+          "sourcePartyLabel": "PRM"
+        },
+        {
+          "name": "AB. MANAN BIN ISMAIL",
+          "party": "PMIP",
+          "votes": 94,
+          "sourcePartyLabel": "PMIP"
+        }
+      ],
+      "year": 1964,
+      "auditFlags": []
+    },
+    {
+      "id": "S. 3",
+      "code": "S. 3",
+      "name": "BATU BERENDAM",
+      "state": "MALACCA",
+      "parentCode": "P. 85",
+      "parentName": "MALACCA TENGAH",
+      "winner": "ALLIANCE - UMNO",
+      "group": "ALLIANCE",
+      "winnerCandidate": "MOHD. HJ. AB. RAHMAN",
+      "winnerParty": "UMNO",
+      "majority": 1699,
+      "turnout": 85.35,
+      "electorate": 6415,
+      "validVotes": 5271,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "MOHD. HJ. AB. RAHMAN",
+          "party": "UMNO",
+          "votes": 3371,
+          "coalition": "ALLIANCE",
+          "sourcePartyLabel": "UMNO"
+        },
+        {
+          "name": "THAMBY BIN HASSAN",
+          "party": "PRM",
+          "votes": 1672,
+          "sourcePartyLabel": "PRM"
+        },
+        {
+          "name": "SYID ABDOELLAH BIN AHMAD ALAI DROES",
+          "party": "PMIP",
+          "votes": 228,
+          "sourcePartyLabel": "PMIP"
+        }
+      ],
+      "year": 1964,
+      "auditFlags": []
+    },
+    {
+      "id": "S. 4",
+      "code": "S. 4",
+      "name": "SEMABOK",
+      "state": "MALACCA",
+      "parentCode": "P. 85",
+      "parentName": "MALACCA TENGAH",
+      "winner": "ALLIANCE - UMNO",
+      "group": "ALLIANCE",
+      "winnerCandidate": "HASHIM BIN PIT",
+      "winnerParty": "UMNO",
+      "majority": 2474,
+      "turnout": 83.19,
+      "electorate": 6460,
+      "validVotes": 5124,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "HASHIM BIN PIT",
+          "party": "UMNO",
+          "votes": 3654,
+          "coalition": "ALLIANCE",
+          "sourcePartyLabel": "UMNO"
+        },
+        {
+          "name": "KHALID BIN TABOB",
+          "party": "PRM",
+          "votes": 1180,
+          "sourcePartyLabel": "PRM"
+        },
+        {
+          "name": "MOHD. KAMAL BIN SUDIN",
+          "party": "PMIP",
+          "votes": 290,
+          "sourcePartyLabel": "PMIP"
+        }
+      ],
+      "year": 1964,
+      "auditFlags": []
+    },
+    {
+      "id": "S. 5",
+      "code": "S. 5",
+      "name": "KANDANG",
+      "state": "MALACCA",
+      "parentCode": "P. 85",
+      "parentName": "MALACCA TENGAH",
+      "winner": "ALLIANCE - UMNO",
+      "group": "ALLIANCE",
+      "winnerCandidate": "ABD. HADI BIN ABAS",
+      "winnerParty": "UMNO",
+      "majority": 3642,
+      "turnout": 85.86,
+      "electorate": 6144,
+      "validVotes": 5039,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "ABD. HADI BIN ABAS",
+          "party": "UMNO",
+          "votes": 4167,
+          "coalition": "ALLIANCE",
+          "sourcePartyLabel": "UMNO"
+        },
+        {
+          "name": "AB. AZIZ BIN RAHMAT",
+          "party": "PRM",
+          "votes": 525,
+          "sourcePartyLabel": "PRM"
+        },
+        {
+          "name": "HAJI MOHD. YUSOFF BIN SULONG",
+          "party": "PMIP",
+          "votes": 347,
+          "sourcePartyLabel": "PMIP"
+        }
+      ],
+      "year": 1964,
+      "auditFlags": []
+    },
+    {
+      "id": "S. 6",
+      "code": "S. 6",
+      "name": "KOTA SELATAN",
+      "state": "MALACCA",
+      "parentCode": "P. 86",
+      "parentName": "BANDAR MALACCA",
+      "winner": "SF - LPM",
+      "group": "SF",
+      "winnerCandidate": "KOH KAY CHAM",
+      "winnerParty": "LPM",
+      "majority": 308,
+      "turnout": 86.46,
+      "electorate": 8801,
+      "validVotes": 7483,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "NG CHONG CHEE",
+          "party": "MCA",
+          "votes": 3042,
+          "coalition": "ALLIANCE",
+          "sourcePartyLabel": "MCA"
+        },
+        {
+          "name": "KOH KAY CHAM",
+          "party": "LPM",
+          "votes": 3350,
+          "sourcePartyLabel": "LPM"
+        },
+        {
+          "name": "NG CHEAR CHIM",
+          "party": "PAP",
+          "votes": 1091,
+          "sourcePartyLabel": "PAP"
+        }
+      ],
+      "year": 1964,
+      "auditFlags": []
+    },
+    {
+      "id": "S. 7",
+      "code": "S. 7",
+      "name": "KOTA TENGAH",
+      "state": "MALACCA",
+      "parentCode": "P. 86",
+      "parentName": "BANDAR MALACCA",
+      "winner": "SF - LPM",
+      "group": "SF",
+      "winnerCandidate": "CHUNG CHENG WEN",
+      "winnerParty": "LPM",
+      "majority": 194,
+      "turnout": 86.45,
+      "electorate": 5616,
+      "validVotes": 4790,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "TAN CHOO CHAI",
+          "party": "MCA",
+          "votes": 2116,
+          "coalition": "ALLIANCE",
+          "sourcePartyLabel": "MCA"
+        },
+        {
+          "name": "CHUNG CHENG WEN",
+          "party": "LPM",
+          "votes": 2310,
+          "sourcePartyLabel": "LPM"
+        },
+        {
+          "name": "YEOW KER YAN",
+          "party": "PAP",
+          "votes": 364,
+          "sourcePartyLabel": "PAP"
+        }
+      ],
+      "year": 1964,
+      "auditFlags": []
+    },
+    {
+      "id": "S. 8",
+      "code": "S. 8",
+      "name": "KOTA BARAT",
+      "state": "MALACCA",
+      "parentCode": "P. 86",
+      "parentName": "BANDAR MALACCA",
+      "winner": "ALLIANCE - MCA",
+      "group": "ALLIANCE",
+      "winnerCandidate": "YOONG YONG POW",
+      "winnerParty": "MCA",
+      "majority": 1251,
+      "turnout": 85.42,
+      "electorate": 6125,
+      "validVotes": 5133,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "YOONG YONG POW",
+          "party": "MCA",
+          "votes": 2957,
+          "coalition": "ALLIANCE",
+          "sourcePartyLabel": "MCA"
+        },
+        {
+          "name": "HASNAL BIN ABDUL HADI",
+          "party": "PRM",
+          "votes": 1706,
+          "sourcePartyLabel": "PRM"
+        },
+        {
+          "name": "CHUA SIAN CHIN",
+          "party": "PAP",
+          "votes": 470,
+          "sourcePartyLabel": "PAP"
+        }
+      ],
+      "year": 1964,
+      "auditFlags": []
+    },
+    {
+      "id": "S. 9",
+      "code": "S. 9",
+      "name": "KOTA UTARA",
+      "state": "MALACCA",
+      "parentCode": "P. 86",
+      "parentName": "BANDAR MALACCA",
+      "winner": "ALLIANCE - MCA",
+      "group": "ALLIANCE",
+      "winnerCandidate": "TAN CHENG SWEE",
+      "winnerParty": "MCA",
+      "majority": 1747,
+      "turnout": 84.19,
+      "electorate": 5584,
+      "validVotes": 4603,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "TAN CHENG SWEE",
+          "party": "MCA",
+          "votes": 3175,
+          "coalition": "ALLIANCE",
+          "sourcePartyLabel": "MCA"
+        },
+        {
+          "name": "MAH KHYE BOH",
+          "party": "LPM",
+          "votes": 1428,
+          "sourcePartyLabel": "LPM"
+        }
+      ],
+      "year": 1964,
+      "auditFlags": []
+    },
+    {
+      "id": "S. 10",
+      "code": "S. 10",
+      "name": "KOTA TIMOR",
+      "state": "MALACCA",
+      "parentCode": "P. 86",
+      "parentName": "BANDAR MALACCA",
+      "winner": "ALLIANCE - MIC",
+      "group": "ALLIANCE",
+      "winnerCandidate": "J. L. D'CRUZ",
+      "winnerParty": "MIC",
+      "majority": 437,
+      "turnout": 85.33,
+      "electorate": 7022,
+      "validVotes": 5862,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "J. L. D'CRUZ",
+          "party": "MIC",
+          "votes": 2734,
+          "coalition": "ALLIANCE",
+          "sourcePartyLabel": "MIC"
+        },
+        {
+          "name": "KOO ENG KUANG",
+          "party": "LPM",
+          "votes": 2297,
+          "sourcePartyLabel": "LPM"
+        },
+        {
+          "name": "CHARLIE LEONG",
+          "party": "PAP",
+          "votes": 741,
+          "sourcePartyLabel": "PAP"
+        },
+        {
+          "name": "L. F. D'SILVA",
+          "party": "Independent",
+          "votes": 90,
+          "sourcePartyLabel": "INDEPENDENT - SHOE"
+        }
+      ],
+      "year": 1964,
+      "auditFlags": []
+    },
+    {
+      "id": "S. 11",
+      "code": "S. 11",
+      "name": "SUNGEI BHARU",
+      "state": "MALACCA",
+      "parentCode": "P. 87",
+      "parentName": "MALACCA UTARA",
+      "winner": "ALLIANCE - UMNO",
+      "group": "ALLIANCE",
+      "winnerCandidate": "TAMBY CHIK BIN AB. KARIM",
+      "winnerParty": "UMNO",
+      "majority": 3165,
+      "turnout": 86.04,
+      "electorate": 7149,
+      "validVotes": 5905,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "TAMBY CHIK BIN AB. KARIM",
+          "party": "UMNO",
+          "votes": 4254,
+          "coalition": "ALLIANCE",
+          "sourcePartyLabel": "UMNO"
+        },
+        {
+          "name": "HJ. MOHAMED DIN BIN DAUD",
+          "party": "PRM",
+          "votes": 1089,
+          "sourcePartyLabel": "PRM"
+        },
+        {
+          "name": "HUSSAIN BIN HASSAN",
+          "party": "PMIP",
+          "votes": 562,
+          "sourcePartyLabel": "PMIP"
+        }
+      ],
+      "year": 1964,
+      "auditFlags": []
+    },
+    {
+      "id": "S. 12",
+      "code": "S. 12",
+      "name": "RAMUAN CHINA",
+      "state": "MALACCA",
+      "parentCode": "P. 87",
+      "parentName": "MALACCA UTARA",
+      "winner": "ALLIANCE - UMNO",
+      "group": "ALLIANCE",
+      "winnerCandidate": "A. GHANI BIN ALI",
+      "winnerParty": "UMNO",
+      "majority": 1951,
+      "turnout": 84.48,
+      "electorate": 5237,
+      "validVotes": 4254,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "A. GHANI BIN ALI",
+          "party": "UMNO",
+          "votes": 2826,
+          "coalition": "ALLIANCE",
+          "sourcePartyLabel": "UMNO"
+        },
+        {
+          "name": "AB. RAHIM HAJI BASIR",
+          "party": "PRM",
+          "votes": 875,
+          "sourcePartyLabel": "PRM"
+        },
+        {
+          "name": "AB. LATIFF BIN MD. YASSIM",
+          "party": "PMIP",
+          "votes": 553,
+          "sourcePartyLabel": "PMIP"
+        }
+      ],
+      "year": 1964,
+      "auditFlags": []
+    },
+    {
+      "id": "S. 13",
+      "code": "S. 13",
+      "name": "MASJID TANAH",
+      "state": "MALACCA",
+      "parentCode": "P. 87",
+      "parentName": "MALACCA UTARA",
+      "winner": "ALLIANCE - UMNO",
+      "group": "ALLIANCE",
+      "winnerCandidate": "HAJI HASSAN BIN HAJI YAAKUB",
+      "winnerParty": "UMNO",
+      "majority": 2533,
+      "turnout": 80.48,
+      "electorate": 6209,
+      "validVotes": 4768,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "HAJI HASSAN BIN HAJI YAAKUB",
+          "party": "UMNO",
+          "votes": 3448,
+          "coalition": "ALLIANCE",
+          "sourcePartyLabel": "UMNO"
+        },
+        {
+          "name": "MOHD. YUSOFF B. ISHAK",
+          "party": "PRM",
+          "votes": 405,
+          "sourcePartyLabel": "PRM"
+        },
+        {
+          "name": "ABDUL RAHMAN BIN HASSAN",
+          "party": "PMIP",
+          "votes": 915,
+          "sourcePartyLabel": "PMIP"
+        }
+      ],
+      "year": 1964,
+      "auditFlags": []
+    },
+    {
+      "id": "S. 14",
+      "code": "S. 14",
+      "name": "ALOR GAJAH",
+      "state": "MALACCA",
+      "parentCode": "P. 87",
+      "parentName": "MALACCA UTARA",
+      "winner": "ALLIANCE - UMNO",
+      "group": "ALLIANCE",
+      "winnerCandidate": "HAJI TALIB KARIM",
+      "winnerParty": "UMNO",
+      "majority": 2464,
+      "turnout": 86.12,
+      "electorate": 5497,
+      "validVotes": 4522,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "HAJI TALIB KARIM",
+          "party": "UMNO",
+          "votes": 3268,
+          "coalition": "ALLIANCE",
+          "sourcePartyLabel": "UMNO"
+        },
+        {
+          "name": "MOHD. JAN BIN DOLMAT",
+          "party": "PRM",
+          "votes": 804,
+          "sourcePartyLabel": "PRM"
+        },
+        {
+          "name": "HAJI MOHAMED ALI BIN HASHIM",
+          "party": "PMIP",
+          "votes": 450,
+          "sourcePartyLabel": "PMIP"
+        }
+      ],
+      "year": 1964,
+      "auditFlags": []
+    },
+    {
+      "id": "S. 15",
+      "code": "S. 15",
+      "name": "PULAU SEBANG",
+      "state": "MALACCA",
+      "parentCode": "P. 87",
+      "parentName": "MALACCA UTARA",
+      "winner": "ALLIANCE - MCA",
+      "group": "ALLIANCE",
+      "winnerCandidate": "YEOW KAY",
+      "winnerParty": "MCA",
+      "majority": 1527,
+      "turnout": 82.88,
+      "electorate": 5351,
+      "validVotes": 4260,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "YEOW KAY",
+          "party": "MCA",
+          "votes": 2784,
+          "coalition": "ALLIANCE",
+          "sourcePartyLabel": "MCA"
+        },
+        {
+          "name": "ABDUL MANAF BIN SIDIN",
+          "party": "PRM",
+          "votes": 1257,
+          "sourcePartyLabel": "PRM"
+        },
+        {
+          "name": "ABDULLAH BIN ISMAIL",
+          "party": "PMIP",
+          "votes": 219,
+          "sourcePartyLabel": "PMIP"
+        }
+      ],
+      "year": 1964,
+      "auditFlags": []
+    },
+    {
+      "id": "S. 16",
+      "code": "S. 16",
+      "name": "BATANG MALAKA",
+      "state": "MALACCA",
+      "parentCode": "P. 88",
+      "parentName": "MALACCA SELATAN",
+      "winner": "ALLIANCE - UMNO",
+      "group": "ALLIANCE",
+      "winnerCandidate": "HAJI AHMAD BIN HAJI JONES",
+      "winnerParty": "UMNO",
+      "majority": 2030,
+      "turnout": 84.82,
+      "electorate": 8158,
+      "validVotes": 6672,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "HAJI AHMAD BIN HAJI JONES",
+          "party": "UMNO",
+          "votes": 4351,
+          "coalition": "ALLIANCE",
+          "sourcePartyLabel": "UMNO"
+        },
+        {
+          "name": "HONG WEE JU",
+          "party": "LPM",
+          "votes": 2321,
+          "sourcePartyLabel": "LPM"
+        }
+      ],
+      "year": 1964,
+      "auditFlags": []
+    },
+    {
+      "id": "S. 17",
+      "code": "S. 17",
+      "name": "RIM",
+      "state": "MALACCA",
+      "parentCode": "P. 88",
+      "parentName": "MALACCA SELATAN",
+      "winner": "ALLIANCE - MCA",
+      "group": "ALLIANCE",
+      "winnerCandidate": "TAN NAI KWI",
+      "winnerParty": "MCA",
+      "majority": 2618,
+      "turnout": 84.3,
+      "electorate": 6616,
+      "validVotes": 5396,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "TAN NAI KWI",
+          "party": "MCA",
+          "votes": 4007,
+          "coalition": "ALLIANCE",
+          "sourcePartyLabel": "MCA"
+        },
+        {
+          "name": "TOO YENG JONG",
+          "party": "LPM",
+          "votes": 1389,
+          "sourcePartyLabel": "LPM"
+        }
+      ],
+      "year": 1964,
+      "auditFlags": []
+    },
+    {
+      "id": "S. 18",
+      "code": "S. 18",
+      "name": "JASIN",
+      "state": "MALACCA",
+      "parentCode": "P. 88",
+      "parentName": "MALACCA SELATAN",
+      "winner": "ALLIANCE - UMNO",
+      "group": "ALLIANCE",
+      "winnerCandidate": "NOORDIN SA'AD",
+      "winnerParty": "UMNO",
+      "majority": 2427,
+      "turnout": 82.14,
+      "electorate": 6662,
+      "validVotes": 5263,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "NOORDIN SA'AD",
+          "party": "UMNO",
+          "votes": 3845,
+          "coalition": "ALLIANCE",
+          "sourcePartyLabel": "UMNO"
+        },
+        {
+          "name": "EMBI BIN LONG",
+          "party": "PRM",
+          "votes": 1418,
+          "sourcePartyLabel": "PRM"
+        }
+      ],
+      "year": 1964,
+      "auditFlags": []
+    },
+    {
+      "id": "S. 19",
+      "code": "S. 19",
+      "name": "SERKAM",
+      "state": "MALACCA",
+      "parentCode": "P. 88",
+      "parentName": "MALACCA SELATAN",
+      "winner": "ALLIANCE - UMNO",
+      "group": "ALLIANCE",
+      "winnerCandidate": "AB. GHANI BIN HAJI AHMAD",
+      "winnerParty": "UMNO",
+      "majority": 1429,
+      "turnout": 82.69,
+      "electorate": 5430,
+      "validVotes": 4253,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "AB. GHANI BIN HAJI AHMAD",
+          "party": "UMNO",
+          "votes": 2686,
+          "coalition": "ALLIANCE",
+          "sourcePartyLabel": "UMNO"
+        },
+        {
+          "name": "ABDULLAH B. MAT AMIN",
+          "party": "PRM",
+          "votes": 310,
+          "sourcePartyLabel": "PRM"
+        },
+        {
+          "name": "HAJI MOHD. TAHA BIN KALU",
+          "party": "PMIP",
+          "votes": 1257,
+          "sourcePartyLabel": "PMIP"
+        }
+      ],
+      "year": 1964,
+      "auditFlags": []
+    },
+    {
+      "id": "S. 20",
+      "code": "S. 20",
+      "name": "SUNGEI RAMBAI",
+      "state": "MALACCA",
+      "parentCode": "P. 88",
+      "parentName": "MALACCA SELATAN",
+      "winner": "ALLIANCE - UMNO",
+      "group": "ALLIANCE",
+      "winnerCandidate": "IBRAHIM BIN A. HAMID",
+      "winnerParty": "UMNO",
+      "majority": 1661,
+      "turnout": 80.55,
+      "electorate": 5559,
+      "validVotes": 4258,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "IBRAHIM BIN A. HAMID",
+          "party": "UMNO",
+          "votes": 2880,
+          "coalition": "ALLIANCE",
+          "sourcePartyLabel": "UMNO"
+        },
+        {
+          "name": "OMAR BIN ABDULLAH",
+          "party": "PRM",
+          "votes": 1219,
+          "sourcePartyLabel": "PRM"
+        },
+        {
+          "name": "ALI BIN HAJI OMAR",
+          "party": "PMIP",
+          "votes": 159,
+          "sourcePartyLabel": "PMIP"
+        }
+      ],
+      "year": 1964,
+      "auditFlags": []
+    }
+  ]
+}

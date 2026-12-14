@@ -1,0 +1,558 @@
+#!/usr/bin/env python3
+"""Fetch, validate and stage the Atlas's CC0 historical boundary snapshots.
+
+The browser receives local TopoJSON files. No external geometry request is made
+by the published application. This build step deliberately fails closed: a
+missing or malformed source vintage prevents a new deployment.
+"""
+from __future__ import annotations
+
+import concurrent.futures
+import hashlib
+import json
+import math
+import os
+import re
+import shutil
+import sys
+import time
+import urllib.error
+import urllib.request
+from collections import Counter
+from pathlib import Path
+from typing import Any
+
+ROOT = Path(__file__).resolve().parents[1]
+BOUNDARIES = ROOT / "data" / "boundaries"
+ASSETS = BOUNDARIES / "assets"
+ASSET_MANIFEST = BOUNDARIES / "assets-manifest.json"
+BUILD_REPORT = BOUNDARIES / "build-report.json"
+MAX_ASSET_BYTES = 30 * 1024 * 1024
+TIMEOUT_SECONDS = 60
+RETRIES = 3
+USER_AGENT = "MalaysiaElectionAtlas/1.0 (+https://github.com/SRonaldooo/malaysia-election-atlas)"
+
+REGION_STATES = {
+    "peninsular": {
+        "PERLIS", "KEDAH", "KELANTAN", "TERENGGANU", "PULAU PINANG",
+        "PERAK", "SELANGOR", "NEGERI SEMBILAN", "MELAKA", "JOHOR", "PAHANG",
+    },
+    "sabah": {"SABAH"},
+    "sarawak": {"SARAWAK"},
+}
+
+
+def read_json(path: Path) -> Any:
+    with path.open("r", encoding="utf-8-sig") as handle:
+        return json.load(handle)
+
+
+def write_json(path: Path, value: Any) -> None:
+    path.parent.mkdir(parents=True, exist_ok=True)
+    path.write_text(json.dumps(value, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+
+
+def canonical_state(value: Any) -> str:
+    state = re.sub(r"\s+", " ", str(value or "").strip().upper())
+    aliases = {
+        "JOHORE": "JOHOR",
+        "PENANG": "PULAU PINANG",
+        "PENANG (SETTLEMENT OF)": "PULAU PINANG",
+        "PULAU PINANG (SETTLEMENT OF)": "PULAU PINANG",
+        "TRENGGANU": "TERENGGANU",
+        "NEGRI SEMBILAN": "NEGERI SEMBILAN",
+        "MALACCA": "MELAKA",
+        "MALACCA (SETTLEMENT OF MALACCA)": "MELAKA",
+    }
+    return aliases.get(state, state)
+
+
+def normalize_code(value: Any) -> str:
+    raw = re.sub(r"\s+", "", str(value or "").strip().upper())
+    match = re.fullmatch(r"P\.?0*(\d+)", raw)
+    if match:
+        return "P." + str(int(match.group(1))).zfill(3)
+    match = re.fullmatch(r"N\.?0*(\d+)", raw)
+    if match:
+        return "N." + str(int(match.group(1))).zfill(2)
+    match = re.fullmatch(r"S\.?0*(\d+)", raw)
+    if match:
+        return "S" + str(int(match.group(1)))
+    return raw
+
+
+def bare_seat_name(value: Any) -> str:
+    """Return a seat-name key; punctuation differences do not change word order."""
+    text = str(value or "").strip()
+    text = re.sub(r"^(?:NO\.?\s*\d+|[A-Z]\.?\s*\d+)\s*", "", text, flags=re.I)
+    text = re.sub(r"[^\w]+", " ", text, flags=re.UNICODE)
+    return re.sub(r"\s+", " ", text).strip().upper()
+
+
+def select_vintage(region_config: dict[str, Any], election_year: int) -> tuple[int, bool]:
+    years = sorted(int(year) for year in region_config.get("years", []))
+    if not years:
+        raise ValueError("Boundary region has no published vintages")
+    eligible = [year for year in years if year <= election_year]
+    if eligible:
+        return eligible[-1], False
+    return years[0], True
+
+
+def geometry_objects(obj: dict[str, Any]) -> list[dict[str, Any]]:
+    if obj.get("type") != "GeometryCollection":
+        return [obj]
+    result: list[dict[str, Any]] = []
+    for geometry in obj.get("geometries", []):
+        result.extend(geometry_objects(geometry))
+    return result
+
+
+def arc_indices(value: Any):
+    if isinstance(value, bool):
+        raise ValueError("Boolean found where a TopoJSON arc index was expected")
+    if isinstance(value, int):
+        yield value
+    elif isinstance(value, list):
+        for child in value:
+            yield from arc_indices(child)
+    else:
+        raise ValueError("Malformed TopoJSON arc index sequence")
+
+
+def finite_number(value: Any) -> bool:
+    return isinstance(value, (int, float)) and not isinstance(value, bool) and math.isfinite(value)
+
+
+def validate_topology(topology: Any, kind: str, label: str) -> tuple[str, list[dict[str, Any]]]:
+    if not isinstance(topology, dict) or topology.get("type") != "Topology":
+        raise ValueError(f"{label}: response is not a Topology object")
+    objects = topology.get("objects")
+    if not isinstance(objects, dict) or len(objects) != 1:
+        raise ValueError(f"{label}: expected exactly one named TopoJSON object")
+    object_name, obj = next(iter(objects.items()))
+    geometries = geometry_objects(obj)
+    if not geometries:
+        raise ValueError(f"{label}: topology contains no geometries")
+
+    arcs = topology.get("arcs")
+    if not isinstance(arcs, list):
+        raise ValueError(f"{label}: topology has no arcs array")
+    transform = topology.get("transform")
+    if transform is not None:
+        if not isinstance(transform, dict):
+            raise ValueError(f"{label}: malformed transform")
+        scale, translate = transform.get("scale"), transform.get("translate")
+        if (
+            not isinstance(scale, list) or len(scale) < 2
+            or not isinstance(translate, list) or len(translate) < 2
+            or not all(finite_number(x) for x in scale[:2] + translate[:2])
+        ):
+            raise ValueError(f"{label}: transform scale/translate must contain finite coordinate pairs")
+
+    for arc_number, arc in enumerate(arcs):
+        if not isinstance(arc, list) or len(arc) < 2:
+            raise ValueError(f"{label}: arc {arc_number} has fewer than two coordinates")
+        for point in arc:
+            if not isinstance(point, list) or len(point) < 2 or not all(finite_number(x) for x in point[:2]):
+                raise ValueError(f"{label}: arc {arc_number} contains an invalid coordinate")
+
+    code_field = "code_parlimen" if kind == "parliament" else "code_dun"
+    seen: set[tuple[str, str]] = set()
+    features: list[dict[str, Any]] = []
+    accepted_geometry_types = {"Point", "MultiPoint", "LineString", "MultiLineString", "Polygon", "MultiPolygon"}
+
+    for index, geometry in enumerate(geometries, start=1):
+        if geometry.get("type") not in accepted_geometry_types:
+            raise ValueError(f"{label}: feature {index} has unsupported geometry type {geometry.get('type')!r}")
+        properties = geometry.get("properties")
+        if not isinstance(properties, dict):
+            raise ValueError(f"{label}: feature {index} has no properties object")
+        code = normalize_code(properties.get(code_field))
+        if not code:
+            raise ValueError(f"{label}: feature {index} has no {code_field}")
+        if kind == "dun":
+            state = canonical_state(properties.get("state"))
+            if not state:
+                raise ValueError(f"{label}: DUN feature {index} has no state property")
+        else:
+            state = ""
+        identity = (state, code)
+        if identity in seen:
+            raise ValueError(f"{label}: duplicate constituency identifier {identity!r}")
+        seen.add(identity)
+
+        refs = geometry.get("arcs")
+        if geometry.get("type") in {"LineString", "MultiLineString", "Polygon", "MultiPolygon"}:
+            if refs is None:
+                raise ValueError(f"{label}: feature {index} has no arcs")
+            for encoded in arc_indices(refs):
+                arc_index = encoded if encoded >= 0 else ~encoded
+                if arc_index < 0 or arc_index >= len(arcs):
+                    raise ValueError(f"{label}: feature {index} references missing arc {encoded}")
+        features.append({"properties": properties, "type": geometry["type"]})
+
+    return object_name, features
+
+
+def fetch_one(task: tuple[str, int, str, str]) -> dict[str, Any]:
+    region, year, kind, endpoint_type = task
+    filename = f"{region}_{year}_{endpoint_type}.topojson"
+    url = f"https://lake.electiondata.my/maps/delimitations/{filename}"
+    request = urllib.request.Request(url, headers={"User-Agent": USER_AGENT, "Accept": "application/json"})
+    last_error: Exception | None = None
+    for attempt in range(RETRIES):
+        try:
+            with urllib.request.urlopen(request, timeout=TIMEOUT_SECONDS) as response:
+                raw = response.read(MAX_ASSET_BYTES + 1)
+            if len(raw) > MAX_ASSET_BYTES:
+                raise ValueError(f"{filename}: response exceeds {MAX_ASSET_BYTES} bytes")
+            topology = json.loads(raw.decode("utf-8-sig"))
+            object_name, features = validate_topology(topology, kind, filename)
+            return {
+                "key": filename,
+                "url": url,
+                "raw": raw,
+                "topology": topology,
+                "object": object_name,
+                "features": features,
+                "sha256": hashlib.sha256(raw).hexdigest(),
+                "bytes": len(raw),
+                "featureCount": len(features),
+                "codeField": "code_parlimen" if kind == "parliament" else "code_dun",
+                "kind": kind,
+                "region": region,
+                "year": year,
+            }
+        except (OSError, urllib.error.URLError, TimeoutError, json.JSONDecodeError, UnicodeDecodeError, ValueError) as error:
+            last_error = error
+            if attempt + 1 < RETRIES:
+                time.sleep(1 + attempt * 2)
+    raise RuntimeError(f"Could not fetch/validate {url}: {last_error}")
+
+
+def feature_code(properties: dict[str, Any], kind: str) -> str:
+    fields = ("code_parlimen", "parliamentary_code", "parlimen_code") if kind == "parliament" else ("code_dun", "dun_code")
+    for field in fields:
+        value = normalize_code(properties.get(field))
+        if value:
+            return value
+    return ""
+
+
+def feature_name(properties: dict[str, Any], kind: str) -> str:
+    fields = ("parlimen", "parliamentary_name", "name") if kind == "parliament" else ("dun", "dun_name", "name")
+    for field in fields:
+        if properties.get(field):
+            return bare_seat_name(properties[field])
+    return ""
+
+
+def feature_state(properties: dict[str, Any]) -> str:
+    return canonical_state(properties.get("state"))
+
+
+def audit_join(
+    rows: list[dict[str, Any]],
+    features: list[dict[str, Any]],
+    kind: str,
+    year: int,
+    region: str,
+    state_name: str | None = None,
+) -> dict[str, Any]:
+    target_state = canonical_state(state_name) if state_name else None
+    candidates = [
+        feature for feature in features
+        if target_state is None or feature_state(feature["properties"]) == target_state
+    ]
+    code_index: dict[str, list[dict[str, Any]]] = {}
+    name_counts: Counter[str] = Counter()
+    for feature in candidates:
+        properties = feature["properties"]
+        code = feature_code(properties, kind)
+        if code:
+            code_index.setdefault(code, []).append(feature)
+        name = feature_name(properties, kind)
+        if name:
+            name_counts[name] += 1
+
+    row_names = Counter(bare_seat_name(row.get("name")) for row in rows)
+    matched_codes = 0
+    matched_names = 0
+    unmatched: list[dict[str, str]] = []
+    fallback_allowed = (
+        (kind == "parliament" and year == 1955)
+        or (kind == "dun" and year in {1959, 1964, 1969})
+        or (kind == "dun" and region == "sabah" and year in {1967, 1971})
+    )
+    for row in rows:
+        code = normalize_code(row.get("code"))
+        matches = code_index.get(code, []) if code else []
+        if len(matches) == 1:
+            matched_codes += 1
+            continue
+        name = bare_seat_name(row.get("name"))
+        if fallback_allowed and name and name_counts[name] == 1 and row_names[name] == 1:
+            matched_names += 1
+            continue
+        reason = (
+            "No unique punctuation-normalized name match under the documented fallback."
+            if fallback_allowed
+            else "No documented name fallback is enabled for this election year and boundary vintage."
+        )
+        unmatched.append({
+            "code": str(row.get("code") or ""),
+            "name": str(row.get("name") or ""),
+            "reason": reason,
+        })
+
+    matched = matched_codes + matched_names
+    return {
+        "kind": kind,
+        "region": region,
+        "state": state_name,
+        "electionYear": year,
+        "boundaryFeatureCount": len(candidates),
+        "resultRowCount": len(rows),
+        "matchedRows": matched,
+        "directCodeMatches": matched_codes,
+        "documentedExactNameMatches": matched_names,
+        "unmatchedRows": len(rows) - matched,
+        "unmatchedSeats": unmatched,
+        "unmatchedExamples": unmatched[:12],
+        "matchRate": round(matched / len(rows) * 100, 2) if rows else None,
+    }
+
+
+def selected_asset(
+    assets: dict[str, dict[str, Any]],
+    kind: str,
+    region: str,
+    election_year: int,
+    region_config: dict[str, Any],
+) -> tuple[dict[str, Any], bool]:
+    vintage, proxy = select_vintage(region_config, election_year)
+    endpoint_type = "parlimen" if kind == "parliament" else "dun"
+    key = f"{region}_{vintage}_{endpoint_type}.topojson"
+    asset = assets.get(key)
+    if asset is None:
+        raise ValueError(f"Missing boundary asset required by {kind} {region} {election_year}: {key}")
+    return asset, proxy
+
+
+def audit_election_joins(
+    catalogue: dict[str, Any],
+    assets_by_key: dict[str, dict[str, Any]],
+) -> list[dict[str, Any]]:
+    checks: list[dict[str, Any]] = []
+    federal_catalogue = read_json(ROOT / "data" / "federal" / "elections.json")
+    state_manifest = read_json(ROOT / "data" / "states" / "manifest.json")
+
+    for election in federal_catalogue:
+        year = int(election["year"])
+        document = read_json(ROOT / "data" / "build" / "federal" / f"{year}.json")
+        rows = document.get("rows", [])
+        for region, states in REGION_STATES.items():
+            regional_rows = [row for row in rows if canonical_state(row.get("state")) in states]
+            if not regional_rows:
+                continue
+            config = catalogue["kinds"]["parliament"][region]
+            asset, proxy = selected_asset(assets_by_key, "parliament", region, year, config)
+            if proxy:
+                continue
+            check = audit_join(regional_rows, asset["features"], "parliament", year, region)
+            checks.append(check)
+
+    for state in state_manifest:
+        # Historical jurisdictions without verified boundary assets are deliberately
+        # excluded from the geometry join audit; the frontend must show context only.
+        if state.get("boundaryStatus") == "not_digitised" or state.get("boundaries") is False:
+            continue
+        state_name = state["name"]
+        state_slug = state["slug"]
+        region = "sabah" if canonical_state(state_name) == "SABAH" else "sarawak" if canonical_state(state_name) == "SARAWAK" else "peninsular"
+        config = catalogue["kinds"]["dun"][region]
+        for dataset in state.get("datasets", []):
+            year = int(dataset["year"])
+            document = read_json(ROOT / "data" / "build" / "states" / state_slug / f"{year}.json")
+            rows = document.get("rows", [])
+            asset, proxy = selected_asset(assets_by_key, "dun", region, year, config)
+            if proxy or not rows:
+                continue
+            checks.append(audit_join(rows, asset["features"], "dun", year, region, state_name))
+
+    failures = [
+        check for check in checks
+        if check["resultRowCount"] > 0 and check["matchedRows"] == 0
+    ]
+    if failures:
+        examples = "; ".join(
+            f"{item['kind']} {item.get('state') or item['region']} {item['electionYear']}"
+            for item in failures[:10]
+        )
+        raise ValueError(f"No election rows matched their selected historical boundary: {examples}")
+    return checks
+
+
+def source_lock_issues(assets: dict[str, dict[str, Any]], lock: dict[str, Any]) -> list[str]:
+    """Compare downloaded source files with the explicitly reviewed SHA-256 lock."""
+    if not isinstance(lock, dict) or lock.get("schemaVersion") != 1:
+        return ["data/boundaries/source-lock.json has an unsupported or missing schemaVersion"]
+    expected = lock.get("assets")
+    if not isinstance(expected, dict):
+        return ["data/boundaries/source-lock.json must contain an assets object"]
+
+    issues: list[str] = []
+    expected_keys, actual_keys = set(expected), set(assets)
+    for key in sorted(actual_keys - expected_keys):
+        issues.append(f"new boundary source asset is not pinned: {key}")
+    for key in sorted(expected_keys - actual_keys):
+        issues.append(f"pinned boundary source asset is missing: {key}")
+    for key in sorted(expected_keys & actual_keys):
+        pinned = expected[key]
+        if not isinstance(pinned, dict):
+            issues.append(f"invalid source-lock entry for {key}")
+            continue
+        actual = assets[key]
+        if pinned.get("sha256") != actual.get("sha256"):
+            issues.append(f"SHA-256 changed for {key}: expected {pinned.get('sha256')}, got {actual.get('sha256')}")
+        if pinned.get("featureCount") != actual.get("featureCount"):
+            issues.append(f"feature count changed for {key}: expected {pinned.get('featureCount')}, got {actual.get('featureCount')}")
+    return issues
+
+
+def main() -> int:
+    temp_assets = BOUNDARIES / ".assets-build"
+    old_assets = BOUNDARIES / ".assets-old"
+    try:
+        if not (ROOT / "data" / "build" / "validation-report.json").is_file():
+            raise FileNotFoundError("Run scripts/build_data.py before scripts/build_boundaries.py")
+        catalogue = read_json(BOUNDARIES / "catalogue.json")
+        tasks: list[tuple[str, int, str, str]] = []
+        for kind, regions in catalogue.get("kinds", {}).items():
+            endpoint_type = "parlimen" if kind == "parliament" else "dun"
+            for region, config in regions.items():
+                for year in config.get("years", []):
+                    tasks.append((region, int(year), kind, endpoint_type))
+        if not tasks:
+            raise ValueError("Boundary catalogue contains no assets")
+
+        assets: dict[str, dict[str, Any]] = {}
+        failures: list[str] = []
+        print(f"Fetching and validating {len(tasks)} CC0 TopoJSON boundary vintages...")
+        with concurrent.futures.ThreadPoolExecutor(max_workers=5) as executor:
+            futures = {executor.submit(fetch_one, task): task for task in tasks}
+            for future in concurrent.futures.as_completed(futures):
+                task = futures[future]
+                try:
+                    item = future.result()
+                    assets[item["key"]] = item
+                    print(
+                        f"  OK {item['key']}: {item['featureCount']} features, "
+                        f"{item['bytes']:,} bytes, sha256 {item['sha256']}"
+                    )
+                except Exception as error:
+                    failures.append(str(error))
+                    print(f"  FAILED {task}: {error}", file=sys.stderr)
+        if failures:
+            raise RuntimeError(f"{len(failures)} of {len(tasks)} boundary assets failed validation")
+
+        lock_path = BOUNDARIES / "source-lock.json"
+        if "--update-lock" in sys.argv[1:]:
+            source_lock = {
+                "schemaVersion": 1,
+                "source": catalogue.get("source", "ElectionData.MY"),
+                "observedAt": time.strftime("%Y-%m-%d", time.gmtime()),
+                "assetCount": len(assets),
+                "assets": {
+                    key: {"sha256": item["sha256"], "featureCount": item["featureCount"], "bytes": item["bytes"]}
+                    for key, item in sorted(assets.items())
+                },
+            }
+            write_json(lock_path, source_lock)
+            print("UPDATED boundary source lock. Review the diff and join report before committing it.")
+        else:
+            source_lock = read_json(lock_path)
+            lock_issues = source_lock_issues(assets, source_lock)
+            if lock_issues:
+                raise ValueError("Boundary source lock failed: " + "; ".join(lock_issues[:8]))
+            print("Boundary source hashes and feature counts match the committed lock.")
+
+        checks = audit_election_joins(catalogue, assets)
+        write_summary = {
+            "schemaVersion": 1,
+            "source": catalogue.get("source", "ElectionData.MY"),
+            "format": "TopoJSON",
+            "assets": [
+                {key: value for key, value in item.items() if key in {
+                    "key", "url", "sha256", "bytes", "featureCount", "codeField",
+                    "kind", "region", "year", "object"
+                }}
+                for item in sorted(assets.values(), key=lambda value: value["key"])
+            ],
+            "joinAudit": checks,
+            "joinSummary": {
+                "checks": len(checks),
+                "resultRows": sum(check["resultRowCount"] for check in checks),
+                "matchedRows": sum(check["matchedRows"] for check in checks),
+                "unmatchedRows": sum(check["unmatchedRows"] for check in checks),
+            },
+            "scopeNote": (
+                "Automated structural and identifier checks. A successful code/name join "
+                "does not independently certify a boundary against Election Commission gazettes."
+            ),
+        }
+
+        if temp_assets.exists():
+            shutil.rmtree(temp_assets)
+        temp_assets.mkdir(parents=True)
+        manifest_assets: dict[str, dict[str, Any]] = {}
+        for key, item in assets.items():
+            short_hash = item["sha256"][:16]
+            output_name = f"{item['region']}_{item['year']}_{'parlimen' if item['kind']=='parliament' else 'dun'}.{short_hash}.topojson"
+            (temp_assets / output_name).write_bytes(item["raw"])
+            manifest_assets[key] = {
+                "file": output_name,
+                "sha256": item["sha256"],
+                "bytes": item["bytes"],
+                "featureCount": item["featureCount"],
+                "sourceUrl": item["url"],
+            }
+
+        manifest = {
+            "schemaVersion": 1,
+            "format": "TopoJSON",
+            "source": catalogue.get("source", "ElectionData.MY"),
+            "assetCount": len(manifest_assets),
+            "assets": manifest_assets,
+        }
+
+        if old_assets.exists():
+            shutil.rmtree(old_assets)
+        if ASSETS.exists():
+            os.replace(ASSETS, old_assets)
+        os.replace(temp_assets, ASSETS)
+        if old_assets.exists():
+            shutil.rmtree(old_assets)
+        write_json(ASSET_MANIFEST, manifest)
+        write_json(BUILD_REPORT, write_summary)
+
+        summary = write_summary["joinSummary"]
+        print(
+            "BOUNDARY BUILD PASSED — "
+            f"{len(manifest_assets)} assets / {summary['checks']} election join checks / "
+            f"{summary['matchedRows']:,} matched result rows / "
+            f"{summary['unmatchedRows']:,} unmatched result rows."
+        )
+        print(f"Asset manifest: {ASSET_MANIFEST.relative_to(ROOT)}")
+        print(f"Audit report: {BUILD_REPORT.relative_to(ROOT)}")
+        return 0
+    except (OSError, ValueError, KeyError, json.JSONDecodeError, RuntimeError) as error:
+        print(f"BOUNDARY BUILD FAILED: {error}", file=sys.stderr)
+        if temp_assets.exists():
+            shutil.rmtree(temp_assets, ignore_errors=True)
+        return 1
+
+
+if __name__ == "__main__":
+    raise SystemExit(main())

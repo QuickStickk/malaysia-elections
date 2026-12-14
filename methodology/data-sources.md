@@ -1,0 +1,97 @@
+# Data sources and attribution
+
+## Reproducible browser-data build
+
+The source imports are preserved and treated as inputs, not edited in place. The standard-library script `scripts/build_data.py` compiles federal CSVs, Peninsular state CSVs and the existing normalized Sabah/Sarawak JSON into one browser-facing row schema. Generated files are written to the git-ignored `data/build/` directory, with separate JSON datasets for each federal election and each configured state election.
+
+The shared frontend reads only these precompiled JSON files. It no longer parses the original CSV variants at runtime. GitHub Actions runs the build and the unit tests before deployment; local development uses the same commands documented in the root README.
+
+The build checks source-file availability, minimum column compatibility, non-empty configured datasets, duplicate constituency codes, candidate-vote sums and recorded majorities where enough source values exist. Duplicate-code and arithmetic discrepancies are reported in `data/build/validation-report.json` as non-fatal warnings with representative examples. No source values are changed to make a check pass. The report describes automated consistency checks only; it is not an independent verification against SPR gazetted returns, and it does not yet audit remote GeoJSON joins.
+
+## Federal parliamentary results
+
+The first Federal dataset imports source CSV files from [Tindak Malaysia — HISTORICAL-ELECTION-RESULTS](https://github.com/TindakMalaysia/HISTORICAL-ELECTION-RESULTS), covering the 1955 Federal Legislative Council election and general elections from 1959 through 2022.
+
+Files are stored in `data/federal/source/` in the source repository's original column layout. The browser interprets common constituency, party, candidate, vote, turnout and majority fields for the explorer. Column conventions differ across election years; parser smoke tests have been run across all 16 election files, but the import has not been independently audited against all SPR gazetted returns.
+
+`data/federal/coverage.json` records the row and candidate-entry counts produced by the current parser. These are imported-source counts, not assertions about the total number of seats legally in existence at each date. Some election years used different seat totals, polling schedules, and territorial coverage.
+
+## Peninsular state DUN results
+
+The shared state results files are stored in `data/states/source/`. They originate from the Tindak Malaysia repository and include:
+
+- Separate 1954 Johor and Terengganu state election tables.
+- Selected 1955 state election tables for Kedah, Kelantan, Melaka, Negeri Sembilan, Pahang, Perak, Perlis, Pulau Pinang and Selangor.
+- National state-election CSVs from 1959, 1964, 1969, 1974, 1978, 1982, 1986, 1990, 1995 and 1999, with state-by-state differences in coverage.
+- A separate 1978 Kelantan DUN results file.
+- 2013 and 2018 national DUN results.
+- 2022 state results for selected states, plus a dedicated Johor 2022 file.
+- The 2023 PRN6 results for Kedah, Kelantan, Negeri Sembilan, Pulau Pinang, Selangor and Terengganu.
+- Separate 2026 result files for Johor, Melaka and Negeri Sembilan.
+
+The state year selector is based on the source-file coverage for the selected state. A missing year does not mean that no state election occurred; it means a suitable source file has not yet been integrated into this shared explorer. Sabah and Sarawak are now also loaded through the same shared interface using normalized files in `data/states/history/`; their original standalone maps remain supplementary research tools. The upstream repository notes that some derived figures may contain discrepancies and can be updated; imports should therefore be independently audited before formal use.
+
+## Sabah and Sarawak normalized results
+
+`data/states/history/sabah.json` contains 15 DUN election years from 1967 to 2025, normalized from the migrated source records in `states/sabah/data/`. Each row preserves the original seat code/name, parent parliamentary seat, winning label, candidate list, votes, turnout and source candidate party/coalition fields. The Sabah crosswalks and detailed predecessor research remain in `states/sabah/`.
+
+`data/states/source/1969.csv` contains 48 Sarawak DUN source rows for the first direct state election, with unique source seat codes, names and recorded winners. Polling began in 1969 and was suspended during the emergency, with the remaining contests completed in 1970; the shared selector labels it 1969–1970 and uses the 1968 Sarawak boundary vintage. Two constituency names do not match the digitised boundary layer exactly and therefore remain uncoloured.
+
+`data/states/history/sarawak.json` contains the later 10 DUN election years from 1979 to 2021, flattened from `states/sarawak/history.json`. Records are deduplicated per election by original unique constituency code, so the same predecessor result appearing in multiple later-seat histories is counted only once. Older constituencies remain separate source-seat rows; their predecessor links are retained as metadata. The separate Sarawak atlas still contains the 2026 nomination snapshot and expanded predecessor research.
+
+## Coalition and individual-party interpretation
+
+The interface offers two distinct counts. Coalition view groups seats by the coalition prefix in the recorded winner label (or the source's group field for migrated Sabah/Sarawak records). Party view uses the named party after a coalition separator when the source supplies it, or the directly recorded winning-party identity. It nests individual party seat counts under their recorded coalition/affiliation. An unqualified coalition-only label is not treated as an individual party; such seats are marked unclassified for party subtotals. Independent labels are normalized to `Independent`. Source labels such as `DIRECT` are shown as `Direct (no party)` rather than treated as a party. This is a presentation-level normalization and does not attempt to harmonize party names across different eras.
+
+## Candidate vote-share calculation
+
+The Federal and State explorers calculate each candidate's vote share as candidate votes divided by the constituency's source-reported total valid votes, multiplied by 100. Candidate profiles show both the original vote count and the calculated percentage; results tables show the winning candidate's percentage where the winning-candidate name uniquely matches a candidate row. Percentages are displayed to two decimal places.
+
+A percentage is not calculated when candidate votes are missing, the source-reported valid-vote denominator is missing or zero, or the winning candidate cannot be identified unambiguously. The interface shows an em dash rather than estimating a figure. Candidate-vote totals can differ from source-reported valid votes in some imported records; the build audit reports these as warnings, and resulting candidate shares may therefore fail to total 100%. The source values are not adjusted.
+
+## By-elections
+
+Federal and state by-elections (PRK) are not yet imported into the unified explorer. The source catalogues include by-election results from 1957 onwards; integrating these is a planned phase.
+
+## Sabah
+
+Sabah candidate-level DUN election files and redelineation crosswalks are migrated from [SRonaldooo/sabah-election-atlas](https://github.com/SRonaldooo/sabah-election-atlas), sourced primarily from Tindak Malaysia. The original map uses ElectionData.MY's 2019 Sabah DUN delimitation.
+
+## Sarawak
+
+Sarawak normalized historical results and predecessor-seat links are migrated from [SRonaldooo/sarawak-election-2026](https://github.com/SRonaldooo/sarawak-election-2026). The current map interface includes a 2026 nomination snapshot, which must not be interpreted as a completed election result.
+
+## Additional source catalogue
+
+[**ElectionData.MY Data Catalogue**](https://electiondata.my/data-catalogue/) lists candidate-level and constituency-level results for federal elections, the 13 states and by-elections from 1955 onwards, plus boundary datasets for multiple delimitation periods.
+
+## Data quality statement
+
+Importing a source file is not the same as independently validating it. Coverage, turnout, candidate counts, party labels and winning majorities should be cross-checked against primary Election Commission publications or corroborated high-quality sources before a dataset is marked verified. Original party and coalition labels are retained where possible; political alignments should not be treated as constant across decades.
+
+
+## Non-destructive source corrections
+
+The Atlas preserves the imported CSV and migrated JSON source files exactly as received. A small number of later corrections are maintained in `data/source-corrections.json` and applied by `scripts/build_data.py` before the audit. Each entry has a stable ID, exact row/candidate selectors, expected old values, source references and an evidence level. The build fails closed if an expected value changes or a correction no longer uniquely matches. Corrected seat profiles expose the correction note and source links.
+
+Current overlays:
+
+- **Perak 1982, Gopeng/Guntong:** move the 731-vote Jaganathan a/l Narianasamy Independent candidacy from Gopeng to Guntong. This is supported by a seat-by-seat secondary archive cross-check and arithmetic reconciliation, but has not yet been independently verified against the original SPR gazette.
+- **Sarawak 2021, N.72 Lambir:** correct the majority from 5,562 to 5,790 under the official P.U. (B) 1/2022 corrigendum. The candidate totals in the preserved source already reflect the corrigendum.
+
+
+## Singapore: historical Malaysian jurisdiction
+
+Singapore was a state of Malaysia from **16 September 1963 until 9 August 1965**. The National Archives of Singapore describes its admission to the Federation on 16 September 1963, while the Republic of Singapore Independence Act 1965 took effect on 9 August 1965 ([National Archives of Singapore](https://corporate.nas.gov.sg/discover-archives/media/lawoftheland/); [Singapore Statutes Online](https://sso.agc.gov.sg/Act/RSIA1965)). Singapore's Elections Department states that the **21 September 1963 Legislative Assembly election was the only Legislative Assembly election held while Singapore was part of the Federation of Malaysia** ([ELD election milestones](https://www.eld.gov.sg/70th_milestones.html)).
+
+The Atlas includes the candidate results published by the Elections Department for all 51 constituencies. The official page provides candidate names, party labels, vote totals, candidate vote percentages and the number of electors for each constituency ([ELD — 1963 Legislative Assembly General Election Results](https://www.eld.gov.sg/elections_past_parliamentary1963.html)). The transcription contains 210 candidate entries. Party labels are retained as the abbreviations published by ELD; the Atlas does not infer coalition groupings.
+
+**Derived fields and limitations:**
+
+- The ELD page does not provide a constituency-level valid-vote total in the displayed table. The Atlas calculates valid votes as the sum of the listed candidate vote totals.
+- The Atlas calculates the winning margin as the highest candidate vote total minus the second-highest candidate vote total. This is explicitly a calculated field, not a transcribed ELD majority figure. Winner and candidate vote shares in the Atlas are recalculated and rounded to two decimal places; ELD's displayed percentages may differ by 0.01 percentage points because of its own percentage formatting.
+- The page lists electors but does not provide turnout percentages in this results table. Turnout is left unavailable; it is not estimated from candidate votes.
+- Constituency identifiers such as `SG-1963-001` are stable Atlas-assigned IDs. They are not presented as official historical constituency codes.
+- The 1963 election produced 37 PAP, 13 Barisan Sosialis (BS) and 1 United People's Party (UPP) constituency wins, based on the transcribed candidate vote totals.
+
+This import is a historical state-assembly election record. It does not extend the Atlas's Malaysian election scope to Singapore's post-independence elections. The official ELD milestone is the basis for limiting Singapore Legislative Assembly coverage during the Federation period to the 1963 election. As with other source imports, the transcription is not a substitute for independent verification against the original gazetted return.

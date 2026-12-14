@@ -1,0 +1,2892 @@
+{
+  "schemaVersion": 1,
+  "level": "state",
+  "state": "Sarawak",
+  "year": 2006,
+  "source": "Tindak Malaysia — HISTORICAL-ELECTION-RESULTS (via migrated history.json)",
+  "sourceFile": "history/sarawak.json",
+  "sourceUrl": null,
+  "rows": [
+    {
+      "code": "N.1",
+      "name": "OPAR",
+      "state": "Sarawak",
+      "parentCode": "P.192",
+      "parentName": "MAS GADING",
+      "winner": "BN - SUPP",
+      "group": "BN",
+      "winnerCandidate": "RANUM ANAK MINA",
+      "winnerParty": "SUPP",
+      "majority": 2183,
+      "turnout": 68.89,
+      "electorate": 7379,
+      "validVotes": 4987,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "RANUM ANAK MINA",
+          "party": "SUPP",
+          "coalition": "BN",
+          "votes": 3585,
+          "lostDeposit": false
+        },
+        {
+          "name": "PATRICK ANAK UREN",
+          "party": "SNAP",
+          "coalition": null,
+          "votes": 1402,
+          "lostDeposit": false
+        }
+      ],
+      "year": 2006,
+      "originalId": "P.192_N.1",
+      "sourceSeat": "OPAR",
+      "relation": "2013-era predecessor constituency",
+      "boundaryChanged": false,
+      "note": "",
+      "auditFlags": []
+    },
+    {
+      "code": "N.2",
+      "name": "TASIK BIRU",
+      "state": "Sarawak",
+      "parentCode": "P.192",
+      "parentName": "MAS GADING",
+      "winner": "BN - SPDP",
+      "group": "BN",
+      "winnerCandidate": "PETER NANSIAN ANAK NGUSIE",
+      "winnerParty": "SPDP",
+      "majority": 3203,
+      "turnout": 65.15,
+      "electorate": 14983,
+      "validVotes": 9583,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "PETER NANSIAN ANAK NGUSIE",
+          "party": "SPDP",
+          "coalition": "BN",
+          "votes": 6393,
+          "lostDeposit": false
+        },
+        {
+          "name": "JOSEPH JUTEM ANAK UMEN",
+          "party": "SNAP",
+          "coalition": null,
+          "votes": 3190,
+          "lostDeposit": false
+        }
+      ],
+      "year": 2006,
+      "originalId": "P.192_N.2",
+      "sourceSeat": "TASIK BIRU",
+      "relation": "2013-era predecessor constituency",
+      "boundaryChanged": false,
+      "note": "",
+      "auditFlags": []
+    },
+    {
+      "code": "N.3",
+      "name": "TANJONG DATU",
+      "state": "Sarawak",
+      "parentCode": "P.193",
+      "parentName": "SANTUBONG",
+      "winner": "BN - PBB",
+      "group": "BN",
+      "winnerCandidate": "ADENAN BIN SATEM",
+      "winnerParty": "PBB",
+      "majority": 4136,
+      "turnout": 67.49,
+      "electorate": 7973,
+      "validVotes": 5311,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "ADENAN BIN SATEM",
+          "party": "PBB",
+          "coalition": "BN",
+          "votes": 4545,
+          "lostDeposit": false
+        },
+        {
+          "name": "SOBEY BIN DAUD",
+          "party": "PKR",
+          "coalition": null,
+          "votes": 409,
+          "lostDeposit": true
+        },
+        {
+          "name": "LARRY DOMINIC LINANG",
+          "party": "Independent",
+          "coalition": null,
+          "votes": 357,
+          "lostDeposit": false
+        }
+      ],
+      "year": 2006,
+      "originalId": "P.193_N.3",
+      "sourceSeat": "TANJONG DATU",
+      "relation": "2013-era predecessor constituency",
+      "boundaryChanged": false,
+      "note": "",
+      "auditFlags": []
+    },
+    {
+      "code": "N.4",
+      "name": "PANTAI DAMAI",
+      "state": "Sarawak",
+      "parentCode": "P.193",
+      "parentName": "SANTUBONG",
+      "winner": "BN - PBB",
+      "group": "BN",
+      "winnerCandidate": "ABDUL RAHMAN BIN JUNAIDI",
+      "winnerParty": "PBB",
+      "majority": 2164,
+      "turnout": 69.47,
+      "electorate": 12073,
+      "validVotes": 8270,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "ABDUL RAHMAN BIN JUNAIDI",
+          "party": "PBB",
+          "coalition": "BN",
+          "votes": 5217,
+          "lostDeposit": false
+        },
+        {
+          "name": "IDRIS HAJI BOHARI",
+          "party": "PKR",
+          "coalition": null,
+          "votes": 3053,
+          "lostDeposit": false
+        }
+      ],
+      "year": 2006,
+      "originalId": "P.193_N.4",
+      "sourceSeat": "PANTAI DAMAI",
+      "relation": "2013-era predecessor constituency",
+      "boundaryChanged": false,
+      "note": "",
+      "auditFlags": []
+    },
+    {
+      "code": "N.5",
+      "name": "DEMAK LAUT",
+      "state": "Sarawak",
+      "parentCode": "P.193",
+      "parentName": "SANTUBONG",
+      "winner": "BN - PBB",
+      "group": "BN",
+      "winnerCandidate": "ABG. DRAUP ZAMAHARI BIN ABG. HAJI ZEN",
+      "winnerParty": "PBB",
+      "majority": 3605,
+      "turnout": 66.45,
+      "electorate": 10080,
+      "validVotes": 6583,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "ABG. DRAUP ZAMAHARI BIN ABG. HAJI ZEN",
+          "party": "PBB",
+          "coalition": "BN",
+          "votes": 5094,
+          "lostDeposit": false
+        },
+        {
+          "name": "SAIDAN @ MASSUDIN BIN SAHINI",
+          "party": "PKR",
+          "coalition": null,
+          "votes": 1489,
+          "lostDeposit": false
+        }
+      ],
+      "year": 2006,
+      "originalId": "P.193_N.5",
+      "sourceSeat": "DEMAK LAUT",
+      "relation": "2013-era predecessor constituency",
+      "boundaryChanged": false,
+      "note": "",
+      "auditFlags": []
+    },
+    {
+      "code": "N.6",
+      "name": "TUPONG",
+      "state": "Sarawak",
+      "parentCode": "P.194",
+      "parentName": "PETRA JAYA",
+      "winner": "BN - PBB",
+      "group": "BN",
+      "winnerCandidate": "DAUD BIN ABDUL RAHMAN",
+      "winnerParty": "PBB",
+      "majority": 4572,
+      "turnout": 63.08,
+      "electorate": 14787,
+      "validVotes": 9198,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "DAUD BIN ABDUL RAHMAN",
+          "party": "PBB",
+          "coalition": "BN",
+          "votes": 6885,
+          "lostDeposit": false
+        },
+        {
+          "name": "RAMLEE BIN MAHTAR",
+          "party": "PKR",
+          "coalition": null,
+          "votes": 2313,
+          "lostDeposit": false
+        }
+      ],
+      "year": 2006,
+      "originalId": "P.194_N.6",
+      "sourceSeat": "TUPONG",
+      "relation": "2013-era predecessor constituency",
+      "boundaryChanged": false,
+      "note": "Boundaries were changed",
+      "auditFlags": []
+    },
+    {
+      "code": "N.7",
+      "name": "SAMARIANG",
+      "state": "Sarawak",
+      "parentCode": "P.194",
+      "parentName": "PETRA JAYA",
+      "winner": "BN - PBB",
+      "group": "BN",
+      "winnerCandidate": "SHARIFAH HASIDAH BT SAYEED AMAN GHAZALI",
+      "winnerParty": "PBB",
+      "majority": 2488,
+      "turnout": 62.39,
+      "electorate": 13498,
+      "validVotes": 8242,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "SHARIFAH HASIDAH BT SAYEED AMAN GHAZALI",
+          "party": "PBB",
+          "coalition": "BN",
+          "votes": 5365,
+          "lostDeposit": false
+        },
+        {
+          "name": "WAN ZAINAL ABIDIN BIN WAN SENUSI",
+          "party": "PKR",
+          "coalition": null,
+          "votes": 2877,
+          "lostDeposit": false
+        }
+      ],
+      "year": 2006,
+      "originalId": "P.194_N.7",
+      "sourceSeat": "SAMARIANG",
+      "relation": "2013-era predecessor constituency",
+      "boundaryChanged": false,
+      "note": "Boundaries were changed",
+      "auditFlags": []
+    },
+    {
+      "code": "N.8",
+      "name": "SATOK",
+      "state": "Sarawak",
+      "parentCode": "P.194",
+      "parentName": "PETRA JAYA",
+      "winner": "BN - PBB",
+      "group": "BN",
+      "winnerCandidate": "DATO SRI ABG ABD RAHMAN ZOHARI BIN ABG OPENG",
+      "winnerParty": "PBB",
+      "majority": 2798,
+      "turnout": 53.88,
+      "electorate": 10835,
+      "validVotes": 5646,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "DATO SRI ABG ABD RAHMAN ZOHARI BIN ABG OPENG",
+          "party": "PBB",
+          "coalition": "BN",
+          "votes": 4222,
+          "lostDeposit": false
+        },
+        {
+          "name": "MOHAMAD BIN JOLHI",
+          "party": "PKR",
+          "coalition": null,
+          "votes": 1424,
+          "lostDeposit": false
+        }
+      ],
+      "year": 2006,
+      "originalId": "P.194_N.8",
+      "sourceSeat": "SATOK",
+      "relation": "2013-era predecessor constituency",
+      "boundaryChanged": false,
+      "note": "Boundaries were changed",
+      "auditFlags": []
+    },
+    {
+      "code": "N.9",
+      "name": "PADUNGAN",
+      "state": "Sarawak",
+      "parentCode": "P.195",
+      "parentName": "BANDAR KUCHING",
+      "winner": "PKR",
+      "group": "PKR",
+      "winnerCandidate": "NG KIM HO",
+      "winnerParty": "PKR",
+      "majority": 1417,
+      "turnout": 60.19,
+      "electorate": 24512,
+      "validVotes": 14587,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "NG KIM HO",
+          "party": "PKR",
+          "coalition": null,
+          "votes": 8002,
+          "lostDeposit": false
+        },
+        {
+          "name": "LILY YONG LEE LEE",
+          "party": "SUPP",
+          "coalition": "BN",
+          "votes": 6585,
+          "lostDeposit": false
+        }
+      ],
+      "year": 2006,
+      "originalId": "P.195_N.9",
+      "sourceSeat": "PADUNGAN",
+      "relation": "2013-era predecessor constituency",
+      "boundaryChanged": false,
+      "note": "",
+      "auditFlags": []
+    },
+    {
+      "code": "N.10",
+      "name": "PENDING",
+      "state": "Sarawak",
+      "parentCode": "P.195",
+      "parentName": "BANDAR KUCHING",
+      "winner": "DAP",
+      "group": "DAP",
+      "winnerCandidate": "VIOLET YONG WUI WUI",
+      "winnerParty": "DAP",
+      "majority": 4372,
+      "turnout": 65.08,
+      "electorate": 29503,
+      "validVotes": 18892,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "VIOLET YONG WUI WUI",
+          "party": "DAP",
+          "coalition": null,
+          "votes": 11632,
+          "lostDeposit": false
+        },
+        {
+          "name": "SIM KHENG HUI",
+          "party": "SUPP",
+          "coalition": "BN",
+          "votes": 7260,
+          "lostDeposit": false
+        }
+      ],
+      "year": 2006,
+      "originalId": "P.195_N.10",
+      "sourceSeat": "PENDING",
+      "relation": "2013-era predecessor constituency",
+      "boundaryChanged": false,
+      "note": "",
+      "auditFlags": []
+    },
+    {
+      "code": "N.11",
+      "name": "BATU LINTANG",
+      "state": "Sarawak",
+      "parentCode": "P.196",
+      "parentName": "STAMPIN",
+      "winner": "DAP",
+      "group": "DAP",
+      "winnerCandidate": "VOON LEE SHAN",
+      "winnerParty": "DAP",
+      "majority": 3407,
+      "turnout": 57.88,
+      "electorate": 24783,
+      "validVotes": 14205,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "VOON LEE SHAN",
+          "party": "DAP",
+          "coalition": null,
+          "votes": 8806,
+          "lostDeposit": false
+        },
+        {
+          "name": "CHAN SENG KHAI",
+          "party": "SUPP",
+          "coalition": "BN",
+          "votes": 5399,
+          "lostDeposit": false
+        }
+      ],
+      "year": 2006,
+      "originalId": "P.196_N.11",
+      "sourceSeat": "BATU LINTANG",
+      "relation": "2013-era predecessor constituency",
+      "boundaryChanged": false,
+      "note": "Boundaries were changed. Moved from the Parent Parliamentary Constituency of Stampin to Bandar Kuching",
+      "auditFlags": []
+    },
+    {
+      "code": "N.12",
+      "name": "KOTA SENTOSA",
+      "state": "Sarawak",
+      "parentCode": "P.196",
+      "parentName": "STAMPIN",
+      "winner": "DAP",
+      "group": "DAP",
+      "winnerCandidate": "CHONG CHIENG JEN",
+      "winnerParty": "DAP",
+      "majority": 531,
+      "turnout": 67.84,
+      "electorate": 18934,
+      "validVotes": 12627,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "CHONG CHIENG JEN",
+          "party": "DAP",
+          "coalition": null,
+          "votes": 6579,
+          "lostDeposit": false
+        },
+        {
+          "name": "YAP CHIN LOI",
+          "party": "SUPP",
+          "coalition": "BN",
+          "votes": 6048,
+          "lostDeposit": false
+        }
+      ],
+      "year": 2006,
+      "originalId": "P.196_N.12",
+      "sourceSeat": "KOTA SENTOSA",
+      "relation": "2013-era predecessor constituency",
+      "boundaryChanged": false,
+      "note": "Boundaries were changed",
+      "auditFlags": []
+    },
+    {
+      "code": "N.13",
+      "name": "BATU KAWAH",
+      "state": "Sarawak",
+      "parentCode": "P.196",
+      "parentName": "STAMPIN",
+      "winner": "BN - SUPP",
+      "group": "BN",
+      "winnerCandidate": "TAN JOO PHOI",
+      "winnerParty": "SUPP",
+      "majority": 4180,
+      "turnout": 60.42,
+      "electorate": 16237,
+      "validVotes": 9330,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "TAN JOO PHOI",
+          "party": "SUPP",
+          "coalition": "BN",
+          "votes": 6755,
+          "lostDeposit": false
+        },
+        {
+          "name": "WONG HUAN YU",
+          "party": "PKR",
+          "coalition": null,
+          "votes": 2575,
+          "lostDeposit": false
+        }
+      ],
+      "year": 2006,
+      "originalId": "P.196_N.13",
+      "sourceSeat": "BATU KAWAH",
+      "relation": "2013-era predecessor constituency",
+      "boundaryChanged": true,
+      "note": "Created from predecessor constituencies; see source redelineation-impact table.",
+      "auditFlags": []
+    },
+    {
+      "code": "N.14",
+      "name": "ASAJAYA",
+      "state": "Sarawak",
+      "parentCode": "P.197",
+      "parentName": "KOTA SAMARAHAN",
+      "winner": "BN - PBB",
+      "group": "BN",
+      "winnerCandidate": "ABD KARIM RAHMAN HAMZAH",
+      "winnerParty": "PBB",
+      "majority": 5063,
+      "turnout": 74.99,
+      "electorate": 12016,
+      "validVotes": 8835,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "ABD KARIM RAHMAN HAMZAH",
+          "party": "PBB",
+          "coalition": "BN",
+          "votes": 6949,
+          "lostDeposit": false
+        },
+        {
+          "name": "MOSIDI BIN SAIT",
+          "party": "PKR",
+          "coalition": null,
+          "votes": 1886,
+          "lostDeposit": false
+        }
+      ],
+      "year": 2006,
+      "originalId": "P.197_N.14",
+      "sourceSeat": "ASAJAYA",
+      "relation": "2013-era predecessor constituency",
+      "boundaryChanged": false,
+      "note": "Boundaries were changed",
+      "auditFlags": []
+    },
+    {
+      "code": "N.15",
+      "name": "MUARA TUANG",
+      "state": "Sarawak",
+      "parentCode": "P.197",
+      "parentName": "KOTA SAMARAHAN",
+      "winner": "BN - PBB",
+      "group": "BN",
+      "winnerCandidate": "MOHAMAD ALI MAHMUD",
+      "winnerParty": "PBB",
+      "majority": 6327,
+      "turnout": 72.5,
+      "electorate": 14303,
+      "validVotes": 9814,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "MOHAMAD ALI MAHMUD",
+          "party": "PBB",
+          "coalition": "BN",
+          "votes": 7863,
+          "lostDeposit": false
+        },
+        {
+          "name": "ABANG IBRAHIM BIN ABANG OTHMAN",
+          "party": "PKR",
+          "coalition": null,
+          "votes": 1536,
+          "lostDeposit": false
+        },
+        {
+          "name": "JONG NYUK CHAN",
+          "party": "Independent",
+          "coalition": null,
+          "votes": 415,
+          "lostDeposit": false
+        }
+      ],
+      "year": 2006,
+      "originalId": "P.197_N.15",
+      "sourceSeat": "MUARA TUANG",
+      "relation": "2013-era predecessor constituency",
+      "boundaryChanged": false,
+      "note": "Boundaries were changed",
+      "auditFlags": []
+    },
+    {
+      "code": "N.16",
+      "name": "BENGOH",
+      "state": "Sarawak",
+      "parentCode": "P.198",
+      "parentName": "MAMBONG",
+      "winner": "BN - SUPP",
+      "group": "BN",
+      "winnerCandidate": "JERIP ANAK SUSIL",
+      "winnerParty": "SUPP",
+      "majority": 3988,
+      "turnout": 56.9,
+      "electorate": 20077,
+      "validVotes": 11092,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "JERIP ANAK SUSIL",
+          "party": "SUPP",
+          "coalition": "BN",
+          "votes": 7540,
+          "lostDeposit": false
+        },
+        {
+          "name": "MANGAN ANAK NGANDOK",
+          "party": "SNAP",
+          "coalition": null,
+          "votes": 3552,
+          "lostDeposit": false
+        }
+      ],
+      "year": 2006,
+      "originalId": "P.198_N.16",
+      "sourceSeat": "BENGOH",
+      "relation": "2013-era predecessor constituency",
+      "boundaryChanged": true,
+      "note": "Created from predecessor constituencies; see source redelineation-impact table.",
+      "auditFlags": []
+    },
+    {
+      "code": "N.17",
+      "name": "TARAT",
+      "state": "Sarawak",
+      "parentCode": "P.198",
+      "parentName": "MAMBONG",
+      "winner": "BN - PBB",
+      "group": "BN",
+      "winnerCandidate": "ROLAND SAGAH WEE INN",
+      "winnerParty": "PBB",
+      "majority": 3256,
+      "turnout": 57.2,
+      "electorate": 15171,
+      "validVotes": 8452,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "ROLAND SAGAH WEE INN",
+          "party": "PBB",
+          "coalition": "BN",
+          "votes": 5854,
+          "lostDeposit": false
+        },
+        {
+          "name": "ALEX SABEN ANAK NIPONG @ NYIPONG",
+          "party": "SNAP",
+          "coalition": null,
+          "votes": 2598,
+          "lostDeposit": false
+        }
+      ],
+      "year": 2006,
+      "originalId": "P.198_N.17",
+      "sourceSeat": "TARAT",
+      "relation": "2013-era predecessor constituency",
+      "boundaryChanged": false,
+      "note": "Boundaries were changed. Parent parliamentary constituency was renamed from Mambong to Puncak Borneo",
+      "auditFlags": []
+    },
+    {
+      "code": "N.18",
+      "name": "TEBEDU",
+      "state": "Sarawak",
+      "parentCode": "P.199",
+      "parentName": "SERIAN",
+      "winner": "BN - PBB",
+      "group": "BN",
+      "winnerCandidate": "MICHAEL MANYIN ANAK JAWONG",
+      "winnerParty": "PBB",
+      "majority": 4256,
+      "turnout": 68.63,
+      "electorate": 11793,
+      "validVotes": 7958,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "MICHAEL MANYIN ANAK JAWONG",
+          "party": "PBB",
+          "coalition": "BN",
+          "votes": 6107,
+          "lostDeposit": false
+        },
+        {
+          "name": "PETER ANAK RUNIN",
+          "party": "SNAP",
+          "coalition": null,
+          "votes": 1851,
+          "lostDeposit": false
+        }
+      ],
+      "year": 2006,
+      "originalId": "P.199_N.18",
+      "sourceSeat": "TEBEDU",
+      "relation": "2013-era predecessor constituency",
+      "boundaryChanged": false,
+      "note": "Boundaries were changed",
+      "auditFlags": []
+    },
+    {
+      "code": "N.19",
+      "name": "KEDUP",
+      "state": "Sarawak",
+      "parentCode": "P.199",
+      "parentName": "SERIAN",
+      "winner": "BN - PBB",
+      "group": "BN",
+      "winnerCandidate": "FREDERICK BAYOI AK MANGGIE",
+      "winnerParty": "PBB",
+      "majority": 1981,
+      "turnout": 59.65,
+      "electorate": 15994,
+      "validVotes": 9289,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "FREDERICK BAYOI AK MANGGIE",
+          "party": "PBB",
+          "coalition": "BN",
+          "votes": 5635,
+          "lostDeposit": false
+        },
+        {
+          "name": "RAZALI BIN BOLHI @ BUJANG BIN BOLHI",
+          "party": "SNAP",
+          "coalition": null,
+          "votes": 3654,
+          "lostDeposit": false
+        }
+      ],
+      "year": 2006,
+      "originalId": "P.199_N.19",
+      "sourceSeat": "KEDUP",
+      "relation": "2013-era predecessor constituency",
+      "boundaryChanged": false,
+      "note": "Boundaries were changed",
+      "auditFlags": []
+    },
+    {
+      "code": "N.20",
+      "name": "SADONG JAYA",
+      "state": "Sarawak",
+      "parentCode": "P.200",
+      "parentName": "BATANG SADONG",
+      "winner": "BN - PBB",
+      "group": "BN",
+      "winnerCandidate": "WAN WAHAP @ WAN ABD. WAHAB BIN WAN SANUSI",
+      "winnerParty": "PBB",
+      "majority": 858,
+      "turnout": 67.11,
+      "electorate": 6917,
+      "validVotes": 4572,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "WAN WAHAP @ WAN ABD. WAHAB BIN WAN SANUSI",
+          "party": "PBB",
+          "coalition": "BN",
+          "votes": 2715,
+          "lostDeposit": false
+        },
+        {
+          "name": "PIEE BIN LING",
+          "party": "PKR",
+          "coalition": null,
+          "votes": 1857,
+          "lostDeposit": false
+        }
+      ],
+      "year": 2006,
+      "originalId": "P.200_N.20",
+      "sourceSeat": "SADONG JAYA",
+      "relation": "2013-era predecessor constituency",
+      "boundaryChanged": false,
+      "note": "Boundaries were changed",
+      "auditFlags": []
+    },
+    {
+      "code": "N.21",
+      "name": "SIMUNJAN",
+      "state": "Sarawak",
+      "parentCode": "P.200",
+      "parentName": "BATANG SADONG",
+      "winner": "BN - PBB",
+      "group": "BN",
+      "winnerCandidate": "MOHD. NARODEN BIN MAJAIS",
+      "winnerParty": "PBB",
+      "majority": 3350,
+      "turnout": 64.18,
+      "electorate": 9846,
+      "validVotes": 6222,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "MOHD. NARODEN BIN MAJAIS",
+          "party": "PBB",
+          "coalition": "BN",
+          "votes": 4786,
+          "lostDeposit": false
+        },
+        {
+          "name": "SAKAWI BIN NAHARI",
+          "party": "PKR",
+          "coalition": null,
+          "votes": 1436,
+          "lostDeposit": false
+        }
+      ],
+      "year": 2006,
+      "originalId": "P.200_N.21",
+      "sourceSeat": "SIMUNJAN",
+      "relation": "2013-era predecessor constituency",
+      "boundaryChanged": false,
+      "note": "Boundaries were changed",
+      "auditFlags": []
+    },
+    {
+      "code": "N.22",
+      "name": "SEBUYAU",
+      "state": "Sarawak",
+      "parentCode": "P.201",
+      "parentName": "BATANG LUPAR",
+      "winner": "BN - PBB",
+      "group": "BN",
+      "winnerCandidate": "JULAIHI BIN NARAWI",
+      "winnerParty": "PBB",
+      "majority": 2448,
+      "turnout": 68.06,
+      "electorate": 7549,
+      "validVotes": 5048,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "JULAIHI BIN NARAWI",
+          "party": "PBB",
+          "coalition": "BN",
+          "votes": 3748,
+          "lostDeposit": false
+        },
+        {
+          "name": "MOHAMAD BIN AKEK",
+          "party": "PKR",
+          "coalition": null,
+          "votes": 1300,
+          "lostDeposit": false
+        }
+      ],
+      "year": 2006,
+      "originalId": "P.201_N.22",
+      "sourceSeat": "SEBUYAU",
+      "relation": "2013-era predecessor constituency",
+      "boundaryChanged": false,
+      "note": "Boundaries were changed",
+      "auditFlags": []
+    },
+    {
+      "code": "N.23",
+      "name": "LINGGA",
+      "state": "Sarawak",
+      "parentCode": "P.201",
+      "parentName": "BATANG LUPAR",
+      "winner": "BN - PBB",
+      "group": "BN",
+      "winnerCandidate": "SIMOI BINTI PERI",
+      "winnerParty": "PBB",
+      "majority": 1870,
+      "turnout": 62.08,
+      "electorate": 7545,
+      "validVotes": 4620,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "SIMOI BINTI PERI",
+          "party": "PBB",
+          "coalition": "BN",
+          "votes": 3245,
+          "lostDeposit": false
+        },
+        {
+          "name": "ABANG OTHMAN BIN ABANG HAJI GOM",
+          "party": "PKR",
+          "coalition": null,
+          "votes": 1375,
+          "lostDeposit": false
+        }
+      ],
+      "year": 2006,
+      "originalId": "P.201_N.23",
+      "sourceSeat": "LINGGA",
+      "relation": "2013-era predecessor constituency",
+      "boundaryChanged": false,
+      "note": "",
+      "auditFlags": []
+    },
+    {
+      "code": "N.24",
+      "name": "BETING MARO",
+      "state": "Sarawak",
+      "parentCode": "P.201",
+      "parentName": "BATANG LUPAR",
+      "winner": "BN - PBB",
+      "group": "BN",
+      "winnerCandidate": "BOLHASSAN BIN DI @ AHMAD BIN DI",
+      "winnerParty": "PBB",
+      "majority": 895,
+      "turnout": 65.29,
+      "electorate": 7267,
+      "validVotes": 4697,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "BOLHASSAN BIN DI @ AHMAD BIN DI",
+          "party": "PBB",
+          "coalition": "BN",
+          "votes": 2796,
+          "lostDeposit": false
+        },
+        {
+          "name": "ALEM BIN DIN",
+          "party": "PAS",
+          "coalition": null,
+          "votes": 1901,
+          "lostDeposit": false
+        }
+      ],
+      "year": 2006,
+      "originalId": "P.201_N.24",
+      "sourceSeat": "BETING MARO",
+      "relation": "2013-era predecessor constituency",
+      "boundaryChanged": false,
+      "note": "",
+      "auditFlags": []
+    },
+    {
+      "code": "N.25",
+      "name": "BALAI RINGIN",
+      "state": "Sarawak",
+      "parentCode": "P.202",
+      "parentName": "SRI AMAN",
+      "winner": "BN - PRS",
+      "group": "BN",
+      "winnerCandidate": "SNOWDAN LAWAN",
+      "winnerParty": "PRS",
+      "majority": 1516,
+      "turnout": 66.35,
+      "electorate": 8244,
+      "validVotes": 5376,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "SNOWDAN LAWAN",
+          "party": "PRS",
+          "coalition": "BN",
+          "votes": 3075,
+          "lostDeposit": false
+        },
+        {
+          "name": "IBI ANAK UDING",
+          "party": "SNAP",
+          "coalition": null,
+          "votes": 1559,
+          "lostDeposit": false
+        },
+        {
+          "name": "COBBOLD ANAK LUSOI",
+          "party": "Independent",
+          "coalition": null,
+          "votes": 742,
+          "lostDeposit": false
+        }
+      ],
+      "year": 2006,
+      "originalId": "P.202_N.25",
+      "sourceSeat": "BALAI RINGIN",
+      "relation": "2013-era predecessor constituency",
+      "boundaryChanged": false,
+      "note": "",
+      "auditFlags": []
+    },
+    {
+      "code": "N.26",
+      "name": "BUKIT BEGUNAN",
+      "state": "Sarawak",
+      "parentCode": "P.202",
+      "parentName": "SRI AMAN",
+      "winner": "BN - PRS",
+      "group": "BN",
+      "winnerCandidate": "MONG ANAK DAGANG",
+      "winnerParty": "PRS",
+      "majority": 1007,
+      "turnout": 68.66,
+      "electorate": 7644,
+      "validVotes": 5159,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "MONG ANAK DAGANG",
+          "party": "PRS",
+          "coalition": "BN",
+          "votes": 3083,
+          "lostDeposit": false
+        },
+        {
+          "name": "DANIEL TAJEM ANAK MIRI",
+          "party": "SNAP",
+          "coalition": null,
+          "votes": 2076,
+          "lostDeposit": false
+        }
+      ],
+      "year": 2006,
+      "originalId": "P.202_N.26",
+      "sourceSeat": "BUKIT BEGUNAN",
+      "relation": "2013-era predecessor constituency",
+      "boundaryChanged": false,
+      "note": "",
+      "auditFlags": []
+    },
+    {
+      "code": "N.27",
+      "name": "SIMANGGANG",
+      "state": "Sarawak",
+      "parentCode": "P.202",
+      "parentName": "SRI AMAN",
+      "winner": "BN - SUPP",
+      "group": "BN",
+      "winnerCandidate": "FRANCIS HARDEN ANAK HOLLIS",
+      "winnerParty": "SUPP",
+      "majority": 4258,
+      "turnout": 63.44,
+      "electorate": 9849,
+      "validVotes": 6030,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "FRANCIS HARDEN ANAK HOLLIS",
+          "party": "SUPP",
+          "coalition": "BN",
+          "votes": 5144,
+          "lostDeposit": false
+        },
+        {
+          "name": "PELI ANAK ARON",
+          "party": "SNAP",
+          "coalition": null,
+          "votes": 886,
+          "lostDeposit": false
+        }
+      ],
+      "year": 2006,
+      "originalId": "P.202_N.27",
+      "sourceSeat": "SIMANGGANG",
+      "relation": "2013-era predecessor constituency",
+      "boundaryChanged": false,
+      "note": "",
+      "auditFlags": []
+    },
+    {
+      "code": "N.28",
+      "name": "ENGKILILI",
+      "state": "Sarawak",
+      "parentCode": "P.203",
+      "parentName": "LUBOK ANTU",
+      "winner": "SNAP",
+      "group": "SNAP",
+      "winnerCandidate": "JOHNICHAL RAYONG ANAK NGIPA",
+      "winnerParty": "SNAP",
+      "majority": 426,
+      "turnout": 68.77,
+      "electorate": 9477,
+      "validVotes": 6458,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "JOHNICHAL RAYONG ANAK NGIPA",
+          "party": "SNAP",
+          "coalition": null,
+          "votes": 3442,
+          "lostDeposit": false
+        },
+        {
+          "name": "JONATHAN KRAI PILO",
+          "party": "SUPP",
+          "coalition": "BN",
+          "votes": 3016,
+          "lostDeposit": false
+        }
+      ],
+      "year": 2006,
+      "originalId": "P.203_N.28",
+      "sourceSeat": "ENGKILILI",
+      "relation": "2013-era predecessor constituency",
+      "boundaryChanged": false,
+      "note": "",
+      "auditFlags": []
+    },
+    {
+      "code": "N.29",
+      "name": "BATANG AIR",
+      "state": "Sarawak",
+      "parentCode": "P.203",
+      "parentName": "LUBOK ANTU",
+      "winner": "BN - PRS",
+      "group": "BN",
+      "winnerCandidate": "DUBLIN UNTING ANAK INGKOT",
+      "winnerParty": "PRS",
+      "majority": 806,
+      "turnout": 73.32,
+      "electorate": 7997,
+      "validVotes": 5784,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "DUBLIN UNTING ANAK INGKOT",
+          "party": "PRS",
+          "coalition": "BN",
+          "votes": 3295,
+          "lostDeposit": false
+        },
+        {
+          "name": "NICHOLAS BAWIN ANAK ANGGAT",
+          "party": "SNAP",
+          "coalition": null,
+          "votes": 2489,
+          "lostDeposit": false
+        }
+      ],
+      "year": 2006,
+      "originalId": "P.203_N.29",
+      "sourceSeat": "BATANG AIR",
+      "relation": "2013-era predecessor constituency",
+      "boundaryChanged": true,
+      "note": "",
+      "auditFlags": []
+    },
+    {
+      "code": "N.30",
+      "name": "SARIBAS",
+      "state": "Sarawak",
+      "parentCode": "P.204",
+      "parentName": "BETONG",
+      "winner": "BN - PBB",
+      "group": "BN",
+      "winnerCandidate": "WAHBI BIN JUNAIDI",
+      "winnerParty": "PBB",
+      "majority": 94,
+      "turnout": 68.25,
+      "electorate": 7145,
+      "validVotes": 4788,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "WAHBI BIN JUNAIDI",
+          "party": "PBB",
+          "coalition": "BN",
+          "votes": 2441,
+          "lostDeposit": false
+        },
+        {
+          "name": "ABANG ZULKIFLI BIN ABANG ENGKEH",
+          "party": "PKR",
+          "coalition": null,
+          "votes": 2347,
+          "lostDeposit": false
+        }
+      ],
+      "year": 2006,
+      "originalId": "P.204_N.30",
+      "sourceSeat": "SARIBAS",
+      "relation": "2013-era predecessor constituency",
+      "boundaryChanged": false,
+      "note": "Boundaries were changed",
+      "auditFlags": []
+    },
+    {
+      "code": "N.31",
+      "name": "LAYAR",
+      "state": "Sarawak",
+      "parentCode": "P.204",
+      "parentName": "BETONG",
+      "winner": "BN - PBB",
+      "group": "BN",
+      "winnerCandidate": "ALFRED JABU ANAK NUMPANG",
+      "winnerParty": "PBB",
+      "majority": 2677,
+      "turnout": 67.91,
+      "electorate": 7415,
+      "validVotes": 4962,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "ALFRED JABU ANAK NUMPANG",
+          "party": "PBB",
+          "coalition": "BN",
+          "votes": 3767,
+          "lostDeposit": false
+        },
+        {
+          "name": "DAYRELL WALTER ENTRIE",
+          "party": "SNAP",
+          "coalition": null,
+          "votes": 1090,
+          "lostDeposit": false
+        },
+        {
+          "name": "PETER ANAK JABAN",
+          "party": "Independent",
+          "coalition": null,
+          "votes": 105,
+          "lostDeposit": false
+        }
+      ],
+      "year": 2006,
+      "originalId": "P.204_N.31",
+      "sourceSeat": "LAYAR",
+      "relation": "2013-era predecessor constituency",
+      "boundaryChanged": false,
+      "note": "",
+      "auditFlags": []
+    },
+    {
+      "code": "N.32",
+      "name": "BUKIT SABAN",
+      "state": "Sarawak",
+      "parentCode": "P.204",
+      "parentName": "BETONG",
+      "winner": "BN - PBB",
+      "group": "BN",
+      "winnerCandidate": "ROBERT LAWSON CHUAT AK VINCENT ENTERING",
+      "winnerParty": "PBB",
+      "majority": 1838,
+      "turnout": 69.24,
+      "electorate": 6876,
+      "validVotes": 4678,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "ROBERT LAWSON CHUAT AK VINCENT ENTERING",
+          "party": "PBB",
+          "coalition": "BN",
+          "votes": 3258,
+          "lostDeposit": false
+        },
+        {
+          "name": "EDWIN DUNDANG ANAK BUGAK",
+          "party": "SNAP",
+          "coalition": null,
+          "votes": 1420,
+          "lostDeposit": false
+        }
+      ],
+      "year": 2006,
+      "originalId": "P.204_N.32",
+      "sourceSeat": "BUKIT SABAN",
+      "relation": "2013-era predecessor constituency",
+      "boundaryChanged": false,
+      "note": "Boundaries were changed",
+      "auditFlags": []
+    },
+    {
+      "code": "N.33",
+      "name": "KALAKA",
+      "state": "Sarawak",
+      "parentCode": "P.205",
+      "parentName": "SARATOK",
+      "winner": "BN - PBB",
+      "group": "BN",
+      "winnerCandidate": "ABDUL WAHAB BIN AZIZ",
+      "winnerParty": "PBB",
+      "majority": 5929,
+      "turnout": 67.39,
+      "electorate": 13379,
+      "validVotes": 8863,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "ABDUL WAHAB BIN AZIZ",
+          "party": "PBB",
+          "coalition": "BN",
+          "votes": 7396,
+          "lostDeposit": false
+        },
+        {
+          "name": "JINI BIN SAHINI",
+          "party": "PKR",
+          "coalition": null,
+          "votes": 1467,
+          "lostDeposit": false
+        }
+      ],
+      "year": 2006,
+      "originalId": "P.205_N.33",
+      "sourceSeat": "KALAKA",
+      "relation": "2013-era predecessor constituency",
+      "boundaryChanged": false,
+      "note": "Boundaries were changed",
+      "auditFlags": []
+    },
+    {
+      "code": "N.34",
+      "name": "KRIAN",
+      "state": "Sarawak",
+      "parentCode": "P.205",
+      "parentName": "SARATOK",
+      "winner": "BN - SPDP",
+      "group": "BN",
+      "winnerCandidate": "PETER NYAROK ANAK ENTRIE",
+      "winnerParty": "SPDP",
+      "majority": 2089,
+      "turnout": 72.48,
+      "electorate": 10429,
+      "validVotes": 7479,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "PETER NYAROK ANAK ENTRIE",
+          "party": "SPDP",
+          "coalition": "BN",
+          "votes": 4784,
+          "lostDeposit": false
+        },
+        {
+          "name": "EDMUND STANLEY JUGOL ANAK BENEDICT SANDIN",
+          "party": "SNAP",
+          "coalition": null,
+          "votes": 2695,
+          "lostDeposit": false
+        }
+      ],
+      "year": 2006,
+      "originalId": "P.205_N.34",
+      "sourceSeat": "KRIAN",
+      "relation": "2013-era predecessor constituency",
+      "boundaryChanged": false,
+      "note": "Boundaries were changed",
+      "auditFlags": []
+    },
+    {
+      "code": "N.35",
+      "name": "BELAWAI",
+      "state": "Sarawak",
+      "parentCode": "P.206",
+      "parentName": "TANJONG MANIS",
+      "winner": "BN - PBB",
+      "group": "BN",
+      "winnerCandidate": "HAMDEN BIN AHMAD",
+      "winnerParty": "PBB",
+      "majority": 3316,
+      "turnout": 62.28,
+      "electorate": 8004,
+      "validVotes": 4888,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "HAMDEN BIN AHMAD",
+          "party": "PBB",
+          "coalition": "BN",
+          "votes": 4102,
+          "lostDeposit": false
+        },
+        {
+          "name": "ABANG SARBINI BIN ABANG OJEK",
+          "party": "PKR",
+          "coalition": null,
+          "votes": 786,
+          "lostDeposit": false
+        }
+      ],
+      "year": 2006,
+      "originalId": "P.206_N.35",
+      "sourceSeat": "BELAWAI",
+      "relation": "2013-era predecessor constituency",
+      "boundaryChanged": true,
+      "note": "",
+      "auditFlags": []
+    },
+    {
+      "code": "N.36",
+      "name": "SEMOP",
+      "state": "Sarawak",
+      "parentCode": "P.206",
+      "parentName": "TANJONG MANIS",
+      "winner": "BN - PBB",
+      "group": "BN",
+      "winnerCandidate": "MOHAMAD ASFIA BIN AWG NASAR",
+      "winnerParty": "PBB",
+      "majority": 3226,
+      "turnout": 63.89,
+      "electorate": 9162,
+      "validVotes": 5732,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "MOHAMAD ASFIA BIN AWG NASAR",
+          "party": "PBB",
+          "coalition": "BN",
+          "votes": 4479,
+          "lostDeposit": false
+        },
+        {
+          "name": "NOH BIN SA`BI @ SAABI",
+          "party": "PKR",
+          "coalition": null,
+          "votes": 1253,
+          "lostDeposit": false
+        }
+      ],
+      "year": 2006,
+      "originalId": "P.206_N.36",
+      "sourceSeat": "SEMOP",
+      "relation": "2013-era predecessor constituency",
+      "boundaryChanged": false,
+      "note": "",
+      "auditFlags": []
+    },
+    {
+      "code": "N.37",
+      "name": "DARO",
+      "state": "Sarawak",
+      "parentCode": "P.207",
+      "parentName": "IGAN",
+      "winner": "BN - PBB",
+      "group": "BN",
+      "winnerCandidate": "MURNI BIN SUHAILI",
+      "winnerParty": "PBB",
+      "majority": null,
+      "turnout": 0,
+      "electorate": 7411,
+      "validVotes": 0,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "MURNI BIN SUHAILI",
+          "party": "PBB",
+          "coalition": "BN",
+          "votes": null,
+          "lostDeposit": false
+        }
+      ],
+      "year": 2006,
+      "originalId": "P.207_N.37",
+      "sourceSeat": "DARO",
+      "relation": "2013-era predecessor constituency",
+      "boundaryChanged": false,
+      "note": "",
+      "auditFlags": []
+    },
+    {
+      "code": "N.38",
+      "name": "JEMORENG",
+      "state": "Sarawak",
+      "parentCode": "P.207",
+      "parentName": "IGAN",
+      "winner": "BN - PBB",
+      "group": "BN",
+      "winnerCandidate": "GANI @ ABU SEMAN BIN JAHWIE",
+      "winnerParty": "PBB",
+      "majority": 1710,
+      "turnout": 64.61,
+      "electorate": 8545,
+      "validVotes": 5424,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "GANI @ ABU SEMAN BIN JAHWIE",
+          "party": "PBB",
+          "coalition": "BN",
+          "votes": 3567,
+          "lostDeposit": false
+        },
+        {
+          "name": "NASARUDDIN BIN ABDULLAH",
+          "party": "Independent",
+          "coalition": null,
+          "votes": 1857,
+          "lostDeposit": false
+        }
+      ],
+      "year": 2006,
+      "originalId": "P.207_N.38",
+      "sourceSeat": "JEMORENG",
+      "relation": "2013-era predecessor constituency",
+      "boundaryChanged": false,
+      "note": "",
+      "auditFlags": []
+    },
+    {
+      "code": "N.39",
+      "name": "REPOK",
+      "state": "Sarawak",
+      "parentCode": "P.208",
+      "parentName": "SARIKEI",
+      "winner": "BN - SUPP",
+      "group": "BN",
+      "winnerCandidate": "DAVID TENG LUNG CHI",
+      "winnerParty": "SUPP",
+      "majority": 576,
+      "turnout": 63.02,
+      "electorate": 16750,
+      "validVotes": 10428,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "DAVID TENG LUNG CHI",
+          "party": "SUPP",
+          "coalition": "BN",
+          "votes": 5502,
+          "lostDeposit": false
+        },
+        {
+          "name": "KUNG CHIN CHIN",
+          "party": "DAP",
+          "coalition": null,
+          "votes": 4926,
+          "lostDeposit": false
+        }
+      ],
+      "year": 2006,
+      "originalId": "P.208_N.39",
+      "sourceSeat": "REPOK",
+      "relation": "2013-era predecessor constituency",
+      "boundaryChanged": false,
+      "note": "",
+      "auditFlags": []
+    },
+    {
+      "code": "N.40",
+      "name": "MERADONG",
+      "state": "Sarawak",
+      "parentCode": "P.208",
+      "parentName": "SARIKEI",
+      "winner": "DAP",
+      "group": "DAP",
+      "winnerCandidate": "TING TZE FUI",
+      "winnerParty": "DAP",
+      "majority": 3578,
+      "turnout": 67.01,
+      "electorate": 14584,
+      "validVotes": 9691,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "TING TZE FUI",
+          "party": "DAP",
+          "coalition": null,
+          "votes": 5990,
+          "lostDeposit": false
+        },
+        {
+          "name": "WONG ZEE YENG",
+          "party": "SUPP",
+          "coalition": "BN",
+          "votes": 2412,
+          "lostDeposit": false
+        },
+        {
+          "name": "WONG KUNG KUONG",
+          "party": "Independent",
+          "coalition": null,
+          "votes": 603,
+          "lostDeposit": true
+        },
+        {
+          "name": "DAVID TIONG CHIONG CHU",
+          "party": "Independent",
+          "coalition": null,
+          "votes": 569,
+          "lostDeposit": true
+        },
+        {
+          "name": "JUNAK ANAK JAWEK",
+          "party": "Independent",
+          "coalition": null,
+          "votes": 117,
+          "lostDeposit": false
+        }
+      ],
+      "year": 2006,
+      "originalId": "P.208_N.40",
+      "sourceSeat": "MERADONG",
+      "relation": "2013-era predecessor constituency",
+      "boundaryChanged": false,
+      "note": "",
+      "auditFlags": []
+    },
+    {
+      "code": "N.41",
+      "name": "PAKAN",
+      "state": "Sarawak",
+      "parentCode": "P.209",
+      "parentName": "JULAU",
+      "winner": "BN - SPDP",
+      "group": "BN",
+      "winnerCandidate": "WILLIAM IKOM",
+      "winnerParty": "SPDP",
+      "majority": 1763,
+      "turnout": 73.15,
+      "electorate": 9034,
+      "validVotes": 6513,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "WILLIAM IKOM",
+          "party": "SPDP",
+          "coalition": "BN",
+          "votes": 4138,
+          "lostDeposit": false
+        },
+        {
+          "name": "BOOS ANAK TUTONG @ KIRAI",
+          "party": "SNAP",
+          "coalition": null,
+          "votes": 2375,
+          "lostDeposit": false
+        }
+      ],
+      "year": 2006,
+      "originalId": "P.209_N.41",
+      "sourceSeat": "PAKAN",
+      "relation": "2013-era predecessor constituency",
+      "boundaryChanged": false,
+      "note": "",
+      "auditFlags": []
+    },
+    {
+      "code": "N.42",
+      "name": "MELUAN",
+      "state": "Sarawak",
+      "parentCode": "P.209",
+      "parentName": "JULAU",
+      "winner": "BN - SPDP",
+      "group": "BN",
+      "winnerCandidate": "WONG ANAK JUDAT",
+      "winnerParty": "SPDP",
+      "majority": 3007,
+      "turnout": 68.94,
+      "electorate": 11169,
+      "validVotes": 7605,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "WONG ANAK JUDAT",
+          "party": "SPDP",
+          "coalition": "BN",
+          "votes": 5086,
+          "lostDeposit": false
+        },
+        {
+          "name": "JENGGIE ANAK MALAKA",
+          "party": "Independent",
+          "coalition": null,
+          "votes": 2079,
+          "lostDeposit": false
+        },
+        {
+          "name": "LABANG ANAK JAMBA",
+          "party": "SNAP",
+          "coalition": null,
+          "votes": 440,
+          "lostDeposit": true
+        }
+      ],
+      "year": 2006,
+      "originalId": "P.209_N.42",
+      "sourceSeat": "MELUAN",
+      "relation": "2013-era predecessor constituency",
+      "boundaryChanged": false,
+      "note": "",
+      "auditFlags": []
+    },
+    {
+      "code": "N.43",
+      "name": "NGEMAH",
+      "state": "Sarawak",
+      "parentCode": "P.210",
+      "parentName": "KANOWIT",
+      "winner": "INDEPENDENT",
+      "group": "INDEPENDENT",
+      "winnerCandidate": "ADEH AK DENONG",
+      "winnerParty": "Independent",
+      "majority": 549,
+      "turnout": 63.81,
+      "electorate": 7849,
+      "validVotes": 4956,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "ADEH AK DENONG",
+          "party": "Independent",
+          "coalition": null,
+          "votes": 2582,
+          "lostDeposit": false
+        },
+        {
+          "name": "ALEXANDER ANAK VINCENT",
+          "party": "PRS",
+          "coalition": "BN",
+          "votes": 2033,
+          "lostDeposit": false
+        },
+        {
+          "name": "RICHARD ANAK LIAS",
+          "party": "SNAP",
+          "coalition": null,
+          "votes": 341,
+          "lostDeposit": true
+        }
+      ],
+      "year": 2006,
+      "originalId": "P.210_N.43",
+      "sourceSeat": "NGEMAH",
+      "relation": "2013-era predecessor constituency",
+      "boundaryChanged": false,
+      "note": "",
+      "auditFlags": []
+    },
+    {
+      "code": "N.44",
+      "name": "MACHAN",
+      "state": "Sarawak",
+      "parentCode": "P.210",
+      "parentName": "KANOWIT",
+      "winner": "BN - PBB",
+      "group": "BN",
+      "winnerCandidate": "GRAMONG JUNA",
+      "winnerParty": "PBB",
+      "majority": 2289,
+      "turnout": 59.29,
+      "electorate": 9966,
+      "validVotes": 5801,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "GRAMONG JUNA",
+          "party": "PBB",
+          "coalition": "BN",
+          "votes": 4045,
+          "lostDeposit": false
+        },
+        {
+          "name": "RIMONG ANAK JANTAN",
+          "party": "SNAP",
+          "coalition": null,
+          "votes": 1756,
+          "lostDeposit": false
+        }
+      ],
+      "year": 2006,
+      "originalId": "P.210_N.44",
+      "sourceSeat": "MACHAN",
+      "relation": "2013-era predecessor constituency",
+      "boundaryChanged": false,
+      "note": "",
+      "auditFlags": []
+    },
+    {
+      "code": "N.45",
+      "name": "BUKIT ASSEK",
+      "state": "Sarawak",
+      "parentCode": "P.211",
+      "parentName": "LANANG",
+      "winner": "DAP",
+      "group": "DAP",
+      "winnerCandidate": "WONG HO LENG",
+      "winnerParty": "DAP",
+      "majority": 4751,
+      "turnout": 61.91,
+      "electorate": 26002,
+      "validVotes": 16009,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "WONG HO LENG",
+          "party": "DAP",
+          "coalition": null,
+          "votes": 10380,
+          "lostDeposit": false
+        },
+        {
+          "name": "NGIENG KIONG ANN",
+          "party": "SUPP",
+          "coalition": "BN",
+          "votes": 5629,
+          "lostDeposit": false
+        }
+      ],
+      "year": 2006,
+      "originalId": "P.211_N.45",
+      "sourceSeat": "BUKIT ASSEK",
+      "relation": "2013-era predecessor constituency",
+      "boundaryChanged": false,
+      "note": "",
+      "auditFlags": []
+    },
+    {
+      "code": "N.46",
+      "name": "DUDONG",
+      "state": "Sarawak",
+      "parentCode": "P.211",
+      "parentName": "LANANG",
+      "winner": "BN - SUPP",
+      "group": "BN",
+      "winnerCandidate": "SOON CHOON TECK",
+      "winnerParty": "SUPP",
+      "majority": 408,
+      "turnout": 66.81,
+      "electorate": 21819,
+      "validVotes": 14310,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "SOON CHOON TECK",
+          "party": "SUPP",
+          "coalition": "BN",
+          "votes": 7359,
+          "lostDeposit": false
+        },
+        {
+          "name": "STEPHEN LU CHENG KUOK",
+          "party": "DAP",
+          "coalition": null,
+          "votes": 6951,
+          "lostDeposit": false
+        }
+      ],
+      "year": 2006,
+      "originalId": "P.211_N.46",
+      "sourceSeat": "DUDONG",
+      "relation": "2013-era predecessor constituency",
+      "boundaryChanged": false,
+      "note": "",
+      "auditFlags": []
+    },
+    {
+      "code": "N.47",
+      "name": "BAWANG ASSAN",
+      "state": "Sarawak",
+      "parentCode": "P.212",
+      "parentName": "SIBU",
+      "winner": "BN - SUPP",
+      "group": "BN",
+      "winnerCandidate": "WONG SOON KOH",
+      "winnerParty": "SUPP",
+      "majority": 2504,
+      "turnout": 66.32,
+      "electorate": 16844,
+      "validVotes": 11104,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "WONG SOON KOH",
+          "party": "SUPP",
+          "coalition": "BN",
+          "votes": 6804,
+          "lostDeposit": false
+        },
+        {
+          "name": "WONG KEE WOAN",
+          "party": "DAP",
+          "coalition": null,
+          "votes": 4300,
+          "lostDeposit": false
+        }
+      ],
+      "year": 2006,
+      "originalId": "P.212_N.47",
+      "sourceSeat": "BAWANG ASSAN",
+      "relation": "2013-era predecessor constituency",
+      "boundaryChanged": false,
+      "note": "",
+      "auditFlags": []
+    },
+    {
+      "code": "N.48",
+      "name": "PELAWAN",
+      "state": "Sarawak",
+      "parentCode": "P.212",
+      "parentName": "SIBU",
+      "winner": "BN - SUPP",
+      "group": "BN",
+      "winnerCandidate": "GOH CHUNG SIONG",
+      "winnerParty": "SUPP",
+      "majority": 263,
+      "turnout": 64.66,
+      "electorate": 22559,
+      "validVotes": 14487,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "GOH CHUNG SIONG",
+          "party": "SUPP",
+          "coalition": "BN",
+          "votes": 7375,
+          "lostDeposit": false
+        },
+        {
+          "name": "TING CHEK MING",
+          "party": "DAP",
+          "coalition": null,
+          "votes": 7112,
+          "lostDeposit": false
+        }
+      ],
+      "year": 2006,
+      "originalId": "P.212_N.48",
+      "sourceSeat": "PELAWAN",
+      "relation": "2013-era predecessor constituency",
+      "boundaryChanged": false,
+      "note": "Boundaries were changed",
+      "auditFlags": []
+    },
+    {
+      "code": "N.49",
+      "name": "NANGKA",
+      "state": "Sarawak",
+      "parentCode": "P.212",
+      "parentName": "SIBU",
+      "winner": "BN - PBB",
+      "group": "BN",
+      "winnerCandidate": "AWANG BEMEE BIN AWANG ALI BASAH",
+      "winnerParty": "PBB",
+      "majority": 4815,
+      "turnout": 60.42,
+      "electorate": 12973,
+      "validVotes": 7589,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "AWANG BEMEE BIN AWANG ALI BASAH",
+          "party": "PBB",
+          "coalition": "BN",
+          "votes": 6202,
+          "lostDeposit": false
+        },
+        {
+          "name": "ABANG BUNGSU @ ABG ARIFFIN B. ABG SEBLI",
+          "party": "PKR",
+          "coalition": null,
+          "votes": 1387,
+          "lostDeposit": false
+        }
+      ],
+      "year": 2006,
+      "originalId": "P.212_N.49",
+      "sourceSeat": "NANGKA",
+      "relation": "2013-era predecessor constituency",
+      "boundaryChanged": false,
+      "note": "Boundaries were changed",
+      "auditFlags": []
+    },
+    {
+      "code": "N.50",
+      "name": "DALAT",
+      "state": "Sarawak",
+      "parentCode": "P.213",
+      "parentName": "MUKAH",
+      "winner": "BN - PBB",
+      "group": "BN",
+      "winnerCandidate": "FATIMAH BT ABDULLAH",
+      "winnerParty": "PBB",
+      "majority": null,
+      "turnout": 0,
+      "electorate": 11423,
+      "validVotes": 0,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "FATIMAH BT ABDULLAH",
+          "party": "PBB",
+          "coalition": "BN",
+          "votes": null,
+          "lostDeposit": false
+        }
+      ],
+      "year": 2006,
+      "originalId": "P.213_N.50",
+      "sourceSeat": "DALAT",
+      "relation": "2013-era predecessor constituency",
+      "boundaryChanged": false,
+      "note": "",
+      "auditFlags": []
+    },
+    {
+      "code": "N.51",
+      "name": "BALINGIAN",
+      "state": "Sarawak",
+      "parentCode": "P.213",
+      "parentName": "MUKAH",
+      "winner": "BN - PBB",
+      "group": "BN",
+      "winnerCandidate": "PEHIN SRI HAJI ABDUL TAIB BIN MAHMUD",
+      "winnerParty": "PBB",
+      "majority": 5726,
+      "turnout": 63.37,
+      "electorate": 11326,
+      "validVotes": 7060,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "PEHIN SRI HAJI ABDUL TAIB BIN MAHMUD",
+          "party": "PBB",
+          "coalition": "BN",
+          "votes": 6393,
+          "lostDeposit": false
+        },
+        {
+          "name": "IBRAHIM BIN BAYAU",
+          "party": "PKR",
+          "coalition": null,
+          "votes": 667,
+          "lostDeposit": true
+        }
+      ],
+      "year": 2006,
+      "originalId": "P.213_N.51",
+      "sourceSeat": "BALINGIAN",
+      "relation": "2013-era predecessor constituency",
+      "boundaryChanged": true,
+      "note": "Created from predecessor constituencies; see source redelineation-impact table.",
+      "auditFlags": []
+    },
+    {
+      "code": "N.52",
+      "name": "TAMIN",
+      "state": "Sarawak",
+      "parentCode": "P.214",
+      "parentName": "SELANGAU",
+      "winner": "BN - PRS",
+      "group": "BN",
+      "winnerCandidate": "JOSEPH MAUH A/K IKEH",
+      "winnerParty": "PRS",
+      "majority": 2377,
+      "turnout": 64.43,
+      "electorate": 10900,
+      "validVotes": 6901,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "JOSEPH MAUH A/K IKEH",
+          "party": "PRS",
+          "coalition": "BN",
+          "votes": 4639,
+          "lostDeposit": false
+        },
+        {
+          "name": "AUGUSTINE ANAK LIOM @ AUGUST LIOM",
+          "party": "SNAP",
+          "coalition": null,
+          "votes": 2262,
+          "lostDeposit": false
+        }
+      ],
+      "year": 2006,
+      "originalId": "P.214_N.52",
+      "sourceSeat": "TAMIN",
+      "relation": "2013-era predecessor constituency",
+      "boundaryChanged": false,
+      "note": "",
+      "auditFlags": []
+    },
+    {
+      "code": "N.53",
+      "name": "KAKUS",
+      "state": "Sarawak",
+      "parentCode": "P.214",
+      "parentName": "SELANGAU",
+      "winner": "BN - PRS",
+      "group": "BN",
+      "winnerCandidate": "JOHN SIKIE ANAK TAYAI",
+      "winnerParty": "PRS",
+      "majority": 2852,
+      "turnout": 58.33,
+      "electorate": 9417,
+      "validVotes": 5409,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "JOHN SIKIE ANAK TAYAI",
+          "party": "PRS",
+          "coalition": "BN",
+          "votes": 3739,
+          "lostDeposit": false
+        },
+        {
+          "name": "CHARLIE @ CHALI ANAK LUNYONG",
+          "party": "SNAP",
+          "coalition": null,
+          "votes": 887,
+          "lostDeposit": false
+        },
+        {
+          "name": "CHIN KHIN HEE",
+          "party": "Independent",
+          "coalition": null,
+          "votes": 783,
+          "lostDeposit": false
+        }
+      ],
+      "year": 2006,
+      "originalId": "P.214_N.53",
+      "sourceSeat": "KAKUS",
+      "relation": "2013-era predecessor constituency",
+      "boundaryChanged": false,
+      "note": "Boundaries were changed",
+      "auditFlags": []
+    },
+    {
+      "code": "N.54",
+      "name": "PELAGUS",
+      "state": "Sarawak",
+      "parentCode": "P.215",
+      "parentName": "KAPIT",
+      "winner": "BN - PRS",
+      "group": "BN",
+      "winnerCandidate": "LARRY SOON @ LARRY SNG WEI SHIEN",
+      "winnerParty": "PRS",
+      "majority": 3239,
+      "turnout": 67.64,
+      "electorate": 13898,
+      "validVotes": 9232,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "LARRY SOON @ LARRY SNG WEI SHIEN",
+          "party": "PRS",
+          "coalition": "BN",
+          "votes": 5965,
+          "lostDeposit": false
+        },
+        {
+          "name": "JEFFERY NUING ANAK EBOM",
+          "party": "Independent",
+          "coalition": null,
+          "votes": 2726,
+          "lostDeposit": false
+        },
+        {
+          "name": "SIMON ANAK SIBAT",
+          "party": "SNAP",
+          "coalition": null,
+          "votes": 541,
+          "lostDeposit": true
+        }
+      ],
+      "year": 2006,
+      "originalId": "P.215_N.54",
+      "sourceSeat": "PELAGUS",
+      "relation": "2013-era predecessor constituency",
+      "boundaryChanged": false,
+      "note": "Boundaries were changed",
+      "auditFlags": []
+    },
+    {
+      "code": "N.55",
+      "name": "KATIBAS",
+      "state": "Sarawak",
+      "parentCode": "P.215",
+      "parentName": "KAPIT",
+      "winner": "BN - PBB",
+      "group": "BN",
+      "winnerCandidate": "AMBROSE BLIKAU ANAK ENTURAN",
+      "winnerParty": "PBB",
+      "majority": 3332,
+      "turnout": 61.01,
+      "electorate": 8146,
+      "validVotes": 4872,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "AMBROSE BLIKAU ANAK ENTURAN",
+          "party": "PBB",
+          "coalition": "BN",
+          "votes": 3887,
+          "lostDeposit": false
+        },
+        {
+          "name": "ABD HALIM BIN ABDULLAH",
+          "party": "SNAP",
+          "coalition": null,
+          "votes": 555,
+          "lostDeposit": true
+        },
+        {
+          "name": "STEPHEN AYOT ANAK KALI",
+          "party": "Independent",
+          "coalition": null,
+          "votes": 430,
+          "lostDeposit": false
+        }
+      ],
+      "year": 2006,
+      "originalId": "P.215_N.55",
+      "sourceSeat": "KATIBAS",
+      "relation": "2013-era predecessor constituency",
+      "boundaryChanged": false,
+      "note": "",
+      "auditFlags": []
+    },
+    {
+      "code": "N.56",
+      "name": "BALEH",
+      "state": "Sarawak",
+      "parentCode": "P.216",
+      "parentName": "HULU RAJANG",
+      "winner": "BN - PRS",
+      "group": "BN",
+      "winnerCandidate": "JAMES JEMUT MASING",
+      "winnerParty": "PRS",
+      "majority": 4802,
+      "turnout": 61.2,
+      "electorate": 9731,
+      "validVotes": 5858,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "JAMES JEMUT MASING",
+          "party": "PRS",
+          "coalition": "BN",
+          "votes": 5330,
+          "lostDeposit": false
+        },
+        {
+          "name": "LUCIUS ANAK JIMBON",
+          "party": "SNAP",
+          "coalition": null,
+          "votes": 528,
+          "lostDeposit": true
+        }
+      ],
+      "year": 2006,
+      "originalId": "P.216_N.56",
+      "sourceSeat": "BALEH",
+      "relation": "2013-era predecessor constituency",
+      "boundaryChanged": false,
+      "note": "Boundaries were changed",
+      "auditFlags": []
+    },
+    {
+      "code": "N.57",
+      "name": "BELAGA",
+      "state": "Sarawak",
+      "parentCode": "P.216",
+      "parentName": "HULU RAJANG",
+      "winner": "BN - PRS",
+      "group": "BN",
+      "winnerCandidate": "LIWAN LAGANG",
+      "winnerParty": "PRS",
+      "majority": 227,
+      "turnout": 66.79,
+      "electorate": 6691,
+      "validVotes": 4395,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "LIWAN LAGANG",
+          "party": "PRS",
+          "coalition": "BN",
+          "votes": 1855,
+          "lostDeposit": false
+        },
+        {
+          "name": "STANLEY AJANG BATOK",
+          "party": "Independent",
+          "coalition": null,
+          "votes": 1628,
+          "lostDeposit": false
+        },
+        {
+          "name": "JOHN BAMPA",
+          "party": "SNAP",
+          "coalition": null,
+          "votes": 912,
+          "lostDeposit": false
+        }
+      ],
+      "year": 2006,
+      "originalId": "P.216_N.57",
+      "sourceSeat": "BELAGA",
+      "relation": "2013-era predecessor constituency",
+      "boundaryChanged": false,
+      "note": "Boundaries were changed",
+      "auditFlags": []
+    },
+    {
+      "code": "N.58",
+      "name": "JEPAK",
+      "state": "Sarawak",
+      "parentCode": "P.217",
+      "parentName": "BINTULU",
+      "winner": "BN - PBB",
+      "group": "BN",
+      "winnerCandidate": "DATUK TALIB BIN ZULPILIP",
+      "winnerParty": "PBB",
+      "majority": 3179,
+      "turnout": 57.3,
+      "electorate": 12049,
+      "validVotes": 6815,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "DATUK TALIB BIN ZULPILIP",
+          "party": "PBB",
+          "coalition": "BN",
+          "votes": 4997,
+          "lostDeposit": false
+        },
+        {
+          "name": "WAN SAIMI BIN WAN DAHLAN",
+          "party": "DAP",
+          "coalition": null,
+          "votes": 1818,
+          "lostDeposit": false
+        }
+      ],
+      "year": 2006,
+      "originalId": "P.217_N.58",
+      "sourceSeat": "JEPAK",
+      "relation": "2013-era predecessor constituency",
+      "boundaryChanged": false,
+      "note": "",
+      "auditFlags": []
+    },
+    {
+      "code": "N.59",
+      "name": "KIDURONG",
+      "state": "Sarawak",
+      "parentCode": "P.217",
+      "parentName": "BINTULU",
+      "winner": "DAP",
+      "group": "DAP",
+      "winnerCandidate": "CHIEW CHIU SING",
+      "winnerParty": "DAP",
+      "majority": 1664,
+      "turnout": 65.3,
+      "electorate": 23726,
+      "validVotes": 15370,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "CHIEW CHIU SING",
+          "party": "DAP",
+          "coalition": null,
+          "votes": 8517,
+          "lostDeposit": false
+        },
+        {
+          "name": "PAUL YONG KHING KEE",
+          "party": "SUPP",
+          "coalition": "BN",
+          "votes": 6853,
+          "lostDeposit": false
+        }
+      ],
+      "year": 2006,
+      "originalId": "P.217_N.59",
+      "sourceSeat": "KIDURONG",
+      "relation": "2013-era predecessor constituency",
+      "boundaryChanged": true,
+      "note": "Boundaries were changed",
+      "auditFlags": []
+    },
+    {
+      "code": "N.60",
+      "name": "KEMENA",
+      "state": "Sarawak",
+      "parentCode": "P.217",
+      "parentName": "BINTULU",
+      "winner": "BN - PBB",
+      "group": "BN",
+      "winnerCandidate": "STEPHEN RUNDI ANAK UTOM",
+      "winnerParty": "PBB",
+      "majority": 1572,
+      "turnout": 60.37,
+      "electorate": 13338,
+      "validVotes": 7928,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "STEPHEN RUNDI ANAK UTOM",
+          "party": "PBB",
+          "coalition": "BN",
+          "votes": 4750,
+          "lostDeposit": false
+        },
+        {
+          "name": "JOHN BRIAN ANTHONY ANAK JEREMY GUANG",
+          "party": "SNAP",
+          "coalition": null,
+          "votes": 3178,
+          "lostDeposit": false
+        }
+      ],
+      "year": 2006,
+      "originalId": "P.217_N.60",
+      "sourceSeat": "KEMENA",
+      "relation": "2013-era predecessor constituency",
+      "boundaryChanged": false,
+      "note": "Boundaries were changed",
+      "auditFlags": []
+    },
+    {
+      "code": "N.61",
+      "name": "BEKENU",
+      "state": "Sarawak",
+      "parentCode": "P.218",
+      "parentName": "SIBUTI",
+      "winner": "BN - SPDP",
+      "group": "BN",
+      "winnerCandidate": "ROSEY BTE YUNUS",
+      "winnerParty": "SPDP",
+      "majority": 3072,
+      "turnout": 57.02,
+      "electorate": 10095,
+      "validVotes": 5642,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "ROSEY BTE YUNUS",
+          "party": "SPDP",
+          "coalition": "BN",
+          "votes": 4357,
+          "lostDeposit": false
+        },
+        {
+          "name": "MOHDAK BIN ISMAIL",
+          "party": "PKR",
+          "coalition": null,
+          "votes": 1285,
+          "lostDeposit": false
+        }
+      ],
+      "year": 2006,
+      "originalId": "P.218_N.61",
+      "sourceSeat": "BEKENU",
+      "relation": "2013-era predecessor constituency",
+      "boundaryChanged": false,
+      "note": "",
+      "auditFlags": []
+    },
+    {
+      "code": "N.62",
+      "name": "LAMBIR",
+      "state": "Sarawak",
+      "parentCode": "P.218",
+      "parentName": "SIBUTI",
+      "winner": "BN - PBB",
+      "group": "BN",
+      "winnerCandidate": "SWIN BIN JEMA`AH @ AIDAN WING",
+      "winnerParty": "PBB",
+      "majority": 2834,
+      "turnout": 52.77,
+      "electorate": 11245,
+      "validVotes": 5828,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "SWIN BIN JEMA`AH @ AIDAN WING",
+          "party": "PBB",
+          "coalition": "BN",
+          "votes": 4331,
+          "lostDeposit": false
+        },
+        {
+          "name": "SAJI BIN SAMAT",
+          "party": "PKR",
+          "coalition": null,
+          "votes": 1497,
+          "lostDeposit": false
+        }
+      ],
+      "year": 2006,
+      "originalId": "P.218_N.62",
+      "sourceSeat": "LAMBIR",
+      "relation": "2013-era predecessor constituency",
+      "boundaryChanged": false,
+      "note": "",
+      "auditFlags": []
+    },
+    {
+      "code": "N.63",
+      "name": "PIASAU",
+      "state": "Sarawak",
+      "parentCode": "P.219",
+      "parentName": "MIRI",
+      "winner": "BN - SUPP",
+      "group": "BN",
+      "winnerCandidate": "GEORGE CHAN HONG NAM",
+      "winnerParty": "SUPP",
+      "majority": 3918,
+      "turnout": 54.09,
+      "electorate": 17256,
+      "validVotes": 9228,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "GEORGE CHAN HONG NAM",
+          "party": "SUPP",
+          "coalition": "BN",
+          "votes": 6573,
+          "lostDeposit": false
+        },
+        {
+          "name": "NGU HEE HIENG",
+          "party": "PKR",
+          "coalition": null,
+          "votes": 2655,
+          "lostDeposit": false
+        }
+      ],
+      "year": 2006,
+      "originalId": "P.219_N.63",
+      "sourceSeat": "PIASAU",
+      "relation": "2013-era predecessor constituency",
+      "boundaryChanged": false,
+      "note": "Boundaries were changed",
+      "auditFlags": []
+    },
+    {
+      "code": "N.64",
+      "name": "PUJUT",
+      "state": "Sarawak",
+      "parentCode": "P.219",
+      "parentName": "MIRI",
+      "winner": "BN - SUPP",
+      "group": "BN",
+      "winnerCandidate": "CHIA CHU FATT",
+      "winnerParty": "SUPP",
+      "majority": 1370,
+      "turnout": 58.65,
+      "electorate": 20098,
+      "validVotes": 11616,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "CHIA CHU FATT",
+          "party": "SUPP",
+          "coalition": "BN",
+          "votes": 6493,
+          "lostDeposit": false
+        },
+        {
+          "name": "FONG PAU TECK",
+          "party": "DAP",
+          "coalition": null,
+          "votes": 5123,
+          "lostDeposit": false
+        }
+      ],
+      "year": 2006,
+      "originalId": "P.219_N.64",
+      "sourceSeat": "PUJUT",
+      "relation": "2013-era predecessor constituency",
+      "boundaryChanged": false,
+      "note": "",
+      "auditFlags": []
+    },
+    {
+      "code": "N.65",
+      "name": "SENADIN",
+      "state": "Sarawak",
+      "parentCode": "P.219",
+      "parentName": "MIRI",
+      "winner": "BN - SUPP",
+      "group": "BN",
+      "winnerCandidate": "LEE KIM SIN",
+      "winnerParty": "SUPP",
+      "majority": 4799,
+      "turnout": 57.73,
+      "electorate": 16925,
+      "validVotes": 9547,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "LEE KIM SIN",
+          "party": "SUPP",
+          "coalition": "BN",
+          "votes": 7173,
+          "lostDeposit": false
+        },
+        {
+          "name": "CHAI CHOOK FUI",
+          "party": "PKR",
+          "coalition": null,
+          "votes": 2374,
+          "lostDeposit": false
+        }
+      ],
+      "year": 2006,
+      "originalId": "P.219_N.65",
+      "sourceSeat": "SENADIN",
+      "relation": "2013-era predecessor constituency",
+      "boundaryChanged": false,
+      "note": "Boundaries were changed",
+      "auditFlags": []
+    },
+    {
+      "code": "N.66",
+      "name": "MARUDI",
+      "state": "Sarawak",
+      "parentCode": "P.220",
+      "parentName": "BARAM",
+      "winner": "BN - SPDP",
+      "group": "BN",
+      "winnerCandidate": "SYLVESTER ENTRI ANAK MURAN",
+      "winnerParty": "SPDP",
+      "majority": 4284,
+      "turnout": 52.08,
+      "electorate": 12425,
+      "validVotes": 6397,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "SYLVESTER ENTRI ANAK MURAN",
+          "party": "SPDP",
+          "coalition": "BN",
+          "votes": 4954,
+          "lostDeposit": false
+        },
+        {
+          "name": "LAJAN @ TELAJAN ANAK LUYOH",
+          "party": "SNAP",
+          "coalition": null,
+          "votes": 670,
+          "lostDeposit": true
+        },
+        {
+          "name": "ENGKAMAT ANAK JELANI",
+          "party": "Independent",
+          "coalition": null,
+          "votes": 656,
+          "lostDeposit": true
+        },
+        {
+          "name": "HWONG HIM PANG",
+          "party": "Independent",
+          "coalition": null,
+          "votes": 117,
+          "lostDeposit": false
+        }
+      ],
+      "year": 2006,
+      "originalId": "P.220_N.66",
+      "sourceSeat": "MARUDI",
+      "relation": "2013-era predecessor constituency",
+      "boundaryChanged": false,
+      "note": "",
+      "auditFlags": []
+    },
+    {
+      "code": "N.67",
+      "name": "TELANG USAN",
+      "state": "Sarawak",
+      "parentCode": "P.220",
+      "parentName": "BARAM",
+      "winner": "BN - PBB",
+      "group": "BN",
+      "winnerCandidate": "LIHAN JOK",
+      "winnerParty": "PBB",
+      "majority": 2771,
+      "turnout": 51.94,
+      "electorate": 12793,
+      "validVotes": 6559,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "LIHAN JOK",
+          "party": "PBB",
+          "coalition": "BN",
+          "votes": 4593,
+          "lostDeposit": false
+        },
+        {
+          "name": "KEBING WAN",
+          "party": "SNAP",
+          "coalition": null,
+          "votes": 1822,
+          "lostDeposit": false
+        },
+        {
+          "name": "LIDAM JANANG",
+          "party": "Independent",
+          "coalition": null,
+          "votes": 144,
+          "lostDeposit": false
+        }
+      ],
+      "year": 2006,
+      "originalId": "P.220_N.67",
+      "sourceSeat": "TELANG USAN",
+      "relation": "2013-era predecessor constituency",
+      "boundaryChanged": false,
+      "note": "Boundaries were changed",
+      "auditFlags": []
+    },
+    {
+      "code": "N.68",
+      "name": "BUKIT KOTA",
+      "state": "Sarawak",
+      "parentCode": "P.221",
+      "parentName": "LIMBANG",
+      "winner": "BN - PBB",
+      "group": "BN",
+      "winnerCandidate": "ABDUL RAHMAN BIN ISMAIL",
+      "winnerParty": "PBB",
+      "majority": 3229,
+      "turnout": 59.19,
+      "electorate": 13328,
+      "validVotes": 7805,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "ABDUL RAHMAN BIN ISMAIL",
+          "party": "PBB",
+          "coalition": "BN",
+          "votes": 5501,
+          "lostDeposit": false
+        },
+        {
+          "name": "SAID BIN MOHIDIN",
+          "party": "Independent",
+          "coalition": null,
+          "votes": 2272,
+          "lostDeposit": true
+        },
+        {
+          "name": "ALI BIN ABDULLAH",
+          "party": "Independent",
+          "coalition": null,
+          "votes": 32,
+          "lostDeposit": false
+        }
+      ],
+      "year": 2006,
+      "originalId": "P.221_N.68",
+      "sourceSeat": "BUKIT KOTA",
+      "relation": "2013-era predecessor constituency",
+      "boundaryChanged": false,
+      "note": "",
+      "auditFlags": []
+    },
+    {
+      "code": "N.69",
+      "name": "BATU DANAU",
+      "state": "Sarawak",
+      "parentCode": "P.221",
+      "parentName": "LIMBANG",
+      "winner": "BN - SPDP",
+      "group": "BN",
+      "winnerCandidate": "PALU @ PAULUS PALU ANAK GUMBANG",
+      "winnerParty": "SPDP",
+      "majority": 1262,
+      "turnout": 68.87,
+      "electorate": 6889,
+      "validVotes": 4660,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "PALU @ PAULUS PALU ANAK GUMBANG",
+          "party": "SPDP",
+          "coalition": "BN",
+          "votes": 2961,
+          "lostDeposit": false
+        },
+        {
+          "name": "CHRISTOPHER SAWAN ANAK JIRAM",
+          "party": "SNAP",
+          "coalition": null,
+          "votes": 1699,
+          "lostDeposit": false
+        }
+      ],
+      "year": 2006,
+      "originalId": "P.221_N.69",
+      "sourceSeat": "BATU DANAU",
+      "relation": "2013-era predecessor constituency",
+      "boundaryChanged": false,
+      "note": "",
+      "auditFlags": []
+    },
+    {
+      "code": "N.70",
+      "name": "BA`KELALAN",
+      "state": "Sarawak",
+      "parentCode": "P.222",
+      "parentName": "LAWAS",
+      "winner": "BN - SPDP",
+      "group": "BN",
+      "winnerCandidate": "BALANG RINING",
+      "winnerParty": "SPDP",
+      "majority": 475,
+      "turnout": 58.56,
+      "electorate": 6284,
+      "validVotes": 3653,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "BALANG RINING",
+          "party": "SPDP",
+          "coalition": "BN",
+          "votes": 2064,
+          "lostDeposit": false
+        },
+        {
+          "name": "BARU BIAN",
+          "party": "SNAP",
+          "coalition": null,
+          "votes": 1589,
+          "lostDeposit": false
+        }
+      ],
+      "year": 2006,
+      "originalId": "P.222_N.70",
+      "sourceSeat": "BA`KELALAN",
+      "relation": "2013-era predecessor constituency",
+      "boundaryChanged": true,
+      "note": "Created from predecessor constituencies; see source redelineation-impact table.",
+      "auditFlags": []
+    },
+    {
+      "code": "N.71",
+      "name": "BUKIT SARI",
+      "state": "Sarawak",
+      "parentCode": "P.222",
+      "parentName": "LAWAS",
+      "winner": "BN - PBB",
+      "group": "BN",
+      "winnerCandidate": "TENGAH B. ALI HASSIN",
+      "winnerParty": "PBB",
+      "majority": 5275,
+      "turnout": 64.93,
+      "electorate": 9373,
+      "validVotes": 6015,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "TENGAH B. ALI HASSIN",
+          "party": "PBB",
+          "coalition": "BN",
+          "votes": 5596,
+          "lostDeposit": false
+        },
+        {
+          "name": "JAPAR BIN SUYUT",
+          "party": "Independent",
+          "coalition": null,
+          "votes": 321,
+          "lostDeposit": false
+        },
+        {
+          "name": "MOHAMAD BIN HJ BRAHIM",
+          "party": "PKR",
+          "coalition": null,
+          "votes": 98,
+          "lostDeposit": true
+        }
+      ],
+      "year": 2006,
+      "originalId": "P.222_N.71",
+      "sourceSeat": "BUKIT SARI",
+      "relation": "2013-era predecessor constituency",
+      "boundaryChanged": false,
+      "note": "Boundaries were changed",
+      "auditFlags": []
+    }
+  ]
+}

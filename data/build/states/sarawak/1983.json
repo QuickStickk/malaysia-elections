@@ -1,0 +1,2296 @@
+{
+  "schemaVersion": 1,
+  "level": "state",
+  "state": "Sarawak",
+  "year": 1983,
+  "source": "Tindak Malaysia — HISTORICAL-ELECTION-RESULTS (via migrated history.json)",
+  "sourceFile": "history/sarawak.json",
+  "sourceUrl": null,
+  "rows": [
+    {
+      "code": "N. 1",
+      "name": "LUNDU",
+      "state": "Sarawak",
+      "parentCode": "P.131",
+      "parentName": "MAS GADING",
+      "winner": "BN - SUPP",
+      "group": "BN",
+      "winnerCandidate": "RAMSAY NOEL JITAM",
+      "winnerParty": "SUPP",
+      "majority": 2054,
+      "turnout": 76.67,
+      "electorate": 10003,
+      "validVotes": 7508,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "RAMSAY NOEL JITAM",
+          "party": "SUPP",
+          "coalition": "BN",
+          "votes": 4146,
+          "lostDeposit": false
+        },
+        {
+          "name": "MOHAMAD SHAMSUDDIN BIN MOKHTAR",
+          "party": "Independent",
+          "coalition": null,
+          "votes": 2092,
+          "lostDeposit": false
+        },
+        {
+          "name": "JEHEM AK MILOS",
+          "party": "Independent",
+          "coalition": null,
+          "votes": 891,
+          "lostDeposit": true
+        },
+        {
+          "name": "AHMAD BIN SOM",
+          "party": "Independent",
+          "coalition": null,
+          "votes": 208,
+          "lostDeposit": true
+        },
+        {
+          "name": "HASAN @ HASSAN BIN MAWI",
+          "party": "Independent",
+          "coalition": null,
+          "votes": 127,
+          "lostDeposit": true
+        },
+        {
+          "name": "WINSTON TUNJANG AK PATA",
+          "party": "Independent",
+          "coalition": null,
+          "votes": 44,
+          "lostDeposit": true
+        }
+      ],
+      "year": 1983,
+      "originalId": "P.131_N. 1",
+      "sourceSeat": "LUNDU",
+      "relation": "Pre-1987 predecessor constituency",
+      "boundaryChanged": true,
+      "note": "Boundary has changed Boundary has changed",
+      "auditFlags": []
+    },
+    {
+      "code": "N. 2",
+      "name": "TASIK BIRU",
+      "state": "Sarawak",
+      "parentCode": "P.131",
+      "parentName": "MAS GADING",
+      "winner": "SNAP",
+      "group": "SNAP",
+      "winnerCandidate": "PATAU AK. RUBIS @ DR PATAU RUBIS",
+      "winnerParty": "SNAP",
+      "majority": 2675,
+      "turnout": 76.53,
+      "electorate": 15292,
+      "validVotes": 11567,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "PATAU AK. RUBIS @ DR PATAU RUBIS",
+          "party": "SNAP",
+          "coalition": null,
+          "votes": 7064,
+          "lostDeposit": false
+        },
+        {
+          "name": "PETER AK. MINOS",
+          "party": "PBB",
+          "coalition": "BN",
+          "votes": 4389,
+          "lostDeposit": false
+        },
+        {
+          "name": "GUING AK NYANGU @ ALOYSIUS DOM NAGOK",
+          "party": "Independent",
+          "coalition": null,
+          "votes": 114,
+          "lostDeposit": true
+        }
+      ],
+      "year": 1983,
+      "originalId": "P.131_N. 2",
+      "sourceSeat": "TASIK BIRU",
+      "relation": "Pre-1987 predecessor constituency",
+      "boundaryChanged": true,
+      "note": "Boundary has changed Boundary has changed",
+      "auditFlags": []
+    },
+    {
+      "code": "N. 3",
+      "name": "PADUNGAN",
+      "state": "Sarawak",
+      "parentCode": "P.132",
+      "parentName": "BANDAR KUCHING",
+      "winner": "BN - SUPP",
+      "group": "BN",
+      "winnerCandidate": "SONG SWEE GUAN",
+      "winnerParty": "SUPP",
+      "majority": 3544,
+      "turnout": 77.76,
+      "electorate": 26966,
+      "validVotes": 20844,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "SONG SWEE GUAN",
+          "party": "SUPP",
+          "coalition": "BN",
+          "votes": 11665,
+          "lostDeposit": false
+        },
+        {
+          "name": "SIM KENG SOON @ SIM KWANG YANG",
+          "party": "DAP",
+          "coalition": null,
+          "votes": 8121,
+          "lostDeposit": false
+        },
+        {
+          "name": "ALEXANDER JOHN SHEK KWOK BUN",
+          "party": "SNAP",
+          "coalition": null,
+          "votes": 1058,
+          "lostDeposit": true
+        }
+      ],
+      "year": 1983,
+      "originalId": "P.132_N. 3",
+      "sourceSeat": "PADUNGAN",
+      "relation": "Pre-1987 predecessor constituency",
+      "boundaryChanged": true,
+      "note": "Created from predecessor constituencies; see source redelineation-impact table.",
+      "auditFlags": []
+    },
+    {
+      "code": "N. 4",
+      "name": "STAMPIN",
+      "state": "Sarawak",
+      "parentCode": "P.132",
+      "parentName": "BANDAR KUCHING",
+      "winner": "BN - SUPP",
+      "group": "BN",
+      "winnerCandidate": "SIM KENG HONG",
+      "winnerParty": "SUPP",
+      "majority": 8710,
+      "turnout": 77.14,
+      "electorate": 29062,
+      "validVotes": 22148,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "SIM KENG HONG",
+          "party": "SUPP",
+          "coalition": "BN",
+          "votes": 15429,
+          "lostDeposit": false
+        },
+        {
+          "name": "YONG SEN CHAN",
+          "party": "DAP",
+          "coalition": null,
+          "votes": 6719,
+          "lostDeposit": false
+        }
+      ],
+      "year": 1983,
+      "originalId": "P.132_N. 4",
+      "sourceSeat": "STAMPIN",
+      "relation": "Pre-1987 predecessor constituency",
+      "boundaryChanged": true,
+      "note": "Created from predecessor constituencies; see source redelineation-impact table.",
+      "auditFlags": []
+    },
+    {
+      "code": "N. 5",
+      "name": "PETRA JAYA",
+      "state": "Sarawak",
+      "parentCode": "P.133",
+      "parentName": "SANTUBONG",
+      "winner": "BN - PBB",
+      "group": "BN",
+      "winnerCandidate": "HAFSAH BINTI HARUN",
+      "winnerParty": "PBB",
+      "majority": 4842,
+      "turnout": 73.43,
+      "electorate": 10996,
+      "validVotes": 7916,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "HAFSAH BINTI HARUN",
+          "party": "PBB",
+          "coalition": "BN",
+          "votes": 6107,
+          "lostDeposit": false
+        },
+        {
+          "name": "MOHD. PAUZI BIN BOL HASSAN",
+          "party": "Independent",
+          "coalition": null,
+          "votes": 1265,
+          "lostDeposit": false
+        },
+        {
+          "name": "EDEN BIN ABDULLAH",
+          "party": "BERSATU",
+          "coalition": null,
+          "votes": 544,
+          "lostDeposit": true
+        }
+      ],
+      "year": 1983,
+      "originalId": "P.133_N. 5",
+      "sourceSeat": "PETRA JAYA",
+      "relation": "Pre-1987 predecessor constituency",
+      "boundaryChanged": true,
+      "note": "Boundary has changed. According to the EC Redelineation Report, the Santubong parliamentary constituency of post-1987 Sarawak Redelineation is considered new",
+      "auditFlags": []
+    },
+    {
+      "code": "N. 6",
+      "name": "SATOK",
+      "state": "Sarawak",
+      "parentCode": "P.133",
+      "parentName": "SANTUBONG",
+      "winner": "BN - PBB",
+      "group": "BN",
+      "winnerCandidate": "ABG. ABD. RAHMAN ZOHARI BIN TUN ABD. HAJI OPENG",
+      "winnerParty": "PBB",
+      "majority": 8596,
+      "turnout": 62.98,
+      "electorate": 19242,
+      "validVotes": 11872,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "ABG. ABD. RAHMAN ZOHARI BIN TUN ABD. HAJI OPENG",
+          "party": "PBB",
+          "coalition": "BN",
+          "votes": 10234,
+          "lostDeposit": false
+        },
+        {
+          "name": "ABG. ARRIFIN ABG SHEBLI @ ABG. BUNSU",
+          "party": "BERSATU",
+          "coalition": null,
+          "votes": 1638,
+          "lostDeposit": false
+        }
+      ],
+      "year": 1983,
+      "originalId": "P.133_N. 6",
+      "sourceSeat": "SATOK",
+      "relation": "Pre-1987 predecessor constituency",
+      "boundaryChanged": true,
+      "note": "Created from predecessor constituencies; see source redelineation-impact table.",
+      "auditFlags": []
+    },
+    {
+      "code": "N. 7",
+      "name": "SEBANDI",
+      "state": "Sarawak",
+      "parentCode": "P.134",
+      "parentName": "SAMARAHAN",
+      "winner": "BN - PBB",
+      "group": "BN",
+      "winnerCandidate": "DATUK PATINGGI HJ. ABDUL TAIB B MAHMUD",
+      "winnerParty": "PBB",
+      "majority": 2314,
+      "turnout": 75.61,
+      "electorate": 6969,
+      "validVotes": 5192,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "DATUK PATINGGI HJ. ABDUL TAIB B MAHMUD",
+          "party": "PBB",
+          "coalition": "BN",
+          "votes": 3720,
+          "lostDeposit": false
+        },
+        {
+          "name": "BUJANG B. BAKAR",
+          "party": "Independent",
+          "coalition": null,
+          "votes": 1406,
+          "lostDeposit": false
+        },
+        {
+          "name": "ABG. SAUFI ADENAN @ ABANG SUPI BIN ABG ADENAN",
+          "party": "BERSATU",
+          "coalition": null,
+          "votes": 66,
+          "lostDeposit": true
+        }
+      ],
+      "year": 1983,
+      "originalId": "P.134_N. 7",
+      "sourceSeat": "SEBANDI",
+      "relation": "Pre-1987 predecessor constituency",
+      "boundaryChanged": true,
+      "note": "Parent Parliamentary constituency renamed from Samarahan to Kota Samarahan",
+      "auditFlags": []
+    },
+    {
+      "code": "N. 8",
+      "name": "MUARA TUANG",
+      "state": "Sarawak",
+      "parentCode": "P.134",
+      "parentName": "SAMARAHAN",
+      "winner": "BN - PBB",
+      "group": "BN",
+      "winnerCandidate": "ADENAN BIN HAJI SATEM",
+      "winnerParty": "PBB",
+      "majority": 3696,
+      "turnout": 78.04,
+      "electorate": 7391,
+      "validVotes": 5632,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "ADENAN BIN HAJI SATEM",
+          "party": "PBB",
+          "coalition": "BN",
+          "votes": 4518,
+          "lostDeposit": false
+        },
+        {
+          "name": "ABANG IBRAHIM B. ABANG OTHMAN",
+          "party": "Independent",
+          "coalition": null,
+          "votes": 822,
+          "lostDeposit": false
+        },
+        {
+          "name": "ABANG HJ. MOHD. KASSIM B. ABG. MOHD. TAHA",
+          "party": "BERSATU",
+          "coalition": null,
+          "votes": 292,
+          "lostDeposit": true
+        }
+      ],
+      "year": 1983,
+      "originalId": "P.134_N. 8",
+      "sourceSeat": "MUARA TUANG",
+      "relation": "Pre-1987 predecessor constituency",
+      "boundaryChanged": false,
+      "note": "Boundary has changed. Parent Parliamentary constituency renamed from Samarahan to Kota Samarahan",
+      "auditFlags": []
+    },
+    {
+      "code": "N. 9",
+      "name": "BATU KAWAH",
+      "state": "Sarawak",
+      "parentCode": "P.135",
+      "parentName": "PADAWAN",
+      "winner": "BN - SUPP",
+      "group": "BN",
+      "winnerCandidate": "CHONG KIUN KONG",
+      "winnerParty": "SUPP",
+      "majority": 6076,
+      "turnout": 70.55,
+      "electorate": 14520,
+      "validVotes": 9942,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "CHONG KIUN KONG",
+          "party": "SUPP",
+          "coalition": "BN",
+          "votes": 7517,
+          "lostDeposit": false
+        },
+        {
+          "name": "PETER AK NUAB",
+          "party": "Independent",
+          "coalition": null,
+          "votes": 1441,
+          "lostDeposit": false
+        },
+        {
+          "name": "ANGGA AK SORET @ JOHN LAWRENCE",
+          "party": "Independent",
+          "coalition": null,
+          "votes": 984,
+          "lostDeposit": true
+        }
+      ],
+      "year": 1983,
+      "originalId": "P.135_N. 9",
+      "sourceSeat": "BATU KAWAH",
+      "relation": "Pre-1987 predecessor constituency",
+      "boundaryChanged": true,
+      "note": "Boundary has changed Boundary has changed",
+      "auditFlags": []
+    },
+    {
+      "code": "N. 10",
+      "name": "BENGOH",
+      "state": "Sarawak",
+      "parentCode": "P.135",
+      "parentName": "PADAWAN",
+      "winner": "INDEPENDENT - KEY",
+      "group": "INDEPENDENT",
+      "winnerCandidate": "WILFRED RATA NISSOM",
+      "winnerParty": "Independent",
+      "majority": 1126,
+      "turnout": 80.43,
+      "electorate": 13108,
+      "validVotes": 10410,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "WILFRED RATA NISSOM",
+          "party": "Independent",
+          "coalition": null,
+          "votes": 5720,
+          "lostDeposit": false
+        },
+        {
+          "name": "WILLIAM TANYUH AK NUB",
+          "party": "SUPP",
+          "coalition": "BN",
+          "votes": 4594,
+          "lostDeposit": false
+        },
+        {
+          "name": "GEORGE SIRICORD",
+          "party": "Independent",
+          "coalition": null,
+          "votes": 96,
+          "lostDeposit": true
+        }
+      ],
+      "year": 1983,
+      "originalId": "P.135_N. 10",
+      "sourceSeat": "BENGOH",
+      "relation": "Pre-1987 predecessor constituency",
+      "boundaryChanged": false,
+      "note": "Boundary has changed",
+      "auditFlags": []
+    },
+    {
+      "code": "N. 11",
+      "name": "TARAT",
+      "state": "Sarawak",
+      "parentCode": "P.136",
+      "parentName": "SERIAN",
+      "winner": "BN - PBB",
+      "group": "BN",
+      "winnerCandidate": "ROBERT JACOB RIDU",
+      "winnerParty": "PBB",
+      "majority": 448,
+      "turnout": 73.69,
+      "electorate": 12153,
+      "validVotes": 8764,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "ROBERT JACOB RIDU",
+          "party": "PBB",
+          "coalition": "BN",
+          "votes": 3950,
+          "lostDeposit": false
+        },
+        {
+          "name": "RAHUN AK DABAK",
+          "party": "Independent",
+          "coalition": null,
+          "votes": 3502,
+          "lostDeposit": false
+        },
+        {
+          "name": "CHAI MOK SHIN",
+          "party": "Independent",
+          "coalition": null,
+          "votes": 633,
+          "lostDeposit": true
+        },
+        {
+          "name": "NARAYANAN SACHIDANANDAN",
+          "party": "Independent",
+          "coalition": null,
+          "votes": 574,
+          "lostDeposit": true
+        },
+        {
+          "name": "BANGIK AK KANDONG",
+          "party": "Independent",
+          "coalition": null,
+          "votes": 105,
+          "lostDeposit": true
+        }
+      ],
+      "year": 1983,
+      "originalId": "P.136_N. 11",
+      "sourceSeat": "TARAT",
+      "relation": "Pre-1987 predecessor constituency",
+      "boundaryChanged": false,
+      "note": "Boundary has changed",
+      "auditFlags": []
+    },
+    {
+      "code": "N. 12",
+      "name": "TEBAKANG",
+      "state": "Sarawak",
+      "parentCode": "P.136",
+      "parentName": "SERIAN",
+      "winner": "SNAP",
+      "group": "SNAP",
+      "winnerCandidate": "MICHAEL BEN AK PANGGI",
+      "winnerParty": "SNAP",
+      "majority": 1097,
+      "turnout": 71.47,
+      "electorate": 14163,
+      "validVotes": 9861,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "MICHAEL BEN AK PANGGI",
+          "party": "SNAP",
+          "coalition": null,
+          "votes": 4046,
+          "lostDeposit": false
+        },
+        {
+          "name": "LAINUS AK ANDREW LUAK",
+          "party": "PBDS",
+          "coalition": null,
+          "votes": 2949,
+          "lostDeposit": false
+        },
+        {
+          "name": "FREDERICK BAYOI MANGGI",
+          "party": "Independent",
+          "coalition": null,
+          "votes": 2507,
+          "lostDeposit": false
+        },
+        {
+          "name": "NELSON KUNDI NGARENG",
+          "party": "Independent",
+          "coalition": null,
+          "votes": 359,
+          "lostDeposit": true
+        }
+      ],
+      "year": 1983,
+      "originalId": "P.136_N. 12",
+      "sourceSeat": "TEBAKANG",
+      "relation": "Pre-1987 predecessor constituency",
+      "boundaryChanged": true,
+      "note": "Boundary has changed",
+      "auditFlags": []
+    },
+    {
+      "code": "N. 13",
+      "name": "SEMERA",
+      "state": "Sarawak",
+      "parentCode": "P.137",
+      "parentName": "SIMUNJAN",
+      "winner": "BN - PBB",
+      "group": "BN",
+      "winnerCandidate": "WAN WAHAB B WAN SANUSI",
+      "winnerParty": "PBB",
+      "majority": 760,
+      "turnout": 69.2,
+      "electorate": 7890,
+      "validVotes": 5333,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "WAN WAHAB B WAN SANUSI",
+          "party": "PBB",
+          "coalition": "BN",
+          "votes": 2426,
+          "lostDeposit": false
+        },
+        {
+          "name": "WAN ALKAP B. TUNAKU ESIN",
+          "party": "Independent",
+          "coalition": null,
+          "votes": 1666,
+          "lostDeposit": false
+        },
+        {
+          "name": "TAN GUEK LIANG",
+          "party": "Independent",
+          "coalition": null,
+          "votes": 1198,
+          "lostDeposit": false
+        },
+        {
+          "name": "SALLEH B ZEN",
+          "party": "Independent",
+          "coalition": null,
+          "votes": 43,
+          "lostDeposit": true
+        }
+      ],
+      "year": 1983,
+      "originalId": "P.137_N. 13",
+      "sourceSeat": "SEMERA",
+      "relation": "Pre-1987 predecessor constituency",
+      "boundaryChanged": false,
+      "note": "Boundary has changed. Parent Parliamentary constituency renamed from Simunjan to Batang Sadong",
+      "auditFlags": []
+    },
+    {
+      "code": "N. 14",
+      "name": "GEDONG",
+      "state": "Sarawak",
+      "parentCode": "P.137",
+      "parentName": "SIMUNJAN",
+      "winner": "BN - PBB",
+      "group": "BN",
+      "winnerCandidate": "TAWAN AK MASAN",
+      "winnerParty": "PBB",
+      "majority": 1464,
+      "turnout": 68.62,
+      "electorate": 6809,
+      "validVotes": 4591,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "TAWAN AK MASAN",
+          "party": "PBB",
+          "coalition": "BN",
+          "votes": 2675,
+          "lostDeposit": false
+        },
+        {
+          "name": "AHMAD B. DERAHMAN @ JARAIE B. DRAHMAN",
+          "party": "Independent",
+          "coalition": null,
+          "votes": 1211,
+          "lostDeposit": false
+        },
+        {
+          "name": "BUJANG BIN BRAHIM @ BUJANG BIN HAJI IBRAHIM",
+          "party": "Independent",
+          "coalition": null,
+          "votes": 297,
+          "lostDeposit": true
+        },
+        {
+          "name": "MATHEW AING AK NUAN",
+          "party": "Independent",
+          "coalition": null,
+          "votes": 205,
+          "lostDeposit": true
+        },
+        {
+          "name": "JUNAIDI B. SOLHASSAN",
+          "party": "Independent",
+          "coalition": null,
+          "votes": 203,
+          "lostDeposit": true
+        }
+      ],
+      "year": 1983,
+      "originalId": "P.137_N. 14",
+      "sourceSeat": "GEDONG",
+      "relation": "Pre-1987 predecessor constituency",
+      "boundaryChanged": true,
+      "note": "Boundary has changed. Parent Parliamentary constituency renamed from Simunjan to Batang Sadong",
+      "auditFlags": []
+    },
+    {
+      "code": "N. 15",
+      "name": "LINGGA",
+      "state": "Sarawak",
+      "parentCode": "P.138",
+      "parentName": "BATANG LUPAR",
+      "winner": "PBDS",
+      "group": "PBDS",
+      "winnerCandidate": "DANIEL TAJEM AK MIRI",
+      "winnerParty": "PBDS",
+      "majority": 1395,
+      "turnout": 72.7,
+      "electorate": 11275,
+      "validVotes": 8089,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "DANIEL TAJEM AK MIRI",
+          "party": "PBDS",
+          "coalition": null,
+          "votes": 4562,
+          "lostDeposit": false
+        },
+        {
+          "name": "JACOB AK. IMANG",
+          "party": "SNAP",
+          "coalition": null,
+          "votes": 3167,
+          "lostDeposit": false
+        },
+        {
+          "name": "MURSIDI @ MOHD MORSHIDI B. HAJI UMI",
+          "party": "Independent",
+          "coalition": null,
+          "votes": 122,
+          "lostDeposit": true
+        },
+        {
+          "name": "DONALD LAWAN",
+          "party": "Independent",
+          "coalition": null,
+          "votes": 122,
+          "lostDeposit": true
+        },
+        {
+          "name": "WAN AKIL B. TUANKU MAHMUD",
+          "party": "Independent",
+          "coalition": null,
+          "votes": 116,
+          "lostDeposit": true
+        }
+      ],
+      "year": 1983,
+      "originalId": "P.138_N. 15",
+      "sourceSeat": "LINGGA",
+      "relation": "Pre-1987 predecessor constituency",
+      "boundaryChanged": true,
+      "note": "Created from predecessor constituencies; see source redelineation-impact table.",
+      "auditFlags": []
+    },
+    {
+      "code": "N. 16",
+      "name": "SRI AMAN",
+      "state": "Sarawak",
+      "parentCode": "P.138",
+      "parentName": "BATANG LUPAR",
+      "winner": "BN - SUPP",
+      "group": "BN",
+      "winnerCandidate": "HOLLIS AK TINI",
+      "winnerParty": "SUPP",
+      "majority": 1440,
+      "turnout": 66.02,
+      "electorate": 13073,
+      "validVotes": 8425,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "HOLLIS AK TINI",
+          "party": "SUPP",
+          "coalition": "BN",
+          "votes": 4101,
+          "lostDeposit": false
+        },
+        {
+          "name": "NGUI PIEW SENG",
+          "party": "Independent",
+          "coalition": null,
+          "votes": 2661,
+          "lostDeposit": false
+        },
+        {
+          "name": "ABG. HJ. TAHA B. DT. ABG. HJ. ZAIN",
+          "party": "Independent",
+          "coalition": null,
+          "votes": 1527,
+          "lostDeposit": false
+        },
+        {
+          "name": "SHAMSUDDIN B. ABDULLAH",
+          "party": "Independent",
+          "coalition": null,
+          "votes": 136,
+          "lostDeposit": true
+        }
+      ],
+      "year": 1983,
+      "originalId": "P.138_N. 16",
+      "sourceSeat": "SRI AMAN",
+      "relation": "Pre-1987 predecessor constituency",
+      "boundaryChanged": true,
+      "note": "Created from predecessor constituencies; see source redelineation-impact table. Boundary has changed. DUN Sri Aman (renamed as Simanggang) has shifted from parliamentary constituency of Batang Lupar to new parliamentary constituency of Sri Aman",
+      "auditFlags": []
+    },
+    {
+      "code": "N. 17",
+      "name": "ENGKILILI",
+      "state": "Sarawak",
+      "parentCode": "P.139",
+      "parentName": "LUBOK ANTU",
+      "winner": "INDEPENDENT - ROOSTER",
+      "group": "INDEPENDENT",
+      "winnerCandidate": "SING CHO NANG",
+      "winnerParty": "Independent",
+      "majority": 418,
+      "turnout": 77.02,
+      "electorate": 6501,
+      "validVotes": 4933,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "SING CHO NANG",
+          "party": "Independent",
+          "coalition": null,
+          "votes": 1461,
+          "lostDeposit": false
+        },
+        {
+          "name": "WILSON ALLIE AK BANYIE",
+          "party": "SNAP",
+          "coalition": null,
+          "votes": 1043,
+          "lostDeposit": false
+        },
+        {
+          "name": "JONATHAN NARWIN AK. JINGGONG",
+          "party": "PBDS",
+          "coalition": null,
+          "votes": 984,
+          "lostDeposit": false
+        },
+        {
+          "name": "RICHARD TAWAN AK SEDU",
+          "party": "Independent",
+          "coalition": null,
+          "votes": 921,
+          "lostDeposit": false
+        },
+        {
+          "name": "SIMON DEMBAB AK MAJA",
+          "party": "Independent",
+          "coalition": null,
+          "votes": 495,
+          "lostDeposit": true
+        },
+        {
+          "name": "KUA SINGA HOW",
+          "party": "Independent",
+          "coalition": null,
+          "votes": 29,
+          "lostDeposit": true
+        }
+      ],
+      "year": 1983,
+      "originalId": "P.139_N. 17",
+      "sourceSeat": "ENGKILILI",
+      "relation": "Pre-1987 predecessor constituency",
+      "boundaryChanged": false,
+      "note": "",
+      "auditFlags": []
+    },
+    {
+      "code": "N. 18",
+      "name": "BATANG AIR",
+      "state": "Sarawak",
+      "parentCode": "P.139",
+      "parentName": "LUBOK ANTU",
+      "winner": "SNAP",
+      "group": "SNAP",
+      "winnerCandidate": "SYLVESTER LANGIT AK. UMING",
+      "winnerParty": "SNAP",
+      "majority": 8,
+      "turnout": 72.45,
+      "electorate": 5415,
+      "validVotes": 3843,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "SYLVESTER LANGIT AK. UMING",
+          "party": "SNAP",
+          "coalition": null,
+          "votes": 1421,
+          "lostDeposit": false
+        },
+        {
+          "name": "DAVID AK. JEMUT",
+          "party": "PBDS",
+          "coalition": null,
+          "votes": 1413,
+          "lostDeposit": false
+        },
+        {
+          "name": "BENEDICT BUJANG AK. TEMBAK",
+          "party": "Independent",
+          "coalition": null,
+          "votes": 1009,
+          "lostDeposit": false
+        }
+      ],
+      "year": 1983,
+      "originalId": "P.139_N. 18",
+      "sourceSeat": "BATANG AIR",
+      "relation": "Pre-1987 predecessor constituency",
+      "boundaryChanged": false,
+      "note": "",
+      "auditFlags": []
+    },
+    {
+      "code": "N. 19",
+      "name": "SARIBAS",
+      "state": "Sarawak",
+      "parentCode": "P.140",
+      "parentName": "BETONG",
+      "winner": "BN - PBB",
+      "group": "BN",
+      "winnerCandidate": "HAJI ZAINUDDIN BIN HAJI SATEM",
+      "winnerParty": "PBB",
+      "majority": 1226,
+      "turnout": 65.77,
+      "electorate": 10028,
+      "validVotes": 6479,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "HAJI ZAINUDDIN BIN HAJI SATEM",
+          "party": "PBB",
+          "coalition": "BN",
+          "votes": 3119,
+          "lostDeposit": false
+        },
+        {
+          "name": "MOHD. PARHI BIN HJ. BUJANG",
+          "party": "Independent",
+          "coalition": null,
+          "votes": 1893,
+          "lostDeposit": false
+        },
+        {
+          "name": "ABG. MADZHI BIN ABG. HJ. DAHLAN",
+          "party": "Independent",
+          "coalition": null,
+          "votes": 1467,
+          "lostDeposit": false
+        }
+      ],
+      "year": 1983,
+      "originalId": "P.140_N. 19",
+      "sourceSeat": "SARIBAS",
+      "relation": "Pre-1987 predecessor constituency",
+      "boundaryChanged": true,
+      "note": "Created from predecessor constituencies; see source redelineation-impact table.",
+      "auditFlags": []
+    },
+    {
+      "code": "N. 20",
+      "name": "LAYAR",
+      "state": "Sarawak",
+      "parentCode": "P.140",
+      "parentName": "BETONG",
+      "winner": "BN - PBB",
+      "group": "BN",
+      "winnerCandidate": "ALFRED JABU ANAK NUMPANG",
+      "winnerParty": "PBB",
+      "majority": 3727,
+      "turnout": 71.65,
+      "electorate": 9009,
+      "validVotes": 6379,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "ALFRED JABU ANAK NUMPANG",
+          "party": "PBB",
+          "coalition": "BN",
+          "votes": 5053,
+          "lostDeposit": false
+        },
+        {
+          "name": "RAZALI B .SABANG @ MOHAMAED RAZALI",
+          "party": "Independent",
+          "coalition": null,
+          "votes": 1326,
+          "lostDeposit": false
+        }
+      ],
+      "year": 1983,
+      "originalId": "P.140_N. 20",
+      "sourceSeat": "LAYAR",
+      "relation": "Pre-1987 predecessor constituency",
+      "boundaryChanged": false,
+      "note": "Boundary has changed",
+      "auditFlags": []
+    },
+    {
+      "code": "N. 21",
+      "name": "KALAKA",
+      "state": "Sarawak",
+      "parentCode": "P.141",
+      "parentName": "SARATOK",
+      "winner": "BN - PBB",
+      "group": "BN",
+      "winnerCandidate": "WAN YUSOF BIN TUN DATUK PATINGGI TUANKU HJ. BUJANG",
+      "winnerParty": "PBB",
+      "majority": 2773,
+      "turnout": 77.33,
+      "electorate": 8222,
+      "validVotes": 6221,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "WAN YUSOF BIN TUN DATUK PATINGGI TUANKU HJ. BUJANG",
+          "party": "PBB",
+          "coalition": "BN",
+          "votes": 3828,
+          "lostDeposit": false
+        },
+        {
+          "name": "MOHD. RAMLI BIN HJ OMAR",
+          "party": "Independent",
+          "coalition": null,
+          "votes": 1055,
+          "lostDeposit": false
+        },
+        {
+          "name": "JONG NAM HIN",
+          "party": "Independent",
+          "coalition": null,
+          "votes": 690,
+          "lostDeposit": true
+        },
+        {
+          "name": "JONG TAHI BEE",
+          "party": "Independent",
+          "coalition": null,
+          "votes": 528,
+          "lostDeposit": true
+        },
+        {
+          "name": "OTHMAN BIN KAWI",
+          "party": "Independent",
+          "coalition": null,
+          "votes": 120,
+          "lostDeposit": true
+        }
+      ],
+      "year": 1983,
+      "originalId": "P.141_N. 21",
+      "sourceSeat": "KALAKA",
+      "relation": "Pre-1987 predecessor constituency",
+      "boundaryChanged": false,
+      "note": "Boundary has changed",
+      "auditFlags": []
+    },
+    {
+      "code": "N. 22",
+      "name": "KRIAN",
+      "state": "Sarawak",
+      "parentCode": "P.141",
+      "parentName": "SARATOK",
+      "winner": "PBDS",
+      "group": "PBDS",
+      "winnerCandidate": "LANGGU AK. SAGA @ EDMUND",
+      "winnerParty": "PBDS",
+      "majority": 445,
+      "turnout": 75.35,
+      "electorate": 8249,
+      "validVotes": 6139,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "LANGGU AK. SAGA @ EDMUND",
+          "party": "PBDS",
+          "coalition": null,
+          "votes": 2752,
+          "lostDeposit": false
+        },
+        {
+          "name": "DATUK PETER TINGGOM AK KAMARAU",
+          "party": "SNAP",
+          "coalition": null,
+          "votes": 2307,
+          "lostDeposit": false
+        },
+        {
+          "name": "JOHN ANTAU AK LINGGANG",
+          "party": "Independent",
+          "coalition": null,
+          "votes": 853,
+          "lostDeposit": false
+        },
+        {
+          "name": "ANDAU AK JAPAR",
+          "party": "Independent",
+          "coalition": null,
+          "votes": 162,
+          "lostDeposit": true
+        },
+        {
+          "name": "SOLOMON BUYONG AK IGOH",
+          "party": "Independent",
+          "coalition": null,
+          "votes": 65,
+          "lostDeposit": true
+        }
+      ],
+      "year": 1983,
+      "originalId": "P.141_N. 22",
+      "sourceSeat": "KRIAN",
+      "relation": "Pre-1987 predecessor constituency",
+      "boundaryChanged": false,
+      "note": "Boundary has changed",
+      "auditFlags": []
+    },
+    {
+      "code": "N. 23",
+      "name": "KUALA RAJANG",
+      "state": "Sarawak",
+      "parentCode": "P.142",
+      "parentName": "PALOH",
+      "winner": "BN - PBB",
+      "group": "BN",
+      "winnerCandidate": "SA'AIDI B. OLIA",
+      "winnerParty": "PBB",
+      "majority": 1455,
+      "turnout": 79.45,
+      "electorate": 6563,
+      "validVotes": 5155,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "SA'AIDI B. OLIA",
+          "party": "PBB",
+          "coalition": "BN",
+          "votes": 3305,
+          "lostDeposit": false
+        },
+        {
+          "name": "LAMASUDIN BIN SALLEH @ DR UDIE BIN SALLEH",
+          "party": "Independent",
+          "coalition": null,
+          "votes": 1850,
+          "lostDeposit": false
+        }
+      ],
+      "year": 1983,
+      "originalId": "P.142_N. 23",
+      "sourceSeat": "KUALA RAJANG",
+      "relation": "Pre-1987 predecessor constituency",
+      "boundaryChanged": true,
+      "note": "Parent Parliamentary constituency renamed from Paloh to Kuala Rajang",
+      "auditFlags": []
+    },
+    {
+      "code": "N. 24",
+      "name": "MATU - DARO",
+      "state": "Sarawak",
+      "parentCode": "P.142",
+      "parentName": "PALOH",
+      "winner": "BN - PBB",
+      "group": "BN",
+      "winnerCandidate": "WAHAB HJ. DOLLAH",
+      "winnerParty": "PBB",
+      "majority": null,
+      "turnout": null,
+      "electorate": 11109,
+      "validVotes": null,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "WAHAB HJ. DOLLAH",
+          "party": "PBB",
+          "coalition": "BN",
+          "votes": null,
+          "lostDeposit": false
+        }
+      ],
+      "year": 1983,
+      "originalId": "P.142_N. 24",
+      "sourceSeat": "MATU - DARO",
+      "relation": "Pre-1987 predecessor constituency",
+      "boundaryChanged": true,
+      "note": "Created from predecessor constituencies; see source redelineation-impact table.",
+      "auditFlags": []
+    },
+    {
+      "code": "N. 25",
+      "name": "REPOK",
+      "state": "Sarawak",
+      "parentCode": "P.143",
+      "parentName": "SARIKEI",
+      "winner": "BN - SUPP",
+      "group": "BN",
+      "winnerCandidate": "TENG LUNG CHI",
+      "winnerParty": "SUPP",
+      "majority": 726,
+      "turnout": 79.92,
+      "electorate": 13712,
+      "validVotes": 10856,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "TENG LUNG CHI",
+          "party": "SUPP",
+          "coalition": "BN",
+          "votes": 5791,
+          "lostDeposit": false
+        },
+        {
+          "name": "CHONG SIEW CHIANG",
+          "party": "DAP",
+          "coalition": null,
+          "votes": 5065,
+          "lostDeposit": false
+        }
+      ],
+      "year": 1983,
+      "originalId": "P.143_N. 25",
+      "sourceSeat": "REPOK",
+      "relation": "Pre-1987 predecessor constituency",
+      "boundaryChanged": false,
+      "note": "Boundary has changed",
+      "auditFlags": []
+    },
+    {
+      "code": "N. 26",
+      "name": "MERADONG",
+      "state": "Sarawak",
+      "parentCode": "P.143",
+      "parentName": "SARIKEI",
+      "winner": "BN - SUPP",
+      "group": "BN",
+      "winnerCandidate": "HII KING HIONG",
+      "winnerParty": "SUPP",
+      "majority": 897,
+      "turnout": 77.82,
+      "electorate": 11748,
+      "validVotes": 9046,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "HII KING HIONG",
+          "party": "SUPP",
+          "coalition": "BN",
+          "votes": 3857,
+          "lostDeposit": false
+        },
+        {
+          "name": "JOSEPH SALANG AK. GANDUM",
+          "party": "Independent",
+          "coalition": null,
+          "votes": 2960,
+          "lostDeposit": false
+        },
+        {
+          "name": "TING YII HIEP",
+          "party": "DAP",
+          "coalition": null,
+          "votes": 2095,
+          "lostDeposit": false
+        },
+        {
+          "name": "WAN ZAINALABIDIN BIN WAN KASSIM",
+          "party": "Independent",
+          "coalition": null,
+          "votes": 101,
+          "lostDeposit": true
+        },
+        {
+          "name": "TEO SIANG HAI",
+          "party": "Independent",
+          "coalition": null,
+          "votes": 33,
+          "lostDeposit": true
+        }
+      ],
+      "year": 1983,
+      "originalId": "P.143_N. 26",
+      "sourceSeat": "MERADONG",
+      "relation": "Pre-1987 predecessor constituency",
+      "boundaryChanged": true,
+      "note": "Created from predecessor constituencies; see source redelineation-impact table.",
+      "auditFlags": []
+    },
+    {
+      "code": "N. 27",
+      "name": "MALING",
+      "state": "Sarawak",
+      "parentCode": "P.144",
+      "parentName": "SIBU",
+      "winner": "BN - SUPP",
+      "group": "BN",
+      "winnerCandidate": "WONG SOON KAI",
+      "winnerParty": "SUPP",
+      "majority": 16220,
+      "turnout": 78.94,
+      "electorate": 34853,
+      "validVotes": 27386,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "WONG SOON KAI",
+          "party": "SUPP",
+          "coalition": "BN",
+          "votes": 21803,
+          "lostDeposit": false
+        },
+        {
+          "name": "LING SIE MING",
+          "party": "DAP",
+          "coalition": null,
+          "votes": 5583,
+          "lostDeposit": false
+        }
+      ],
+      "year": 1983,
+      "originalId": "P.144_N. 27",
+      "sourceSeat": "MALING",
+      "relation": "Pre-1987 predecessor constituency",
+      "boundaryChanged": true,
+      "note": "Boundary has changed. DUN Maling (renamed as Bukit Assek) shifted from Parent Parliamentary constituency of Sibu to Lanang",
+      "auditFlags": []
+    },
+    {
+      "code": "N. 28",
+      "name": "SEDUAN",
+      "state": "Sarawak",
+      "parentCode": "P.144",
+      "parentName": "SIBU",
+      "winner": "BN - SUPP",
+      "group": "BN",
+      "winnerCandidate": "TING ING MIENG",
+      "winnerParty": "SUPP",
+      "majority": 5558,
+      "turnout": 73.98,
+      "electorate": 12953,
+      "validVotes": 9508,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "TING ING MIENG",
+          "party": "SUPP",
+          "coalition": "BN",
+          "votes": 7445,
+          "lostDeposit": false
+        },
+        {
+          "name": "WONG SIE LENG",
+          "party": "Independent",
+          "coalition": null,
+          "votes": 1887,
+          "lostDeposit": false
+        },
+        {
+          "name": "MOHD. SYAIFUDDIN SUYONG BIN ABDULLAH @ VERO WELLS SUYONG",
+          "party": "Independent",
+          "coalition": null,
+          "votes": 176,
+          "lostDeposit": true
+        }
+      ],
+      "year": 1983,
+      "originalId": "P.144_N. 28",
+      "sourceSeat": "SEDUAN",
+      "relation": "Pre-1987 predecessor constituency",
+      "boundaryChanged": false,
+      "note": "Boundary has changed",
+      "auditFlags": []
+    },
+    {
+      "code": "N. 29",
+      "name": "IGAN",
+      "state": "Sarawak",
+      "parentCode": "P.145",
+      "parentName": "RAJANG",
+      "winner": "BN - SUPP",
+      "group": "BN",
+      "winnerCandidate": "TIONG CHIONG CHU",
+      "winnerParty": "SUPP",
+      "majority": 1886,
+      "turnout": 62.58,
+      "electorate": 7341,
+      "validVotes": 4504,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "TIONG CHIONG CHU",
+          "party": "SUPP",
+          "coalition": "BN",
+          "votes": 2813,
+          "lostDeposit": false
+        },
+        {
+          "name": "LINUS AK. LEMBANG",
+          "party": "Independent",
+          "coalition": null,
+          "votes": 927,
+          "lostDeposit": false
+        },
+        {
+          "name": "NEO AK SENEN",
+          "party": "Independent",
+          "coalition": null,
+          "votes": 399,
+          "lostDeposit": true
+        },
+        {
+          "name": "BONIFACE JUBILEE B. GENAM",
+          "party": "Independent",
+          "coalition": null,
+          "votes": 365,
+          "lostDeposit": true
+        }
+      ],
+      "year": 1983,
+      "originalId": "P.145_N. 29",
+      "sourceSeat": "IGAN",
+      "relation": "Pre-1987 predecessor constituency",
+      "boundaryChanged": true,
+      "note": "Boundary has changed. There is contesting views whether Rajang is now renamed as Sibu or not",
+      "auditFlags": []
+    },
+    {
+      "code": "N. 30",
+      "name": "DUDONG",
+      "state": "Sarawak",
+      "parentCode": "P.145",
+      "parentName": "RAJANG",
+      "winner": "INDEPENDENT - CANDLE",
+      "group": "INDEPENDENT",
+      "winnerCandidate": "WILFRED KIROH AK JERAM",
+      "winnerParty": "Independent",
+      "majority": 175,
+      "turnout": 71.56,
+      "electorate": 11269,
+      "validVotes": 7952,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "WILFRED KIROH AK JERAM",
+          "party": "Independent",
+          "coalition": null,
+          "votes": 2870,
+          "lostDeposit": false
+        },
+        {
+          "name": "JOSEPH TAN CHOK TIONG @ JOSEPH CHOCK CHUNG TANG",
+          "party": "SNAP",
+          "coalition": null,
+          "votes": 2695,
+          "lostDeposit": false
+        },
+        {
+          "name": "SABANG AK. LAMBONG @ RAYMOND",
+          "party": "PBDS",
+          "coalition": null,
+          "votes": 2387,
+          "lostDeposit": false
+        }
+      ],
+      "year": 1983,
+      "originalId": "P.145_N. 30",
+      "sourceSeat": "DUDONG",
+      "relation": "Pre-1987 predecessor constituency",
+      "boundaryChanged": false,
+      "note": "Boundary has changed. There is contesting views whether Rajang is now renamed as Sibu or not",
+      "auditFlags": []
+    },
+    {
+      "code": "N. 31",
+      "name": "BALINGIAN",
+      "state": "Sarawak",
+      "parentCode": "P.146",
+      "parentName": "MUKAH",
+      "winner": "BN - PBB",
+      "group": "BN",
+      "winnerCandidate": "WAN HABIB SYED MAHMUD",
+      "winnerParty": "PBB",
+      "majority": 2666,
+      "turnout": 62.18,
+      "electorate": 10409,
+      "validVotes": 6265,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "WAN HABIB SYED MAHMUD",
+          "party": "PBB",
+          "coalition": "BN",
+          "votes": 3777,
+          "lostDeposit": false
+        },
+        {
+          "name": "ENGGAI AK ANTASIN",
+          "party": "Independent",
+          "coalition": null,
+          "votes": 1111,
+          "lostDeposit": false
+        },
+        {
+          "name": "WONG SING HONG @ JANGGAU",
+          "party": "DAP",
+          "coalition": null,
+          "votes": 737,
+          "lostDeposit": true
+        },
+        {
+          "name": "AWANG MORSIDI BIN AWANG BUYU",
+          "party": "Independent",
+          "coalition": null,
+          "votes": 640,
+          "lostDeposit": true
+        }
+      ],
+      "year": 1983,
+      "originalId": "P.146_N. 31",
+      "sourceSeat": "BALINGIAN",
+      "relation": "Pre-1987 predecessor constituency",
+      "boundaryChanged": true,
+      "note": "Boundary has changed Boundary has changed",
+      "auditFlags": []
+    },
+    {
+      "code": "N. 32",
+      "name": "OYA",
+      "state": "Sarawak",
+      "parentCode": "P.146",
+      "parentName": "MUKAH",
+      "winner": "BN - PBB",
+      "group": "BN",
+      "winnerCandidate": "HAJI SALLEH JAFARUDDIN",
+      "winnerParty": "PBB",
+      "majority": null,
+      "turnout": null,
+      "electorate": 8090,
+      "validVotes": null,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "HAJI SALLEH JAFARUDDIN",
+          "party": "PBB",
+          "coalition": "BN",
+          "votes": null,
+          "lostDeposit": false
+        }
+      ],
+      "year": 1983,
+      "originalId": "P.146_N. 32",
+      "sourceSeat": "OYA",
+      "relation": "Pre-1987 predecessor constituency",
+      "boundaryChanged": true,
+      "note": "Boundary has changed",
+      "auditFlags": []
+    },
+    {
+      "code": "N. 33",
+      "name": "PAKAN",
+      "state": "Sarawak",
+      "parentCode": "P.147",
+      "parentName": "JULAU",
+      "winner": "PBDS",
+      "group": "PBDS",
+      "winnerCandidate": "JAWIE WILSON MASING",
+      "winnerParty": "PBDS",
+      "majority": 261,
+      "turnout": 76.84,
+      "electorate": 5328,
+      "validVotes": 4021,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "JAWIE WILSON MASING",
+          "party": "PBDS",
+          "coalition": null,
+          "votes": 2040,
+          "lostDeposit": false
+        },
+        {
+          "name": "WILLIAM IKON",
+          "party": "SNAP",
+          "coalition": null,
+          "votes": 1779,
+          "lostDeposit": false
+        },
+        {
+          "name": "KASA AK. JINGGA",
+          "party": "Independent",
+          "coalition": null,
+          "votes": 202,
+          "lostDeposit": true
+        }
+      ],
+      "year": 1983,
+      "originalId": "P.147_N. 33",
+      "sourceSeat": "PAKAN",
+      "relation": "Pre-1987 predecessor constituency",
+      "boundaryChanged": false,
+      "note": "Boundary has changed",
+      "auditFlags": []
+    },
+    {
+      "code": "N. 34",
+      "name": "MELUAN",
+      "state": "Sarawak",
+      "parentCode": "P.147",
+      "parentName": "JULAU",
+      "winner": "SNAP",
+      "group": "SNAP",
+      "winnerCandidate": "GEMAN AK. ITAM",
+      "winnerParty": "SNAP",
+      "majority": 11,
+      "turnout": 73.06,
+      "electorate": 5802,
+      "validVotes": 4145,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "GEMAN AK. ITAM",
+          "party": "SNAP",
+          "coalition": null,
+          "votes": 1977,
+          "lostDeposit": false
+        },
+        {
+          "name": "AMBROSE GRAMONG AK. JELIAN",
+          "party": "PBDS",
+          "coalition": null,
+          "votes": 1966,
+          "lostDeposit": false
+        },
+        {
+          "name": "BRAYAN ANAK JALANG",
+          "party": "Independent",
+          "coalition": null,
+          "votes": 105,
+          "lostDeposit": true
+        },
+        {
+          "name": "ENGTINGI AK. MANGGOI",
+          "party": "Independent",
+          "coalition": null,
+          "votes": 97,
+          "lostDeposit": true
+        }
+      ],
+      "year": 1983,
+      "originalId": "P.147_N. 34",
+      "sourceSeat": "MELUAN",
+      "relation": "Pre-1987 predecessor constituency",
+      "boundaryChanged": false,
+      "note": "",
+      "auditFlags": []
+    },
+    {
+      "code": "N. 35",
+      "name": "MACHAN",
+      "state": "Sarawak",
+      "parentCode": "P.148",
+      "parentName": "KANOWIT",
+      "winner": "PBDS",
+      "group": "PBDS",
+      "winnerCandidate": "GRAMONG JUNA",
+      "winnerParty": "PBDS",
+      "majority": 883,
+      "turnout": 76.73,
+      "electorate": 6863,
+      "validVotes": 5233,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "GRAMONG JUNA",
+          "party": "PBDS",
+          "coalition": null,
+          "votes": 3017,
+          "lostDeposit": false
+        },
+        {
+          "name": "STEPHEN JINGGUT AK AJUB",
+          "party": "SNAP",
+          "coalition": null,
+          "votes": 2134,
+          "lostDeposit": false
+        },
+        {
+          "name": "BARTHOLOMEV AJI AK LANYAU",
+          "party": "Independent",
+          "coalition": null,
+          "votes": 82,
+          "lostDeposit": true
+        }
+      ],
+      "year": 1983,
+      "originalId": "P.148_N. 35",
+      "sourceSeat": "MACHAN",
+      "relation": "Pre-1987 predecessor constituency",
+      "boundaryChanged": false,
+      "note": "Boundary has changed",
+      "auditFlags": []
+    },
+    {
+      "code": "N. 36",
+      "name": "NGEMAH",
+      "state": "Sarawak",
+      "parentCode": "P.148",
+      "parentName": "KANOWIT",
+      "winner": "PBDS",
+      "group": "PBDS",
+      "winnerCandidate": "JOSEPH AK. KUDI",
+      "winnerParty": "PBDS",
+      "majority": 480,
+      "turnout": 71.22,
+      "electorate": 6144,
+      "validVotes": 4276,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "JOSEPH AK. KUDI",
+          "party": "PBDS",
+          "coalition": null,
+          "votes": 1948,
+          "lostDeposit": false
+        },
+        {
+          "name": "THOMAS BABAI AK. LIAS",
+          "party": "SNAP",
+          "coalition": null,
+          "votes": 1468,
+          "lostDeposit": false
+        },
+        {
+          "name": "JOSEPH UNTING AK UMANG",
+          "party": "Independent",
+          "coalition": null,
+          "votes": 860,
+          "lostDeposit": false
+        }
+      ],
+      "year": 1983,
+      "originalId": "P.148_N. 36",
+      "sourceSeat": "NGEMAH",
+      "relation": "Pre-1987 predecessor constituency",
+      "boundaryChanged": false,
+      "note": "Boundary has changed",
+      "auditFlags": []
+    },
+    {
+      "code": "N. 37",
+      "name": "KATIBAS",
+      "state": "Sarawak",
+      "parentCode": "P.149",
+      "parentName": "KAPIT",
+      "winner": "BN - PBB",
+      "group": "BN",
+      "winnerCandidate": "AMBROSE BLIKAU AK. ENTURAN",
+      "winnerParty": "PBB",
+      "majority": 519,
+      "turnout": 64.52,
+      "electorate": 7142,
+      "validVotes": 4467,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "AMBROSE BLIKAU AK. ENTURAN",
+          "party": "PBB",
+          "coalition": "BN",
+          "votes": 2155,
+          "lostDeposit": false
+        },
+        {
+          "name": "BALENG AK JINGIN",
+          "party": "Independent",
+          "coalition": null,
+          "votes": 1636,
+          "lostDeposit": false
+        },
+        {
+          "name": "TOH TZE BIN @ TOH TZE HUA",
+          "party": "Independent",
+          "coalition": null,
+          "votes": 460,
+          "lostDeposit": true
+        },
+        {
+          "name": "TAWAI AK LALANG",
+          "party": "Independent",
+          "coalition": null,
+          "votes": 216,
+          "lostDeposit": true
+        }
+      ],
+      "year": 1983,
+      "originalId": "P.149_N. 37",
+      "sourceSeat": "KATIBAS",
+      "relation": "Pre-1987 predecessor constituency",
+      "boundaryChanged": false,
+      "note": "",
+      "auditFlags": []
+    },
+    {
+      "code": "N. 38",
+      "name": "PELAGUS",
+      "state": "Sarawak",
+      "parentCode": "P.149",
+      "parentName": "KAPIT",
+      "winner": "SNAP",
+      "group": "SNAP",
+      "winnerCandidate": "NUENG AK KUDI",
+      "winnerParty": "SNAP",
+      "majority": 569,
+      "turnout": 67.83,
+      "electorate": 7609,
+      "validVotes": 5018,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "NUENG AK KUDI",
+          "party": "SNAP",
+          "coalition": null,
+          "votes": 2567,
+          "lostDeposit": false
+        },
+        {
+          "name": "JONATHAN SABAI AK. AJING",
+          "party": "PBDS",
+          "coalition": null,
+          "votes": 1998,
+          "lostDeposit": false
+        },
+        {
+          "name": "LAWRENCE AK BALING",
+          "party": "Independent",
+          "coalition": null,
+          "votes": 453,
+          "lostDeposit": true
+        }
+      ],
+      "year": 1983,
+      "originalId": "P.149_N. 38",
+      "sourceSeat": "PELAGUS",
+      "relation": "Pre-1987 predecessor constituency",
+      "boundaryChanged": false,
+      "note": "",
+      "auditFlags": []
+    },
+    {
+      "code": "N. 39",
+      "name": "BALEH",
+      "state": "Sarawak",
+      "parentCode": "P.150",
+      "parentName": "ULU RAJANG",
+      "winner": "PBDS",
+      "group": "PBDS",
+      "winnerCandidate": "JAMES JEMOT AK. MASENG",
+      "winnerParty": "PBDS",
+      "majority": 1071,
+      "turnout": 71.86,
+      "electorate": 8053,
+      "validVotes": 5663,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "JAMES JEMOT AK. MASENG",
+          "party": "PBDS",
+          "coalition": null,
+          "votes": 2717,
+          "lostDeposit": false
+        },
+        {
+          "name": "PETER GANI AK KIAI",
+          "party": "SNAP",
+          "coalition": null,
+          "votes": 1646,
+          "lostDeposit": false
+        },
+        {
+          "name": "JOSEPH AK JENGGOT",
+          "party": "Independent",
+          "coalition": null,
+          "votes": 1300,
+          "lostDeposit": false
+        }
+      ],
+      "year": 1983,
+      "originalId": "P.150_N. 39",
+      "sourceSeat": "BALEH",
+      "relation": "Pre-1987 predecessor constituency",
+      "boundaryChanged": false,
+      "note": "Parent Parliamentary constituency renamed from Ulu Rajang to Hulu Rajang",
+      "auditFlags": []
+    },
+    {
+      "code": "N. 40",
+      "name": "BELAGA",
+      "state": "Sarawak",
+      "parentCode": "P.150",
+      "parentName": "ULU RAJANG",
+      "winner": "BN - PBB",
+      "group": "BN",
+      "winnerCandidate": "TAJANG LAING",
+      "winnerParty": "PBB",
+      "majority": 639,
+      "turnout": 78.27,
+      "electorate": 4897,
+      "validVotes": 3736,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "TAJANG LAING",
+          "party": "PBB",
+          "coalition": "BN",
+          "votes": 1900,
+          "lostDeposit": false
+        },
+        {
+          "name": "NYIPA KILAH @ NYIPA BATOK",
+          "party": "Independent",
+          "coalition": null,
+          "votes": 1261,
+          "lostDeposit": false
+        },
+        {
+          "name": "STANLEY AJANG BATOK",
+          "party": "Independent",
+          "coalition": null,
+          "votes": 575,
+          "lostDeposit": false
+        }
+      ],
+      "year": 1983,
+      "originalId": "P.150_N. 40",
+      "sourceSeat": "BELAGA",
+      "relation": "Pre-1987 predecessor constituency",
+      "boundaryChanged": false,
+      "note": "Parent Parliamentary constituency renamed from Ulu Rajang to Hulu Rajang",
+      "auditFlags": []
+    },
+    {
+      "code": "N. 41",
+      "name": "TATAU",
+      "state": "Sarawak",
+      "parentCode": "P.151",
+      "parentName": "BINTULU",
+      "winner": "INDEPENDENT - OIL PALM",
+      "group": "INDEPENDENT",
+      "winnerCandidate": "BOLHASSAN BIN KAMBAR",
+      "winnerParty": "Independent",
+      "majority": 354,
+      "turnout": 70.08,
+      "electorate": 6851,
+      "validVotes": 4705,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "BOLHASSAN BIN KAMBAR",
+          "party": "Independent",
+          "coalition": null,
+          "votes": 2342,
+          "lostDeposit": false
+        },
+        {
+          "name": "TING LING KIEW",
+          "party": "SNAP",
+          "coalition": null,
+          "votes": 1988,
+          "lostDeposit": false
+        },
+        {
+          "name": "MOHAMAD JULAIHI BIN HAJI MOHAMAD HANAFFIE",
+          "party": "Independent",
+          "coalition": null,
+          "votes": 375,
+          "lostDeposit": true
+        }
+      ],
+      "year": 1983,
+      "originalId": "P.151_N. 41",
+      "sourceSeat": "TATAU",
+      "relation": "Pre-1987 predecessor constituency",
+      "boundaryChanged": true,
+      "note": "Boundary has changed. DUN Tatau (renamed as Kakus) shifted from parent parliamentary constituency of Bintulu to new parliamentary constituency of Selangau",
+      "auditFlags": []
+    },
+    {
+      "code": "N. 42",
+      "name": "KEMENA",
+      "state": "Sarawak",
+      "parentCode": "P.151",
+      "parentName": "BINTULU",
+      "winner": "BN - PBB",
+      "group": "BN",
+      "winnerCandidate": "DATUK CELESTINE UJANG ANAK JILAN",
+      "winnerParty": "PBB",
+      "majority": 3777,
+      "turnout": 66.89,
+      "electorate": 15629,
+      "validVotes": 10165,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "DATUK CELESTINE UJANG ANAK JILAN",
+          "party": "PBB",
+          "coalition": "BN",
+          "votes": 6703,
+          "lostDeposit": false
+        },
+        {
+          "name": "PHILIP CHAN HWA TAT",
+          "party": "DAP",
+          "coalition": null,
+          "votes": 2926,
+          "lostDeposit": false
+        },
+        {
+          "name": "MOHAMAD BIN NAWI",
+          "party": "Independent",
+          "coalition": null,
+          "votes": 536,
+          "lostDeposit": true
+        }
+      ],
+      "year": 1983,
+      "originalId": "P.151_N. 42",
+      "sourceSeat": "KEMENA",
+      "relation": "Pre-1987 predecessor constituency",
+      "boundaryChanged": true,
+      "note": "Boundary has changed Boundary has changed Created from predecessor constituencies; see source redelineation-impact table.",
+      "auditFlags": []
+    },
+    {
+      "code": "N. 43",
+      "name": "SUBIS",
+      "state": "Sarawak",
+      "parentCode": "P.152",
+      "parentName": "LAMBIR",
+      "winner": "BN - PBB",
+      "group": "BN",
+      "winnerCandidate": "USOP BIN WAHAB",
+      "winnerParty": "PBB",
+      "majority": 1668,
+      "turnout": 58.62,
+      "electorate": 17111,
+      "validVotes": 9778,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "USOP BIN WAHAB",
+          "party": "PBB",
+          "coalition": "BN",
+          "votes": 5605,
+          "lostDeposit": false
+        },
+        {
+          "name": "DANSON MILAI AK UNTING",
+          "party": "Independent",
+          "coalition": null,
+          "votes": 3937,
+          "lostDeposit": false
+        },
+        {
+          "name": "JONATHAN SAONG AK MAMAT",
+          "party": "Independent",
+          "coalition": null,
+          "votes": 236,
+          "lostDeposit": true
+        }
+      ],
+      "year": 1983,
+      "originalId": "P.152_N. 43",
+      "sourceSeat": "SUBIS",
+      "relation": "Pre-1987 predecessor constituency",
+      "boundaryChanged": true,
+      "note": "Boundary has changed Boundary has changed Created from predecessor constituencies; see source redelineation-impact table.",
+      "auditFlags": []
+    },
+    {
+      "code": "N. 44",
+      "name": "MIRI",
+      "state": "Sarawak",
+      "parentCode": "P.152",
+      "parentName": "LAMBIR",
+      "winner": "BN - SUPP",
+      "group": "BN",
+      "winnerCandidate": "DR GEORGE TAN",
+      "winnerParty": "SUPP",
+      "majority": null,
+      "turnout": null,
+      "electorate": 27113,
+      "validVotes": null,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "DR GEORGE TAN",
+          "party": "SUPP",
+          "coalition": "BN",
+          "votes": null,
+          "lostDeposit": false
+        }
+      ],
+      "year": 1983,
+      "originalId": "P.152_N. 44",
+      "sourceSeat": "MIRI",
+      "relation": "Pre-1987 predecessor constituency",
+      "boundaryChanged": true,
+      "note": "Boundary has changed. Parent Parliamentary constituency of Lambir renamed to Miri",
+      "auditFlags": []
+    },
+    {
+      "code": "N. 45",
+      "name": "MARUDI",
+      "state": "Sarawak",
+      "parentCode": "P.153",
+      "parentName": "BARAM",
+      "winner": "SNAP",
+      "group": "SNAP",
+      "winnerCandidate": "EDWARD JELI AK. BLAYONG",
+      "winnerParty": "SNAP",
+      "majority": 849,
+      "turnout": 64.77,
+      "electorate": 11158,
+      "validVotes": 7077,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "EDWARD JELI AK. BLAYONG",
+          "party": "SNAP",
+          "coalition": null,
+          "votes": 3963,
+          "lostDeposit": false
+        },
+        {
+          "name": "PATRICK SIBAT AK SUJANG",
+          "party": "PBDS",
+          "coalition": null,
+          "votes": 3114,
+          "lostDeposit": false
+        }
+      ],
+      "year": 1983,
+      "originalId": "P.153_N. 45",
+      "sourceSeat": "MARUDI",
+      "relation": "Pre-1987 predecessor constituency",
+      "boundaryChanged": false,
+      "note": "Boundary has changed",
+      "auditFlags": []
+    },
+    {
+      "code": "N. 46",
+      "name": "TELANG USAN",
+      "state": "Sarawak",
+      "parentCode": "P.153",
+      "parentName": "BARAM",
+      "winner": "SNAP",
+      "group": "SNAP",
+      "winnerCandidate": "BALAN SELING",
+      "winnerParty": "SNAP",
+      "majority": 581,
+      "turnout": 65.59,
+      "electorate": 8444,
+      "validVotes": 5457,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "BALAN SELING",
+          "party": "SNAP",
+          "coalition": null,
+          "votes": 3019,
+          "lostDeposit": false
+        },
+        {
+          "name": "KEBING WAN",
+          "party": "Independent",
+          "coalition": null,
+          "votes": 2438,
+          "lostDeposit": false
+        }
+      ],
+      "year": 1983,
+      "originalId": "P.153_N. 46",
+      "sourceSeat": "TELANG USAN",
+      "relation": "Pre-1987 predecessor constituency",
+      "boundaryChanged": false,
+      "note": "Boundary has changed",
+      "auditFlags": []
+    },
+    {
+      "code": "N. 47",
+      "name": "LIMBANG",
+      "state": "Sarawak",
+      "parentCode": "P.154",
+      "parentName": "BUKIT MAS",
+      "winner": "SNAP",
+      "group": "SNAP",
+      "winnerCandidate": "DATUK JAMES WONG KIM MIN",
+      "winnerParty": "SNAP",
+      "majority": 454,
+      "turnout": 74.26,
+      "electorate": 11331,
+      "validVotes": 8311,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "DATUK JAMES WONG KIM MIN",
+          "party": "SNAP",
+          "coalition": null,
+          "votes": 3399,
+          "lostDeposit": false
+        },
+        {
+          "name": "MOHAMED BIN HAJI ABU BAKAR",
+          "party": "Independent",
+          "coalition": null,
+          "votes": 2945,
+          "lostDeposit": false
+        },
+        {
+          "name": "CHRISTOPHER SAWAN AK. JIRAM",
+          "party": "PBDS",
+          "coalition": null,
+          "votes": 1865,
+          "lostDeposit": false
+        },
+        {
+          "name": "ANG EK MENG",
+          "party": "Independent",
+          "coalition": null,
+          "votes": 102,
+          "lostDeposit": true
+        }
+      ],
+      "year": 1983,
+      "originalId": "P.154_N. 47",
+      "sourceSeat": "LIMBANG",
+      "relation": "Pre-1987 predecessor constituency",
+      "boundaryChanged": false,
+      "note": "Boundary has changed Boundary has changed",
+      "auditFlags": []
+    },
+    {
+      "code": "N. 48",
+      "name": "LAWAS",
+      "state": "Sarawak",
+      "parentCode": "P.154",
+      "parentName": "BUKIT MAS",
+      "winner": "BN - PBB",
+      "group": "BN",
+      "winnerCandidate": "DATUK HAJI NOOR BIN HAJI TAHIR",
+      "winnerParty": "PBB",
+      "majority": 2210,
+      "turnout": 75.99,
+      "electorate": 8326,
+      "validVotes": 6178,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "DATUK HAJI NOOR BIN HAJI TAHIR",
+          "party": "PBB",
+          "coalition": "BN",
+          "votes": 4194,
+          "lostDeposit": false
+        },
+        {
+          "name": "L. PAGAG AK. AGONG",
+          "party": "Independent",
+          "coalition": null,
+          "votes": 1984,
+          "lostDeposit": false
+        }
+      ],
+      "year": 1983,
+      "originalId": "P.154_N. 48",
+      "sourceSeat": "LAWAS",
+      "relation": "Pre-1987 predecessor constituency",
+      "boundaryChanged": false,
+      "note": "Boundary has changed Boundary has changed",
+      "auditFlags": []
+    }
+  ]
+}

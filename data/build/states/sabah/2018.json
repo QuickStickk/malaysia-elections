@@ -1,0 +1,2843 @@
+{
+  "schemaVersion": 1,
+  "level": "state",
+  "state": "Sabah",
+  "year": 2018,
+  "source": "SRonaldooo/sabah-election-atlas (migrated source data)",
+  "sourceFile": "history/sabah.json",
+  "sourceUrl": null,
+  "rows": [
+    {
+      "code": "N. 01",
+      "name": "BANGGI",
+      "state": "Sabah",
+      "parentCode": "P. 167",
+      "parentName": "KUDAT",
+      "winner": "WARISAN",
+      "group": "WARISAN",
+      "winnerCandidate": "MOHAMMAD MOHAMARIN",
+      "winnerParty": "WARISAN",
+      "majority": 379,
+      "turnout": 71.18,
+      "electorate": 11054,
+      "validVotes": 7560,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "MOHAMMAD MOHAMARIN",
+          "party": "WARISAN",
+          "coalition": "WARISAN",
+          "votes": 3613
+        },
+        {
+          "name": "DATUK ABD MIJUL BIN UNAINI",
+          "party": "UMNO",
+          "coalition": "BN",
+          "votes": 3234
+        },
+        {
+          "name": "NORLAJI BIN AMIR HASSAN",
+          "party": "STAR",
+          "coalition": "STAR",
+          "votes": 367
+        },
+        {
+          "name": "ABIDULA BIN AMSANA",
+          "party": "PHRS",
+          "coalition": "PHRS",
+          "votes": 198
+        },
+        {
+          "name": "KUSUGAN BIN ALI",
+          "party": "PPRS",
+          "coalition": "PPRS",
+          "votes": 105
+        },
+        {
+          "name": "ABDUL NASIR BIN JAMALUDDIN",
+          "party": "PKS",
+          "coalition": "PKS",
+          "votes": 43
+        }
+      ],
+      "year": 2018,
+      "originalId": "P.167_N.1",
+      "mappedCodes": [],
+      "auditFlags": []
+    },
+    {
+      "code": "N. 02",
+      "name": "TANJONG KAPOR",
+      "state": "Sabah",
+      "parentCode": "P. 167",
+      "parentName": "KUDAT",
+      "winner": "WARISAN",
+      "group": "WARISAN",
+      "winnerCandidate": "CHONG CHEN BIN",
+      "winnerParty": "WARISAN",
+      "majority": 2992,
+      "turnout": 72.06,
+      "electorate": 23928,
+      "validVotes": 16800,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "CHONG CHEN BIN",
+          "party": "WARISAN",
+          "coalition": "WARISAN",
+          "votes": 9124
+        },
+        {
+          "name": "TEO CHEE KANG",
+          "party": "LDP",
+          "coalition": "BN",
+          "votes": 6132
+        },
+        {
+          "name": "ALIASGAR BIN OMOLONG",
+          "party": "PAS",
+          "coalition": "PAS",
+          "votes": 617
+        },
+        {
+          "name": "THOMAS TSEN",
+          "party": "PCS",
+          "coalition": "PCS",
+          "votes": 481
+        },
+        {
+          "name": "ALLAIDLY BINTI POYON",
+          "party": "PPRS",
+          "coalition": "PPRS",
+          "votes": 446
+        }
+      ],
+      "year": 2018,
+      "originalId": "P.167_N.2",
+      "mappedCodes": [],
+      "auditFlags": []
+    },
+    {
+      "code": "N. 03",
+      "name": "PITAS",
+      "state": "Sabah",
+      "parentCode": "P. 167",
+      "parentName": "KUDAT",
+      "winner": "BN - UMNO",
+      "group": "BN",
+      "winnerCandidate": "DATUK BOLKIAH BIN HJ ISMAIL",
+      "winnerParty": "UMNO",
+      "majority": 1282,
+      "turnout": 75.83,
+      "electorate": 17269,
+      "validVotes": 12627,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "DATUK BOLKIAH BIN HJ ISMAIL",
+          "party": "UMNO",
+          "coalition": "BN",
+          "votes": 5606
+        },
+        {
+          "name": "MAKLIN MASIAU",
+          "party": "WARISAN",
+          "coalition": "WARISAN",
+          "votes": 4324
+        },
+        {
+          "name": "BAKIR BIN MANCAING",
+          "party": "PHRS",
+          "coalition": "PHRS",
+          "votes": 1527
+        },
+        {
+          "name": "RAMLAH BINTI NASIR",
+          "party": "PKS",
+          "coalition": "PKS",
+          "votes": 508
+        },
+        {
+          "name": "PRANSOL TIYING",
+          "party": "PKAN",
+          "coalition": "PKAN",
+          "votes": 400
+        },
+        {
+          "name": "DAUSIEH BINTI QUECK @ PARAMAN",
+          "party": "PAS",
+          "coalition": "PAS",
+          "votes": 262
+        }
+      ],
+      "year": 2018,
+      "originalId": "P.167_N.3",
+      "mappedCodes": [],
+      "auditFlags": []
+    },
+    {
+      "code": "N. 04",
+      "name": "MATUNGGONG",
+      "state": "Sabah",
+      "parentCode": "P. 168",
+      "parentName": "KOTA MARUDU",
+      "winner": "BN - PBS",
+      "group": "BN",
+      "winnerCandidate": "JULITA MOJUNGKI",
+      "winnerParty": "PBS",
+      "majority": 1687,
+      "turnout": 75.3,
+      "electorate": 22906,
+      "validVotes": 16619,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "JULITA MOJUNGKI",
+          "party": "PBS",
+          "coalition": "BN",
+          "votes": 6946
+        },
+        {
+          "name": "SAZALYE DONOL BIN ABDULLAH",
+          "party": "PKR",
+          "coalition": "PH",
+          "votes": 5259
+        },
+        {
+          "name": "MARUNSAI BIN DAWAI",
+          "party": "STAR",
+          "coalition": "STAR",
+          "votes": 2968
+        },
+        {
+          "name": "JORNAH MOZIHIM",
+          "party": "PCS",
+          "coalition": "PCS",
+          "votes": 1348
+        },
+        {
+          "name": "RAHIM BIN MADHAKONG",
+          "party": "PKS",
+          "coalition": "PKS",
+          "votes": 98
+        }
+      ],
+      "year": 2018,
+      "originalId": "P.168_N.4",
+      "mappedCodes": [],
+      "auditFlags": []
+    },
+    {
+      "code": "N. 05",
+      "name": "TANDEK",
+      "state": "Sabah",
+      "parentCode": "P. 168",
+      "parentName": "KOTA MARUDU",
+      "winner": "BN - PBS",
+      "group": "BN",
+      "winnerCandidate": "DATUK ANITA BARANTING",
+      "winnerParty": "PBS",
+      "majority": 4592,
+      "turnout": 74.69,
+      "electorate": 24101,
+      "validVotes": 17336,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "DATUK ANITA BARANTING",
+          "party": "PBS",
+          "coalition": "BN",
+          "votes": 8877
+        },
+        {
+          "name": "BAINTIN BIN ADUN",
+          "party": "WARISAN",
+          "coalition": "WARISAN",
+          "votes": 4285
+        },
+        {
+          "name": "JOEL MASILUNG",
+          "party": "STAR",
+          "coalition": "STAR",
+          "votes": 3621
+        },
+        {
+          "name": "JOHNSON BIN ASSAN @ JOHNSON GABAN",
+          "party": "PCS",
+          "coalition": "PCS",
+          "votes": 553
+        }
+      ],
+      "year": 2018,
+      "originalId": "P.168_N.5",
+      "mappedCodes": [],
+      "auditFlags": []
+    },
+    {
+      "code": "N. 06",
+      "name": "TEMPASUK",
+      "state": "Sabah",
+      "parentCode": "P. 169",
+      "parentName": "KOTA BELUD",
+      "winner": "BN - UMNO",
+      "group": "BN",
+      "winnerCandidate": "MUSBAH HAJI JAMLI",
+      "winnerParty": "UMNO",
+      "majority": 2264,
+      "turnout": 82.21,
+      "electorate": 19129,
+      "validVotes": 15235,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "MUSBAH HAJI JAMLI",
+          "party": "UMNO",
+          "coalition": "BN",
+          "votes": 7742
+        },
+        {
+          "name": "MUSTAPHA SAKMUD",
+          "party": "PKR",
+          "coalition": "PH",
+          "votes": 5478
+        },
+        {
+          "name": "SUWAH BULLEH",
+          "party": "STAR",
+          "coalition": "STAR",
+          "votes": 1494
+        },
+        {
+          "name": "MUSTAQIM BIN ALING",
+          "party": "PAS",
+          "coalition": "PAS",
+          "votes": 521
+        }
+      ],
+      "year": 2018,
+      "originalId": "P.169_N.6",
+      "mappedCodes": [],
+      "auditFlags": []
+    },
+    {
+      "code": "N. 07",
+      "name": "KADAMAIAN",
+      "state": "Sabah",
+      "parentCode": "P. 169",
+      "parentName": "KOTA BELUD",
+      "winner": "BN - UPKO",
+      "group": "BN",
+      "winnerCandidate": "EWON BENEDICK",
+      "winnerParty": "UPKO",
+      "majority": 3294,
+      "turnout": 81.82,
+      "electorate": 17982,
+      "validVotes": 14355,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "EWON BENEDICK",
+          "party": "UPKO",
+          "coalition": "BN",
+          "votes": 6861
+        },
+        {
+          "name": "LUKIA BINTI INDAN",
+          "party": "PKR",
+          "coalition": "PH",
+          "votes": 3567
+        },
+        {
+          "name": "RUBBIN GURIBAH",
+          "party": "STAR",
+          "coalition": "STAR",
+          "votes": 3034
+        },
+        {
+          "name": "MAIL BIN BALINU",
+          "party": "PCS",
+          "coalition": "PCS",
+          "votes": 764
+        },
+        {
+          "name": "SATAIL BIN MANJUNGKAT",
+          "party": "PAS",
+          "coalition": "PAS",
+          "votes": 129
+        }
+      ],
+      "year": 2018,
+      "originalId": "P.169_N.7",
+      "mappedCodes": [],
+      "auditFlags": []
+    },
+    {
+      "code": "N. 08",
+      "name": "USUKAN",
+      "state": "Sabah",
+      "parentCode": "P. 169",
+      "parentName": "KOTA BELUD",
+      "winner": "BN - UMNO",
+      "group": "BN",
+      "winnerCandidate": "DATUK JAPLIN BIN AKIM",
+      "winnerParty": "UMNO",
+      "majority": 1225,
+      "turnout": 82.36,
+      "electorate": 20808,
+      "validVotes": 16676,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "DATUK JAPLIN BIN AKIM",
+          "party": "UMNO",
+          "coalition": "BN",
+          "votes": 8738
+        },
+        {
+          "name": "ABDUL BAHKRIN BIN MOHD YUSOF",
+          "party": "WARISAN",
+          "coalition": "WARISAN",
+          "votes": 7513
+        },
+        {
+          "name": "ADZMIN BIN AWANG",
+          "party": "PAS",
+          "coalition": "PAS",
+          "votes": 355
+        },
+        {
+          "name": "AMSOR BIN TUAH",
+          "party": "Independent",
+          "coalition": "INDEPENDENT - TRACTOR",
+          "votes": 70
+        }
+      ],
+      "year": 2018,
+      "originalId": "P.169_N.8",
+      "mappedCodes": [],
+      "auditFlags": []
+    },
+    {
+      "code": "N. 09",
+      "name": "TAMPARULI",
+      "state": "Sabah",
+      "parentCode": "P. 170",
+      "parentName": "TUARAN",
+      "winner": "BN - PBS",
+      "group": "BN",
+      "winnerCandidate": "DATUK JAHID JAHIM",
+      "winnerParty": "PBS",
+      "majority": 2080,
+      "turnout": 81.3,
+      "electorate": 18836,
+      "validVotes": 14998,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "DATUK JAHID JAHIM",
+          "party": "PBS",
+          "coalition": "BN",
+          "votes": 6818
+        },
+        {
+          "name": "DAUSIL BIN KUNDAYONG",
+          "party": "PKR",
+          "coalition": "PH",
+          "votes": 4738
+        },
+        {
+          "name": "MOJILIP BIN BUMBURING @ WILFRED",
+          "party": "PCS",
+          "coalition": "PCS",
+          "votes": 2541
+        },
+        {
+          "name": "JASMIN BIN DULIN",
+          "party": "STAR",
+          "coalition": "STAR",
+          "votes": 901
+        }
+      ],
+      "year": 2018,
+      "originalId": "P.170_N.9",
+      "mappedCodes": [],
+      "auditFlags": []
+    },
+    {
+      "code": "N. 10",
+      "name": "SULAMAN",
+      "state": "Sabah",
+      "parentCode": "P. 170",
+      "parentName": "TUARAN",
+      "winner": "BN - UMNO",
+      "group": "BN",
+      "winnerCandidate": "HAJI HAJIJI BIN HAJI NOOR",
+      "winnerParty": "UMNO",
+      "majority": 7774,
+      "turnout": 84.27,
+      "electorate": 22611,
+      "validVotes": 18625,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "HAJI HAJIJI BIN HAJI NOOR",
+          "party": "UMNO",
+          "coalition": "BN",
+          "votes": 12966
+        },
+        {
+          "name": "ABDULLAH SANI BIN DAUD",
+          "party": "WARISAN",
+          "coalition": "WARISAN",
+          "votes": 5192
+        },
+        {
+          "name": "ARIFIN BIN HARITH",
+          "party": "PHRS",
+          "coalition": "PHRS",
+          "votes": 467
+        }
+      ],
+      "year": 2018,
+      "originalId": "P.170_N.10",
+      "mappedCodes": [],
+      "auditFlags": []
+    },
+    {
+      "code": "N. 11",
+      "name": "KIULU",
+      "state": "Sabah",
+      "parentCode": "P. 170",
+      "parentName": "TUARAN",
+      "winner": "BN - PBS",
+      "group": "BN",
+      "winnerCandidate": "JONISTON BIN LUMAI @ BANGKUAI",
+      "winnerParty": "PBS",
+      "majority": 1443,
+      "turnout": 80.75,
+      "electorate": 12953,
+      "validVotes": 10229,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "JONISTON BIN LUMAI @ BANGKUAI",
+          "party": "PBS",
+          "coalition": "BN",
+          "votes": 4336
+        },
+        {
+          "name": "JO-ANNA SUE HENLEY RAMPAS",
+          "party": "WARISAN",
+          "coalition": "WARISAN",
+          "votes": 2893
+        },
+        {
+          "name": "TERENCE SINTI",
+          "party": "STAR",
+          "coalition": "STAR",
+          "votes": 2457
+        },
+        {
+          "name": "GAIBIN RANSOI",
+          "party": "PCS",
+          "coalition": "PCS",
+          "votes": 543
+        }
+      ],
+      "year": 2018,
+      "originalId": "P.170_N.11",
+      "mappedCodes": [],
+      "auditFlags": []
+    },
+    {
+      "code": "N. 12",
+      "name": "KARAMBUNAI",
+      "state": "Sabah",
+      "parentCode": "P. 171",
+      "parentName": "SEPANGGAR",
+      "winner": "WARISAN",
+      "group": "WARISAN",
+      "winnerCandidate": "AZHAR MATUSSIN",
+      "winnerParty": "WARISAN",
+      "majority": 5366,
+      "turnout": 77.38,
+      "electorate": 34451,
+      "validVotes": 25902,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "AZHAR MATUSSIN",
+          "party": "WARISAN",
+          "coalition": "WARISAN",
+          "votes": 14157
+        },
+        {
+          "name": "JAINAB BINTI AHMAD",
+          "party": "UMNO",
+          "coalition": "BN",
+          "votes": 8791
+        },
+        {
+          "name": "ASPAR AKBAR",
+          "party": "PAS",
+          "coalition": "PAS",
+          "votes": 1696
+        },
+        {
+          "name": "AHSIM BIN JAMAT",
+          "party": "SAPP",
+          "coalition": "SAPP",
+          "votes": 1258
+        }
+      ],
+      "year": 2018,
+      "originalId": "P.171_N.12",
+      "mappedCodes": [],
+      "auditFlags": []
+    },
+    {
+      "code": "N. 13",
+      "name": "INANAM",
+      "state": "Sabah",
+      "parentCode": "P. 171",
+      "parentName": "SEPANGGAR",
+      "winner": "PH - PKR",
+      "group": "PH",
+      "winnerCandidate": "KENNY CHUA",
+      "winnerParty": "PKR",
+      "majority": 7783,
+      "turnout": 79.96,
+      "electorate": 27964,
+      "validVotes": 21871,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "KENNY CHUA",
+          "party": "PKR",
+          "coalition": "PH",
+          "votes": 13633
+        },
+        {
+          "name": "JOHNNY GOH",
+          "party": "PBS",
+          "coalition": "BN",
+          "votes": 5850
+        },
+        {
+          "name": "JOHN STEPHENS DIONYSIUS",
+          "party": "SAPP",
+          "coalition": "SAPP",
+          "votes": 1695
+        },
+        {
+          "name": "TERENCE TSEN KIM FATT",
+          "party": "PKAN",
+          "coalition": "PKAN",
+          "votes": 480
+        },
+        {
+          "name": "JAKARIAH BIN JANIT",
+          "party": "PKS",
+          "coalition": "PKS",
+          "votes": 156
+        },
+        {
+          "name": "SITUL BIN MINTOW",
+          "party": "Independent",
+          "coalition": "INDEPENDENT - KEY",
+          "votes": 57
+        }
+      ],
+      "year": 2018,
+      "originalId": "P.171_N.13",
+      "mappedCodes": [],
+      "auditFlags": []
+    },
+    {
+      "code": "N. 14",
+      "name": "LIKAS",
+      "state": "Sabah",
+      "parentCode": "P. 172",
+      "parentName": "KOTA KINABALU",
+      "winner": "PH - DAP",
+      "group": "PH",
+      "winnerCandidate": "TAN LEE FATT",
+      "winnerParty": "DAP",
+      "majority": 7902,
+      "turnout": 74.17,
+      "electorate": 15126,
+      "validVotes": 11097,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "TAN LEE FATT",
+          "party": "DAP",
+          "coalition": "PH",
+          "votes": 9163
+        },
+        {
+          "name": "CHIN SHU YING",
+          "party": "LDP",
+          "coalition": "BN",
+          "votes": 1261
+        },
+        {
+          "name": "RICHARD YONG WE KONG",
+          "party": "SAPP",
+          "coalition": "SAPP",
+          "votes": 673
+        }
+      ],
+      "year": 2018,
+      "originalId": "P.172_N.14",
+      "mappedCodes": [],
+      "auditFlags": []
+    },
+    {
+      "code": "N. 15",
+      "name": "API-API",
+      "state": "Sabah",
+      "parentCode": "P. 172",
+      "parentName": "KOTA KINABALU",
+      "winner": "PH - PKR",
+      "group": "PH",
+      "winnerCandidate": "CHRISTINA LIEW",
+      "winnerParty": "PKR",
+      "majority": 2954,
+      "turnout": 76.4,
+      "electorate": 19279,
+      "validVotes": 14330,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "CHRISTINA LIEW",
+          "party": "PKR",
+          "coalition": "PH",
+          "votes": 8174
+        },
+        {
+          "name": "YEE MOH CHAI",
+          "party": "PBS",
+          "coalition": "BN",
+          "votes": 5220
+        },
+        {
+          "name": "LIM KAT CHUNG",
+          "party": "SAPP",
+          "coalition": "SAPP",
+          "votes": 598
+        },
+        {
+          "name": "LAND LIP FONG",
+          "party": "PKAN",
+          "coalition": "PKAN",
+          "votes": 244
+        },
+        {
+          "name": "DR. CHAN CHEE CHING",
+          "party": "Independent",
+          "coalition": "INDEPENDENT - PEN",
+          "votes": 94
+        }
+      ],
+      "year": 2018,
+      "originalId": "P.172_N.15",
+      "mappedCodes": [],
+      "auditFlags": []
+    },
+    {
+      "code": "N. 16",
+      "name": "LUYANG",
+      "state": "Sabah",
+      "parentCode": "P. 172",
+      "parentName": "KOTA KINABALU",
+      "winner": "PH - DAP",
+      "group": "PH",
+      "winnerCandidate": "PHOONG JIN ZHE",
+      "winnerParty": "DAP",
+      "majority": 12408,
+      "turnout": 78.07,
+      "electorate": 21815,
+      "validVotes": 16873,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "PHOONG JIN ZHE",
+          "party": "DAP",
+          "coalition": "PH",
+          "votes": 14237
+        },
+        {
+          "name": "DR. PAMELA YONG",
+          "party": "MCA",
+          "coalition": "BN",
+          "votes": 1829
+        },
+        {
+          "name": "GEE TIEN SIONG",
+          "party": "SAPP",
+          "coalition": "SAPP",
+          "votes": 807
+        }
+      ],
+      "year": 2018,
+      "originalId": "P.172_N.16",
+      "mappedCodes": [],
+      "auditFlags": []
+    },
+    {
+      "code": "N. 17",
+      "name": "TANJONG ARU",
+      "state": "Sabah",
+      "parentCode": "P. 173",
+      "parentName": "PUTATAN",
+      "winner": "WARISAN",
+      "group": "WARISAN",
+      "winnerCandidate": "WONG HONG JUN",
+      "winnerParty": "WARISAN",
+      "majority": 4610,
+      "turnout": 75,
+      "electorate": 23829,
+      "validVotes": 17417,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "WONG HONG JUN",
+          "party": "WARISAN",
+          "coalition": "WARISAN",
+          "votes": 9794
+        },
+        {
+          "name": "IR. EDWARD YONG OUI FAG",
+          "party": "PBS",
+          "coalition": "BN",
+          "votes": 5184
+        },
+        {
+          "name": "HAMID ISMAIL",
+          "party": "PAS",
+          "coalition": "PAS",
+          "votes": 1379
+        },
+        {
+          "name": "NORAIZA BINTI MOHAMMAD NOOR",
+          "party": "PHRS",
+          "coalition": "PHRS",
+          "votes": 566
+        },
+        {
+          "name": "ROGER CHONG WEI LEUNG",
+          "party": "PKAN",
+          "coalition": "PKAN",
+          "votes": 494
+        }
+      ],
+      "year": 2018,
+      "originalId": "P.173_N.17",
+      "mappedCodes": [],
+      "auditFlags": []
+    },
+    {
+      "code": "N. 18",
+      "name": "PETAGAS",
+      "state": "Sabah",
+      "parentCode": "P. 173",
+      "parentName": "PUTATAN",
+      "winner": "WARISAN",
+      "group": "WARISAN",
+      "winnerCandidate": "UDA BIN SULAI",
+      "winnerParty": "WARISAN",
+      "majority": 208,
+      "turnout": 80.2,
+      "electorate": 17483,
+      "validVotes": 13604,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "UDA BIN SULAI",
+          "party": "WARISAN",
+          "coalition": "WARISAN",
+          "votes": 6526
+        },
+        {
+          "name": "YAHYA BIN HUSSIN",
+          "party": "UMNO",
+          "coalition": "BN",
+          "votes": 6318
+        },
+        {
+          "name": "ESTER OTION MATANUL",
+          "party": "PHRS",
+          "coalition": "PHRS",
+          "votes": 760
+        }
+      ],
+      "year": 2018,
+      "originalId": "P.173_N.18",
+      "mappedCodes": [],
+      "auditFlags": []
+    },
+    {
+      "code": "N. 19",
+      "name": "KAPAYAN",
+      "state": "Sabah",
+      "parentCode": "P. 174",
+      "parentName": "PENAMPANG",
+      "winner": "PH - DAP",
+      "group": "PH",
+      "winnerCandidate": "JANNIE LASIMBANG",
+      "winnerParty": "DAP",
+      "majority": 13250,
+      "turnout": 81.83,
+      "electorate": 33675,
+      "validVotes": 27184,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "JANNIE LASIMBANG",
+          "party": "DAP",
+          "coalition": "PH",
+          "votes": 19558
+        },
+        {
+          "name": "FRANCIS GOH FAH SHUN",
+          "party": "MCA",
+          "coalition": "BN",
+          "votes": 6308
+        },
+        {
+          "name": "CHONG PIT FAH",
+          "party": "STAR",
+          "coalition": "STAR",
+          "votes": 1318
+        }
+      ],
+      "year": 2018,
+      "originalId": "P.174_N.19",
+      "mappedCodes": [],
+      "auditFlags": []
+    },
+    {
+      "code": "N. 20",
+      "name": "MOYOG",
+      "state": "Sabah",
+      "parentCode": "P. 174",
+      "parentName": "PENAMPANG",
+      "winner": "WARISAN",
+      "group": "WARISAN",
+      "winnerCandidate": "JENIFER LASIMBANG",
+      "winnerParty": "WARISAN",
+      "majority": 4442,
+      "turnout": 82.75,
+      "electorate": 19456,
+      "validVotes": 15875,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "JENIFER LASIMBANG",
+          "party": "WARISAN",
+          "coalition": "WARISAN",
+          "votes": 9745
+        },
+        {
+          "name": "DATUK DONALD PETER MOJUNTIN",
+          "party": "UPKO",
+          "coalition": "BN",
+          "votes": 5303
+        },
+        {
+          "name": "DANIM @ ALOYSIUS SIAP",
+          "party": "STAR",
+          "coalition": "STAR",
+          "votes": 605
+        },
+        {
+          "name": "BANDASAN @ DIONSIUS DENNISJ TUNDING",
+          "party": "PCS",
+          "coalition": "PCS",
+          "votes": 222
+        }
+      ],
+      "year": 2018,
+      "originalId": "P.174_N.20",
+      "mappedCodes": [],
+      "auditFlags": []
+    },
+    {
+      "code": "N. 21",
+      "name": "KAWANG",
+      "state": "Sabah",
+      "parentCode": "P. 175",
+      "parentName": "PAPAR",
+      "winner": "BN - UMNO",
+      "group": "BN",
+      "winnerCandidate": "DATUK GULAMHAIDAR @ YUSOF BIN KHAN BAHADAR",
+      "winnerParty": "UMNO",
+      "majority": 2862,
+      "turnout": 84.78,
+      "electorate": 23102,
+      "validVotes": 18896,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "DATUK GULAMHAIDAR @ YUSOF BIN KHAN BAHADAR",
+          "party": "UMNO",
+          "coalition": "BN",
+          "votes": 10388
+        },
+        {
+          "name": "SALLEH HJ EDDRIS",
+          "party": "WARISAN",
+          "coalition": "WARISAN",
+          "votes": 7526
+        },
+        {
+          "name": "MATLIN BIN JILON",
+          "party": "PHRS",
+          "coalition": "PHRS",
+          "votes": 781
+        },
+        {
+          "name": "WAHID BIN ISMAIL",
+          "party": "PKAN",
+          "coalition": "PKAN",
+          "votes": 201
+        }
+      ],
+      "year": 2018,
+      "originalId": "P.175_N.21",
+      "mappedCodes": [],
+      "auditFlags": []
+    },
+    {
+      "code": "N. 22",
+      "name": "PANTAI MANIS",
+      "state": "Sabah",
+      "parentCode": "P. 175",
+      "parentName": "PAPAR",
+      "winner": "WARISAN",
+      "group": "WARISAN",
+      "winnerCandidate": "AIDI MOKTAR",
+      "winnerParty": "WARISAN",
+      "majority": 2108,
+      "turnout": 84.05,
+      "electorate": 20484,
+      "validVotes": 16937,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "AIDI MOKTAR",
+          "party": "WARISAN",
+          "coalition": "WARISAN",
+          "votes": 9234
+        },
+        {
+          "name": "HAJI ABDUL RAHIM BIN ISMAIL",
+          "party": "UMNO",
+          "coalition": "BN",
+          "votes": 7126
+        },
+        {
+          "name": "JAMES @ EBI GHANI",
+          "party": "PHRS",
+          "coalition": "PHRS",
+          "votes": 448
+        },
+        {
+          "name": "JAWASING BIN MIANUS @ HERMAN J MIANUS",
+          "party": "PCS",
+          "coalition": "PCS",
+          "votes": 129
+        }
+      ],
+      "year": 2018,
+      "originalId": "P.175_N.22",
+      "mappedCodes": [],
+      "auditFlags": []
+    },
+    {
+      "code": "N. 23",
+      "name": "BONGAWAN",
+      "state": "Sabah",
+      "parentCode": "P. 176",
+      "parentName": "KIMANIS",
+      "winner": "WARISAN",
+      "group": "WARISAN",
+      "winnerCandidate": "DAUD BIN YUSOF",
+      "winnerParty": "WARISAN",
+      "majority": 795,
+      "turnout": 85.92,
+      "electorate": 16239,
+      "validVotes": 13656,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "DAUD BIN YUSOF",
+          "party": "WARISAN",
+          "coalition": "WARISAN",
+          "votes": 6912
+        },
+        {
+          "name": "DATUK MOHAMAD BIN ALAMIN",
+          "party": "UMNO",
+          "coalition": "BN",
+          "votes": 6117
+        },
+        {
+          "name": "JAAFAR BIN ISMAIL",
+          "party": "PHRS",
+          "coalition": "PHRS",
+          "votes": 627
+        }
+      ],
+      "year": 2018,
+      "originalId": "P.176_N.23",
+      "mappedCodes": [],
+      "auditFlags": []
+    },
+    {
+      "code": "N. 24",
+      "name": "MEMBAKUT",
+      "state": "Sabah",
+      "parentCode": "P. 176",
+      "parentName": "KIMANIS",
+      "winner": "BN - UMNO",
+      "group": "BN",
+      "winnerCandidate": "MOHD ARIFIN BIN MOHD ARIF",
+      "winnerParty": "UMNO",
+      "majority": 2403,
+      "turnout": 86.44,
+      "electorate": 13379,
+      "validVotes": 11351,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "MOHD ARIFIN BIN MOHD ARIF",
+          "party": "UMNO",
+          "coalition": "BN",
+          "votes": 6495
+        },
+        {
+          "name": "ABD SANI BIN MARIP @ MARIF",
+          "party": "WARISAN",
+          "coalition": "WARISAN",
+          "votes": 4092
+        },
+        {
+          "name": "ALI OMAR BIN MOHD IDRIS",
+          "party": "PHRS",
+          "coalition": "PHRS",
+          "votes": 456
+        },
+        {
+          "name": "ROSJELEN BINTI SALIMAT",
+          "party": "PCS",
+          "coalition": "PCS",
+          "votes": 223
+        },
+        {
+          "name": "HAJI YAHYA BIN AHMAD",
+          "party": "Independent",
+          "coalition": "INDEPENDENT - PEN",
+          "votes": 85
+        }
+      ],
+      "year": 2018,
+      "originalId": "P.176_N.24",
+      "mappedCodes": [],
+      "auditFlags": []
+    },
+    {
+      "code": "N. 25",
+      "name": "KLIAS",
+      "state": "Sabah",
+      "parentCode": "P. 177",
+      "parentName": "BEAUFORT",
+      "winner": "BN - UMNO",
+      "group": "BN",
+      "winnerCandidate": "ISNIN BIN HJ ALIASNIH",
+      "winnerParty": "UMNO",
+      "majority": 2336,
+      "turnout": 83.71,
+      "electorate": 16948,
+      "validVotes": 13735,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "ISNIN BIN HJ ALIASNIH",
+          "party": "UMNO",
+          "coalition": "BN",
+          "votes": 6173
+        },
+        {
+          "name": "LAJIM BIN UKIN (DATUK SERI PANGLIMA)",
+          "party": "PHRS",
+          "coalition": "PHRS",
+          "votes": 3837
+        },
+        {
+          "name": "JOHAIR BINTI MAT LANI",
+          "party": "WARISAN",
+          "coalition": "WARISAN",
+          "votes": 3725
+        }
+      ],
+      "year": 2018,
+      "originalId": "P.177_N.25",
+      "mappedCodes": [],
+      "auditFlags": []
+    },
+    {
+      "code": "N. 26",
+      "name": "KUALA PENYU",
+      "state": "Sabah",
+      "parentCode": "P. 177",
+      "parentName": "BEAUFORT",
+      "winner": "BN - UPKO",
+      "group": "BN",
+      "winnerCandidate": "DATUK LIMUS BIN JURY",
+      "winnerParty": "UPKO",
+      "majority": 3545,
+      "turnout": 85.74,
+      "electorate": 16394,
+      "validVotes": 13456,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "DATUK LIMUS BIN JURY",
+          "party": "UPKO",
+          "coalition": "BN",
+          "votes": 7352
+        },
+        {
+          "name": "DIKIN BIN MUSAH",
+          "party": "PKR",
+          "coalition": "PH",
+          "votes": 3807
+        },
+        {
+          "name": "JONAS BIN SUNGIN @ SUNGGIM",
+          "party": "PHRS",
+          "coalition": "PHRS",
+          "votes": 1749
+        },
+        {
+          "name": "NIKOL TIUNSU @ HERMAN TIONGSOH",
+          "party": "PCS",
+          "coalition": "PCS",
+          "votes": 548
+        }
+      ],
+      "year": 2018,
+      "originalId": "P.177_N.26",
+      "mappedCodes": [],
+      "auditFlags": []
+    },
+    {
+      "code": "N. 27",
+      "name": "LUMADAN",
+      "state": "Sabah",
+      "parentCode": "P. 178",
+      "parentName": "SIPITANG",
+      "winner": "BN - UMNO",
+      "group": "BN",
+      "winnerCandidate": "MATBALI MUSAH",
+      "winnerParty": "UMNO",
+      "majority": 2935,
+      "turnout": 82.75,
+      "electorate": 15009,
+      "validVotes": 12068,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "MATBALI MUSAH",
+          "party": "UMNO",
+          "coalition": "BN",
+          "votes": 6836
+        },
+        {
+          "name": "MD SAMLIH BIN JUAISIN",
+          "party": "WARISAN",
+          "coalition": "WARISAN",
+          "votes": 3901
+        },
+        {
+          "name": "ASMAT BIN JAPAR",
+          "party": "PHRS",
+          "coalition": "PHRS",
+          "votes": 1331
+        }
+      ],
+      "year": 2018,
+      "originalId": "P.178_N.27",
+      "mappedCodes": [],
+      "auditFlags": []
+    },
+    {
+      "code": "N. 28",
+      "name": "SINDUMIN",
+      "state": "Sabah",
+      "parentCode": "P. 178",
+      "parentName": "SIPITANG",
+      "winner": "WARISAN",
+      "group": "WARISAN",
+      "winnerCandidate": "DATUK DR YUSOF",
+      "winnerParty": "WARISAN",
+      "majority": 760,
+      "turnout": 77.43,
+      "electorate": 16873,
+      "validVotes": 12809,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "DATUK DR YUSOF",
+          "party": "WARISAN",
+          "coalition": "WARISAN",
+          "votes": 6648
+        },
+        {
+          "name": "DATUK HAJI SAPAWI BIN AMAT WASALI @ AHMAD",
+          "party": "UMNO",
+          "coalition": "BN",
+          "votes": 5888
+        },
+        {
+          "name": "PATRICK SADOM",
+          "party": "PHRS",
+          "coalition": "PHRS",
+          "votes": 273
+        }
+      ],
+      "year": 2018,
+      "originalId": "P.178_N.28",
+      "mappedCodes": [],
+      "auditFlags": []
+    },
+    {
+      "code": "N. 29",
+      "name": "KUNDASANG",
+      "state": "Sabah",
+      "parentCode": "P. 179",
+      "parentName": "RANAU",
+      "winner": "BN - PBS",
+      "group": "BN",
+      "winnerCandidate": "DR. JOACHIM GUNSALAM",
+      "winnerParty": "PBS",
+      "majority": 255,
+      "turnout": 74.48,
+      "electorate": 14864,
+      "validVotes": 10691,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "DR. JOACHIM GUNSALAM",
+          "party": "PBS",
+          "coalition": "BN",
+          "votes": 3971
+        },
+        {
+          "name": "SIRIMAN @ MOHD FAZID BIN BASIR",
+          "party": "WARISAN",
+          "coalition": "WARISAN",
+          "votes": 3716
+        },
+        {
+          "name": "JAPIRIL SUHAIMIN",
+          "party": "STAR",
+          "coalition": "STAR",
+          "votes": 2105
+        },
+        {
+          "name": "DATUK HENRYNUS AMIN",
+          "party": "PKAN",
+          "coalition": "PKAN",
+          "votes": 733
+        },
+        {
+          "name": "JINUS BIN SODIONG",
+          "party": "PKS",
+          "coalition": "PKS",
+          "votes": 166
+        }
+      ],
+      "year": 2018,
+      "originalId": "P.179_N.29",
+      "mappedCodes": [],
+      "auditFlags": []
+    },
+    {
+      "code": "N. 30",
+      "name": "KARANAAN",
+      "state": "Sabah",
+      "parentCode": "P. 179",
+      "parentName": "RANAU",
+      "winner": "BN - UMNO",
+      "group": "BN",
+      "winnerCandidate": "DATUK MASIDI MANJUN",
+      "winnerParty": "UMNO",
+      "majority": 3782,
+      "turnout": 80.85,
+      "electorate": 13517,
+      "validVotes": 10705,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "DATUK MASIDI MANJUN",
+          "party": "UMNO",
+          "coalition": "BN",
+          "votes": 6849
+        },
+        {
+          "name": "PEHING @ CHONG PECK",
+          "party": "PKR",
+          "coalition": "PH",
+          "votes": 3067
+        },
+        {
+          "name": "AMAN @ ADZMAN BIN MANAF",
+          "party": "PHRS",
+          "coalition": "PHRS",
+          "votes": 685
+        },
+        {
+          "name": "JUHAILI BIN SIDEK",
+          "party": "PKAN",
+          "coalition": "PKAN",
+          "votes": 104
+        }
+      ],
+      "year": 2018,
+      "originalId": "P.179_N.30",
+      "mappedCodes": [],
+      "auditFlags": []
+    },
+    {
+      "code": "N. 31",
+      "name": "PAGINATAN",
+      "state": "Sabah",
+      "parentCode": "P. 179",
+      "parentName": "RANAU",
+      "winner": "BN - UPKO",
+      "group": "BN",
+      "winnerCandidate": "DATUK ABIDIN BIN MADINGKIR",
+      "winnerParty": "UPKO",
+      "majority": 2066,
+      "turnout": 77.68,
+      "electorate": 15325,
+      "validVotes": 11602,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "DATUK ABIDIN BIN MADINGKIR",
+          "party": "UPKO",
+          "coalition": "BN",
+          "votes": 5666
+        },
+        {
+          "name": "JULIAN @ PAUL BIN SIDIN",
+          "party": "WARISAN",
+          "coalition": "WARISAN",
+          "votes": 3600
+        },
+        {
+          "name": "FEDDRIN TULIANG",
+          "party": "STAR",
+          "coalition": "STAR",
+          "votes": 1870
+        },
+        {
+          "name": "SATIOL BIN INDONG",
+          "party": "PCS",
+          "coalition": "PCS",
+          "votes": 362
+        },
+        {
+          "name": "MAT JAILI SAMAT",
+          "party": "PPRS",
+          "coalition": "PPRS",
+          "votes": 104
+        }
+      ],
+      "year": 2018,
+      "originalId": "P.179_N.31",
+      "mappedCodes": [],
+      "auditFlags": []
+    },
+    {
+      "code": "N. 32",
+      "name": "TAMBUNAN",
+      "state": "Sabah",
+      "parentCode": "P. 180",
+      "parentName": "KENINGAU",
+      "winner": "GSABAH - STAR",
+      "group": "GSABAH - STAR",
+      "winnerCandidate": "DATUK DR. JEFFREY KITINGAN",
+      "winnerParty": "STAR",
+      "majority": 1037,
+      "turnout": 81.96,
+      "electorate": 16255,
+      "validVotes": 13118,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "DATUK DR. JEFFREY KITINGAN",
+          "party": "STAR",
+          "coalition": "STAR",
+          "votes": 6136
+        },
+        {
+          "name": "JOSEPH PAIRIN KITINGAN",
+          "party": "PBS",
+          "coalition": "BN",
+          "votes": 5099
+        },
+        {
+          "name": "JUSTIN BIN ALIP",
+          "party": "WARISAN",
+          "coalition": "WARISAN",
+          "votes": 1427
+        },
+        {
+          "name": "NESTOR BIN JOANNES",
+          "party": "PCS",
+          "coalition": "PCS",
+          "votes": 456
+        }
+      ],
+      "year": 2018,
+      "originalId": "P.180_N.32",
+      "mappedCodes": [],
+      "auditFlags": []
+    },
+    {
+      "code": "N. 33",
+      "name": "BINGKOR",
+      "state": "Sabah",
+      "parentCode": "P. 180",
+      "parentName": "KENINGAU",
+      "winner": "GSABAH - STAR",
+      "group": "GSABAH - STAR",
+      "winnerCandidate": "ROBERT TAWIK",
+      "winnerParty": "STAR",
+      "majority": 165,
+      "turnout": 78.73,
+      "electorate": 17761,
+      "validVotes": 13713,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "ROBERT TAWIK",
+          "party": "STAR",
+          "coalition": "STAR",
+          "votes": 4552
+        },
+        {
+          "name": "PETER JINO ALLION",
+          "party": "PBS",
+          "coalition": "BN",
+          "votes": 4387
+        },
+        {
+          "name": "PETER SAILI",
+          "party": "DAP",
+          "coalition": "PH",
+          "votes": 4233
+        },
+        {
+          "name": "DR. AISAT ELLIK BIN IGAU @ OSWALD IGGAU",
+          "party": "PKAN",
+          "coalition": "PKAN",
+          "votes": 290
+        },
+        {
+          "name": "DATUK JUSTIN GUKA",
+          "party": "Independent",
+          "coalition": "INDEPENDENT - BOOK",
+          "votes": 182
+        },
+        {
+          "name": "ULING @ THOMAS ANGGAN",
+          "party": "PKS",
+          "coalition": "PKS",
+          "votes": 69
+        }
+      ],
+      "year": 2018,
+      "originalId": "P.180_N.33",
+      "mappedCodes": [],
+      "auditFlags": []
+    },
+    {
+      "code": "N. 34",
+      "name": "LIAWAN",
+      "state": "Sabah",
+      "parentCode": "P. 180",
+      "parentName": "KENINGAU",
+      "winner": "WARISAN",
+      "group": "WARISAN",
+      "winnerCandidate": "RASININ BIN KOUTIS @ KAUTIS",
+      "winnerParty": "WARISAN",
+      "majority": 1382,
+      "turnout": 79.31,
+      "electorate": 17161,
+      "validVotes": 13377,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "RASININ BIN KOUTIS @ KAUTIS",
+          "party": "WARISAN",
+          "coalition": "WARISAN",
+          "votes": 6387
+        },
+        {
+          "name": "SAIRIN KARNO",
+          "party": "UMNO",
+          "coalition": "BN",
+          "votes": 5005
+        },
+        {
+          "name": "KONG FUI SENG",
+          "party": "STAR",
+          "coalition": "STAR",
+          "votes": 1809
+        },
+        {
+          "name": "HUSSEIN @ JAIMIS BIN KASSIM @ MADATIN",
+          "party": "PCS",
+          "coalition": "PCS",
+          "votes": 176
+        }
+      ],
+      "year": 2018,
+      "originalId": "P.180_N.34",
+      "mappedCodes": [],
+      "auditFlags": []
+    },
+    {
+      "code": "N. 35",
+      "name": "MELALAP",
+      "state": "Sabah",
+      "parentCode": "P. 181",
+      "parentName": "TENOM",
+      "winner": "WARISAN",
+      "group": "WARISAN",
+      "winnerCandidate": "PETER ANTHONY",
+      "winnerParty": "WARISAN",
+      "majority": 293,
+      "turnout": 78.49,
+      "electorate": 13996,
+      "validVotes": 10702,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "PETER ANTHONY",
+          "party": "WARISAN",
+          "coalition": "WARISAN",
+          "votes": 5010
+        },
+        {
+          "name": "RADIN MALLEH",
+          "party": "PBS",
+          "coalition": "BN",
+          "votes": 4717
+        },
+        {
+          "name": "JIMMY JAWATAH",
+          "party": "STAR",
+          "coalition": "STAR",
+          "votes": 861
+        },
+        {
+          "name": "CHINLY BIN MONIU @ MAH TSEN LI",
+          "party": "PCS",
+          "coalition": "PCS",
+          "votes": 69
+        },
+        {
+          "name": "GEORGE REJOS",
+          "party": "PKS",
+          "coalition": "PKS",
+          "votes": 45
+        }
+      ],
+      "year": 2018,
+      "originalId": "P.181_N.35",
+      "mappedCodes": [],
+      "auditFlags": []
+    },
+    {
+      "code": "N. 36",
+      "name": "KEMABONG",
+      "state": "Sabah",
+      "parentCode": "P. 181",
+      "parentName": "TENOM",
+      "winner": "BN - UMNO",
+      "group": "BN",
+      "winnerCandidate": "JAMAWI BIN JA'AFAR",
+      "winnerParty": "UMNO",
+      "majority": 895,
+      "turnout": 79.22,
+      "electorate": 15186,
+      "validVotes": 11567,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "JAMAWI BIN JA'AFAR",
+          "party": "UMNO",
+          "coalition": "BN",
+          "votes": 6093
+        },
+        {
+          "name": "HARIS BIN BOLOS",
+          "party": "WARISAN",
+          "coalition": "WARISAN",
+          "votes": 5198
+        },
+        {
+          "name": "TAY JIN KIONG @ ALFRED",
+          "party": "PCS",
+          "coalition": "PCS",
+          "votes": 152
+        },
+        {
+          "name": "YAHIA @ YAHYA BIN RAIMAH",
+          "party": "PHRS",
+          "coalition": "PHRS",
+          "votes": 124
+        }
+      ],
+      "year": 2018,
+      "originalId": "P.181_N.36",
+      "mappedCodes": [],
+      "auditFlags": []
+    },
+    {
+      "code": "N. 37",
+      "name": "SOOK",
+      "state": "Sabah",
+      "parentCode": "P. 182",
+      "parentName": "PENSIANGAN",
+      "winner": "BN - PBRS",
+      "group": "BN",
+      "winnerCandidate": "ELLRON BIN ANGIN",
+      "winnerParty": "PBRS",
+      "majority": 4485,
+      "turnout": 81.08,
+      "electorate": 19121,
+      "validVotes": 15114,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "ELLRON BIN ANGIN",
+          "party": "PBRS",
+          "coalition": "BN",
+          "votes": 8042
+        },
+        {
+          "name": "MARTIN TOMY @ TOMMY",
+          "party": "WARISAN",
+          "coalition": "WARISAN",
+          "votes": 3557
+        },
+        {
+          "name": "BARITUS GUNGKIT @ EVARISTUS",
+          "party": "STAR",
+          "coalition": "STAR",
+          "votes": 3402
+        },
+        {
+          "name": "PETER BEATY",
+          "party": "PKAN",
+          "coalition": "PKAN",
+          "votes": 113
+        }
+      ],
+      "year": 2018,
+      "originalId": "P.182_N.37",
+      "mappedCodes": [],
+      "auditFlags": []
+    },
+    {
+      "code": "N. 38",
+      "name": "NABAWAN",
+      "state": "Sabah",
+      "parentCode": "P. 182",
+      "parentName": "PENSIANGAN",
+      "winner": "BN - UPKO",
+      "group": "BN",
+      "winnerCandidate": "DATUK BOBBEY SUAN",
+      "winnerParty": "UPKO",
+      "majority": 2072,
+      "turnout": 77.05,
+      "electorate": 12256,
+      "validVotes": 9197,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "DATUK BOBBEY SUAN",
+          "party": "UPKO",
+          "coalition": "BN",
+          "votes": 5474
+        },
+        {
+          "name": "AHUAR BIN RASAM",
+          "party": "WARISAN",
+          "coalition": "WARISAN",
+          "votes": 3402
+        },
+        {
+          "name": "APANDY @ LUKAN BIN ANGINDI",
+          "party": "PHRS",
+          "coalition": "PHRS",
+          "votes": 165
+        },
+        {
+          "name": "ANGIN @ NASRUDDIN BIN LAMBAHAN",
+          "party": "PCS",
+          "coalition": "PCS",
+          "votes": 156
+        }
+      ],
+      "year": 2018,
+      "originalId": "P.182_N.38",
+      "mappedCodes": [],
+      "auditFlags": []
+    },
+    {
+      "code": "N. 39",
+      "name": "SUGUT",
+      "state": "Sabah",
+      "parentCode": "P. 183",
+      "parentName": "BELURAN",
+      "winner": "BN - UMNO",
+      "group": "BN",
+      "winnerCandidate": "DATUK JAMES BIN RATIB",
+      "winnerParty": "UMNO",
+      "majority": 1521,
+      "turnout": 75.9,
+      "electorate": 11703,
+      "validVotes": 8434,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "DATUK JAMES BIN RATIB",
+          "party": "UMNO",
+          "coalition": "BN",
+          "votes": 4704
+        },
+        {
+          "name": "ASPAH BIN ABDULLAH SANI",
+          "party": "WARISAN",
+          "coalition": "WARISAN",
+          "votes": 3183
+        },
+        {
+          "name": "ARSHAD BIN ABDUL MUALAF",
+          "party": "PPRS",
+          "coalition": "PPRS",
+          "votes": 436
+        },
+        {
+          "name": "AG OSMAN BIN ASIBIH",
+          "party": "PKS",
+          "coalition": "PKS",
+          "votes": 111
+        }
+      ],
+      "year": 2018,
+      "originalId": "P.183_N.39",
+      "mappedCodes": [],
+      "auditFlags": []
+    },
+    {
+      "code": "N. 40",
+      "name": "LABUK",
+      "state": "Sabah",
+      "parentCode": "P. 183",
+      "parentName": "BELURAN",
+      "winner": "BN - PBS",
+      "group": "BN",
+      "winnerCandidate": "ABDUL RAHMAN BIN DATUK HJ KONGKAWANG",
+      "winnerParty": "PBS",
+      "majority": 2600,
+      "turnout": 75.76,
+      "electorate": 16806,
+      "validVotes": 12425,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "ABDUL RAHMAN BIN DATUK HJ KONGKAWANG",
+          "party": "PBS",
+          "coalition": "BN",
+          "votes": 6665
+        },
+        {
+          "name": "RAMSAH BIN TASIM @ RAMSAH BIN TASHIM",
+          "party": "WARISAN",
+          "coalition": "WARISAN",
+          "votes": 4065
+        },
+        {
+          "name": "RAINUS AWANG",
+          "party": "STAR",
+          "coalition": "STAR",
+          "votes": 1171
+        },
+        {
+          "name": "JAMES BIN MIKI",
+          "party": "PCS",
+          "coalition": "PCS",
+          "votes": 383
+        },
+        {
+          "name": "ALBERT T ENTI",
+          "party": "PKS",
+          "coalition": "PKS",
+          "votes": 141
+        }
+      ],
+      "year": 2018,
+      "originalId": "P.183_N.40",
+      "mappedCodes": [],
+      "auditFlags": []
+    },
+    {
+      "code": "N. 41",
+      "name": "GUM-GUM",
+      "state": "Sabah",
+      "parentCode": "P. 184",
+      "parentName": "LIBARAN",
+      "winner": "WARISAN",
+      "group": "WARISAN",
+      "winnerCandidate": "ARUNARNSIN BIN TAIB",
+      "winnerParty": "WARISAN",
+      "majority": 598,
+      "turnout": 76.19,
+      "electorate": 12460,
+      "validVotes": 9218,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "ARUNARNSIN BIN TAIB",
+          "party": "WARISAN",
+          "coalition": "WARISAN",
+          "votes": 4710
+        },
+        {
+          "name": "DATUK JUSLIE HAJI AJIROL",
+          "party": "UMNO",
+          "coalition": "BN",
+          "votes": 4112
+        },
+        {
+          "name": "DAHIL BIN MASDIK",
+          "party": "PHRS",
+          "coalition": "PHRS",
+          "votes": 252
+        },
+        {
+          "name": "JOILIN @ CHRISTINE BINTI BUGUNG",
+          "party": "PKS",
+          "coalition": "PKS",
+          "votes": 81
+        },
+        {
+          "name": "JAMALUDIN BIN LAMBA",
+          "party": "PPRS",
+          "coalition": "PPRS",
+          "votes": 63
+        }
+      ],
+      "year": 2018,
+      "originalId": "P.184_N.41",
+      "mappedCodes": [],
+      "auditFlags": []
+    },
+    {
+      "code": "N. 42",
+      "name": "SUNGAI SIBUGA",
+      "state": "Sabah",
+      "parentCode": "P. 184",
+      "parentName": "LIBARAN",
+      "winner": "BN - UMNO",
+      "group": "BN",
+      "winnerCandidate": "MUSA HAJI AMAN",
+      "winnerParty": "UMNO",
+      "majority": 2184,
+      "turnout": 78.28,
+      "electorate": 35454,
+      "validVotes": 27063,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "MUSA HAJI AMAN",
+          "party": "UMNO",
+          "coalition": "BN",
+          "votes": 14503
+        },
+        {
+          "name": "ASMARA BIN ABDUL RAHMAN",
+          "party": "WARISAN",
+          "coalition": "WARISAN",
+          "votes": 12319
+        },
+        {
+          "name": "OSMAN BIN ENTING",
+          "party": "PKS",
+          "coalition": "PKS",
+          "votes": 241
+        }
+      ],
+      "year": 2018,
+      "originalId": "P.184_N.42",
+      "mappedCodes": [],
+      "auditFlags": []
+    },
+    {
+      "code": "N. 43",
+      "name": "SEKONG",
+      "state": "Sabah",
+      "parentCode": "P. 185",
+      "parentName": "BATU SAPI",
+      "winner": "WARISAN",
+      "group": "WARISAN",
+      "winnerCandidate": "ARIFIN BIN ASGALI",
+      "winnerParty": "WARISAN",
+      "majority": 2035,
+      "turnout": 74.47,
+      "electorate": 16522,
+      "validVotes": 11918,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "ARIFIN BIN ASGALI",
+          "party": "WARISAN",
+          "coalition": "WARISAN",
+          "votes": 6740
+        },
+        {
+          "name": "SAMSUDIN YAHYA",
+          "party": "UMNO",
+          "coalition": "BN",
+          "votes": 4705
+        },
+        {
+          "name": "SAHAR ABDUL MAJID",
+          "party": "PAS",
+          "coalition": "PAS",
+          "votes": 366
+        },
+        {
+          "name": "ABDUL RASHID BIN ABDUL RAHMAN",
+          "party": "STAR SARAWAK",
+          "coalition": "STAR SARAWAK",
+          "votes": 48
+        },
+        {
+          "name": "DATU MOHD FASIAL BIN DATU BACHTIYAL",
+          "party": "Independent",
+          "coalition": "INDEPENDENT - AEROPLANE",
+          "votes": 43
+        },
+        {
+          "name": "ALIAS RAHMAD BIN BENJAMIN",
+          "party": "PKS",
+          "coalition": "PKS",
+          "votes": 16
+        }
+      ],
+      "year": 2018,
+      "originalId": "P.185_N.43",
+      "mappedCodes": [],
+      "auditFlags": []
+    },
+    {
+      "code": "N. 44",
+      "name": "KARAMUNTING",
+      "state": "Sabah",
+      "parentCode": "P. 185",
+      "parentName": "BATU SAPI",
+      "winner": "WARISAN",
+      "group": "WARISAN",
+      "winnerCandidate": "HIEW VUN ZIN",
+      "winnerParty": "WARISAN",
+      "majority": 3848,
+      "turnout": 73.04,
+      "electorate": 16052,
+      "validVotes": 11376,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "HIEW VUN ZIN",
+          "party": "WARISAN",
+          "coalition": "WARISAN",
+          "votes": 7243
+        },
+        {
+          "name": "LIM KAI MIN",
+          "party": "LDP",
+          "coalition": "BN",
+          "votes": 3395
+        },
+        {
+          "name": "NORSAH BONGSU",
+          "party": "PAS",
+          "coalition": "PAS",
+          "votes": 677
+        },
+        {
+          "name": "BESARUN BIN KECHA",
+          "party": "STAR SARAWAK",
+          "coalition": "STAR SARAWAK",
+          "votes": 61
+        }
+      ],
+      "year": 2018,
+      "originalId": "P.185_N.44",
+      "mappedCodes": [],
+      "auditFlags": []
+    },
+    {
+      "code": "N. 45",
+      "name": "ELOPURA",
+      "state": "Sabah",
+      "parentCode": "P. 186",
+      "parentName": "SANDAKAN",
+      "winner": "PH - DAP",
+      "group": "PH",
+      "winnerCandidate": "CALVIN CHONG KET KIUN",
+      "winnerParty": "DAP",
+      "majority": 6647,
+      "turnout": 71.58,
+      "electorate": 25285,
+      "validVotes": 17791,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "CALVIN CHONG KET KIUN",
+          "party": "DAP",
+          "coalition": "PH",
+          "votes": 12219
+        },
+        {
+          "name": "CHAN TZUN HEI",
+          "party": "GERAKAN",
+          "coalition": "BN",
+          "votes": 5572
+        }
+      ],
+      "year": 2018,
+      "originalId": "P.186_N.45",
+      "mappedCodes": [],
+      "auditFlags": []
+    },
+    {
+      "code": "N. 46",
+      "name": "TANJONG PAPAT",
+      "state": "Sabah",
+      "parentCode": "P. 186",
+      "parentName": "SANDAKAN",
+      "winner": "PH - DAP",
+      "group": "PH",
+      "winnerCandidate": "POON MING FUNG @ FRANKIE",
+      "winnerParty": "DAP",
+      "majority": 1816,
+      "turnout": 72.92,
+      "electorate": 14492,
+      "validVotes": 10353,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "POON MING FUNG @ FRANKIE",
+          "party": "DAP",
+          "coalition": "PH",
+          "votes": 5818
+        },
+        {
+          "name": "RAYMOND TAN SHU KIAH",
+          "party": "GERAKAN",
+          "coalition": "BN",
+          "votes": 4002
+        },
+        {
+          "name": "JUFAZLI SHI AHMAD",
+          "party": "Independent",
+          "coalition": "INDEPENDENT - KEY",
+          "votes": 533
+        }
+      ],
+      "year": 2018,
+      "originalId": "P.186_N.46",
+      "mappedCodes": [],
+      "auditFlags": []
+    },
+    {
+      "code": "N. 47",
+      "name": "KUAMUT",
+      "state": "Sabah",
+      "parentCode": "P. 187",
+      "parentName": "KINABATANGAN",
+      "winner": "BN - UPKO",
+      "group": "BN",
+      "winnerCandidate": "DATUK MASIUNG BANAH",
+      "winnerParty": "UPKO",
+      "majority": 4121,
+      "turnout": 78.84,
+      "electorate": 17875,
+      "validVotes": 13630,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "DATUK MASIUNG BANAH",
+          "party": "UPKO",
+          "coalition": "BN",
+          "votes": 8042
+        },
+        {
+          "name": "NORFAIZAH CHUA",
+          "party": "WARISAN",
+          "coalition": "WARISAN",
+          "votes": 3921
+        },
+        {
+          "name": "JAMES AIK",
+          "party": "STAR",
+          "coalition": "STAR",
+          "votes": 1132
+        },
+        {
+          "name": "JUMAIDIN LAKALLA",
+          "party": "PAS",
+          "coalition": "PAS",
+          "votes": 330
+        },
+        {
+          "name": "EDWARD PODOK",
+          "party": "PCS",
+          "coalition": "PCS",
+          "votes": 205
+        }
+      ],
+      "year": 2018,
+      "originalId": "P.187_N.47",
+      "mappedCodes": [],
+      "auditFlags": []
+    },
+    {
+      "code": "N. 48",
+      "name": "SUKAU",
+      "state": "Sabah",
+      "parentCode": "P. 187",
+      "parentName": "KINABATANGAN",
+      "winner": "BN - UMNO",
+      "group": "BN",
+      "winnerCandidate": "DATUK SADDI HAJI ABDUL RAHMAN",
+      "winnerParty": "UMNO",
+      "majority": 1628,
+      "turnout": 75.2,
+      "electorate": 10855,
+      "validVotes": 7880,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "DATUK SADDI HAJI ABDUL RAHMAN",
+          "party": "UMNO",
+          "coalition": "BN",
+          "votes": 4660
+        },
+        {
+          "name": "MOHD ISMAIL BIN AYOB",
+          "party": "WARISAN",
+          "coalition": "WARISAN",
+          "votes": 3032
+        },
+        {
+          "name": "MUARIFFIDIN BIN ABDUL MALEK",
+          "party": "PHRS",
+          "coalition": "PHRS",
+          "votes": 117
+        },
+        {
+          "name": "ABDULGANI BIN KOSUI",
+          "party": "PPRS",
+          "coalition": "PPRS",
+          "votes": 71
+        }
+      ],
+      "year": 2018,
+      "originalId": "P.187_N.48",
+      "mappedCodes": [],
+      "auditFlags": []
+    },
+    {
+      "code": "N. 49",
+      "name": "TUNGKU",
+      "state": "Sabah",
+      "parentCode": "P. 188",
+      "parentName": "SILAM",
+      "winner": "WARISAN",
+      "group": "WARISAN",
+      "winnerCandidate": "ASSAFAL P. ALIAN",
+      "winnerParty": "WARISAN",
+      "majority": 1001,
+      "turnout": 73.01,
+      "electorate": 17773,
+      "validVotes": 12619,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "ASSAFAL P. ALIAN",
+          "party": "WARISAN",
+          "coalition": "WARISAN",
+          "votes": 6295
+        },
+        {
+          "name": "MIZMA BINTI APPEHDULLAH",
+          "party": "UMNO",
+          "coalition": "BN",
+          "votes": 5294
+        },
+        {
+          "name": "BULANGAN PANASI",
+          "party": "PHRS",
+          "coalition": "PHRS",
+          "votes": 928
+        },
+        {
+          "name": "ABD RAHMAN BIN TAGGOH",
+          "party": "PKS",
+          "coalition": "PKS",
+          "votes": 102
+        }
+      ],
+      "year": 2018,
+      "originalId": "P.188_N.49",
+      "mappedCodes": [],
+      "auditFlags": []
+    },
+    {
+      "code": "N. 50",
+      "name": "LAHAD DATU",
+      "state": "Sabah",
+      "parentCode": "P. 188",
+      "parentName": "SILAM",
+      "winner": "WARISAN",
+      "group": "WARISAN",
+      "winnerCandidate": "DUMI BIN PG. MASDAL",
+      "winnerParty": "WARISAN",
+      "majority": 2932,
+      "turnout": 72.7,
+      "electorate": 28658,
+      "validVotes": 20339,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "DUMI BIN PG. MASDAL",
+          "party": "WARISAN",
+          "coalition": "WARISAN",
+          "votes": 11304
+        },
+        {
+          "name": "DATO' HJ MOHAMMAD YUSOF HJ APDAL",
+          "party": "UMNO",
+          "coalition": "BN",
+          "votes": 8372
+        },
+        {
+          "name": "WONG YU CHIN",
+          "party": "PHRS",
+          "coalition": "PHRS",
+          "votes": 663
+        }
+      ],
+      "year": 2018,
+      "originalId": "P.188_N.50",
+      "mappedCodes": [],
+      "auditFlags": []
+    },
+    {
+      "code": "N. 51",
+      "name": "KUNAK",
+      "state": "Sabah",
+      "parentCode": "P. 188",
+      "parentName": "SILAM",
+      "winner": "WARISAN",
+      "group": "WARISAN",
+      "winnerCandidate": "NORAZLINAH BINTI ARIF",
+      "winnerParty": "WARISAN",
+      "majority": 268,
+      "turnout": 71.76,
+      "electorate": 14511,
+      "validVotes": 10161,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "NORAZLINAH BINTI ARIF",
+          "party": "WARISAN",
+          "coalition": "WARISAN",
+          "votes": 4898
+        },
+        {
+          "name": "NILWAN BIN KABANG",
+          "party": "UMNO",
+          "coalition": "BN",
+          "votes": 4630
+        },
+        {
+          "name": "KASMAN BIN KARATE",
+          "party": "PAS",
+          "coalition": "PAS",
+          "votes": 492
+        },
+        {
+          "name": "SAHING BIN TAKING",
+          "party": "PHRS",
+          "coalition": "PHRS",
+          "votes": 141
+        }
+      ],
+      "year": 2018,
+      "originalId": "P.188_N.51",
+      "mappedCodes": [],
+      "auditFlags": []
+    },
+    {
+      "code": "N. 52",
+      "name": "SULABAYAN",
+      "state": "Sabah",
+      "parentCode": "P. 189",
+      "parentName": "SEMPORNA",
+      "winner": "WARISAN",
+      "group": "WARISAN",
+      "winnerCandidate": "JAUJAN BIN SAMBAKONG",
+      "winnerParty": "WARISAN",
+      "majority": 4926,
+      "turnout": 70.57,
+      "electorate": 13984,
+      "validVotes": 9499,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "JAUJAN BIN SAMBAKONG",
+          "party": "WARISAN",
+          "coalition": "WARISAN",
+          "votes": 7116
+        },
+        {
+          "name": "DATUK HAJI HARMAN BIN MOHAMAD",
+          "party": "UMNO",
+          "coalition": "BN",
+          "votes": 2190
+        },
+        {
+          "name": "ABDUL NASIR BIN AB RAUP",
+          "party": "PAS",
+          "coalition": "PAS",
+          "votes": 139
+        },
+        {
+          "name": "UTUNG BIN TANJONG BARU",
+          "party": "PHRS",
+          "coalition": "PHRS",
+          "votes": 54
+        }
+      ],
+      "year": 2018,
+      "originalId": "P.189_N.52",
+      "mappedCodes": [],
+      "auditFlags": []
+    },
+    {
+      "code": "N. 53",
+      "name": "SENALLANG",
+      "state": "Sabah",
+      "parentCode": "P. 189",
+      "parentName": "SEMPORNA",
+      "winner": "WARISAN",
+      "group": "WARISAN",
+      "winnerCandidate": "MOHD. SHAFIE APDAL",
+      "winnerParty": "WARISAN",
+      "majority": 5301,
+      "turnout": 73.02,
+      "electorate": 14399,
+      "validVotes": 10207,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "MOHD. SHAFIE APDAL",
+          "party": "WARISAN",
+          "coalition": "WARISAN",
+          "votes": 7754
+        },
+        {
+          "name": "DATO SRI NASIR BIN TUN SAKARAN",
+          "party": "UMNO",
+          "coalition": "BN",
+          "votes": 2453
+        }
+      ],
+      "year": 2018,
+      "originalId": "P.189_N.53",
+      "mappedCodes": [],
+      "auditFlags": []
+    },
+    {
+      "code": "N. 54",
+      "name": "BUGAYA",
+      "state": "Sabah",
+      "parentCode": "P. 189",
+      "parentName": "SEMPORNA",
+      "winner": "WARISAN",
+      "group": "WARISAN",
+      "winnerCandidate": "MANIS BUKA BINTI MOHD DARAH",
+      "winnerParty": "WARISAN",
+      "majority": 7851,
+      "turnout": 71.6,
+      "electorate": 19865,
+      "validVotes": 13756,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "MANIS BUKA BINTI MOHD DARAH",
+          "party": "WARISAN",
+          "coalition": "WARISAN",
+          "votes": 10662
+        },
+        {
+          "name": "RAZAK SAKARAN DANDAI",
+          "party": "UMNO",
+          "coalition": "BN",
+          "votes": 2811
+        },
+        {
+          "name": "MAHAMOD BIN SARAHIL",
+          "party": "PAS",
+          "coalition": "PAS",
+          "votes": 144
+        },
+        {
+          "name": "KULLI BIN MARALAM",
+          "party": "PKS",
+          "coalition": "PKS",
+          "votes": 67
+        },
+        {
+          "name": "SAID TIBLAN",
+          "party": "PPRS",
+          "coalition": "PPRS",
+          "votes": 57
+        },
+        {
+          "name": "ABD. MUKSIN BIN MOHAMMAD HASSAN",
+          "party": "Independent",
+          "coalition": "INDEPENDENT - TRACTOR",
+          "votes": 15
+        }
+      ],
+      "year": 2018,
+      "originalId": "P.189_N.54",
+      "mappedCodes": [],
+      "auditFlags": []
+    },
+    {
+      "code": "N. 55",
+      "name": "BALUNG",
+      "state": "Sabah",
+      "parentCode": "P. 190",
+      "parentName": "TAWAU",
+      "winner": "BN - UMNO",
+      "group": "BN",
+      "winnerCandidate": "DATUK OSMAN BIN JAMAL",
+      "winnerParty": "UMNO",
+      "majority": 174,
+      "turnout": 73.37,
+      "electorate": 14541,
+      "validVotes": 10380,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "DATUK OSMAN BIN JAMAL",
+          "party": "UMNO",
+          "coalition": "BN",
+          "votes": 4887
+        },
+        {
+          "name": "ANDI RUS DIANA BT ANDI PALADJARENG",
+          "party": "WARISAN",
+          "coalition": "WARISAN",
+          "votes": 4713
+        },
+        {
+          "name": "AMBOASE BIN RAMANO",
+          "party": "PAS",
+          "coalition": "PAS",
+          "votes": 428
+        },
+        {
+          "name": "RAZALI BIN HAMZAH",
+          "party": "PHRS",
+          "coalition": "PHRS",
+          "votes": 233
+        },
+        {
+          "name": "HAJI ALIPA JACKERY",
+          "party": "USNO",
+          "coalition": "USNO",
+          "votes": 119
+        }
+      ],
+      "year": 2018,
+      "originalId": "P.190_N.55",
+      "mappedCodes": [],
+      "auditFlags": []
+    },
+    {
+      "code": "N. 56",
+      "name": "APAS",
+      "state": "Sabah",
+      "parentCode": "P. 190",
+      "parentName": "TAWAU",
+      "winner": "BN - UMNO",
+      "group": "BN",
+      "winnerCandidate": "NIZAM BIN DATUK ABU BAKAR TITINGAN",
+      "winnerParty": "UMNO",
+      "majority": 1787,
+      "turnout": 72.93,
+      "electorate": 18978,
+      "validVotes": 13519,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "NIZAM BIN DATUK ABU BAKAR TITINGAN",
+          "party": "UMNO",
+          "coalition": "BN",
+          "votes": 7243
+        },
+        {
+          "name": "ABDUL SALIP BIN EJAL",
+          "party": "WARISAN",
+          "coalition": "WARISAN",
+          "votes": 5456
+        },
+        {
+          "name": "DAUD BIN JALALUDDIN",
+          "party": "PAS",
+          "coalition": "PAS",
+          "votes": 487
+        },
+        {
+          "name": "ALIZAMAN BIN JIJURAHMAN",
+          "party": "PHRS",
+          "coalition": "PHRS",
+          "votes": 333
+        }
+      ],
+      "year": 2018,
+      "originalId": "P.190_N.56",
+      "mappedCodes": [],
+      "auditFlags": []
+    },
+    {
+      "code": "N. 57",
+      "name": "SRI TANJONG",
+      "state": "Sabah",
+      "parentCode": "P. 190",
+      "parentName": "TAWAU",
+      "winner": "PH - DAP",
+      "group": "PH",
+      "winnerCandidate": "WONG SZE PHIN @ JIMMY",
+      "winnerParty": "DAP",
+      "majority": 9383,
+      "turnout": 73.3,
+      "electorate": 26400,
+      "validVotes": 18990,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "WONG SZE PHIN @ JIMMY",
+          "party": "DAP",
+          "coalition": "PH",
+          "votes": 13673
+        },
+        {
+          "name": "LO SU FUI",
+          "party": "PBS",
+          "coalition": "BN",
+          "votes": 4290
+        },
+        {
+          "name": "PANG THOU CHUNG",
+          "party": "PHRS",
+          "coalition": "PHRS",
+          "votes": 873
+        },
+        {
+          "name": "LEONG YUN FUI",
+          "party": "PKS",
+          "coalition": "PKS",
+          "votes": 154
+        }
+      ],
+      "year": 2018,
+      "originalId": "P.190_N.57",
+      "mappedCodes": [],
+      "auditFlags": []
+    },
+    {
+      "code": "N. 58",
+      "name": "MEROTAI",
+      "state": "Sabah",
+      "parentCode": "P. 191",
+      "parentName": "KALABAKAN",
+      "winner": "WARISAN",
+      "group": "WARISAN",
+      "winnerCandidate": "SARIFUDDIN BIN HATTA",
+      "winnerParty": "WARISAN",
+      "majority": 2150,
+      "turnout": 73.97,
+      "electorate": 20634,
+      "validVotes": 14839,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "SARIFUDDIN BIN HATTA",
+          "party": "WARISAN",
+          "coalition": "WARISAN",
+          "votes": 7707
+        },
+        {
+          "name": "LIM TING KHAI",
+          "party": "LDP",
+          "coalition": "BN",
+          "votes": 5557
+        },
+        {
+          "name": "HJ AHMAD DULLAH",
+          "party": "PAS",
+          "coalition": "PAS",
+          "votes": 1209
+        },
+        {
+          "name": "ARBAANI BIN AKUM",
+          "party": "AMANAH",
+          "coalition": "PH",
+          "votes": 193
+        },
+        {
+          "name": "SHARATA MASYAROH BINTI JOHN RIDWAN LINCOLN",
+          "party": "PHRS",
+          "coalition": "PHRS",
+          "votes": 125
+        },
+        {
+          "name": "MOHD NASIR BIN SUMADI",
+          "party": "USNO",
+          "coalition": "USNO",
+          "votes": 28
+        },
+        {
+          "name": "AZIZUL BIN TANDEK",
+          "party": "PKS",
+          "coalition": "PKS",
+          "votes": 20
+        }
+      ],
+      "year": 2018,
+      "originalId": "P.191_N.58",
+      "mappedCodes": [],
+      "auditFlags": []
+    },
+    {
+      "code": "N. 59",
+      "name": "TANJONG BATU",
+      "state": "Sabah",
+      "parentCode": "P. 191",
+      "parentName": "KALABAKAN",
+      "winner": "BN - UMNO",
+      "group": "BN",
+      "winnerCandidate": "DATUK HAJAH HAMISA BINTI SAMAT",
+      "winnerParty": "UMNO",
+      "majority": 1986,
+      "turnout": 72.38,
+      "electorate": 23951,
+      "validVotes": 16767,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "DATUK HAJAH HAMISA BINTI SAMAT",
+          "party": "UMNO",
+          "coalition": "BN",
+          "votes": 8538
+        },
+        {
+          "name": "ISMAIL SENANG",
+          "party": "WARISAN",
+          "coalition": "WARISAN",
+          "votes": 6552
+        },
+        {
+          "name": "USMAN MADEAMING",
+          "party": "PAS",
+          "coalition": "PAS",
+          "votes": 1506
+        },
+        {
+          "name": "ARDI BIN ARSAH @ SAMSI",
+          "party": "PPRS",
+          "coalition": "PPRS",
+          "votes": 171
+        }
+      ],
+      "year": 2018,
+      "originalId": "P.191_N.59",
+      "mappedCodes": [],
+      "auditFlags": []
+    },
+    {
+      "code": "N. 60",
+      "name": "SEBATIK",
+      "state": "Sabah",
+      "parentCode": "P. 191",
+      "parentName": "KALABAKAN",
+      "winner": "BN - UMNO",
+      "group": "BN",
+      "winnerCandidate": "DATUK HJ. ABD MUIS HJ. PICHO",
+      "winnerParty": "UMNO",
+      "majority": 193,
+      "turnout": 70.84,
+      "electorate": 7614,
+      "validVotes": 5285,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "DATUK HJ. ABD MUIS HJ. PICHO",
+          "party": "UMNO",
+          "coalition": "BN",
+          "votes": 2468
+        },
+        {
+          "name": "HASSAN A GANI PG AMIR",
+          "party": "WARISAN",
+          "coalition": "WARISAN",
+          "votes": 2275
+        },
+        {
+          "name": "USTAZ ROSMAN RAMLI",
+          "party": "PAS",
+          "coalition": "PAS",
+          "votes": 504
+        },
+        {
+          "name": "YUSRI HJ YUNUS",
+          "party": "PPRS",
+          "coalition": "PPRS",
+          "votes": 38
+        }
+      ],
+      "year": 2018,
+      "originalId": "P.191_N.60",
+      "mappedCodes": [],
+      "auditFlags": []
+    }
+  ]
+}

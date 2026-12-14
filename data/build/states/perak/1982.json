@@ -1,0 +1,1607 @@
+{
+  "schemaVersion": 1,
+  "level": "state",
+  "state": "Perak",
+  "year": 1982,
+  "source": "Tindak Malaysia — HISTORICAL-ELECTION-RESULTS",
+  "sourceFile": "source/1982.csv",
+  "sourceUrl": null,
+  "rows": [
+    {
+      "id": "N.1",
+      "code": "N.1",
+      "name": "TEMENGGOR",
+      "state": "PERAK",
+      "parentCode": "P.44",
+      "parentName": "GERIK",
+      "winner": "BN - UMNO",
+      "group": "BN",
+      "winnerCandidate": "SHAMSUDDIN BIN DIN",
+      "winnerParty": "UMNO",
+      "majority": null,
+      "turnout": null,
+      "electorate": 12088,
+      "validVotes": null,
+      "uncontested": true,
+      "candidates": [
+        {
+          "name": "SHAMSUDDIN BIN DIN",
+          "party": "UMNO",
+          "votes": null,
+          "coalition": "BN",
+          "sourcePartyLabel": "UMNO"
+        }
+      ],
+      "year": 1982,
+      "auditFlags": []
+    },
+    {
+      "id": "N.2",
+      "code": "N.2",
+      "name": "KENERING",
+      "state": "PERAK",
+      "parentCode": "P.44",
+      "parentName": "GERIK",
+      "winner": "BN - UMNO",
+      "group": "BN",
+      "winnerCandidate": "WAN MOHAMED BIN WAN TEH",
+      "winnerParty": "UMNO",
+      "majority": 3936,
+      "turnout": 75.6,
+      "electorate": 13421,
+      "validVotes": 9584,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "WAN MOHAMED BIN WAN TEH",
+          "party": "UMNO",
+          "votes": 6760,
+          "coalition": "BN",
+          "sourcePartyLabel": "UMNO"
+        },
+        {
+          "name": "CHAN AH KA @ CHOW PEK CHEE",
+          "party": "DAP",
+          "votes": 2824,
+          "sourcePartyLabel": "DAP"
+        }
+      ],
+      "year": 1982,
+      "auditFlags": []
+    },
+    {
+      "id": "N.3",
+      "code": "N.3",
+      "name": "SELAMA",
+      "state": "PERAK",
+      "parentCode": "P.45",
+      "parentName": "LARUT",
+      "winner": "BN - UMNO",
+      "group": "BN",
+      "winnerCandidate": "ABDUL HAK @ ABD. AZIZ BIN HJ. AHMAD",
+      "winnerParty": "UMNO",
+      "majority": 3953,
+      "turnout": 75.76,
+      "electorate": 11472,
+      "validVotes": 8531,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "ABDUL HAK @ ABD. AZIZ BIN HJ. AHMAD",
+          "party": "UMNO",
+          "votes": 6242,
+          "coalition": "BN",
+          "sourcePartyLabel": "UMNO"
+        },
+        {
+          "name": "MOHAMED WAZI BIN CHE NGAH",
+          "party": "PAS",
+          "votes": 2289,
+          "sourcePartyLabel": "PAS"
+        }
+      ],
+      "year": 1982,
+      "auditFlags": []
+    },
+    {
+      "id": "N.4",
+      "code": "N.4",
+      "name": "BATU KURAU",
+      "state": "PERAK",
+      "parentCode": "P.45",
+      "parentName": "LARUT",
+      "winner": "BN - UMNO",
+      "group": "BN",
+      "winnerCandidate": "ABDUL MANAN BIN MOHD. ALI",
+      "winnerParty": "UMNO",
+      "majority": 4465,
+      "turnout": 75.02,
+      "electorate": 13781,
+      "validVotes": 10093,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "ABDUL MANAN BIN MOHD. ALI",
+          "party": "UMNO",
+          "votes": 7279,
+          "coalition": "BN",
+          "sourcePartyLabel": "UMNO"
+        },
+        {
+          "name": "HASSAN BIN TALIB",
+          "party": "PAS",
+          "votes": 2814,
+          "sourcePartyLabel": "PAS"
+        }
+      ],
+      "year": 1982,
+      "auditFlags": []
+    },
+    {
+      "id": "N.5",
+      "code": "N.5",
+      "name": "SIMPANG LIMA",
+      "state": "PERAK",
+      "parentCode": "P.46",
+      "parentName": "PARIT BUNTAR",
+      "winner": "BN - UMNO",
+      "group": "BN",
+      "winnerCandidate": "MOHAMED TAIB NAPIAH @ HANAFIAH",
+      "winnerParty": "UMNO",
+      "majority": 2064,
+      "turnout": 75.3,
+      "electorate": 18070,
+      "validVotes": 13272,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "MOHAMED TAIB NAPIAH @ HANAFIAH",
+          "party": "UMNO",
+          "votes": 7668,
+          "coalition": "BN",
+          "sourcePartyLabel": "UMNO"
+        },
+        {
+          "name": "JAAAFAR BIN ALI",
+          "party": "PAS",
+          "votes": 5604,
+          "sourcePartyLabel": "PAS"
+        }
+      ],
+      "year": 1982,
+      "auditFlags": []
+    },
+    {
+      "id": "N.6",
+      "code": "N.6",
+      "name": "KUALA KURAU",
+      "state": "PERAK",
+      "parentCode": "P.46",
+      "parentName": "PARIT BUNTAR",
+      "winner": "BN - BERJASA",
+      "group": "BN",
+      "winnerCandidate": "SHAARANI B. HAJI MOHAMED",
+      "winnerParty": "BERJASA",
+      "majority": 1916,
+      "turnout": 77.59,
+      "electorate": 20149,
+      "validVotes": 15188,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "SHAARANI B. HAJI MOHAMED",
+          "party": "BERJASA",
+          "votes": 7051,
+          "coalition": "BN",
+          "sourcePartyLabel": "BERJASA"
+        },
+        {
+          "name": "HASHIM BIN HAJI WALAD",
+          "party": "PAS",
+          "votes": 5135,
+          "sourcePartyLabel": "PAS"
+        },
+        {
+          "name": "OOI PENG YONG",
+          "party": "Independent",
+          "votes": 3002,
+          "sourcePartyLabel": "INDEPENDENT"
+        }
+      ],
+      "year": 1982,
+      "auditFlags": []
+    },
+    {
+      "id": "N.7",
+      "code": "N.7",
+      "name": "ALOR PONGSU",
+      "state": "PERAK",
+      "parentCode": "P.47",
+      "parentName": "BAGAN SERAI",
+      "winner": "BN - UMNO",
+      "group": "BN",
+      "winnerCandidate": "MOHAMED BIN ABAS",
+      "winnerParty": "UMNO",
+      "majority": 5531,
+      "turnout": 73.37,
+      "electorate": 21451,
+      "validVotes": 15193,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "MOHAMED BIN ABAS",
+          "party": "UMNO",
+          "votes": 9745,
+          "coalition": "BN",
+          "sourcePartyLabel": "UMNO"
+        },
+        {
+          "name": "JELANI BIN SAMAN",
+          "party": "DAP",
+          "votes": 1234,
+          "sourcePartyLabel": "DAP"
+        },
+        {
+          "name": "SULAIMAN B. HJ. ZAIN",
+          "party": "PAS",
+          "votes": 4214,
+          "sourcePartyLabel": "PAS"
+        }
+      ],
+      "year": 1982,
+      "auditFlags": []
+    },
+    {
+      "id": "N.8",
+      "code": "N.8",
+      "name": "GUNONG SEMANGGOL",
+      "state": "PERAK",
+      "parentCode": "P.47",
+      "parentName": "BAGAN SERAI",
+      "winner": "BN - UMNO",
+      "group": "BN",
+      "winnerCandidate": "SAMSUDIN BIN MAN",
+      "winnerParty": "UMNO",
+      "majority": 1951,
+      "turnout": 75.45,
+      "electorate": 14887,
+      "validVotes": 10875,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "SAMSUDIN BIN MAN",
+          "party": "UMNO",
+          "votes": 6413,
+          "coalition": "BN",
+          "sourcePartyLabel": "UMNO"
+        },
+        {
+          "name": "SAFIAN BIN HJ. MD. NOR",
+          "party": "PAS",
+          "votes": 4462,
+          "sourcePartyLabel": "PAS"
+        }
+      ],
+      "year": 1982,
+      "auditFlags": []
+    },
+    {
+      "id": "N.9",
+      "code": "N.9",
+      "name": "LINTANG",
+      "state": "PERAK",
+      "parentCode": "P.48",
+      "parentName": "SUNGAI SIPUT",
+      "winner": "BN - UMNO",
+      "group": "BN",
+      "winnerCandidate": "MEOR OSMAN BIN IMAN PINAWA @ PANJANG MOHD. HANAPIAH",
+      "winnerParty": "UMNO",
+      "majority": 5987,
+      "turnout": 70.73,
+      "electorate": 14860,
+      "validVotes": 10272,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "MEOR OSMAN BIN IMAN PINAWA @ PANJANG MOHD. HANAPIAH",
+          "party": "UMNO",
+          "votes": 7721,
+          "coalition": "BN",
+          "sourcePartyLabel": "UMNO"
+        },
+        {
+          "name": "WONG SHOW SHEEN",
+          "party": "DAP",
+          "votes": 1734,
+          "sourcePartyLabel": "DAP"
+        },
+        {
+          "name": "MOHD. SALLEH BIN HJ. IBRAHIM",
+          "party": "PAS",
+          "votes": 817,
+          "sourcePartyLabel": "PAS"
+        }
+      ],
+      "year": 1982,
+      "auditFlags": []
+    },
+    {
+      "id": "N.10",
+      "code": "N.10",
+      "name": "JALONG",
+      "state": "PERAK",
+      "parentCode": "P.48",
+      "parentName": "SUNGAI SIPUT",
+      "winner": "BN - GERAKAN",
+      "group": "BN",
+      "winnerCandidate": "DATO LIM KENG YAIK @ LIM KHENG HENG",
+      "winnerParty": "GERAKAN",
+      "majority": 2424,
+      "turnout": 77.05,
+      "electorate": 17500,
+      "validVotes": 13154,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "DATO LIM KENG YAIK @ LIM KHENG HENG",
+          "party": "GERAKAN",
+          "votes": 7789,
+          "coalition": "BN",
+          "sourcePartyLabel": "GERAKAN"
+        },
+        {
+          "name": "NGOI THIAM WHO",
+          "party": "DAP",
+          "votes": 5365,
+          "sourcePartyLabel": "DAP"
+        }
+      ],
+      "year": 1982,
+      "auditFlags": []
+    },
+    {
+      "id": "N.11",
+      "code": "N.11",
+      "name": "KEMUNTING",
+      "state": "PERAK",
+      "parentCode": "P.49",
+      "parentName": "TAIPING",
+      "winner": "BN - UMNO",
+      "group": "BN",
+      "winnerCandidate": "ABDUL KHALID MOHD. NASIR",
+      "winnerParty": "UMNO",
+      "majority": 6178,
+      "turnout": 73.49,
+      "electorate": 19310,
+      "validVotes": 13892,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "ABDUL KHALID MOHD. NASIR",
+          "party": "UMNO",
+          "votes": 9248,
+          "coalition": "BN",
+          "sourcePartyLabel": "UMNO"
+        },
+        {
+          "name": "CLEMENT EUSTACE DE BRITO",
+          "party": "DAP",
+          "votes": 3070,
+          "sourcePartyLabel": "DAP"
+        },
+        {
+          "name": "SAFARI BIN ABDULLAH",
+          "party": "PAS",
+          "votes": 1574,
+          "sourcePartyLabel": "PAS"
+        }
+      ],
+      "year": 1982,
+      "auditFlags": []
+    },
+    {
+      "id": "N.12",
+      "code": "N.12",
+      "name": "KELIAN PAUH",
+      "state": "PERAK",
+      "parentCode": "P.49",
+      "parentName": "TAIPING",
+      "winner": "BN - GERAKAN",
+      "group": "BN",
+      "winnerCandidate": "SIEW KOK KAN",
+      "winnerParty": "GERAKAN",
+      "majority": 2027,
+      "turnout": 74.37,
+      "electorate": 34866,
+      "validVotes": 25237,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "SIEW KOK KAN",
+          "party": "GERAKAN",
+          "votes": 13632,
+          "coalition": "BN",
+          "sourcePartyLabel": "GERAKAN"
+        },
+        {
+          "name": "LIM NYIT SIN",
+          "party": "DAP",
+          "votes": 11605,
+          "sourcePartyLabel": "DAP"
+        }
+      ],
+      "year": 1982,
+      "auditFlags": []
+    },
+    {
+      "id": "N.13",
+      "code": "N.13",
+      "name": "CHANGKAT JERING",
+      "state": "PERAK",
+      "parentCode": "P.50",
+      "parentName": "MATANG",
+      "winner": "BN - GERAKAN",
+      "group": "BN",
+      "winnerCandidate": "CHEONG KAI FU",
+      "winnerParty": "GERAKAN",
+      "majority": 5804,
+      "turnout": 75.66,
+      "electorate": 20614,
+      "validVotes": 15232,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "CHEONG KAI FU",
+          "party": "GERAKAN",
+          "votes": 9416,
+          "coalition": "BN",
+          "sourcePartyLabel": "GERAKAN"
+        },
+        {
+          "name": "YIP WAH",
+          "party": "DAP",
+          "votes": 3612,
+          "sourcePartyLabel": "DAP"
+        },
+        {
+          "name": "JAAFAR BIN MAT ARIF",
+          "party": "PAS",
+          "votes": 2204,
+          "sourcePartyLabel": "PAS"
+        }
+      ],
+      "year": 1982,
+      "auditFlags": []
+    },
+    {
+      "id": "N.14",
+      "code": "N.14",
+      "name": "BUKIT GANTANG",
+      "state": "PERAK",
+      "parentCode": "P.50",
+      "parentName": "MATANG",
+      "winner": "BN - UMNO",
+      "group": "BN",
+      "winnerCandidate": "HAJI HASHIM BIN HAJI GHAZALI",
+      "winnerParty": "UMNO",
+      "majority": 3229,
+      "turnout": 72.98,
+      "electorate": 14548,
+      "validVotes": 10315,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "HAJI HASHIM BIN HAJI GHAZALI",
+          "party": "UMNO",
+          "votes": 6772,
+          "coalition": "BN",
+          "sourcePartyLabel": "UMNO"
+        },
+        {
+          "name": "HASSAN BIN HAJI YAHAYA",
+          "party": "PAS",
+          "votes": 3543,
+          "sourcePartyLabel": "PAS"
+        }
+      ],
+      "year": 1982,
+      "auditFlags": []
+    },
+    {
+      "id": "N.15",
+      "code": "N.15",
+      "name": "LENGGONG",
+      "state": "PERAK",
+      "parentCode": "P.51",
+      "parentName": "PADANG RENGAS",
+      "winner": "BN - UMNO",
+      "group": "BN",
+      "winnerCandidate": "UMAR B. HAJI ISMAIL",
+      "winnerParty": "UMNO",
+      "majority": 5507,
+      "turnout": 74.93,
+      "electorate": 13230,
+      "validVotes": 9698,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "UMAR B. HAJI ISMAIL",
+          "party": "UMNO",
+          "votes": 6998,
+          "coalition": "BN",
+          "sourcePartyLabel": "UMNO"
+        },
+        {
+          "name": "BACHAN SINGH",
+          "party": "DAP",
+          "votes": 1209,
+          "sourcePartyLabel": "DAP"
+        },
+        {
+          "name": "AHMAD HELIMI B HJ. AB. SAMAD",
+          "party": "PAS",
+          "votes": 1491,
+          "sourcePartyLabel": "PAS"
+        }
+      ],
+      "year": 1982,
+      "auditFlags": []
+    },
+    {
+      "id": "N.16",
+      "code": "N.16",
+      "name": "LUBOK MERBAU",
+      "state": "PERAK",
+      "parentCode": "P.51",
+      "parentName": "PADANG RENGAS",
+      "winner": "BN - UMNO",
+      "group": "BN",
+      "winnerCandidate": "MIOR ARIS B. MIOR ABU BAKAR",
+      "winnerParty": "UMNO",
+      "majority": 2368,
+      "turnout": 73.87,
+      "electorate": 13401,
+      "validVotes": 9604,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "MIOR ARIS B. MIOR ABU BAKAR",
+          "party": "UMNO",
+          "votes": 5986,
+          "coalition": "BN",
+          "sourcePartyLabel": "UMNO"
+        },
+        {
+          "name": "HAJI AB. SAMAD BIN HAJI NOH",
+          "party": "PAS",
+          "votes": 3618,
+          "sourcePartyLabel": "PAS"
+        }
+      ],
+      "year": 1982,
+      "auditFlags": []
+    },
+    {
+      "id": "N.17",
+      "code": "N.17",
+      "name": "BUKIT CHANDAN",
+      "state": "PERAK",
+      "parentCode": "P.52",
+      "parentName": "KUALA KANGSAR",
+      "winner": "BN - UMNO",
+      "group": "BN",
+      "winnerCandidate": "SHAARI BIN MOHD. NOOR",
+      "winnerParty": "UMNO",
+      "majority": 3833,
+      "turnout": 70.48,
+      "electorate": 17898,
+      "validVotes": 12362,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "SHAARI BIN MOHD. NOOR",
+          "party": "UMNO",
+          "votes": 7268,
+          "coalition": "BN",
+          "sourcePartyLabel": "UMNO"
+        },
+        {
+          "name": "FONG CHENG WEE",
+          "party": "DAP",
+          "votes": 3435,
+          "sourcePartyLabel": "DAP"
+        },
+        {
+          "name": "HASHIM B. HAJI MAD NOR @ HJ. NOR",
+          "party": "PAS",
+          "votes": 1659,
+          "sourcePartyLabel": "PAS"
+        }
+      ],
+      "year": 1982,
+      "auditFlags": []
+    },
+    {
+      "id": "N.18",
+      "code": "N.18",
+      "name": "MANONG",
+      "state": "PERAK",
+      "parentCode": "P.52",
+      "parentName": "KUALA KANGSAR",
+      "winner": "BN - UMNO",
+      "group": "BN",
+      "winnerCandidate": "SHAFIE BIN MAT SAMAN",
+      "winnerParty": "UMNO",
+      "majority": 1821,
+      "turnout": 75.3,
+      "electorate": 8637,
+      "validVotes": 6307,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "SHAFIE BIN MAT SAMAN",
+          "party": "UMNO",
+          "votes": 4064,
+          "coalition": "BN",
+          "sourcePartyLabel": "UMNO"
+        },
+        {
+          "name": "ZABIDIN BIN ALANG OTHMAN",
+          "party": "PAS",
+          "votes": 2243,
+          "sourcePartyLabel": "PAS"
+        }
+      ],
+      "year": 1982,
+      "auditFlags": []
+    },
+    {
+      "id": "N.19",
+      "code": "N.19",
+      "name": "CHEMOR",
+      "state": "PERAK",
+      "parentCode": "P.53",
+      "parentName": "KINTA",
+      "winner": "BN - PPP",
+      "group": "BN",
+      "winnerCandidate": "CHIN KEE SEONG",
+      "winnerParty": "PPP",
+      "majority": 11665,
+      "turnout": 73.23,
+      "electorate": 40986,
+      "validVotes": 29503,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "CHIN KEE SEONG",
+          "party": "PPP",
+          "votes": 19413,
+          "coalition": "BN",
+          "sourcePartyLabel": "PPP"
+        },
+        {
+          "name": "AHMED BIN AKI",
+          "party": "DAP",
+          "votes": 7748,
+          "sourcePartyLabel": "DAP"
+        },
+        {
+          "name": "JAMALUDDIN B. MAT JALI @ HAJI JAMALUDDIN B. MAT JALI",
+          "party": "PAS",
+          "votes": 2049,
+          "sourcePartyLabel": "PAS"
+        },
+        {
+          "name": "ABU SAMAH BIN MAJID",
+          "party": "PEKEMAS",
+          "votes": 293,
+          "sourcePartyLabel": "PEKEMAS"
+        }
+      ],
+      "year": 1982,
+      "auditFlags": []
+    },
+    {
+      "id": "N.20",
+      "code": "N.20",
+      "name": "GOPENG",
+      "state": "PERAK",
+      "parentCode": "P.53",
+      "parentName": "KINTA",
+      "winner": "BN - MCA",
+      "group": "BN",
+      "winnerCandidate": "LOKE YUEN YOW",
+      "winnerParty": "MCA",
+      "majority": 3381,
+      "turnout": 76.76,
+      "electorate": 28376,
+      "validVotes": 21339,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "LOKE YUEN YOW",
+          "party": "MCA",
+          "votes": 12018,
+          "coalition": "BN",
+          "sourcePartyLabel": "MCA"
+        },
+        {
+          "name": "KAKLIMUTHU A/L RANGGAYAH",
+          "party": "DAP",
+          "votes": 8637,
+          "sourcePartyLabel": "DAP"
+        },
+        {
+          "name": "MOHAMAD NOR B. SELAH",
+          "party": "PAS",
+          "votes": 684,
+          "sourcePartyLabel": "PAS"
+        }
+      ],
+      "year": 1982,
+      "correctionNotes": [
+        {
+          "id": "perak-1982-jaganathan-reassigned-to-guntong",
+          "evidenceLevel": "secondary_archive_cross_check",
+          "description": "The preserved Tindak Malaysia 1982 CSV places Jaganathan's 731 Independent votes under Gopeng. The arkibPRU Gopeng profile lists only Loke Yuen Yow (12,018), Kalimuthu a/l Ranggayah (8,637) and Mohamad Nor bin Selah (684), matching Gopeng's 21,339 valid votes. The arkibPRU Guntong profile lists Chin Yoong Fee (16,098), Poon Soo Har (9,583) and Jaganathan (731), matching Guntong's 26,412 valid votes. The overlay moves only that candidate record; it does not change either seat's source-reported valid-vote total. This is a secondary archive cross-check, not an independent re-check against the original SPR gazette.",
+          "sources": [
+            {
+              "label": "arkibPRU — N.20 Gopeng, State Election Round 6",
+              "url": "https://www.fred.my/arkibpru/seats/se-06/n-20-gopeng?lang=en"
+            },
+            {
+              "label": "arkibPRU — N.21 Guntong, State Election Round 6",
+              "url": "https://www.fred.my/arkibpru/seats/se-06/n-21-guntong?lang=en"
+            },
+            {
+              "label": "Tindak Malaysia — 1982 DUN source file",
+              "url": "https://github.com/TindakMalaysia/HISTORICAL-ELECTION-RESULTS/blob/main/1982-ELECTION-RESULTS/MALAYSIA_1982_DUN_RESULTS.csv"
+            }
+          ]
+        }
+      ],
+      "auditFlags": []
+    },
+    {
+      "id": "N.21",
+      "code": "N.21",
+      "name": "GUNTONG",
+      "state": "PERAK",
+      "parentCode": "P.54",
+      "parentName": "IPOH",
+      "winner": "BN - MCA",
+      "group": "BN",
+      "winnerCandidate": "CHIN YOONG FEE",
+      "winnerParty": "MCA",
+      "majority": 6515,
+      "turnout": 70.37,
+      "electorate": 38195,
+      "validVotes": 26412,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "CHIN YOONG FEE",
+          "party": "MCA",
+          "votes": 16098,
+          "coalition": "BN",
+          "sourcePartyLabel": "MCA"
+        },
+        {
+          "name": "POON SOO HAR",
+          "party": "DAP",
+          "votes": 9583,
+          "sourcePartyLabel": "DAP"
+        },
+        {
+          "name": "JAGANATHAN A/L NARIANASAMY",
+          "party": "Independent",
+          "votes": 731,
+          "sourcePartyLabel": "INDEPENDENT"
+        }
+      ],
+      "year": 1982,
+      "correctionNotes": [
+        {
+          "id": "perak-1982-jaganathan-reassigned-to-guntong",
+          "evidenceLevel": "secondary_archive_cross_check",
+          "description": "The preserved Tindak Malaysia 1982 CSV places Jaganathan's 731 Independent votes under Gopeng. The arkibPRU Gopeng profile lists only Loke Yuen Yow (12,018), Kalimuthu a/l Ranggayah (8,637) and Mohamad Nor bin Selah (684), matching Gopeng's 21,339 valid votes. The arkibPRU Guntong profile lists Chin Yoong Fee (16,098), Poon Soo Har (9,583) and Jaganathan (731), matching Guntong's 26,412 valid votes. The overlay moves only that candidate record; it does not change either seat's source-reported valid-vote total. This is a secondary archive cross-check, not an independent re-check against the original SPR gazette.",
+          "sources": [
+            {
+              "label": "arkibPRU — N.20 Gopeng, State Election Round 6",
+              "url": "https://www.fred.my/arkibpru/seats/se-06/n-20-gopeng?lang=en"
+            },
+            {
+              "label": "arkibPRU — N.21 Guntong, State Election Round 6",
+              "url": "https://www.fred.my/arkibpru/seats/se-06/n-21-guntong?lang=en"
+            },
+            {
+              "label": "Tindak Malaysia — 1982 DUN source file",
+              "url": "https://github.com/TindakMalaysia/HISTORICAL-ELECTION-RESULTS/blob/main/1982-ELECTION-RESULTS/MALAYSIA_1982_DUN_RESULTS.csv"
+            }
+          ]
+        }
+      ],
+      "auditFlags": []
+    },
+    {
+      "id": "N.22",
+      "code": "N.22",
+      "name": "KEPAYANG",
+      "state": "PERAK",
+      "parentCode": "P.54",
+      "parentName": "IPOH",
+      "winner": "DAP",
+      "group": "DAP",
+      "winnerCandidate": "LIM CHO HOCK",
+      "winnerParty": "DAP",
+      "majority": 161,
+      "turnout": 73.67,
+      "electorate": 38418,
+      "validVotes": 27820,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "LAM KAM WAH",
+          "party": "PPP",
+          "votes": 13453,
+          "coalition": "BN",
+          "sourcePartyLabel": "PPP"
+        },
+        {
+          "name": "LIM CHO HOCK",
+          "party": "DAP",
+          "votes": 13614,
+          "sourcePartyLabel": "DAP"
+        },
+        {
+          "name": "LEONG WAI MAN",
+          "party": "Independent",
+          "votes": 753,
+          "sourcePartyLabel": "INDEPENDENT"
+        }
+      ],
+      "year": 1982,
+      "auditFlags": []
+    },
+    {
+      "id": "N.23",
+      "code": "N.23",
+      "name": "PASIR PUTEH",
+      "state": "PERAK",
+      "parentCode": "P.55",
+      "parentName": "MENGLEMBU",
+      "winner": "BN - MCA",
+      "group": "BN",
+      "winnerCandidate": "LIEW YOON SIN",
+      "winnerParty": "MCA",
+      "majority": 2916,
+      "turnout": 72.66,
+      "electorate": 41946,
+      "validVotes": 29620,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "LIEW YOON SIN",
+          "party": "MCA",
+          "votes": 16268,
+          "coalition": "BN",
+          "sourcePartyLabel": "MCA"
+        },
+        {
+          "name": "LOKE SUI CHUN",
+          "party": "DAP",
+          "votes": 13352,
+          "sourcePartyLabel": "DAP"
+        }
+      ],
+      "year": 1982,
+      "auditFlags": []
+    },
+    {
+      "id": "N.24",
+      "code": "N.24",
+      "name": "KUALA PARI",
+      "state": "PERAK",
+      "parentCode": "P.55",
+      "parentName": "MENGLEMBU",
+      "winner": "BN - MCA",
+      "group": "BN",
+      "winnerCandidate": "SEW HUA KEW @ WU LIAN HWA",
+      "winnerParty": "MCA",
+      "majority": 3159,
+      "turnout": 75.51,
+      "electorate": 30361,
+      "validVotes": 22197,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "SEW HUA KEW @ WU LIAN HWA",
+          "party": "MCA",
+          "votes": 12678,
+          "coalition": "BN",
+          "sourcePartyLabel": "MCA"
+        },
+        {
+          "name": "LEE KAK HOI",
+          "party": "DAP",
+          "votes": 9519,
+          "sourcePartyLabel": "DAP"
+        }
+      ],
+      "year": 1982,
+      "auditFlags": []
+    },
+    {
+      "id": "N.25",
+      "code": "N.25",
+      "name": "PENGKALAN BHARU",
+      "state": "PERAK",
+      "parentCode": "P.56",
+      "parentName": "BERUAS",
+      "winner": "BN - UMNO",
+      "group": "BN",
+      "winnerCandidate": "ABD. MALIK BIN AHMAD",
+      "winnerParty": "UMNO",
+      "majority": 5406,
+      "turnout": 76.85,
+      "electorate": 12695,
+      "validVotes": 9556,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "ABD. MALIK BIN AHMAD",
+          "party": "UMNO",
+          "votes": 7129,
+          "coalition": "BN",
+          "sourcePartyLabel": "UMNO"
+        },
+        {
+          "name": "HOR CHOON AUN",
+          "party": "DAP",
+          "votes": 1723,
+          "sourcePartyLabel": "DAP"
+        },
+        {
+          "name": "JA'AFAR BIN PUTEH",
+          "party": "PAS",
+          "votes": 704,
+          "sourcePartyLabel": "PAS"
+        }
+      ],
+      "year": 1982,
+      "auditFlags": []
+    },
+    {
+      "id": "N.26",
+      "code": "N.26",
+      "name": "PANTAI REMIS",
+      "state": "PERAK",
+      "parentCode": "P.56",
+      "parentName": "BERUAS",
+      "winner": "DAP",
+      "group": "DAP",
+      "winnerCandidate": "YU YANG KIEN",
+      "winnerParty": "DAP",
+      "majority": 660,
+      "turnout": 76.58,
+      "electorate": 18696,
+      "validVotes": 14022,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "LAI HAI MENG",
+          "party": "PPP",
+          "votes": 5066,
+          "coalition": "BN",
+          "sourcePartyLabel": "PPP"
+        },
+        {
+          "name": "YU YANG KIEN",
+          "party": "DAP",
+          "votes": 5726,
+          "sourcePartyLabel": "DAP"
+        },
+        {
+          "name": "HEONG HENG KENG @ YOUNG HEOW CHOO",
+          "party": "Independent",
+          "votes": 1139,
+          "sourcePartyLabel": "INDEPENDENT"
+        },
+        {
+          "name": "HO TEH HONG",
+          "party": "Independent",
+          "votes": 2091,
+          "sourcePartyLabel": "INDEPENDENT"
+        }
+      ],
+      "year": 1982,
+      "auditFlags": []
+    },
+    {
+      "id": "N.27",
+      "code": "N.27",
+      "name": "BELANJA",
+      "state": "PERAK",
+      "parentCode": "P.57",
+      "parentName": "PARIT",
+      "winner": "BN - UMNO",
+      "group": "BN",
+      "winnerCandidate": "DATUK AHMAD AZIZUDDIN ZAINAL ABIDIN",
+      "winnerParty": "UMNO",
+      "majority": null,
+      "turnout": null,
+      "electorate": 17864,
+      "validVotes": null,
+      "uncontested": true,
+      "candidates": [
+        {
+          "name": "DATUK AHMAD AZIZUDDIN ZAINAL ABIDIN",
+          "party": "UMNO",
+          "votes": null,
+          "coalition": "BN",
+          "sourcePartyLabel": "UMNO"
+        }
+      ],
+      "year": 1982,
+      "auditFlags": []
+    },
+    {
+      "id": "N.28",
+      "code": "N.28",
+      "name": "BOTA",
+      "state": "PERAK",
+      "parentCode": "P.57",
+      "parentName": "PARIT",
+      "winner": "BN - UMNO",
+      "group": "BN",
+      "winnerCandidate": "ROKIAH BT. KAYAT",
+      "winnerParty": "UMNO",
+      "majority": 3046,
+      "turnout": 73.22,
+      "electorate": 18323,
+      "validVotes": 12840,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "ROKIAH BT. KAYAT",
+          "party": "UMNO",
+          "votes": 7943,
+          "coalition": "BN",
+          "sourcePartyLabel": "UMNO"
+        },
+        {
+          "name": "OTHMAN BIN ARIS",
+          "party": "PAS",
+          "votes": 4897,
+          "sourcePartyLabel": "PAS"
+        }
+      ],
+      "year": 1982,
+      "auditFlags": []
+    },
+    {
+      "id": "N.29",
+      "code": "N.29",
+      "name": "TANJUNG TUALANG",
+      "state": "PERAK",
+      "parentCode": "P.58",
+      "parentName": "BATU GAJAH",
+      "winner": "BN - MCA",
+      "group": "BN",
+      "winnerCandidate": "TAN TIEW BOCK",
+      "winnerParty": "MCA",
+      "majority": 4503,
+      "turnout": 75.39,
+      "electorate": 23031,
+      "validVotes": 16896,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "TAN TIEW BOCK",
+          "party": "MCA",
+          "votes": 10495,
+          "coalition": "BN",
+          "sourcePartyLabel": "MCA"
+        },
+        {
+          "name": "FOO TIEW KOK @ FOO PIEW KOK",
+          "party": "DAP",
+          "votes": 5992,
+          "sourcePartyLabel": "DAP"
+        },
+        {
+          "name": "OMM BIN MOHAMED",
+          "party": "PAS",
+          "votes": 409,
+          "sourcePartyLabel": "PAS"
+        }
+      ],
+      "year": 1982,
+      "auditFlags": []
+    },
+    {
+      "id": "N.30",
+      "code": "N.30",
+      "name": "KAMPAR",
+      "state": "PERAK",
+      "parentCode": "P.58",
+      "parentName": "BATU GAJAH",
+      "winner": "BN - MCA",
+      "group": "BN",
+      "winnerCandidate": "ANG KOK YEANG",
+      "winnerParty": "MCA",
+      "majority": 3225,
+      "turnout": 75.31,
+      "electorate": 24686,
+      "validVotes": 18065,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "ANG KOK YEANG",
+          "party": "MCA",
+          "votes": 10645,
+          "coalition": "BN",
+          "sourcePartyLabel": "MCA"
+        },
+        {
+          "name": "SUM CHEOK LENG",
+          "party": "DAP",
+          "votes": 7420,
+          "sourcePartyLabel": "DAP"
+        }
+      ],
+      "year": 1982,
+      "auditFlags": []
+    },
+    {
+      "id": "N.31",
+      "code": "N.31",
+      "name": "TAPAH",
+      "state": "PERAK",
+      "parentCode": "P.59",
+      "parentName": "BATANG PADANG",
+      "winner": "BN - MCA",
+      "group": "BN",
+      "winnerCandidate": "LEE SOON HENG @ LEE CHAN FAI",
+      "winnerParty": "MCA",
+      "majority": 1961,
+      "turnout": 76.81,
+      "electorate": 15860,
+      "validVotes": 11743,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "LEE SOON HENG @ LEE CHAN FAI",
+          "party": "MCA",
+          "votes": 6852,
+          "coalition": "BN",
+          "sourcePartyLabel": "MCA"
+        },
+        {
+          "name": "LOH JEE MEE",
+          "party": "DAP",
+          "votes": 4891,
+          "sourcePartyLabel": "DAP"
+        }
+      ],
+      "year": 1982,
+      "auditFlags": []
+    },
+    {
+      "id": "N.32",
+      "code": "N.32",
+      "name": "CHENDERIANG",
+      "state": "PERAK",
+      "parentCode": "P.59",
+      "parentName": "BATANG PADANG",
+      "winner": "BN - MCA",
+      "group": "BN",
+      "winnerCandidate": "LOOK KUAN",
+      "winnerParty": "MCA",
+      "majority": 4810,
+      "turnout": 74.35,
+      "electorate": 13395,
+      "validVotes": 9486,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "LOOK KUAN",
+          "party": "MCA",
+          "votes": 7148,
+          "coalition": "BN",
+          "sourcePartyLabel": "MCA"
+        },
+        {
+          "name": "UDIN BIN SAID",
+          "party": "DAP",
+          "votes": 2338,
+          "sourcePartyLabel": "DAP"
+        }
+      ],
+      "year": 1982,
+      "auditFlags": []
+    },
+    {
+      "id": "N.33",
+      "code": "N.33",
+      "name": "SITIAWAN",
+      "state": "PERAK",
+      "parentCode": "P.60",
+      "parentName": "LUMUT",
+      "winner": "BN - MIC",
+      "group": "BN",
+      "winnerCandidate": "RAJASEGARAN A/L SAMY NATHAN",
+      "winnerParty": "MIC",
+      "majority": 2996,
+      "turnout": 75.91,
+      "electorate": 21233,
+      "validVotes": 15841,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "RAJASEGARAN A/L SAMY NATHAN",
+          "party": "MIC",
+          "votes": 9005,
+          "coalition": "BN",
+          "sourcePartyLabel": "MIC"
+        },
+        {
+          "name": "YEAK SIEW LEONG",
+          "party": "DAP",
+          "votes": 6009,
+          "sourcePartyLabel": "DAP"
+        },
+        {
+          "name": "MOHD. RAFIEI BIN MOHD. BAKRI",
+          "party": "PAS",
+          "votes": 827,
+          "sourcePartyLabel": "PAS"
+        }
+      ],
+      "year": 1982,
+      "auditFlags": []
+    },
+    {
+      "id": "N.34",
+      "code": "N.34",
+      "name": "PANGKOR",
+      "state": "PERAK",
+      "parentCode": "P.60",
+      "parentName": "LUMUT",
+      "winner": "DAP",
+      "group": "DAP",
+      "winnerCandidate": "DING CHECK MING @ TING CHEK MING",
+      "winnerParty": "DAP",
+      "majority": 1099,
+      "turnout": 74.77,
+      "electorate": 17466,
+      "validVotes": 12845,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "TANG AH LIK @ CHERNG CHIEN CHANG @ PETER TANG AH LIK",
+          "party": "MCA",
+          "votes": 5659,
+          "coalition": "BN",
+          "sourcePartyLabel": "MCA"
+        },
+        {
+          "name": "DING CHECK MING @ TING CHEK MING",
+          "party": "DAP",
+          "votes": 6758,
+          "sourcePartyLabel": "DAP"
+        },
+        {
+          "name": "MOHAMED SALLEH B. MOHD. GAUS",
+          "party": "PAS",
+          "votes": 428,
+          "sourcePartyLabel": "PAS"
+        }
+      ],
+      "year": 1982,
+      "auditFlags": []
+    },
+    {
+      "id": "N.35",
+      "code": "N.35",
+      "name": "KAMPONG GAJAH",
+      "state": "PERAK",
+      "parentCode": "P.61",
+      "parentName": "HILIR PERAK",
+      "winner": "BN - UMNO",
+      "group": "BN",
+      "winnerCandidate": "RAMLI BIN NGAH TALIB",
+      "winnerParty": "UMNO",
+      "majority": 6272,
+      "turnout": 71.08,
+      "electorate": 15888,
+      "validVotes": 10792,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "RAMLI BIN NGAH TALIB",
+          "party": "UMNO",
+          "votes": 8532,
+          "coalition": "BN",
+          "sourcePartyLabel": "UMNO"
+        },
+        {
+          "name": "HAJI MOKHTAR BIN NGAH IBRAHIM",
+          "party": "PAS",
+          "votes": 2260,
+          "sourcePartyLabel": "PAS"
+        }
+      ],
+      "year": 1982,
+      "auditFlags": []
+    },
+    {
+      "id": "N.36",
+      "code": "N.36",
+      "name": "SUNGAI MANIK",
+      "state": "PERAK",
+      "parentCode": "P.61",
+      "parentName": "HILIR PERAK",
+      "winner": "BN - UMNO",
+      "group": "BN",
+      "winnerCandidate": "MOHAMED YUSOF @ MOHAMED B. MADIN",
+      "winnerParty": "UMNO",
+      "majority": 4626,
+      "turnout": 74.35,
+      "electorate": 17037,
+      "validVotes": 12112,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "MOHAMED YUSOF @ MOHAMED B. MADIN",
+          "party": "UMNO",
+          "votes": 8369,
+          "coalition": "BN",
+          "sourcePartyLabel": "UMNO"
+        },
+        {
+          "name": "RAIS BIN HAJI KADRI",
+          "party": "PAS",
+          "votes": 3743,
+          "sourcePartyLabel": "PAS"
+        }
+      ],
+      "year": 1982,
+      "auditFlags": []
+    },
+    {
+      "id": "N.37",
+      "code": "N.37",
+      "name": "PASIR BEDAMAR",
+      "state": "PERAK",
+      "parentCode": "P.62",
+      "parentName": "TELOK ANSON",
+      "winner": "DAP",
+      "group": "DAP",
+      "winnerCandidate": "MOHD. FADZLAN BIN YAHYA",
+      "winnerParty": "DAP",
+      "majority": 2735,
+      "turnout": 74.1,
+      "electorate": 24845,
+      "validVotes": 17990,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "GAN LOOT HENG",
+          "party": "GERAKAN",
+          "votes": 6136,
+          "coalition": "BN",
+          "sourcePartyLabel": "GERAKAN"
+        },
+        {
+          "name": "MOHD. FADZLAN BIN YAHYA",
+          "party": "DAP",
+          "votes": 8871,
+          "sourcePartyLabel": "DAP"
+        },
+        {
+          "name": "TAN AH HEE",
+          "party": "Independent",
+          "votes": 572,
+          "sourcePartyLabel": "INDEPENDENT"
+        },
+        {
+          "name": "THEE AH KOW",
+          "party": "Independent",
+          "votes": 2411,
+          "sourcePartyLabel": "INDEPENDENT"
+        }
+      ],
+      "year": 1982,
+      "auditFlags": []
+    },
+    {
+      "id": "N.38",
+      "code": "N.38",
+      "name": "CHANGKAT JONG",
+      "state": "PERAK",
+      "parentCode": "P.62",
+      "parentName": "TELOK ANSON",
+      "winner": "BN - UMNO",
+      "group": "BN",
+      "winnerCandidate": "MOHD. ARSHAD B. ABDULLAH @ ZAINOL ABIDIN B. ABDULLAH",
+      "winnerParty": "UMNO",
+      "majority": 5478,
+      "turnout": 73.89,
+      "electorate": 15537,
+      "validVotes": 11177,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "MOHD. ARSHAD B. ABDULLAH @ ZAINOL ABIDIN B. ABDULLAH",
+          "party": "UMNO",
+          "votes": 7746,
+          "coalition": "BN",
+          "sourcePartyLabel": "UMNO"
+        },
+        {
+          "name": "LIM AH CHUAN",
+          "party": "DAP",
+          "votes": 2268,
+          "sourcePartyLabel": "DAP"
+        },
+        {
+          "name": "JOHAR B. AHMAD",
+          "party": "PAS",
+          "votes": 1055,
+          "sourcePartyLabel": "PAS"
+        },
+        {
+          "name": "AHMAD HARNAINI BIN ABDUL AZIZ",
+          "party": "Independent",
+          "votes": 108,
+          "sourcePartyLabel": "INDEPENDENT"
+        }
+      ],
+      "year": 1982,
+      "auditFlags": []
+    },
+    {
+      "id": "N.39",
+      "code": "N.39",
+      "name": "BIDOR",
+      "state": "PERAK",
+      "parentCode": "P.63",
+      "parentName": "TANJONG MALIM",
+      "winner": "BN - MCA",
+      "group": "BN",
+      "winnerCandidate": "SONG YONG PHEOW",
+      "winnerParty": "MCA",
+      "majority": 5411,
+      "turnout": 76.36,
+      "electorate": 20077,
+      "validVotes": 14951,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "SONG YONG PHEOW",
+          "party": "MCA",
+          "votes": 9647,
+          "coalition": "BN",
+          "sourcePartyLabel": "MCA"
+        },
+        {
+          "name": "KANDIAH PETER A/L KANDIAH",
+          "party": "DAP",
+          "votes": 4236,
+          "sourcePartyLabel": "DAP"
+        },
+        {
+          "name": "OMAR BIN AMIN @ HJ. AMIN",
+          "party": "PAS",
+          "votes": 1068,
+          "sourcePartyLabel": "PAS"
+        }
+      ],
+      "year": 1982,
+      "auditFlags": []
+    },
+    {
+      "id": "N.40",
+      "code": "N.40",
+      "name": "SLIM",
+      "state": "PERAK",
+      "parentCode": "P.63",
+      "parentName": "TANJONG MALIM",
+      "winner": "BN - UMNO",
+      "group": "BN",
+      "winnerCandidate": "ZOL KARNAINI @ DZULKARNAIAN BIN HAJI ABDUL RAHMAN",
+      "winnerParty": "UMNO",
+      "majority": 5865,
+      "turnout": 71.06,
+      "electorate": 18759,
+      "validVotes": 12853,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "ZOL KARNAINI @ DZULKARNAIAN BIN HAJI ABDUL RAHMAN",
+          "party": "UMNO",
+          "votes": 9359,
+          "coalition": "BN",
+          "sourcePartyLabel": "UMNO"
+        },
+        {
+          "name": "RAJAN NAIDU S/O RAJAN",
+          "party": "DAP",
+          "votes": 3494,
+          "sourcePartyLabel": "DAP"
+        }
+      ],
+      "year": 1982,
+      "auditFlags": []
+    },
+    {
+      "id": "N.41",
+      "code": "N.41",
+      "name": "RUNGKUP",
+      "state": "PERAK",
+      "parentCode": "P.64",
+      "parentName": "BAGAN DATOK",
+      "winner": "BN - UMNO",
+      "group": "BN",
+      "winnerCandidate": "MOHAMED YAACOB BIN HAJI MOHAMED",
+      "winnerParty": "UMNO",
+      "majority": 4797,
+      "turnout": 74.27,
+      "electorate": 18004,
+      "validVotes": 12937,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "MOHAMED YAACOB BIN HAJI MOHAMED",
+          "party": "UMNO",
+          "votes": 8867,
+          "coalition": "BN",
+          "sourcePartyLabel": "UMNO"
+        },
+        {
+          "name": "AHMAD MASHUD BIN HAJI MASDUKI",
+          "party": "PAS",
+          "votes": 4070,
+          "sourcePartyLabel": "PAS"
+        }
+      ],
+      "year": 1982,
+      "auditFlags": []
+    },
+    {
+      "id": "N.42",
+      "code": "N.42",
+      "name": "HUTAN MELINTANG",
+      "state": "PERAK",
+      "parentCode": "P.64",
+      "parentName": "BAGAN DATOK",
+      "winner": "BN - UMNO",
+      "group": "BN",
+      "winnerCandidate": "NAHWANY @ RADZIAH BINTI MARAHUDIN",
+      "winnerParty": "UMNO",
+      "majority": 5102,
+      "turnout": 71.58,
+      "electorate": 17024,
+      "validVotes": 11606,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "NAHWANY @ RADZIAH BINTI MARAHUDIN",
+          "party": "UMNO",
+          "votes": 8354,
+          "coalition": "BN",
+          "sourcePartyLabel": "UMNO"
+        },
+        {
+          "name": "MOHHAMAD ARIS BIN BAKRI",
+          "party": "PAS",
+          "votes": 3252,
+          "sourcePartyLabel": "PAS"
+        }
+      ],
+      "year": 1982,
+      "auditFlags": []
+    }
+  ]
+}

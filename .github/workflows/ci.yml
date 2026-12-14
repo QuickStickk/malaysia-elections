@@ -1,0 +1,45 @@
+name: CI
+
+on:
+  pull_request:
+  workflow_call:
+
+permissions:
+  contents: read
+
+jobs:
+  checks:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+
+      - name: Rebuild compiled data
+        run: |
+          python scripts/build_data.py
+          python scripts/build_index.py
+
+      - name: Committed data must match the sources
+        run: git diff --exit-code -- data/build data/known-warnings.json
+
+      - name: Fetch and verify boundary snapshots
+        run: python scripts/build_boundaries.py
+
+      - name: Unit tests
+        run: |
+          python -B -m unittest discover -s scripts -p "test_*.py"
+          node --test test/*.test.mjs
+
+      - name: Stage site
+        run: python scripts/assemble_site.py
+
+      - name: Browser smoke test (staged site)
+        run: |
+          pip install playwright
+          playwright install --with-deps chromium
+          python test/smoke.py _site

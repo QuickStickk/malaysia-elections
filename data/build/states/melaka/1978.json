@@ -1,0 +1,745 @@
+{
+  "schemaVersion": 1,
+  "level": "state",
+  "state": "Melaka",
+  "year": 1978,
+  "source": "Tindak Malaysia — HISTORICAL-ELECTION-RESULTS",
+  "sourceFile": "source/1978.csv",
+  "sourceUrl": null,
+  "rows": [
+    {
+      "id": "N.1",
+      "code": "N.1",
+      "name": "TABOH NANING",
+      "state": "MELAKA",
+      "parentCode": "P.95",
+      "parentName": "ALOR GAJAH",
+      "winner": "BN - UMNO",
+      "group": "BN",
+      "winnerCandidate": "AB. RAZAK BIN ALIAS",
+      "winnerParty": "UMNO",
+      "majority": 1992,
+      "turnout": 73.86,
+      "electorate": 9823,
+      "validVotes": 6874,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "AB. RAZAK BIN ALIAS",
+          "party": "UMNO",
+          "votes": 4117,
+          "coalition": "BN",
+          "sourcePartyLabel": "BN - UMNO"
+        },
+        {
+          "name": "AB. RAHIM BIN HAJI BASIR",
+          "party": "DAP",
+          "votes": 2125,
+          "sourcePartyLabel": "DAP"
+        },
+        {
+          "name": "ABD. KARIM BAKAR",
+          "party": "PAS",
+          "votes": 632,
+          "sourcePartyLabel": "PAS"
+        }
+      ],
+      "year": 1978,
+      "auditFlags": []
+    },
+    {
+      "id": "N.2",
+      "code": "N.2",
+      "name": "SUNGAI BARU",
+      "state": "MELAKA",
+      "parentCode": "P.95",
+      "parentName": "ALOR GAJAH",
+      "winner": "BN - UMNO",
+      "group": "BN",
+      "winnerCandidate": "MOHAMED BIN JAIS",
+      "winnerParty": "UMNO",
+      "majority": 2256,
+      "turnout": 77.22,
+      "electorate": 8627,
+      "validVotes": 6299,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "MOHAMED BIN JAIS",
+          "party": "UMNO",
+          "votes": 3935,
+          "coalition": "BN",
+          "sourcePartyLabel": "BN - UMNO"
+        },
+        {
+          "name": "JAMIL BIN MD. DERUS",
+          "party": "PAS",
+          "votes": 685,
+          "sourcePartyLabel": "PAS"
+        },
+        {
+          "name": "SAMAT BIN MAMAT",
+          "party": "Independent",
+          "votes": 1679,
+          "sourcePartyLabel": "INDEPENDENT"
+        }
+      ],
+      "year": 1978,
+      "auditFlags": []
+    },
+    {
+      "id": "N.3",
+      "code": "N.3",
+      "name": "MACHAP",
+      "state": "MELAKA",
+      "parentCode": "P.95",
+      "parentName": "ALOR GAJAH",
+      "winner": "BN - MCA",
+      "group": "BN",
+      "winnerCandidate": "NG KIM FONG",
+      "winnerParty": "MCA",
+      "majority": 1176,
+      "turnout": 79.48,
+      "electorate": 6884,
+      "validVotes": 5175,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "NG KIM FONG",
+          "party": "MCA",
+          "votes": 2734,
+          "coalition": "BN",
+          "sourcePartyLabel": "BN - MCA"
+        },
+        {
+          "name": "WU TEK MEE",
+          "party": "DAP",
+          "votes": 1558,
+          "sourcePartyLabel": "DAP"
+        },
+        {
+          "name": "HAJI AHMAD BABA",
+          "party": "PAS",
+          "votes": 883,
+          "sourcePartyLabel": "PAS"
+        }
+      ],
+      "year": 1978,
+      "auditFlags": []
+    },
+    {
+      "id": "N.4",
+      "code": "N.4",
+      "name": "KELEMAK",
+      "state": "MELAKA",
+      "parentCode": "P.95",
+      "parentName": "ALOR GAJAH",
+      "winner": "BN - UMNO",
+      "group": "BN",
+      "winnerCandidate": "ABDUL JALIL BIN ABDUL RAHMAN",
+      "winnerParty": "UMNO",
+      "majority": 2943,
+      "turnout": 77.49,
+      "electorate": 7673,
+      "validVotes": 5583,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "ABDUL JALIL BIN ABDUL RAHMAN",
+          "party": "UMNO",
+          "votes": 3861,
+          "coalition": "BN",
+          "sourcePartyLabel": "BN - UMNO"
+        },
+        {
+          "name": "ABU BAKAR BIN MOHD. DARUS",
+          "party": "DAP",
+          "votes": 804,
+          "sourcePartyLabel": "DAP"
+        },
+        {
+          "name": "HAJI ABDUL KADIR",
+          "party": "PAS",
+          "votes": 918,
+          "sourcePartyLabel": "PAS"
+        }
+      ],
+      "year": 1978,
+      "auditFlags": []
+    },
+    {
+      "id": "N.5",
+      "code": "N.5",
+      "name": "MASJID TANAH",
+      "state": "MELAKA",
+      "parentCode": "P.95",
+      "parentName": "ALOR GAJAH",
+      "winner": "BN - UMNO",
+      "group": "BN",
+      "winnerCandidate": "IDRIS BIN ABD. GANI",
+      "winnerParty": "UMNO",
+      "majority": 2439,
+      "turnout": 73.47,
+      "electorate": 8656,
+      "validVotes": 6011,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "IDRIS BIN ABD. GANI",
+          "party": "UMNO",
+          "votes": 4225,
+          "coalition": "BN",
+          "sourcePartyLabel": "BN - UMNO"
+        },
+        {
+          "name": "A. MAJID BIN SULAIMAN",
+          "party": "PAS",
+          "votes": 1786,
+          "sourcePartyLabel": "PAS"
+        }
+      ],
+      "year": 1978,
+      "auditFlags": []
+    },
+    {
+      "id": "N.6",
+      "code": "N.6",
+      "name": "BATANG MELAKA",
+      "state": "MELAKA",
+      "parentCode": "P.96",
+      "parentName": "JASIN",
+      "winner": "BN - MCA",
+      "group": "BN",
+      "winnerCandidate": "LIM SOO KIANG",
+      "winnerParty": "MCA",
+      "majority": 1848,
+      "turnout": 77.89,
+      "electorate": 8599,
+      "validVotes": 6442,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "LIM SOO KIANG",
+          "party": "MCA",
+          "votes": 3599,
+          "coalition": "BN",
+          "sourcePartyLabel": "BN - MCA"
+        },
+        {
+          "name": "GAN KIM SEE",
+          "party": "DAP",
+          "votes": 1751,
+          "sourcePartyLabel": "DAP"
+        },
+        {
+          "name": "MOHD. SAID BIN MONTEL",
+          "party": "PAS",
+          "votes": 1092,
+          "sourcePartyLabel": "PAS"
+        }
+      ],
+      "year": 1978,
+      "auditFlags": []
+    },
+    {
+      "id": "N.7",
+      "code": "N.7",
+      "name": "NYALAS",
+      "state": "MELAKA",
+      "parentCode": "P.96",
+      "parentName": "JASIN",
+      "winner": "BN - UMNO",
+      "group": "BN",
+      "winnerCandidate": "DATO' AZIZ TAPA",
+      "winnerParty": "UMNO",
+      "majority": 2302,
+      "turnout": 79.24,
+      "electorate": 7770,
+      "validVotes": 5943,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "DATO' AZIZ TAPA",
+          "party": "UMNO",
+          "votes": 3535,
+          "coalition": "BN",
+          "sourcePartyLabel": "BN - UMNO"
+        },
+        {
+          "name": "CLEMENT DE BRITO",
+          "party": "DAP",
+          "votes": 1233,
+          "sourcePartyLabel": "DAP"
+        },
+        {
+          "name": "TUAN HAJI SALLEH BIN HAJI NOOR",
+          "party": "PAS",
+          "votes": 1175,
+          "sourcePartyLabel": "PAS"
+        }
+      ],
+      "year": 1978,
+      "auditFlags": []
+    },
+    {
+      "id": "N.8",
+      "code": "N.8",
+      "name": "AYER PANAS",
+      "state": "MELAKA",
+      "parentCode": "P.96",
+      "parentName": "JASIN",
+      "winner": "BN - UMNO",
+      "group": "BN",
+      "winnerCandidate": "MOHD. ADIB BIN HAJI ADAM",
+      "winnerParty": "UMNO",
+      "majority": 2430,
+      "turnout": 78.66,
+      "electorate": 8670,
+      "validVotes": 6584,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "MOHD. ADIB BIN HAJI ADAM",
+          "party": "UMNO",
+          "votes": 4002,
+          "coalition": "BN",
+          "sourcePartyLabel": "BN - UMNO"
+        },
+        {
+          "name": "OTHMAN BIN TAHA",
+          "party": "DAP",
+          "votes": 1572,
+          "sourcePartyLabel": "DAP"
+        },
+        {
+          "name": "ALIAS BIN SIJAK",
+          "party": "PAS",
+          "votes": 1010,
+          "sourcePartyLabel": "PAS"
+        }
+      ],
+      "year": 1978,
+      "auditFlags": []
+    },
+    {
+      "id": "N.9",
+      "code": "N.9",
+      "name": "SERKAM",
+      "state": "MELAKA",
+      "parentCode": "P.96",
+      "parentName": "JASIN",
+      "winner": "BN - UMNO",
+      "group": "BN",
+      "winnerCandidate": "ABDUL AZIZ BIN HAJI ALIAS",
+      "winnerParty": "UMNO",
+      "majority": 2145,
+      "turnout": 77.78,
+      "electorate": 7891,
+      "validVotes": 5908,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "ABDUL AZIZ BIN HAJI ALIAS",
+          "party": "UMNO",
+          "votes": 3686,
+          "coalition": "BN",
+          "sourcePartyLabel": "BN - UMNO"
+        },
+        {
+          "name": "MD. RAMLI BIN MD. NATAR",
+          "party": "DAP",
+          "votes": 681,
+          "sourcePartyLabel": "DAP"
+        },
+        {
+          "name": "MANSOR BIN NGAH",
+          "party": "PAS",
+          "votes": 1541,
+          "sourcePartyLabel": "PAS"
+        }
+      ],
+      "year": 1978,
+      "auditFlags": []
+    },
+    {
+      "id": "N.10",
+      "code": "N.10",
+      "name": "SUNGAI RAMBAI",
+      "state": "MELAKA",
+      "parentCode": "P.96",
+      "parentName": "JASIN",
+      "winner": "BN - UMNO",
+      "group": "BN",
+      "winnerCandidate": "HAJI AHMAD DAHALAN BIN HAJI SALEH",
+      "winnerParty": "UMNO",
+      "majority": 1996,
+      "turnout": 78.27,
+      "electorate": 7162,
+      "validVotes": 5326,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "HAJI AHMAD DAHALAN BIN HAJI SALEH",
+          "party": "UMNO",
+          "votes": 3288,
+          "coalition": "BN",
+          "sourcePartyLabel": "BN - UMNO"
+        },
+        {
+          "name": "ABD. KARIM BIN ABU",
+          "party": "DAP",
+          "votes": 1292,
+          "sourcePartyLabel": "DAP"
+        },
+        {
+          "name": "JALILUDDIN BIN HAJI ABD. WAHID",
+          "party": "PAS",
+          "votes": 746,
+          "sourcePartyLabel": "PAS"
+        }
+      ],
+      "year": 1978,
+      "auditFlags": []
+    },
+    {
+      "id": "N.11",
+      "code": "N.11",
+      "name": "TANJONG MINYAK",
+      "state": "MELAKA",
+      "parentCode": "P.97",
+      "parentName": "BATU BERENDAM",
+      "winner": "BN - UMNO",
+      "group": "BN",
+      "winnerCandidate": "AHMAD NORDIN BIN MOHD. AMIN",
+      "winnerParty": "UMNO",
+      "majority": null,
+      "turnout": null,
+      "electorate": 10899,
+      "validVotes": null,
+      "uncontested": true,
+      "candidates": [
+        {
+          "name": "AHMAD NORDIN BIN MOHD. AMIN",
+          "party": "UMNO",
+          "votes": null,
+          "coalition": "BN",
+          "sourcePartyLabel": "BN - UMNO"
+        }
+      ],
+      "year": 1978,
+      "auditFlags": []
+    },
+    {
+      "id": "N.12",
+      "code": "N.12",
+      "name": "AYER KEROH",
+      "state": "MELAKA",
+      "parentCode": "P.97",
+      "parentName": "BATU BERENDAM",
+      "winner": "BN - UMNO",
+      "group": "BN",
+      "winnerCandidate": "SAMAD BIN KASSIM",
+      "winnerParty": "UMNO",
+      "majority": null,
+      "turnout": null,
+      "electorate": 9779,
+      "validVotes": null,
+      "uncontested": true,
+      "candidates": [
+        {
+          "name": "SAMAD BIN KASSIM",
+          "party": "UMNO",
+          "votes": null,
+          "coalition": "BN",
+          "sourcePartyLabel": "BN - UMNO"
+        }
+      ],
+      "year": 1978,
+      "auditFlags": []
+    },
+    {
+      "id": "N.13",
+      "code": "N.13",
+      "name": "AYER MOLEK",
+      "state": "MELAKA",
+      "parentCode": "P.97",
+      "parentName": "BATU BERENDAM",
+      "winner": "BN - UMNO",
+      "group": "BN",
+      "winnerCandidate": "MD. DI BIN AB. GHANI",
+      "winnerParty": "UMNO",
+      "majority": 3904,
+      "turnout": 77.74,
+      "electorate": 8254,
+      "validVotes": 6292,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "MD. DI BIN AB. GHANI",
+          "party": "UMNO",
+          "votes": 5098,
+          "coalition": "BN",
+          "sourcePartyLabel": "BN - UMNO"
+        },
+        {
+          "name": "HAJI AHMAD BIN JANTAN",
+          "party": "PAS",
+          "votes": 1194,
+          "sourcePartyLabel": "PAS"
+        }
+      ],
+      "year": 1978,
+      "auditFlags": []
+    },
+    {
+      "id": "N.14",
+      "code": "N.14",
+      "name": "SUNGAI UDANG",
+      "state": "MELAKA",
+      "parentCode": "P.97",
+      "parentName": "BATU BERENDAM",
+      "winner": "BN - UMNO",
+      "group": "BN",
+      "winnerCandidate": "AB. RASHID BIN OTHMAN",
+      "winnerParty": "UMNO",
+      "majority": 143,
+      "turnout": 73.58,
+      "electorate": 8529,
+      "validVotes": 6139,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "AB. RASHID BIN OTHMAN",
+          "party": "UMNO",
+          "votes": 3141,
+          "coalition": "BN",
+          "sourcePartyLabel": "BN - UMNO"
+        },
+        {
+          "name": "DRS YA'COF HAJI A. HASSAN",
+          "party": "PAS",
+          "votes": 2998,
+          "sourcePartyLabel": "PAS"
+        }
+      ],
+      "year": 1978,
+      "auditFlags": []
+    },
+    {
+      "id": "N.15",
+      "code": "N.15",
+      "name": "BUKIT RAMBAI",
+      "state": "MELAKA",
+      "parentCode": "P.97",
+      "parentName": "BATU BERENDAM",
+      "winner": "BN - UMNO",
+      "group": "BN",
+      "winnerCandidate": "FATIMAH BINTI AHMAD",
+      "winnerParty": "UMNO",
+      "majority": 2107,
+      "turnout": 74.67,
+      "electorate": 8720,
+      "validVotes": 6370,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "FATIMAH BINTI AHMAD",
+          "party": "UMNO",
+          "votes": 4149,
+          "coalition": "BN",
+          "sourcePartyLabel": "BN - UMNO"
+        },
+        {
+          "name": "AHMAD BIN CHE' MAN",
+          "party": "DAP",
+          "votes": 2042,
+          "sourcePartyLabel": "DAP"
+        },
+        {
+          "name": "HASAN BIN JANTAN",
+          "party": "PAS",
+          "votes": 179,
+          "sourcePartyLabel": "PAS"
+        }
+      ],
+      "year": 1978,
+      "auditFlags": []
+    },
+    {
+      "id": "N.16",
+      "code": "N.16",
+      "name": "PRINGGIT",
+      "state": "MELAKA",
+      "parentCode": "P.98",
+      "parentName": "KOTA MELAKA",
+      "winner": "BN - MCA",
+      "group": "BN",
+      "winnerCandidate": "TEE CHENG YORK",
+      "winnerParty": "MCA",
+      "majority": 2522,
+      "turnout": 77.48,
+      "electorate": 12853,
+      "validVotes": 9667,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "TEE CHENG YORK",
+          "party": "MCA",
+          "votes": 5450,
+          "coalition": "BN",
+          "sourcePartyLabel": "BN - MCA"
+        },
+        {
+          "name": "HASSAN BAK TEE BIN MOHD.",
+          "party": "DAP",
+          "votes": 2928,
+          "sourcePartyLabel": "DAP"
+        },
+        {
+          "name": "HAJI ABDUL JALIL BIN HAJI AHMAD",
+          "party": "PAS",
+          "votes": 1289,
+          "sourcePartyLabel": "PAS"
+        }
+      ],
+      "year": 1978,
+      "auditFlags": []
+    },
+    {
+      "id": "N.17",
+      "code": "N.17",
+      "name": "TRANQUERAH",
+      "state": "MELAKA",
+      "parentCode": "P.98",
+      "parentName": "KOTA MELAKA",
+      "winner": "DAP",
+      "group": "DAP",
+      "winnerCandidate": "CHAN TECK CHAN",
+      "winnerParty": "DAP",
+      "majority": 1139,
+      "turnout": 79.42,
+      "electorate": 12056,
+      "validVotes": 9237,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "YOONG YONG POW",
+          "party": "MCA",
+          "votes": 4049,
+          "coalition": "BN",
+          "sourcePartyLabel": "BN - MCA"
+        },
+        {
+          "name": "CHAN TECK CHAN",
+          "party": "DAP",
+          "votes": 5188,
+          "sourcePartyLabel": "DAP"
+        }
+      ],
+      "year": 1978,
+      "auditFlags": []
+    },
+    {
+      "id": "N.18",
+      "code": "N.18",
+      "name": "KUBU",
+      "state": "MELAKA",
+      "parentCode": "P.98",
+      "parentName": "KOTA MELAKA",
+      "winner": "DAP",
+      "group": "DAP",
+      "winnerCandidate": "LIM KIT SIANG",
+      "winnerParty": "DAP",
+      "majority": 4649,
+      "turnout": 80.98,
+      "electorate": 12739,
+      "validVotes": 10009,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "S.K. RM. DORAIRAJ",
+          "party": "MIC",
+          "votes": 2680,
+          "coalition": "BN",
+          "sourcePartyLabel": "BN - MIC"
+        },
+        {
+          "name": "LIM KIT SIANG",
+          "party": "DAP",
+          "votes": 7329,
+          "sourcePartyLabel": "DAP"
+        }
+      ],
+      "year": 1978,
+      "auditFlags": []
+    },
+    {
+      "id": "N.19",
+      "code": "N.19",
+      "name": "DURIAN DAUN",
+      "state": "MELAKA",
+      "parentCode": "P.98",
+      "parentName": "KOTA MELAKA",
+      "winner": "DAP",
+      "group": "DAP",
+      "winnerCandidate": "YONG WEE YOOK",
+      "winnerParty": "DAP",
+      "majority": 3698,
+      "turnout": 78.26,
+      "electorate": 11304,
+      "validVotes": 8546,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "HEE AH PAW",
+          "party": "MCA",
+          "votes": 2424,
+          "coalition": "BN",
+          "sourcePartyLabel": "BN - MCA"
+        },
+        {
+          "name": "YONG WEE YOOK",
+          "party": "DAP",
+          "votes": 6122,
+          "sourcePartyLabel": "DAP"
+        }
+      ],
+      "year": 1978,
+      "auditFlags": []
+    },
+    {
+      "id": "N.20",
+      "code": "N.20",
+      "name": "BANDAR HILIR",
+      "state": "MELAKA",
+      "parentCode": "P.98",
+      "parentName": "KOTA MELAKA",
+      "winner": "DAP",
+      "group": "DAP",
+      "winnerCandidate": "BERNARD STA. MARIA",
+      "winnerParty": "DAP",
+      "majority": 620,
+      "turnout": 77.84,
+      "electorate": 11134,
+      "validVotes": 8424,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "GAN BOON LEONG",
+          "party": "MCA",
+          "votes": 3902,
+          "coalition": "BN",
+          "sourcePartyLabel": "BN - MCA"
+        },
+        {
+          "name": "BERNARD STA. MARIA",
+          "party": "DAP",
+          "votes": 4522,
+          "sourcePartyLabel": "DAP"
+        }
+      ],
+      "year": 1978,
+      "auditFlags": []
+    }
+  ]
+}

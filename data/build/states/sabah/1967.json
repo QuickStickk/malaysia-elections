@@ -1,0 +1,1201 @@
+{
+  "schemaVersion": 1,
+  "level": "state",
+  "state": "Sabah",
+  "year": 1967,
+  "source": "SRonaldooo/sabah-election-atlas (migrated source data)",
+  "sourceFile": "history/sabah.json",
+  "sourceUrl": null,
+  "rows": [
+    {
+      "code": "S1",
+      "name": "KUDAT",
+      "state": "Sabah",
+      "parentCode": "P105",
+      "parentName": "MARUDU",
+      "winner": "SABAH ALLIANCE - SCA",
+      "group": "SABAH ALLIANCE",
+      "winnerCandidate": "WONG LOK KHIAM",
+      "winnerParty": "SCA",
+      "majority": 1435,
+      "turnout": 89.6,
+      "electorate": 5453,
+      "validVotes": 4829,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "WONG LOK KHIAM",
+          "party": "SCA",
+          "coalition": "SABAH ALLIANCE",
+          "votes": 3132
+        },
+        {
+          "name": "O.T . TSEN KINSUNG",
+          "party": "UPKO",
+          "coalition": "SABAH ALLIANCE",
+          "votes": 1697
+        }
+      ],
+      "year": 1967,
+      "originalId": "P.105_S1",
+      "mappedCodes": [],
+      "auditFlags": []
+    },
+    {
+      "code": "S2",
+      "name": "BENGKOKA - BANGGI",
+      "state": "Sabah",
+      "parentCode": "P105",
+      "parentName": "MARUDU",
+      "winner": "SABAH ALLIANCE - USNO",
+      "group": "SABAH ALLIANCE",
+      "winnerCandidate": "TUN DATU MUSTAPHA BIN DATU HARUN",
+      "winnerParty": "USNO",
+      "majority": 2651,
+      "turnout": 90.79,
+      "electorate": 7478,
+      "validVotes": 6729,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "TUN DATU MUSTAPHA BIN DATU HARUN",
+          "party": "USNO",
+          "coalition": "SABAH ALLIANCE",
+          "votes": 4690
+        },
+        {
+          "name": "RICHARD E. YAP",
+          "party": "UPKO",
+          "coalition": "SABAH ALLIANCE",
+          "votes": 2039
+        }
+      ],
+      "year": 1967,
+      "originalId": "P.105_S2",
+      "mappedCodes": [],
+      "auditFlags": []
+    },
+    {
+      "code": "S3",
+      "name": "LANGKON",
+      "state": "Sabah",
+      "parentCode": "P106",
+      "parentName": "BANDAU",
+      "winner": "SABAH ALLIANCE - UPKO",
+      "group": "SABAH ALLIANCE",
+      "winnerCandidate": "ANDREW MATAKIM",
+      "winnerParty": "UPKO",
+      "majority": 1647,
+      "turnout": 92.88,
+      "electorate": 6643,
+      "validVotes": 6075,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "ANDREW MATAKIM",
+          "party": "UPKO",
+          "coalition": "SABAH ALLIANCE",
+          "votes": 3861
+        },
+        {
+          "name": "AWANG ALI BIN OSMAN",
+          "party": "USNO",
+          "coalition": "SABAH ALLIANCE",
+          "votes": 2214
+        }
+      ],
+      "year": 1967,
+      "originalId": "P.106_S3",
+      "mappedCodes": [],
+      "auditFlags": []
+    },
+    {
+      "code": "S4",
+      "name": "TANDEK",
+      "state": "Sabah",
+      "parentCode": "P106",
+      "parentName": "BANDAU",
+      "winner": "SABAH ALLIANCE - UPKO",
+      "group": "SABAH ALLIANCE",
+      "winnerCandidate": "HERMAN J. LUPING",
+      "winnerParty": "UPKO",
+      "majority": 1517,
+      "turnout": 86.03,
+      "electorate": 3399,
+      "validVotes": 2897,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "HERMAN J. LUPING",
+          "party": "UPKO",
+          "coalition": "SABAH ALLIANCE",
+          "votes": 2207
+        },
+        {
+          "name": "MADINA BIN UNGGUT",
+          "party": "USNO",
+          "coalition": "SABAH ALLIANCE",
+          "votes": 690
+        }
+      ],
+      "year": 1967,
+      "originalId": "P.106_S4",
+      "mappedCodes": [],
+      "auditFlags": []
+    },
+    {
+      "code": "S5",
+      "name": "USUKAN",
+      "state": "Sabah",
+      "parentCode": "P107",
+      "parentName": "KOTA BELUD",
+      "winner": "SABAH ALLIANCE - USNO",
+      "group": "SABAH ALLIANCE",
+      "winnerCandidate": "MOHD. SAID BIN KERUAK",
+      "winnerParty": "USNO",
+      "majority": null,
+      "turnout": null,
+      "electorate": 6070,
+      "validVotes": null,
+      "uncontested": true,
+      "candidates": [
+        {
+          "name": "MOHD. SAID BIN KERUAK",
+          "party": "USNO",
+          "coalition": "SABAH ALLIANCE",
+          "votes": null
+        }
+      ],
+      "year": 1967,
+      "originalId": "P.107_S5",
+      "mappedCodes": [],
+      "auditFlags": []
+    },
+    {
+      "code": "S6",
+      "name": "SOROB",
+      "state": "Sabah",
+      "parentCode": "P107",
+      "parentName": "KOTA BELUD",
+      "winner": "SABAH ALLIANCE - UPKO",
+      "group": "SABAH ALLIANCE",
+      "winnerCandidate": "ISMAIL BIN GIMBAD",
+      "winnerParty": "UPKO",
+      "majority": 401,
+      "turnout": 93.06,
+      "electorate": 8215,
+      "validVotes": 7439,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "ISMAIL BIN GIMBAD",
+          "party": "UPKO",
+          "coalition": "SABAH ALLIANCE",
+          "votes": 3920
+        },
+        {
+          "name": "BANIAN BIN NOYOH",
+          "party": "USNO",
+          "coalition": "SABAH ALLIANCE",
+          "votes": 3519
+        }
+      ],
+      "year": 1967,
+      "originalId": "P.107_S6",
+      "mappedCodes": [],
+      "auditFlags": []
+    },
+    {
+      "code": "S7",
+      "name": "SULAMAN",
+      "state": "Sabah",
+      "parentCode": "P108",
+      "parentName": "TUARAN",
+      "winner": "SABAH ALLIANCE - USNO",
+      "group": "SABAH ALLIANCE",
+      "winnerCandidate": "O. K. K. INDAN BIN KARI",
+      "winnerParty": "USNO",
+      "majority": 2741,
+      "turnout": 91.35,
+      "electorate": 7292,
+      "validVotes": 6547,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "O. K. K. INDAN BIN KARI",
+          "party": "USNO",
+          "coalition": "SABAH ALLIANCE",
+          "votes": 4644
+        },
+        {
+          "name": "GEORGE WONG JOENOI",
+          "party": "UPKO",
+          "coalition": "SABAH ALLIANCE",
+          "votes": 1903
+        }
+      ],
+      "year": 1967,
+      "originalId": "P.108_S7",
+      "mappedCodes": [],
+      "auditFlags": []
+    },
+    {
+      "code": "S8",
+      "name": "KIULU",
+      "state": "Sabah",
+      "parentCode": "P108",
+      "parentName": "TUARAN",
+      "winner": "SABAH ALLIANCE - UPKO",
+      "group": "SABAH ALLIANCE",
+      "winnerCandidate": "PAYAR JUMAN",
+      "winnerParty": "UPKO",
+      "majority": 3629,
+      "turnout": 87.41,
+      "electorate": 5789,
+      "validVotes": 4913,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "PAYAR JUMAN",
+          "party": "UPKO",
+          "coalition": "SABAH ALLIANCE",
+          "votes": 4260
+        },
+        {
+          "name": "BERNARD BIN GIOM",
+          "party": "USNO",
+          "coalition": "SABAH ALLIANCE",
+          "votes": 631
+        },
+        {
+          "name": "O.K.K. NONON BIN ANAD",
+          "party": "Independent",
+          "coalition": "INDEPENDENT - BUCKET",
+          "votes": 16
+        },
+        {
+          "name": "SAMIN BIN MINDOT",
+          "party": "Independent",
+          "coalition": "INDEPENDENT - SPECTACLES",
+          "votes": 6
+        }
+      ],
+      "year": 1967,
+      "originalId": "P.108_S8",
+      "mappedCodes": [],
+      "auditFlags": []
+    },
+    {
+      "code": "S9",
+      "name": "JESSELTON BANDAR",
+      "state": "Sabah",
+      "parentCode": "P109",
+      "parentName": "JESSELTON",
+      "winner": "SABAH ALLIANCE - SCA",
+      "group": "SABAH ALLIANCE",
+      "winnerCandidate": "DATO PHANG THET TSUNG",
+      "winnerParty": "SCA",
+      "majority": 1020,
+      "turnout": 85.97,
+      "electorate": 5679,
+      "validVotes": 4776,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "DATO PHANG THET TSUNG",
+          "party": "SCA",
+          "coalition": "SABAH ALLIANCE",
+          "votes": 2870
+        },
+        {
+          "name": "KOK FUNG CHONG",
+          "party": "Independent",
+          "coalition": "INDEPENDENT - UMBRELLA",
+          "votes": 1850
+        },
+        {
+          "name": "KALING",
+          "party": "Independent",
+          "coalition": "INDEPENDENT - CHICKEN",
+          "votes": 42
+        },
+        {
+          "name": "S. L. M. LIM",
+          "party": "Independent",
+          "coalition": "INDEPENDENT - BELL",
+          "votes": 14
+        }
+      ],
+      "year": 1967,
+      "originalId": "P.109_S9",
+      "mappedCodes": [],
+      "auditFlags": []
+    },
+    {
+      "code": "S10",
+      "name": "TANJONG ARU",
+      "state": "Sabah",
+      "parentCode": "P109",
+      "parentName": "JESSELTON",
+      "winner": "SABAH ALLIANCE - SCA",
+      "group": "SABAH ALLIANCE",
+      "winnerCandidate": "LEE VUI MIN",
+      "winnerParty": "SCA",
+      "majority": 914,
+      "turnout": 87.07,
+      "electorate": 8636,
+      "validVotes": 7395,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "LEE VUI MIN",
+          "party": "SCA",
+          "coalition": "SABAH ALLIANCE",
+          "votes": 3186
+        },
+        {
+          "name": "THOMAS JAYASURIYA",
+          "party": "UPKO",
+          "coalition": "SABAH ALLIANCE",
+          "votes": 2272
+        },
+        {
+          "name": "GEORGE CHIN KOK MIN",
+          "party": "Independent",
+          "coalition": "INDEPENDENT - HIBISCUS",
+          "votes": 1389
+        },
+        {
+          "name": "JAMES VOON KYAM KIUN",
+          "party": "Independent",
+          "coalition": "INDEPENDENT - BICYCLE",
+          "votes": 496
+        },
+        {
+          "name": "AWID MAIL",
+          "party": "Independent",
+          "coalition": "INDEPENDENT - FISH",
+          "votes": 52
+        }
+      ],
+      "year": 1967,
+      "originalId": "P.109_S10",
+      "mappedCodes": [],
+      "auditFlags": []
+    },
+    {
+      "code": "S11",
+      "name": "MOYOG",
+      "state": "Sabah",
+      "parentCode": "P110",
+      "parentName": "PENAMPANG",
+      "winner": "SABAH ALLIANCE - UPKO",
+      "group": "SABAH ALLIANCE",
+      "winnerCandidate": "PETER JOINOD MOJUNTIN",
+      "winnerParty": "UPKO",
+      "majority": 4819,
+      "turnout": 90.49,
+      "electorate": 10220,
+      "validVotes": 9061,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "PETER JOINOD MOJUNTIN",
+          "party": "UPKO",
+          "coalition": "SABAH ALLIANCE",
+          "votes": 6908
+        },
+        {
+          "name": "ALEX NG",
+          "party": "USNO",
+          "coalition": "SABAH ALLIANCE",
+          "votes": 2089
+        },
+        {
+          "name": "CHIN KUI SAI",
+          "party": "Independent",
+          "coalition": "INDEPENDENT - FISH",
+          "votes": 64
+        }
+      ],
+      "year": 1967,
+      "originalId": "P.110_S11",
+      "mappedCodes": [],
+      "auditFlags": []
+    },
+    {
+      "code": "S12",
+      "name": "PAPAR",
+      "state": "Sabah",
+      "parentCode": "P110",
+      "parentName": "PENAMPANG",
+      "winner": "SABAH ALLIANCE - USNO",
+      "group": "SABAH ALLIANCE",
+      "winnerCandidate": "JUMAH BIN SALLIM",
+      "winnerParty": "USNO",
+      "majority": 358,
+      "turnout": 95.63,
+      "electorate": 4718,
+      "validVotes": 4420,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "JUMAH BIN SALLIM",
+          "party": "USNO",
+          "coalition": "SABAH ALLIANCE",
+          "votes": 2389
+        },
+        {
+          "name": "FRED SINODOL",
+          "party": "UPKO",
+          "coalition": "SABAH ALLIANCE",
+          "votes": 2031
+        }
+      ],
+      "year": 1967,
+      "originalId": "P.110_S12",
+      "mappedCodes": [],
+      "auditFlags": []
+    },
+    {
+      "code": "S13",
+      "name": "BONGAWAN",
+      "state": "Sabah",
+      "parentCode": "P111",
+      "parentName": "KIMANIS",
+      "winner": "SABAH ALLIANCE - USNO",
+      "group": "SABAH ALLIANCE",
+      "winnerCandidate": "SHERZEMAN MULKIAMAN",
+      "winnerParty": "USNO",
+      "majority": 818,
+      "turnout": 92.08,
+      "electorate": 7540,
+      "validVotes": 6750,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "SHERZEMAN MULKIAMAN",
+          "party": "USNO",
+          "coalition": "SABAH ALLIANCE",
+          "votes": 3784
+        },
+        {
+          "name": "ABU BAKAR BIN HAJI PENGIRAN AHMAD",
+          "party": "UPKO",
+          "coalition": "SABAH ALLIANCE",
+          "votes": 2966
+        }
+      ],
+      "year": 1967,
+      "originalId": "P.111_S13",
+      "mappedCodes": [],
+      "auditFlags": []
+    },
+    {
+      "code": "S14",
+      "name": "KUALA PENYU",
+      "state": "Sabah",
+      "parentCode": "P111",
+      "parentName": "KIMANIS",
+      "winner": "SABAH ALLIANCE - UPKO",
+      "group": "SABAH ALLIANCE",
+      "winnerCandidate": "WONG FOOK SIANG",
+      "winnerParty": "UPKO",
+      "majority": 514,
+      "turnout": 94.52,
+      "electorate": 6532,
+      "validVotes": 6064,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "WONG FOOK SIANG",
+          "party": "UPKO",
+          "coalition": "SABAH ALLIANCE",
+          "votes": 3289
+        },
+        {
+          "name": "AWANG ANAK BIN A. M. THAUFECK",
+          "party": "USNO",
+          "coalition": "SABAH ALLIANCE",
+          "votes": 2775
+        }
+      ],
+      "year": 1967,
+      "originalId": "P.111_S14",
+      "mappedCodes": [],
+      "auditFlags": []
+    },
+    {
+      "code": "S15",
+      "name": "LABUAN",
+      "state": "Sabah",
+      "parentCode": "P112",
+      "parentName": "LABUAN - BEAUFORT",
+      "winner": "SABAH ALLIANCE - USNO",
+      "group": "SABAH ALLIANCE",
+      "winnerCandidate": "O. K. K. ABDULLAH BIN ANSON",
+      "winnerParty": "USNO",
+      "majority": 2003,
+      "turnout": 85.94,
+      "electorate": 5854,
+      "validVotes": 4893,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "O. K. K. ABDULLAH BIN ANSON",
+          "party": "USNO",
+          "coalition": "SABAH ALLIANCE",
+          "votes": 3448
+        },
+        {
+          "name": "LUCAS KONG THIAM SINN",
+          "party": "Independent",
+          "coalition": "INDEPENDENT - BELL",
+          "votes": 1445
+        }
+      ],
+      "year": 1967,
+      "originalId": "P.112_S15",
+      "mappedCodes": [],
+      "auditFlags": []
+    },
+    {
+      "code": "S16",
+      "name": "BEAUFORT",
+      "state": "Sabah",
+      "parentCode": "P112",
+      "parentName": "LABUAN - BEAUFORT",
+      "winner": "SABAH ALLIANCE - USNO",
+      "group": "SABAH ALLIANCE",
+      "winnerCandidate": "HAJI MOHD. DUN BIN BANIR",
+      "winnerParty": "USNO",
+      "majority": 1120,
+      "turnout": 93.18,
+      "electorate": 6802,
+      "validVotes": 6108,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "HAJI MOHD. DUN BIN BANIR",
+          "party": "USNO",
+          "coalition": "SABAH ALLIANCE",
+          "votes": 3598
+        },
+        {
+          "name": "HASJI ASNEH BIN HASSAN",
+          "party": "UPKO",
+          "coalition": "SABAH ALLIANCE",
+          "votes": 2478
+        },
+        {
+          "name": "MOHAMMAD YASSIN BURAW",
+          "party": "Independent",
+          "coalition": "INDEPENDENT - BICYCLE",
+          "votes": 32
+        }
+      ],
+      "year": 1967,
+      "originalId": "P.112_S16",
+      "mappedCodes": [],
+      "auditFlags": []
+    },
+    {
+      "code": "S17",
+      "name": "TENOM",
+      "state": "Sabah",
+      "parentCode": "P113",
+      "parentName": "SABAH SELATAN",
+      "winner": "SABAH ALLIANCE - UPKO",
+      "group": "SABAH ALLIANCE",
+      "winnerCandidate": "TINGKALOR BIN O. T. LAMPAG",
+      "winnerParty": "UPKO",
+      "majority": 752,
+      "turnout": 86.11,
+      "electorate": 5306,
+      "validVotes": 4364,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "TINGKALOR BIN O. T. LAMPAG",
+          "party": "UPKO",
+          "coalition": "SABAH ALLIANCE",
+          "votes": 2558
+        },
+        {
+          "name": "DATO MOHD YASSIN",
+          "party": "USNO",
+          "coalition": "SABAH ALLIANCE",
+          "votes": 1806
+        }
+      ],
+      "year": 1967,
+      "originalId": "P.113_S17",
+      "mappedCodes": [],
+      "auditFlags": []
+    },
+    {
+      "code": "S18",
+      "name": "SIPITANG - ULU PADAS",
+      "state": "Sabah",
+      "parentCode": "P113",
+      "parentName": "SABAH SELATAN",
+      "winner": "SABAH ALLIANCE - USNO",
+      "group": "SABAH ALLIANCE",
+      "winnerCandidate": "HARRIS BIN MOHD SALLEH",
+      "winnerParty": "USNO",
+      "majority": 1112,
+      "turnout": 88.91,
+      "electorate": 4897,
+      "validVotes": 4260,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "HARRIS BIN MOHD SALLEH",
+          "party": "USNO",
+          "coalition": "SABAH ALLIANCE",
+          "votes": 2686
+        },
+        {
+          "name": "SADUM AGONG",
+          "party": "UPKO",
+          "coalition": "SABAH ALLIANCE",
+          "votes": 1574
+        }
+      ],
+      "year": 1967,
+      "originalId": "P.113_S18",
+      "mappedCodes": [],
+      "auditFlags": []
+    },
+    {
+      "code": "S19",
+      "name": "KENINGAU",
+      "state": "Sabah",
+      "parentCode": "P114",
+      "parentName": "SABAH DALAM",
+      "winner": "SABAH ALLIANCE - UPKO",
+      "group": "SABAH ALLIANCE",
+      "winnerCandidate": "N. C. ANTHONY UNDAN BIN ANDULAG",
+      "winnerParty": "UPKO",
+      "majority": 1012,
+      "turnout": 90.88,
+      "electorate": 4683,
+      "validVotes": 4062,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "N. C. ANTHONY UNDAN BIN ANDULAG",
+          "party": "UPKO",
+          "coalition": "SABAH ALLIANCE",
+          "votes": 2537
+        },
+        {
+          "name": "R. M. JASNI",
+          "party": "USNO",
+          "coalition": "SABAH ALLIANCE",
+          "votes": 1525
+        }
+      ],
+      "year": 1967,
+      "originalId": "P.114_S19",
+      "mappedCodes": [],
+      "auditFlags": []
+    },
+    {
+      "code": "S20",
+      "name": "PENSIANGAN - SOOK",
+      "state": "Sabah",
+      "parentCode": "P114",
+      "parentName": "SABAH DALAM",
+      "winner": "SABAH ALLIANCE - UPKO",
+      "group": "SABAH ALLIANCE",
+      "winnerCandidate": "STEPHEN KOROH",
+      "winnerParty": "UPKO",
+      "majority": 1222,
+      "turnout": 87.42,
+      "electorate": 6540,
+      "validVotes": 5530,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "STEPHEN KOROH",
+          "party": "UPKO",
+          "coalition": "SABAH ALLIANCE",
+          "votes": 3376
+        },
+        {
+          "name": "UNTONG",
+          "party": "USNO",
+          "coalition": "SABAH ALLIANCE",
+          "votes": 2154
+        }
+      ],
+      "year": 1967,
+      "originalId": "P.114_S20",
+      "mappedCodes": [],
+      "auditFlags": []
+    },
+    {
+      "code": "S21",
+      "name": "RANAU",
+      "state": "Sabah",
+      "parentCode": "P115",
+      "parentName": "KINABALU",
+      "winner": "SABAH ALLIANCE - UPKO",
+      "group": "SABAH ALLIANCE",
+      "winnerCandidate": "DATO GANIE GILONG",
+      "winnerParty": "UPKO",
+      "majority": 1602,
+      "turnout": 90.05,
+      "electorate": 7576,
+      "validVotes": 6738,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "DATO GANIE GILONG",
+          "party": "UPKO",
+          "coalition": "SABAH ALLIANCE",
+          "votes": 4170
+        },
+        {
+          "name": "AMIN BIN MOHAMMAD ALI",
+          "party": "USNO",
+          "coalition": "SABAH ALLIANCE",
+          "votes": 2568
+        }
+      ],
+      "year": 1967,
+      "originalId": "P.115_S21",
+      "mappedCodes": [],
+      "auditFlags": []
+    },
+    {
+      "code": "S22",
+      "name": "TAMBUNAN",
+      "state": "Sabah",
+      "parentCode": "P115",
+      "parentName": "KINABALU",
+      "winner": "SABAH ALLIANCE - UPKO",
+      "group": "SABAH ALLIANCE",
+      "winnerCandidate": "ANTHONY GIBON",
+      "winnerParty": "UPKO",
+      "majority": 2408,
+      "turnout": 91.55,
+      "electorate": 3917,
+      "validVotes": 3475,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "ANTHONY GIBON",
+          "party": "UPKO",
+          "coalition": "SABAH ALLIANCE",
+          "votes": 2901
+        },
+        {
+          "name": "PRIMUS",
+          "party": "Independent",
+          "coalition": "INDEPENDENT - BELL",
+          "votes": 493
+        },
+        {
+          "name": "JOSEPH MARCUS PODTUNG",
+          "party": "Independent",
+          "coalition": "INDEPENDENT - LAMP",
+          "votes": 69
+        },
+        {
+          "name": "NG AH KIEW",
+          "party": "Independent",
+          "coalition": "INDEPENDENT - SHOE",
+          "votes": 7
+        },
+        {
+          "name": "ONG SHIH CHANG",
+          "party": "Independent",
+          "coalition": "INDEPENDENT - CHICKEN",
+          "votes": 5
+        }
+      ],
+      "year": 1967,
+      "originalId": "P.115_S22",
+      "mappedCodes": [],
+      "auditFlags": []
+    },
+    {
+      "code": "S23",
+      "name": "SANDAKAN BANDAR",
+      "state": "Sabah",
+      "parentCode": "P116",
+      "parentName": "SANDAKAN",
+      "winner": "SABAH ALLIANCE - SCA",
+      "group": "SABAH ALLIANCE",
+      "winnerCandidate": "KHOO SIAK CHIEW",
+      "winnerParty": "SCA",
+      "majority": 426,
+      "turnout": 85.09,
+      "electorate": 4924,
+      "validVotes": 4144,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "KHOO SIAK CHIEW",
+          "party": "SCA",
+          "coalition": "SABAH ALLIANCE",
+          "votes": 2285
+        },
+        {
+          "name": "CHONG THAIN VUN",
+          "party": "Independent",
+          "coalition": "INDEPENDENT - CHICKEN",
+          "votes": 1859
+        }
+      ],
+      "year": 1967,
+      "originalId": "P.116_S23",
+      "mappedCodes": [],
+      "auditFlags": []
+    },
+    {
+      "code": "S24",
+      "name": "ELOPURA",
+      "state": "Sabah",
+      "parentCode": "P116",
+      "parentName": "SANDAKAN",
+      "winner": "INDEPENDENT - TEAPOT",
+      "group": "INDEPENDENT",
+      "winnerCandidate": "MR. YAP PAK LEONG",
+      "winnerParty": "Independent",
+      "majority": 1496,
+      "turnout": 87.55,
+      "electorate": 4539,
+      "validVotes": 3934,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "MR. YAP PAK LEONG",
+          "party": "Independent",
+          "coalition": "INDEPENDENT - TEAPOT",
+          "votes": 2715
+        },
+        {
+          "name": "MR. PETER LO SU YIN",
+          "party": "SCA",
+          "coalition": "SABAH ALLIANCE",
+          "votes": 1219
+        }
+      ],
+      "year": 1967,
+      "originalId": "P.116_S24",
+      "mappedCodes": [],
+      "auditFlags": []
+    },
+    {
+      "code": "S25",
+      "name": "SUGUT",
+      "state": "Sabah",
+      "parentCode": "P117",
+      "parentName": "LABUK - SUGUT",
+      "winner": "SABAH ALLIANCE - USNO",
+      "group": "SABAH ALLIANCE",
+      "winnerCandidate": "KANGKAWANG BIN KULANG",
+      "winnerParty": "USNO",
+      "majority": 2427,
+      "turnout": 80.9,
+      "electorate": 5273,
+      "validVotes": 4166,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "KANGKAWANG BIN KULANG",
+          "party": "USNO",
+          "coalition": "SABAH ALLIANCE",
+          "votes": 3271
+        },
+        {
+          "name": "NASRUN LUNSUI",
+          "party": "UPKO",
+          "coalition": "SABAH ALLIANCE",
+          "votes": 844
+        },
+        {
+          "name": "LO PIN FAH THOMAS",
+          "party": "Independent",
+          "coalition": "INDEPENDENT - BELL",
+          "votes": 51
+        }
+      ],
+      "year": 1967,
+      "originalId": "P.117_S25",
+      "mappedCodes": [],
+      "auditFlags": []
+    },
+    {
+      "code": "S26",
+      "name": "LABUK",
+      "state": "Sabah",
+      "parentCode": "P117",
+      "parentName": "LABUK - SUGUT",
+      "winner": "SABAH ALLIANCE - UPKO",
+      "group": "SABAH ALLIANCE",
+      "winnerCandidate": "JIMMY MALIS",
+      "winnerParty": "UPKO",
+      "majority": 62,
+      "turnout": 86.57,
+      "electorate": 5471,
+      "validVotes": 4692,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "JIMMY MALIS",
+          "party": "UPKO",
+          "coalition": "SABAH ALLIANCE",
+          "votes": 2377
+        },
+        {
+          "name": "HAJI SALLEH BIN O. T. OTIK",
+          "party": "USNO",
+          "coalition": "SABAH ALLIANCE",
+          "votes": 2315
+        }
+      ],
+      "year": 1967,
+      "originalId": "P.117_S26",
+      "mappedCodes": [],
+      "auditFlags": []
+    },
+    {
+      "code": "S27",
+      "name": "KUALA KINABATANGAN",
+      "state": "Sabah",
+      "parentCode": "P118",
+      "parentName": "KINABATANGAN",
+      "winner": "SABAH ALLIANCE - USNO",
+      "group": "SABAH ALLIANCE",
+      "winnerCandidate": "DATU ALIUDDIN BIN DATO HARUN",
+      "winnerParty": "USNO",
+      "majority": 2010,
+      "turnout": 84.7,
+      "electorate": 6888,
+      "validVotes": 5789,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "DATU ALIUDDIN BIN DATO HARUN",
+          "party": "USNO",
+          "coalition": "SABAH ALLIANCE",
+          "votes": 3871
+        },
+        {
+          "name": "ABDUL AZIZ BIN MOHD. SAID",
+          "party": "UPKO",
+          "coalition": "SABAH ALLIANCE",
+          "votes": 1861
+        },
+        {
+          "name": "WONG FOOK SIANG",
+          "party": "Independent",
+          "coalition": "INDEPENDENT - BALL",
+          "votes": 50
+        },
+        {
+          "name": "CHONG YUK KIM, SIMON",
+          "party": "Independent",
+          "coalition": "INDEPENDENT - LAMP",
+          "votes": 7
+        }
+      ],
+      "year": 1967,
+      "originalId": "P.118_S27",
+      "mappedCodes": [],
+      "auditFlags": []
+    },
+    {
+      "code": "S28",
+      "name": "LAMAG",
+      "state": "Sabah",
+      "parentCode": "P118",
+      "parentName": "KINABATANGAN",
+      "winner": "SABAH ALLIANCE - USNO",
+      "group": "SABAH ALLIANCE",
+      "winnerCandidate": "DATO HAJI PENGIRAN GALPAM BIN PENGIRAN INDUT",
+      "winnerParty": "USNO",
+      "majority": 1375,
+      "turnout": 83.37,
+      "electorate": 4883,
+      "validVotes": 3999,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "DATO HAJI PENGIRAN GALPAM BIN PENGIRAN INDUT",
+          "party": "USNO",
+          "coalition": "SABAH ALLIANCE",
+          "votes": 2687
+        },
+        {
+          "name": "PHILIP NIUN",
+          "party": "UPKO",
+          "coalition": "SABAH ALLIANCE",
+          "votes": 1312
+        }
+      ],
+      "year": 1967,
+      "originalId": "P.118_S28",
+      "mappedCodes": [],
+      "auditFlags": []
+    },
+    {
+      "code": "S29",
+      "name": "LAHAD DATU",
+      "state": "Sabah",
+      "parentCode": "P119",
+      "parentName": "DARVEL",
+      "winner": "SABAH ALLIANCE - USNO",
+      "group": "SABAH ALLIANCE",
+      "winnerCandidate": "SALLEH SULONG",
+      "winnerParty": "USNO",
+      "majority": 474,
+      "turnout": 84.29,
+      "electorate": 4760,
+      "validVotes": 3902,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "SALLEH SULONG",
+          "party": "USNO",
+          "coalition": "SABAH ALLIANCE",
+          "votes": 2188
+        },
+        {
+          "name": "TAN CHONG MING",
+          "party": "Independent",
+          "coalition": "INDEPENDENT - HIBISCUS",
+          "votes": 1714
+        }
+      ],
+      "year": 1967,
+      "originalId": "P.119_S29",
+      "mappedCodes": [],
+      "auditFlags": []
+    },
+    {
+      "code": "S30",
+      "name": "SEMPORNA",
+      "state": "Sabah",
+      "parentCode": "P119",
+      "parentName": "DARVEL",
+      "winner": "SABAH ALLIANCE - USNO",
+      "group": "SABAH ALLIANCE",
+      "winnerCandidate": "O. K. K. SAKARAN",
+      "winnerParty": "USNO",
+      "majority": 3670,
+      "turnout": 84.68,
+      "electorate": 8134,
+      "validVotes": 6522,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "O. K. K. SAKARAN",
+          "party": "USNO",
+          "coalition": "SABAH ALLIANCE",
+          "votes": 5096
+        },
+        {
+          "name": "ABDUL GAFAR BIN HAMULAWAN",
+          "party": "UPKO",
+          "coalition": "SABAH ALLIANCE",
+          "votes": 1426
+        }
+      ],
+      "year": 1967,
+      "originalId": "P.119_S30",
+      "mappedCodes": [],
+      "auditFlags": []
+    },
+    {
+      "code": "S31",
+      "name": "MEROTAI",
+      "state": "Sabah",
+      "parentCode": "P120",
+      "parentName": "TAWAU",
+      "winner": "SABAH ALLIANCE - USNO",
+      "group": "SABAH ALLIANCE",
+      "winnerCandidate": "MOHD. KASSIM BIN KAMIDIN",
+      "winnerParty": "USNO",
+      "majority": null,
+      "turnout": null,
+      "electorate": 3262,
+      "validVotes": null,
+      "uncontested": true,
+      "candidates": [
+        {
+          "name": "MOHD. KASSIM BIN KAMIDIN",
+          "party": "USNO",
+          "coalition": "SABAH ALLIANCE",
+          "votes": null
+        }
+      ],
+      "year": 1967,
+      "originalId": "P.120_S31",
+      "mappedCodes": [],
+      "auditFlags": []
+    },
+    {
+      "code": "S32",
+      "name": "BALUNG",
+      "state": "Sabah",
+      "parentCode": "P120",
+      "parentName": "TAWAU",
+      "winner": "SABAH ALLIANCE - SCA",
+      "group": "SABAH ALLIANCE",
+      "winnerCandidate": "CHAN FOO SANG",
+      "winnerParty": "SCA",
+      "majority": 1238,
+      "turnout": 84.18,
+      "electorate": 5075,
+      "validVotes": 4162,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "CHAN FOO SANG",
+          "party": "SCA",
+          "coalition": "SABAH ALLIANCE",
+          "votes": 2232
+        },
+        {
+          "name": "STEPHEN CHAN TZE HUNG",
+          "party": "Independent",
+          "coalition": "INDEPENDENT - SHOE",
+          "votes": 994
+        },
+        {
+          "name": "TAI YAU KHIUN",
+          "party": "Independent",
+          "coalition": "INDEPENDENT - HAND FAN",
+          "votes": 648
+        },
+        {
+          "name": "AMPONG BIN KERAHU",
+          "party": "Independent",
+          "coalition": "INDEPENDENT - UMBRELLA",
+          "votes": 148
+        },
+        {
+          "name": "RICHARD LEE",
+          "party": "Independent",
+          "coalition": "INDEPENDENT - BALL",
+          "votes": 127
+        },
+        {
+          "name": "ROBERT CHENG",
+          "party": "Independent",
+          "coalition": "INDEPENDENT - CHAIR",
+          "votes": 13
+        }
+      ],
+      "year": 1967,
+      "originalId": "P.120_S32",
+      "mappedCodes": [],
+      "auditFlags": []
+    }
+  ]
+}

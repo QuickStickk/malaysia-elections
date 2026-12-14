@@ -1,0 +1,496 @@
+{
+  "schemaVersion": 1,
+  "generatedBy": "scripts/build_data.py",
+  "federal": {
+    "datasets": 16,
+    "rows": 2715,
+    "candidateEntries": 6936
+  },
+  "states": {
+    "datasets": 183,
+    "rows": 6365,
+    "candidateEntries": 17805,
+    "byState": {
+      "Perlis": {
+        "datasets": 14,
+        "rows": 184
+      },
+      "Kedah": {
+        "datasets": 14,
+        "rows": 398
+      },
+      "Kelantan": {
+        "datasets": 14,
+        "rows": 513
+      },
+      "Terengganu": {
+        "datasets": 14,
+        "rows": 395
+      },
+      "Pulau Pinang": {
+        "datasets": 14,
+        "rows": 419
+      },
+      "Perak": {
+        "datasets": 14,
+        "rows": 639
+      },
+      "Selangor": {
+        "datasets": 14,
+        "rows": 544
+      },
+      "Negeri Sembilan": {
+        "datasets": 15,
+        "rows": 420
+      },
+      "Melaka": {
+        "datasets": 14,
+        "rows": 302
+      },
+      "Johor": {
+        "datasets": 15,
+        "rows": 584
+      },
+      "Pahang": {
+        "datasets": 14,
+        "rows": 452
+      },
+      "Sabah": {
+        "datasets": 15,
+        "rows": 786
+      },
+      "Sarawak": {
+        "datasets": 11,
+        "rows": 678
+      },
+      "Singapore": {
+        "datasets": 1,
+        "rows": 51
+      }
+    }
+  },
+  "warnings": {
+    "winner_is_not_top_vote_getter": {
+      "count": 5,
+      "examples": [
+        {
+          "source": "federal/1969",
+          "detail": "P. 138: recorded winner has 787 votes but another candidate has 2020"
+        },
+        {
+          "source": "federal/1978",
+          "detail": "P.124: recorded winner has 2766 votes but another candidate has 4935"
+        },
+        {
+          "source": "federal/1986",
+          "detail": "P. 133: recorded winner has 780 votes but another candidate has 2448"
+        },
+        {
+          "source": "federal/2018",
+          "detail": "P. 115: recorded winner has 383 votes but another candidate has 38125"
+        },
+        {
+          "source": "states/terengganu/1974 (source/1974.csv)",
+          "detail": "N.20: recorded winner has 196 votes but another candidate has 1706"
+        }
+      ],
+      "issues": [
+        {
+          "fingerprint": "5ecdb4481241b255fea1823546bbe80199b54306114ad1ed75679bc9337a3c71",
+          "type": "winner_is_not_top_vote_getter",
+          "source": "federal/1969",
+          "code": "P. 138",
+          "name": "KANOWIT",
+          "rowPosition": 138,
+          "winnerVotes": 787,
+          "topVotes": 2020
+        },
+        {
+          "fingerprint": "b0ec4eabf7465c100ec5607cdcc59ebe6b7811d12e3002ab4bb33ac54678fda3",
+          "type": "winner_is_not_top_vote_getter",
+          "source": "federal/1978",
+          "code": "P.124",
+          "name": "KINABATANGAN",
+          "rowPosition": 124,
+          "winnerVotes": 2766,
+          "topVotes": 4935
+        },
+        {
+          "fingerprint": "477c63240ac0ecb3d000c920405dbbaf9498c89fbe7675de1acd90b54f2c3dfd",
+          "type": "winner_is_not_top_vote_getter",
+          "source": "federal/1986",
+          "code": "P. 133",
+          "name": "LABUAN",
+          "rowPosition": 133,
+          "winnerVotes": 780,
+          "topVotes": 2448
+        },
+        {
+          "fingerprint": "67b95e30e9b31cb8d7f27e6cd6c599fbab06621bc4c80bb46dcca60c94a8d27a",
+          "type": "winner_is_not_top_vote_getter",
+          "source": "federal/2018",
+          "code": "P. 115",
+          "name": "BATU",
+          "rowPosition": 115,
+          "winnerVotes": 383,
+          "topVotes": 38125
+        },
+        {
+          "fingerprint": "edcad84cb090d52a5ce9832c1fd3e364093953fb25dc3c0d4e62af126e6cbe04",
+          "type": "winner_is_not_top_vote_getter",
+          "source": "states/terengganu/1974 (source/1974.csv)",
+          "code": "N.20",
+          "name": "BATU BUROK",
+          "rowPosition": 20,
+          "winnerVotes": 196,
+          "topVotes": 1706
+        }
+      ],
+      "fingerprints": [
+        "5ecdb4481241b255fea1823546bbe80199b54306114ad1ed75679bc9337a3c71",
+        "b0ec4eabf7465c100ec5607cdcc59ebe6b7811d12e3002ab4bb33ac54678fda3",
+        "477c63240ac0ecb3d000c920405dbbaf9498c89fbe7675de1acd90b54f2c3dfd",
+        "67b95e30e9b31cb8d7f27e6cd6c599fbab06621bc4c80bb46dcca60c94a8d27a",
+        "edcad84cb090d52a5ce9832c1fd3e364093953fb25dc3c0d4e62af126e6cbe04"
+      ]
+    },
+    "recorded_majority_differs_from_candidate_votes": {
+      "count": 9,
+      "examples": [
+        {
+          "source": "federal/1990",
+          "detail": "P. 51: calculated 739, source majority 740"
+        },
+        {
+          "source": "states/perlis/1978 (source/1978.csv)",
+          "detail": "N.10: calculated 118, source majority 138"
+        },
+        {
+          "source": "states/kelantan/1982 (source/1982.csv)",
+          "detail": "N.25: calculated 1138, source majority 1137"
+        },
+        {
+          "source": "states/selangor/1978 (source/1978.csv)",
+          "detail": "N.11: calculated 2689, source majority 2688"
+        },
+        {
+          "source": "states/negeri-sembilan/1978 (source/1978.csv)",
+          "detail": "N.13: calculated 998, source majority 1669"
+        },
+        {
+          "source": "states/negeri-sembilan/1986 (source/1986.csv)",
+          "detail": "N. 14: calculated 997, source majority 977"
+        },
+        {
+          "source": "states/pahang/1986 (source/1986.csv)",
+          "detail": "N. 27: calculated 4164, source majority 4154"
+        },
+        {
+          "source": "states/sarawak/1996 (history/sarawak.json)",
+          "detail": "N. 6: calculated 5820, source majority 5830"
+        }
+      ],
+      "issues": [
+        {
+          "fingerprint": "b961656c0dceb8f1ac3b949b25288304892cc3761accfc39406964af24e7f60b",
+          "type": "recorded_majority_differs_from_candidate_votes",
+          "source": "federal/1990",
+          "code": "P. 51",
+          "name": "PARIT BUNTAR",
+          "rowPosition": 51,
+          "calculatedMajority": 739,
+          "sourceMajority": 740,
+          "difference": 1
+        },
+        {
+          "fingerprint": "7ee2a68ea8bb52b51674fffeb0bdabf1094482a2316adf2be64b0babcbebf422",
+          "type": "recorded_majority_differs_from_candidate_votes",
+          "source": "states/perlis/1978 (source/1978.csv)",
+          "code": "N.10",
+          "name": "BANDAR ARAU",
+          "rowPosition": 10,
+          "calculatedMajority": 118,
+          "sourceMajority": 138,
+          "difference": 20
+        },
+        {
+          "fingerprint": "de4ba8eba6aa483a56cbdbb84db00646bcbbf577ff305c0ee6c0faa5bd1ed196",
+          "type": "recorded_majority_differs_from_candidate_votes",
+          "source": "states/kelantan/1982 (source/1982.csv)",
+          "code": "N.25",
+          "name": "PULAI CHONDONG",
+          "rowPosition": 25,
+          "calculatedMajority": 1138,
+          "sourceMajority": 1137,
+          "difference": -1
+        },
+        {
+          "fingerprint": "38f15b319ed9d09755d835ffb0c1bc897695f08c23ff8be277bfa1684398b7e0",
+          "type": "recorded_majority_differs_from_candidate_votes",
+          "source": "states/selangor/1978 (source/1978.csv)",
+          "code": "N.11",
+          "name": "ASAM JAWA",
+          "rowPosition": 11,
+          "calculatedMajority": 2689,
+          "sourceMajority": 2688,
+          "difference": -1
+        },
+        {
+          "fingerprint": "f8353e0261a6c3d3073b03752bec35884ff7f1c6e107146f3bac2c6b726b1ad2",
+          "type": "recorded_majority_differs_from_candidate_votes",
+          "source": "states/negeri-sembilan/1978 (source/1978.csv)",
+          "code": "N.13",
+          "name": "SERI MENANTI",
+          "rowPosition": 13,
+          "calculatedMajority": 998,
+          "sourceMajority": 1669,
+          "difference": 671
+        },
+        {
+          "fingerprint": "c85b62de9d683ce97d19b9ffb6e1971482a9ae4560b306946f5805b3eb3a5b0b",
+          "type": "recorded_majority_differs_from_candidate_votes",
+          "source": "states/negeri-sembilan/1986 (source/1986.csv)",
+          "code": "N. 14",
+          "name": "JOHOL",
+          "rowPosition": 14,
+          "calculatedMajority": 997,
+          "sourceMajority": 977,
+          "difference": -20
+        },
+        {
+          "fingerprint": "3aff0604c96bab78a4635281aad67cf3f93e7b9169709d0db83ae3aad8891a43",
+          "type": "recorded_majority_differs_from_candidate_votes",
+          "source": "states/pahang/1986 (source/1986.csv)",
+          "code": "N. 27",
+          "name": "PELANGAI",
+          "rowPosition": 27,
+          "calculatedMajority": 4164,
+          "sourceMajority": 4154,
+          "difference": -10
+        },
+        {
+          "fingerprint": "989d7b01783101bdcf4185dec288ba08abc33265647b24fbc96d5042b8645653",
+          "type": "recorded_majority_differs_from_candidate_votes",
+          "source": "states/sarawak/1996 (history/sarawak.json)",
+          "code": "N. 6",
+          "name": "SATOK",
+          "rowPosition": 6,
+          "calculatedMajority": 5820,
+          "sourceMajority": 5830,
+          "difference": 10
+        },
+        {
+          "fingerprint": "26e1d977bfd94278d3ef272b65f93746954873caf585e87504635095fd20ad65",
+          "type": "recorded_majority_differs_from_candidate_votes",
+          "source": "states/sarawak/1996 (history/sarawak.json)",
+          "code": "N. 14",
+          "name": "BENGOH",
+          "rowPosition": 14,
+          "calculatedMajority": 1447,
+          "sourceMajority": 1627,
+          "difference": 180
+        }
+      ],
+      "fingerprints": [
+        "b961656c0dceb8f1ac3b949b25288304892cc3761accfc39406964af24e7f60b",
+        "7ee2a68ea8bb52b51674fffeb0bdabf1094482a2316adf2be64b0babcbebf422",
+        "de4ba8eba6aa483a56cbdbb84db00646bcbbf577ff305c0ee6c0faa5bd1ed196",
+        "38f15b319ed9d09755d835ffb0c1bc897695f08c23ff8be277bfa1684398b7e0",
+        "f8353e0261a6c3d3073b03752bec35884ff7f1c6e107146f3bac2c6b726b1ad2",
+        "c85b62de9d683ce97d19b9ffb6e1971482a9ae4560b306946f5805b3eb3a5b0b",
+        "3aff0604c96bab78a4635281aad67cf3f93e7b9169709d0db83ae3aad8891a43",
+        "989d7b01783101bdcf4185dec288ba08abc33265647b24fbc96d5042b8645653",
+        "26e1d977bfd94278d3ef272b65f93746954873caf585e87504635095fd20ad65"
+      ]
+    },
+    "candidate_votes_do_not_sum_to_valid_votes": {
+      "count": 4,
+      "examples": [
+        {
+          "source": "states/perlis/1978 (source/1978.csv)",
+          "detail": "N.10: candidate sum 4065, source valid votes 4085"
+        },
+        {
+          "source": "states/terengganu/1964 (source/1964.csv)",
+          "detail": "S. 20: candidate sum 5042, source valid votes 4767"
+        },
+        {
+          "source": "states/selangor/1978 (source/1978.csv)",
+          "detail": "N.11: candidate sum 7711, source valid votes 7712"
+        },
+        {
+          "source": "states/johor/1954 (source/1954-johor.csv)",
+          "detail": "Seat 7: candidate sum 10810, source valid votes 9809"
+        }
+      ],
+      "issues": [
+        {
+          "fingerprint": "939b82be558d6ba4b147dd08711b79ce0fced53d828e807b08e3bf61a123ed27",
+          "type": "candidate_votes_do_not_sum_to_valid_votes",
+          "source": "states/perlis/1978 (source/1978.csv)",
+          "code": "N.10",
+          "name": "BANDAR ARAU",
+          "rowPosition": 10,
+          "candidateVotesTotal": 4065,
+          "sourceValidVotes": 4085,
+          "difference": -20
+        },
+        {
+          "fingerprint": "8c3d0a24acec1a1a55a02ffc547e274fab6d8a46d9bd24e36eee6a8e6c293dc7",
+          "type": "candidate_votes_do_not_sum_to_valid_votes",
+          "source": "states/terengganu/1964 (source/1964.csv)",
+          "code": "S. 20",
+          "name": "KEMAMAN SELATAN",
+          "rowPosition": 20,
+          "candidateVotesTotal": 5042,
+          "sourceValidVotes": 4767,
+          "difference": 275
+        },
+        {
+          "fingerprint": "90ffcdf798aa12c7ae2e65f3ed370ddd628a910f4771efb12cdb38006920da59",
+          "type": "candidate_votes_do_not_sum_to_valid_votes",
+          "source": "states/selangor/1978 (source/1978.csv)",
+          "code": "N.11",
+          "name": "ASAM JAWA",
+          "rowPosition": 11,
+          "candidateVotesTotal": 7711,
+          "sourceValidVotes": 7712,
+          "difference": -1
+        },
+        {
+          "fingerprint": "c727ee8cc6b699d75bd3e43b4cdbd76f1eb0e0a53c9a8d4ecb629881a4699417",
+          "type": "candidate_votes_do_not_sum_to_valid_votes",
+          "source": "states/johor/1954 (source/1954-johor.csv)",
+          "code": "Seat 7",
+          "name": "BATU PAHAT INLAND",
+          "rowPosition": 7,
+          "candidateVotesTotal": 10810,
+          "sourceValidVotes": 9809,
+          "difference": 1001
+        }
+      ],
+      "fingerprints": [
+        "939b82be558d6ba4b147dd08711b79ce0fced53d828e807b08e3bf61a123ed27",
+        "8c3d0a24acec1a1a55a02ffc547e274fab6d8a46d9bd24e36eee6a8e6c293dc7",
+        "90ffcdf798aa12c7ae2e65f3ed370ddd628a910f4771efb12cdb38006920da59",
+        "c727ee8cc6b699d75bd3e43b4cdbd76f1eb0e0a53c9a8d4ecb629881a4699417"
+      ]
+    },
+    "contested_candidate_votes_missing": {
+      "count": 1,
+      "examples": [
+        {
+          "source": "states/selangor/1955 (source/1955-selangor.csv)",
+          "detail": "Seat 13: 4 of 4 candidate vote counts are missing"
+        }
+      ],
+      "issues": [
+        {
+          "fingerprint": "ddd37baf1f7088d6318584ce567de02d9a604506f8c8ef738d0feb2018691cdb",
+          "type": "contested_candidate_votes_missing",
+          "source": "states/selangor/1955 (source/1955-selangor.csv)",
+          "code": "Seat 13",
+          "name": "SABAK BERNAM",
+          "rowPosition": 13,
+          "missingCount": 4,
+          "candidateCount": 4
+        }
+      ],
+      "fingerprints": [
+        "ddd37baf1f7088d6318584ce567de02d9a604506f8c8ef738d0feb2018691cdb"
+      ]
+    }
+  },
+  "scopeNote": "Build-time structural and arithmetic checks only. Source imports are not independent verification against SPR gazetted returns.",
+  "sourceCorrections": {
+    "file": "data/source-corrections.json",
+    "appliedCount": 2,
+    "applied": [
+      {
+        "id": "perak-1982-jaganathan-reassigned-to-guntong",
+        "type": "move_candidate",
+        "state": "Perak",
+        "year": 1982,
+        "evidenceLevel": "secondary_archive_cross_check",
+        "description": "The preserved Tindak Malaysia 1982 CSV places Jaganathan's 731 Independent votes under Gopeng. The arkibPRU Gopeng profile lists only Loke Yuen Yow (12,018), Kalimuthu a/l Ranggayah (8,637) and Mohamad Nor bin Selah (684), matching Gopeng's 21,339 valid votes. The arkibPRU Guntong profile lists Chin Yoong Fee (16,098), Poon Soo Har (9,583) and Jaganathan (731), matching Guntong's 26,412 valid votes. The overlay moves only that candidate record; it does not change either seat's source-reported valid-vote total. This is a secondary archive cross-check, not an independent re-check against the original SPR gazette.",
+        "sources": [
+          {
+            "label": "arkibPRU — N.20 Gopeng, State Election Round 6",
+            "url": "https://www.fred.my/arkibpru/seats/se-06/n-20-gopeng?lang=en"
+          },
+          {
+            "label": "arkibPRU — N.21 Guntong, State Election Round 6",
+            "url": "https://www.fred.my/arkibpru/seats/se-06/n-21-guntong?lang=en"
+          },
+          {
+            "label": "Tindak Malaysia — 1982 DUN source file",
+            "url": "https://github.com/TindakMalaysia/HISTORICAL-ELECTION-RESULTS/blob/main/1982-ELECTION-RESULTS/MALAYSIA_1982_DUN_RESULTS.csv"
+          }
+        ],
+        "affectedSeats": [
+          {
+            "code": "N.20",
+            "name": "GOPENG"
+          },
+          {
+            "code": "N.21",
+            "name": "GUNTONG"
+          }
+        ],
+        "rawSourcePreserved": true
+      },
+      {
+        "id": "sarawak-2021-lambir-official-corrigendum-majority",
+        "type": "field_override",
+        "state": "Sarawak",
+        "year": 2021,
+        "evidenceLevel": "official_corrigendum",
+        "description": "The official corrigendum to P.U. (B) 687, published as P.U. (B) 1/2022, corrects the N.72 Lambir majority from 5,562 to 5,790 and candidate totals for Dr Ripin Lamat and Lila Binti Mohamad. The preserved candidate votes already reflect the corrected values (6,974 and 1,184); this overlay corrects the stale majority field only.",
+        "sources": [
+          {
+            "label": "P.U. (B) 1/2022 — official Sarawak election-result corrigendum",
+            "url": "https://mylaw.my/legislation/keputusan-pilihan-raya-yang-dipertandingkan-dan-penyata-pengundian-selepas-penjumlahan-rasmi-undi-bahagian-pilihan-raya-negeri-bagi-negeri-sarawak-pembetulan-2022"
+          },
+          {
+            "label": "KuchingTalk Undi — N.72 Lambir (with corrigendum note)",
+            "url": "https://undi.kuchingtalk.cc/en/seats/N.72"
+          },
+          {
+            "label": "Tindak Malaysia — 2021 Sarawak DUN composition source",
+            "url": "https://github.com/TindakMalaysia/HISTORICAL-ELECTION-RESULTS/blob/main/2021-SARAWAK-STATE-ELECTIONS/SARAWAK_2021_DUN_COMPOSITION.csv"
+          }
+        ],
+        "affectedSeats": [
+          {
+            "code": "N. 72",
+            "name": "LAMBIR"
+          }
+        ],
+        "rawSourcePreserved": true
+      }
+    ],
+    "rawSourceFilesModified": false
+  },
+  "audit": {
+    "issueCount": 19,
+    "rowsWithFlags": 17,
+    "flagCounts": {
+      "candidate_votes_do_not_sum_to_valid_votes": 4,
+      "contested_candidate_votes_missing": 1,
+      "recorded_majority_differs_from_candidate_votes": 9,
+      "winner_is_not_top_vote_getter": 5
+    }
+  },
+  "warningBaseline": {
+    "file": "data/known-warnings.json",
+    "status": "passed",
+    "warningLimits": {
+      "candidate_votes_do_not_sum_to_valid_votes": 4,
+      "contested_candidate_votes_missing": 1,
+      "recorded_majority_differs_from_candidate_votes": 9,
+      "winner_is_not_top_vote_getter": 5
+    },
+    "fingerprintCategories": 4,
+    "fingerprintedIssues": 19
+  }
+}

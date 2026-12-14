@@ -1,0 +1,499 @@
+{
+  "schemaVersion": 1,
+  "level": "state",
+  "state": "Perlis",
+  "year": 1990,
+  "source": "Tindak Malaysia — HISTORICAL-ELECTION-RESULTS",
+  "sourceFile": "source/1990.csv",
+  "sourceUrl": null,
+  "rows": [
+    {
+      "id": "N. 1",
+      "code": "N. 1",
+      "name": "TITI TINGGI",
+      "state": "PERLIS",
+      "parentCode": "P. 1",
+      "parentName": "KANGAR",
+      "winner": "BN - MCA",
+      "group": "BN",
+      "winnerCandidate": "LOH YOON FOO",
+      "winnerParty": "MCA",
+      "majority": 382,
+      "turnout": 73.48,
+      "electorate": 7828,
+      "validVotes": 5482,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "LOH YOON FOO",
+          "party": "MCA",
+          "votes": 2932,
+          "coalition": "BN",
+          "sourcePartyLabel": "MCA"
+        },
+        {
+          "name": "TENGKU YAAKOB",
+          "party": "S46",
+          "votes": 2550,
+          "sourcePartyLabel": "S46"
+        }
+      ],
+      "year": 1990,
+      "auditFlags": []
+    },
+    {
+      "id": "N. 2",
+      "code": "N. 2",
+      "name": "BESERI",
+      "state": "PERLIS",
+      "parentCode": "P. 1",
+      "parentName": "KANGAR",
+      "winner": "BN - UMNO",
+      "group": "BN",
+      "winnerCandidate": "NORDIN HJ. ABDULLAH",
+      "winnerParty": "UMNO",
+      "majority": 1610,
+      "turnout": 74.39,
+      "electorate": 6916,
+      "validVotes": 4962,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "NORDIN HJ. ABDULLAH",
+          "party": "UMNO",
+          "votes": 3286,
+          "coalition": "BN",
+          "sourcePartyLabel": "UMNO"
+        },
+        {
+          "name": "HAJI ABD RAHMAN BIN HJ REJAB",
+          "party": "S46",
+          "votes": 1676,
+          "sourcePartyLabel": "S46"
+        }
+      ],
+      "year": 1990,
+      "auditFlags": []
+    },
+    {
+      "id": "N. 3",
+      "code": "N. 3",
+      "name": "ORAN",
+      "state": "PERLIS",
+      "parentCode": "P. 1",
+      "parentName": "KANGAR",
+      "winner": "BN - UMNO",
+      "group": "BN",
+      "winnerCandidate": "YAZID BIN MAT",
+      "winnerParty": "UMNO",
+      "majority": 2707,
+      "turnout": 81.82,
+      "electorate": 8279,
+      "validVotes": 6429,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "YAZID BIN MAT",
+          "party": "UMNO",
+          "votes": 4568,
+          "coalition": "BN",
+          "sourcePartyLabel": "UMNO"
+        },
+        {
+          "name": "USTAZ HJ. ISMAIL BIN HJ. MOHAMAD",
+          "party": "PAS",
+          "votes": 1861,
+          "sourcePartyLabel": "PAS"
+        }
+      ],
+      "year": 1990,
+      "auditFlags": []
+    },
+    {
+      "id": "N. 4",
+      "code": "N. 4",
+      "name": "PADANG PAUH",
+      "state": "PERLIS",
+      "parentCode": "P. 1",
+      "parentName": "KANGAR",
+      "winner": "BN - UMNO",
+      "group": "BN",
+      "winnerCandidate": "BAHARI HAJI TAIB",
+      "winnerParty": "UMNO",
+      "majority": 2963,
+      "turnout": 82.43,
+      "electorate": 8949,
+      "validVotes": 6589,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "BAHARI HAJI TAIB",
+          "party": "UMNO",
+          "votes": 4705,
+          "coalition": "BN",
+          "sourcePartyLabel": "UMNO"
+        },
+        {
+          "name": "YAHYA BIN AHMAD",
+          "party": "PAS",
+          "votes": 1742,
+          "sourcePartyLabel": "PAS"
+        },
+        {
+          "name": "WAN ISMAIL BIN WAN AHMAD",
+          "party": "Independent",
+          "votes": 142,
+          "sourcePartyLabel": "INDEPENDENT"
+        }
+      ],
+      "year": 1990,
+      "auditFlags": []
+    },
+    {
+      "id": "N. 5",
+      "code": "N. 5",
+      "name": "BINTONG",
+      "state": "PERLIS",
+      "parentCode": "P. 1",
+      "parentName": "KANGAR",
+      "winner": "BN - UMNO",
+      "group": "BN",
+      "winnerCandidate": "MD. ISA BIN SABU",
+      "winnerParty": "UMNO",
+      "majority": 3060,
+      "turnout": 75.62,
+      "electorate": 7075,
+      "validVotes": 5140,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "MD. ISA BIN SABU",
+          "party": "UMNO",
+          "votes": 4100,
+          "coalition": "BN",
+          "sourcePartyLabel": "UMNO"
+        },
+        {
+          "name": "MURSHID BIN HJ MOHAMAD",
+          "party": "PAS",
+          "votes": 1040,
+          "sourcePartyLabel": "PAS"
+        }
+      ],
+      "year": 1990,
+      "auditFlags": []
+    },
+    {
+      "id": "N. 6",
+      "code": "N. 6",
+      "name": "SENA",
+      "state": "PERLIS",
+      "parentCode": "P. 1",
+      "parentName": "KANGAR",
+      "winner": "BN - UMNO",
+      "group": "BN",
+      "winnerCandidate": "CIKGU SELAMAT SAAD",
+      "winnerParty": "UMNO",
+      "majority": 2159,
+      "turnout": 74.99,
+      "electorate": 6246,
+      "validVotes": 4537,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "CIKGU SELAMAT SAAD",
+          "party": "UMNO",
+          "votes": 3348,
+          "coalition": "BN",
+          "sourcePartyLabel": "UMNO"
+        },
+        {
+          "name": "SHUIB HJ. MOHAMAD",
+          "party": "PAS",
+          "votes": 1189,
+          "sourcePartyLabel": "PAS"
+        }
+      ],
+      "year": 1990,
+      "auditFlags": []
+    },
+    {
+      "id": "N. 7",
+      "code": "N. 7",
+      "name": "INDERA KAYANGAN",
+      "state": "PERLIS",
+      "parentCode": "P. 1",
+      "parentName": "KANGAR",
+      "winner": "BN - MCA",
+      "group": "BN",
+      "winnerCandidate": "KHOR LIANG TEE",
+      "winnerParty": "MCA",
+      "majority": 2356,
+      "turnout": 73,
+      "electorate": 8341,
+      "validVotes": 5812,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "KHOR LIANG TEE",
+          "party": "MCA",
+          "votes": 4016,
+          "coalition": "BN",
+          "sourcePartyLabel": "MCA"
+        },
+        {
+          "name": "LIM TENG HOCK",
+          "party": "Independent",
+          "votes": 136,
+          "sourcePartyLabel": "INDEPENDENT"
+        },
+        {
+          "name": "DR. RODZI BIN RAMLI",
+          "party": "Independent",
+          "votes": 1660,
+          "sourcePartyLabel": "INDEPENDENT"
+        }
+      ],
+      "year": 1990,
+      "auditFlags": []
+    },
+    {
+      "id": "N. 8",
+      "code": "N. 8",
+      "name": "KUALA PERLIS",
+      "state": "PERLIS",
+      "parentCode": "P. 2",
+      "parentName": "ARAU",
+      "winner": "BN - UMNO",
+      "group": "BN",
+      "winnerCandidate": "ABD. KARIM @ IBRAHIM B MAT SALLEH",
+      "winnerParty": "UMNO",
+      "majority": 341,
+      "turnout": 76.34,
+      "electorate": 6754,
+      "validVotes": 4995,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "ABD. KARIM @ IBRAHIM B MAT SALLEH",
+          "party": "UMNO",
+          "votes": 2668,
+          "coalition": "BN",
+          "sourcePartyLabel": "UMNO"
+        },
+        {
+          "name": "ZAHRI BIN ABAS",
+          "party": "S46",
+          "votes": 2327,
+          "sourcePartyLabel": "S46"
+        }
+      ],
+      "year": 1990,
+      "auditFlags": []
+    },
+    {
+      "id": "N. 9",
+      "code": "N. 9",
+      "name": "KAYANG",
+      "state": "PERLIS",
+      "parentCode": "P. 2",
+      "parentName": "ARAU",
+      "winner": "BN - UMNO",
+      "group": "BN",
+      "winnerCandidate": "CHE AH @ RAMLAH BT LONG",
+      "winnerParty": "UMNO",
+      "majority": 1422,
+      "turnout": 75.46,
+      "electorate": 6504,
+      "validVotes": 4680,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "CHE AH @ RAMLAH BT LONG",
+          "party": "UMNO",
+          "votes": 3051,
+          "coalition": "BN",
+          "sourcePartyLabel": "UMNO"
+        },
+        {
+          "name": "HJ. MD. ZAIN BIN HAMZAH",
+          "party": "S46",
+          "votes": 1629,
+          "sourcePartyLabel": "S46"
+        }
+      ],
+      "year": 1990,
+      "auditFlags": []
+    },
+    {
+      "id": "N. 10",
+      "code": "N. 10",
+      "name": "UTAN AJI",
+      "state": "PERLIS",
+      "parentCode": "P. 2",
+      "parentName": "ARAU",
+      "winner": "BN - UMNO",
+      "group": "BN",
+      "winnerCandidate": "CIKGU FADZIL MAHMOOD",
+      "winnerParty": "UMNO",
+      "majority": 1217,
+      "turnout": 79.26,
+      "electorate": 5486,
+      "validVotes": 4199,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "CIKGU FADZIL MAHMOOD",
+          "party": "UMNO",
+          "votes": 2708,
+          "coalition": "BN",
+          "sourcePartyLabel": "UMNO"
+        },
+        {
+          "name": "IDRUS KASSIM",
+          "party": "S46",
+          "votes": 1491,
+          "sourcePartyLabel": "S46"
+        }
+      ],
+      "year": 1990,
+      "auditFlags": []
+    },
+    {
+      "id": "N. 11",
+      "code": "N. 11",
+      "name": "KOTA RAJA",
+      "state": "PERLIS",
+      "parentCode": "P. 2",
+      "parentName": "ARAU",
+      "winner": "BN - UMNO",
+      "group": "BN",
+      "winnerCandidate": "ABDUL HAMID B PAWANTEH",
+      "winnerParty": "UMNO",
+      "majority": 1939,
+      "turnout": 75.86,
+      "electorate": 7723,
+      "validVotes": 5649,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "ABDUL HAMID B PAWANTEH",
+          "party": "UMNO",
+          "votes": 3794,
+          "coalition": "BN",
+          "sourcePartyLabel": "UMNO"
+        },
+        {
+          "name": "SYED DARUS BIN SYED HASHIM",
+          "party": "S46",
+          "votes": 1855,
+          "sourcePartyLabel": "S46"
+        }
+      ],
+      "year": 1990,
+      "auditFlags": []
+    },
+    {
+      "id": "N. 12",
+      "code": "N. 12",
+      "name": "GUAR SANJI",
+      "state": "PERLIS",
+      "parentCode": "P. 2",
+      "parentName": "ARAU",
+      "winner": "BN - UMNO",
+      "group": "BN",
+      "winnerCandidate": "CIKGU AZIB SAAD",
+      "winnerParty": "UMNO",
+      "majority": 1412,
+      "turnout": 76.94,
+      "electorate": 6660,
+      "validVotes": 4922,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "CIKGU AZIB SAAD",
+          "party": "UMNO",
+          "votes": 3167,
+          "coalition": "BN",
+          "sourcePartyLabel": "UMNO"
+        },
+        {
+          "name": "BAHARI BIN ALI",
+          "party": "PAS",
+          "votes": 1755,
+          "sourcePartyLabel": "PAS"
+        }
+      ],
+      "year": 1990,
+      "auditFlags": []
+    },
+    {
+      "id": "N. 13",
+      "code": "N. 13",
+      "name": "KURONG ANAI",
+      "state": "PERLIS",
+      "parentCode": "P. 2",
+      "parentName": "ARAU",
+      "winner": "BN - UMNO",
+      "group": "BN",
+      "winnerCandidate": "TENGKU AZIZ B TENGKU JAAFAR",
+      "winnerParty": "UMNO",
+      "majority": 208,
+      "turnout": 80.33,
+      "electorate": 5216,
+      "validVotes": 4078,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "TENGKU AZIZ B TENGKU JAAFAR",
+          "party": "UMNO",
+          "votes": 2143,
+          "coalition": "BN",
+          "sourcePartyLabel": "UMNO"
+        },
+        {
+          "name": "HASHIM HJ JASIN",
+          "party": "PAS",
+          "votes": 1935,
+          "sourcePartyLabel": "PAS"
+        }
+      ],
+      "year": 1990,
+      "auditFlags": []
+    },
+    {
+      "id": "N. 14",
+      "code": "N. 14",
+      "name": "SANGLANG",
+      "state": "PERLIS",
+      "parentCode": "P. 2",
+      "parentName": "ARAU",
+      "winner": "BN - UMNO",
+      "group": "BN",
+      "winnerCandidate": "KAMARUDIN BIN AHMAD",
+      "winnerParty": "UMNO",
+      "majority": 137,
+      "turnout": 78.93,
+      "electorate": 7120,
+      "validVotes": 5417,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "KAMARUDIN BIN AHMAD",
+          "party": "UMNO",
+          "votes": 2777,
+          "coalition": "BN",
+          "sourcePartyLabel": "UMNO"
+        },
+        {
+          "name": "ISHAK BIN ISMAIL",
+          "party": "PAS",
+          "votes": 2640,
+          "sourcePartyLabel": "PAS"
+        }
+      ],
+      "year": 1990,
+      "auditFlags": []
+    }
+  ]
+}

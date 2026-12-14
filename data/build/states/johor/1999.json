@@ -1,0 +1,1371 @@
+{
+  "schemaVersion": 1,
+  "level": "state",
+  "state": "Johor",
+  "year": 1999,
+  "source": "Tindak Malaysia — HISTORICAL-ELECTION-RESULTS",
+  "sourceFile": "source/1999.csv",
+  "sourceUrl": null,
+  "rows": [
+    {
+      "id": "N.1",
+      "code": "N.1",
+      "name": "SEPINANG",
+      "state": "JOHOR",
+      "parentCode": "P. 125",
+      "parentName": "SEGAMAT",
+      "winner": "BN - UMNO",
+      "group": "BN",
+      "winnerCandidate": "OTHMAN BIN JAIS",
+      "winnerParty": "UMNO",
+      "majority": 9767,
+      "turnout": 72.69,
+      "electorate": 31118,
+      "validVotes": 21827,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "OTHMAN BIN JAIS",
+          "party": "UMNO",
+          "votes": 15797,
+          "coalition": "BN",
+          "sourcePartyLabel": "UMNO"
+        },
+        {
+          "name": "MUHAMAD BIN BAHARUM",
+          "party": "PAS",
+          "votes": 6030,
+          "sourcePartyLabel": "PAS"
+        }
+      ],
+      "year": 1999,
+      "auditFlags": []
+    },
+    {
+      "id": "N.2",
+      "code": "N.2",
+      "name": "JEMENTAH",
+      "state": "JOHOR",
+      "parentCode": "P. 125",
+      "parentName": "SEGAMAT",
+      "winner": "BN - MCA",
+      "group": "BN",
+      "winnerCandidate": "GAN LIAN KENG @ LEE AH KAU",
+      "winnerParty": "MCA",
+      "majority": 5526,
+      "turnout": 70.61,
+      "electorate": 29664,
+      "validVotes": 20303,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "GAN LIAN KENG @ LEE AH KAU",
+          "party": "MCA",
+          "votes": 12849,
+          "coalition": "BN",
+          "sourcePartyLabel": "MCA"
+        },
+        {
+          "name": "WONG AH CHIN @ WONG PENG SHENG",
+          "party": "DAP",
+          "votes": 7323,
+          "sourcePartyLabel": "DAP"
+        },
+        {
+          "name": "TAN THIAN SAN @ TAN TIAN SANG",
+          "party": "MDP",
+          "votes": 131,
+          "sourcePartyLabel": "MDP"
+        }
+      ],
+      "year": 1999,
+      "auditFlags": []
+    },
+    {
+      "id": "N.3",
+      "code": "N.3",
+      "name": "TANGKAK",
+      "state": "JOHOR",
+      "parentCode": "P. 126",
+      "parentName": "LEDANG",
+      "winner": "BN - MCA",
+      "group": "BN",
+      "winnerCandidate": "YAP CHIK DONG",
+      "winnerParty": "MCA",
+      "majority": null,
+      "turnout": null,
+      "electorate": 26106,
+      "validVotes": null,
+      "uncontested": true,
+      "candidates": [
+        {
+          "name": "YAP CHIK DONG",
+          "party": "MCA",
+          "votes": null,
+          "coalition": "BN",
+          "sourcePartyLabel": "MCA"
+        }
+      ],
+      "year": 1999,
+      "auditFlags": []
+    },
+    {
+      "id": "N.4",
+      "code": "N.4",
+      "name": "SEROM",
+      "state": "JOHOR",
+      "parentCode": "P. 126",
+      "parentName": "LEDANG",
+      "winner": "BN - UMNO",
+      "group": "BN",
+      "winnerCandidate": "DATO' ABDUL GHANI OTHMAN",
+      "winnerParty": "UMNO",
+      "majority": 8248,
+      "turnout": 71.75,
+      "electorate": 30425,
+      "validVotes": 21056,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "DATO' ABDUL GHANI OTHMAN",
+          "party": "UMNO",
+          "votes": 14652,
+          "coalition": "BN",
+          "sourcePartyLabel": "UMNO"
+        },
+        {
+          "name": "USTAZ ABDULLAH BIN HUSIN",
+          "party": "PAS",
+          "votes": 6404,
+          "sourcePartyLabel": "PAS"
+        }
+      ],
+      "year": 1999,
+      "auditFlags": []
+    },
+    {
+      "id": "N.5",
+      "code": "N.5",
+      "name": "BUKIT SERAMPANG",
+      "state": "JOHOR",
+      "parentCode": "P. 127",
+      "parentName": "PAGOH",
+      "winner": "BN - UMNO",
+      "group": "BN",
+      "winnerCandidate": "TAHIR BIN MOHD. TAAT",
+      "winnerParty": "UMNO",
+      "majority": 6185,
+      "turnout": 71.31,
+      "electorate": 18094,
+      "validVotes": 12449,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "TAHIR BIN MOHD. TAAT",
+          "party": "UMNO",
+          "votes": 9317,
+          "coalition": "BN",
+          "sourcePartyLabel": "UMNO"
+        },
+        {
+          "name": "MOHAMAD YUSSOF ABD. GHANI",
+          "party": "PKN",
+          "votes": 3132,
+          "sourcePartyLabel": "PKN"
+        }
+      ],
+      "year": 1999,
+      "auditFlags": []
+    },
+    {
+      "id": "N.6",
+      "code": "N.6",
+      "name": "JORAK",
+      "state": "JOHOR",
+      "parentCode": "P. 127",
+      "parentName": "PAGOH",
+      "winner": "BN - UMNO",
+      "group": "BN",
+      "winnerCandidate": "SAMAT BIN ARIPIN",
+      "winnerParty": "UMNO",
+      "majority": 6405,
+      "turnout": 71.1,
+      "electorate": 21697,
+      "validVotes": 14839,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "SAMAT BIN ARIPIN",
+          "party": "UMNO",
+          "votes": 10622,
+          "coalition": "BN",
+          "sourcePartyLabel": "UMNO"
+        },
+        {
+          "name": "IR. HJ. ISMAIL BIN HJ. MOHD YUSOF",
+          "party": "PAS",
+          "votes": 4217,
+          "sourcePartyLabel": "PAS"
+        }
+      ],
+      "year": 1999,
+      "auditFlags": []
+    },
+    {
+      "id": "N.7",
+      "code": "N.7",
+      "name": "TENANG",
+      "state": "JOHOR",
+      "parentCode": "P. 128",
+      "parentName": "LABIS",
+      "winner": "BN - UMNO",
+      "group": "BN",
+      "winnerCandidate": "IBRAHIM BIN DAUD",
+      "winnerParty": "UMNO",
+      "majority": 8649,
+      "turnout": 74.18,
+      "electorate": 23726,
+      "validVotes": 16899,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "IBRAHIM BIN DAUD",
+          "party": "UMNO",
+          "votes": 12774,
+          "coalition": "BN",
+          "sourcePartyLabel": "UMNO"
+        },
+        {
+          "name": "MOHAMAD ROZALI BIN JAMIL",
+          "party": "PAS",
+          "votes": 4125,
+          "sourcePartyLabel": "PAS"
+        }
+      ],
+      "year": 1999,
+      "auditFlags": []
+    },
+    {
+      "id": "N.8",
+      "code": "N.8",
+      "name": "BEKOK",
+      "state": "JOHOR",
+      "parentCode": "P. 128",
+      "parentName": "LABIS",
+      "winner": "BN - MCA",
+      "group": "BN",
+      "winnerCandidate": "TAN KOK HONG @ TAN YI",
+      "winnerParty": "MCA",
+      "majority": 5784,
+      "turnout": 68.85,
+      "electorate": 24948,
+      "validVotes": 16642,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "TAN KOK HONG @ TAN YI",
+          "party": "MCA",
+          "votes": 11213,
+          "coalition": "BN",
+          "sourcePartyLabel": "MCA"
+        },
+        {
+          "name": "ONG CHING PING",
+          "party": "DAP",
+          "votes": 5429,
+          "sourcePartyLabel": "DAP"
+        }
+      ],
+      "year": 1999,
+      "auditFlags": []
+    },
+    {
+      "id": "N.9",
+      "code": "N.9",
+      "name": "ENDAU",
+      "state": "JOHOR",
+      "parentCode": "P. 129",
+      "parentName": "MERSING",
+      "winner": "BN - UMNO",
+      "group": "BN",
+      "winnerCandidate": "ZAINAL ABIDIN BIN OSMAN",
+      "winnerParty": "UMNO",
+      "majority": 2894,
+      "turnout": 67.94,
+      "electorate": 16934,
+      "validVotes": 11108,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "ZAINAL ABIDIN BIN OSMAN",
+          "party": "UMNO",
+          "votes": 7001,
+          "coalition": "BN",
+          "sourcePartyLabel": "UMNO"
+        },
+        {
+          "name": "ISMAIL BIN IBRAHIM",
+          "party": "PAS",
+          "votes": 4107,
+          "sourcePartyLabel": "PAS"
+        }
+      ],
+      "year": 1999,
+      "auditFlags": []
+    },
+    {
+      "id": "N.10",
+      "code": "N.10",
+      "name": "TENGGAROH",
+      "state": "JOHOR",
+      "parentCode": "P. 129",
+      "parentName": "MERSING",
+      "winner": "BN - MIC",
+      "group": "BN",
+      "winnerCandidate": "KRISHNASAMY A/L SHIMAN",
+      "winnerParty": "MIC",
+      "majority": 7551,
+      "turnout": 72.08,
+      "electorate": 22352,
+      "validVotes": 15391,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "KRISHNASAMY A/L SHIMAN",
+          "party": "MIC",
+          "votes": 11471,
+          "coalition": "BN",
+          "sourcePartyLabel": "MIC"
+        },
+        {
+          "name": "TERNG LIOK SENG",
+          "party": "PKN",
+          "votes": 3920,
+          "sourcePartyLabel": "PKN"
+        }
+      ],
+      "year": 1999,
+      "auditFlags": []
+    },
+    {
+      "id": "N.11",
+      "code": "N.11",
+      "name": "PALOH",
+      "state": "JOHOR",
+      "parentCode": "P. 130",
+      "parentName": "KLUANG",
+      "winner": "BN - MCA",
+      "group": "BN",
+      "winnerCandidate": "CHONG AH ONN @ CHONG AH OWON",
+      "winnerParty": "MCA",
+      "majority": 9981,
+      "turnout": 74.32,
+      "electorate": 36704,
+      "validVotes": 23753,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "CHONG AH ONN @ CHONG AH OWON",
+          "party": "MCA",
+          "votes": 16867,
+          "coalition": "BN",
+          "sourcePartyLabel": "MCA"
+        },
+        {
+          "name": "ALBERT CHAI",
+          "party": "DAP",
+          "votes": 6886,
+          "sourcePartyLabel": "DAP"
+        }
+      ],
+      "year": 1999,
+      "auditFlags": []
+    },
+    {
+      "id": "N.12",
+      "code": "N.12",
+      "name": "MENGKIBOL",
+      "state": "JOHOR",
+      "parentCode": "P. 130",
+      "parentName": "KLUANG",
+      "winner": "BN - MCA",
+      "group": "BN",
+      "winnerCandidate": "NG KIM LAI",
+      "winnerParty": "MCA",
+      "majority": 7685,
+      "turnout": 71.08,
+      "electorate": 27240,
+      "validVotes": 18797,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "NG KIM LAI",
+          "party": "MCA",
+          "votes": 13241,
+          "coalition": "BN",
+          "sourcePartyLabel": "MCA"
+        },
+        {
+          "name": "TEO CHUE KOON",
+          "party": "DAP",
+          "votes": 5556,
+          "sourcePartyLabel": "DAP"
+        }
+      ],
+      "year": 1999,
+      "auditFlags": []
+    },
+    {
+      "id": "N.13",
+      "code": "N.13",
+      "name": "SRI MEDAN",
+      "state": "JOHOR",
+      "parentCode": "P. 131",
+      "parentName": "PARIT SULONG",
+      "winner": "BN - UMNO",
+      "group": "BN",
+      "winnerCandidate": "AHMAD ZAHRI BIN JAMIL",
+      "winnerParty": "UMNO",
+      "majority": 9575,
+      "turnout": 74.97,
+      "electorate": 30638,
+      "validVotes": 22159,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "AHMAD ZAHRI BIN JAMIL",
+          "party": "UMNO",
+          "votes": 15867,
+          "coalition": "BN",
+          "sourcePartyLabel": "UMNO"
+        },
+        {
+          "name": "MUHAMMAD SABRI BIN OMAR",
+          "party": "PAS",
+          "votes": 6292,
+          "sourcePartyLabel": "PAS"
+        }
+      ],
+      "year": 1999,
+      "auditFlags": []
+    },
+    {
+      "id": "N.14",
+      "code": "N.14",
+      "name": "SEMERAH",
+      "state": "JOHOR",
+      "parentCode": "P. 131",
+      "parentName": "PARIT SULONG",
+      "winner": "BN - MCA",
+      "group": "BN",
+      "winnerCandidate": "TAN TECK POH @ TAN AH TOO",
+      "winnerParty": "MCA",
+      "majority": 6193,
+      "turnout": 72.96,
+      "electorate": 31570,
+      "validVotes": 22289,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "TAN TECK POH @ TAN AH TOO",
+          "party": "MCA",
+          "votes": 14241,
+          "coalition": "BN",
+          "sourcePartyLabel": "MCA"
+        },
+        {
+          "name": "KHAIRUDDIN BIN A RAHIM",
+          "party": "PAS",
+          "votes": 8048,
+          "sourcePartyLabel": "PAS"
+        }
+      ],
+      "year": 1999,
+      "auditFlags": []
+    },
+    {
+      "id": "N.15",
+      "code": "N.15",
+      "name": "BUKIT NANING",
+      "state": "JOHOR",
+      "parentCode": "P. 132",
+      "parentName": "BAKRI",
+      "winner": "BN - UMNO",
+      "group": "BN",
+      "winnerCandidate": "JAMILAH BINTI OTHMAN",
+      "winnerParty": "UMNO",
+      "majority": 4446,
+      "turnout": 77.34,
+      "electorate": 22277,
+      "validVotes": 16464,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "JAMILAH BINTI OTHMAN",
+          "party": "UMNO",
+          "votes": 10455,
+          "coalition": "BN",
+          "sourcePartyLabel": "UMNO"
+        },
+        {
+          "name": "SHEIKH IBRAHIM BIN SALLEH",
+          "party": "PAS",
+          "votes": 6009,
+          "sourcePartyLabel": "PAS"
+        }
+      ],
+      "year": 1999,
+      "auditFlags": []
+    },
+    {
+      "id": "N.16",
+      "code": "N.16",
+      "name": "MAHARANI",
+      "state": "JOHOR",
+      "parentCode": "P. 132",
+      "parentName": "BAKRI",
+      "winner": "BN - MCA",
+      "group": "BN",
+      "winnerCandidate": "LAU YEW WEE @ LOW YU WEE",
+      "winnerParty": "MCA",
+      "majority": 2812,
+      "turnout": 72.3,
+      "electorate": 30974,
+      "validVotes": 21638,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "LAU YEW WEE @ LOW YU WEE",
+          "party": "MCA",
+          "votes": 12225,
+          "coalition": "BN",
+          "sourcePartyLabel": "MCA"
+        },
+        {
+          "name": "PANG HOK LIONG",
+          "party": "DAP",
+          "votes": 9413,
+          "sourcePartyLabel": "DAP"
+        }
+      ],
+      "year": 1999,
+      "auditFlags": []
+    },
+    {
+      "id": "N.17",
+      "code": "N.17",
+      "name": "PARIT BAKAR",
+      "state": "JOHOR",
+      "parentCode": "P. 133",
+      "parentName": "MUAR",
+      "winner": "BN - UMNO",
+      "group": "BN",
+      "winnerCandidate": "HJ. MOHD. ISMAIL B HJ MOHD. SHAH",
+      "winnerParty": "UMNO",
+      "majority": 2820,
+      "turnout": 68.06,
+      "electorate": 22857,
+      "validVotes": 15196,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "HJ. MOHD. ISMAIL B HJ MOHD. SHAH",
+          "party": "UMNO",
+          "votes": 9008,
+          "coalition": "BN",
+          "sourcePartyLabel": "UMNO"
+        },
+        {
+          "name": "DR. MOHAMMAD BIN TASLIM",
+          "party": "PAS",
+          "votes": 6188,
+          "sourcePartyLabel": "PAS"
+        }
+      ],
+      "year": 1999,
+      "auditFlags": []
+    },
+    {
+      "id": "N.18",
+      "code": "N.18",
+      "name": "SUNGAI BALANG",
+      "state": "JOHOR",
+      "parentCode": "P. 133",
+      "parentName": "MUAR",
+      "winner": "BN - UMNO",
+      "group": "BN",
+      "winnerCandidate": "MD. SALIKON BIN SARPIN",
+      "winnerParty": "UMNO",
+      "majority": 3925,
+      "turnout": 72.43,
+      "electorate": 18680,
+      "validVotes": 13043,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "MD. SALIKON BIN SARPIN",
+          "party": "UMNO",
+          "votes": 8484,
+          "coalition": "BN",
+          "sourcePartyLabel": "UMNO"
+        },
+        {
+          "name": "HJ MOHAMAD BIN TAIB",
+          "party": "PAS",
+          "votes": 4559,
+          "sourcePartyLabel": "PAS"
+        }
+      ],
+      "year": 1999,
+      "auditFlags": []
+    },
+    {
+      "id": "N.19",
+      "code": "N.19",
+      "name": "PARIT YAANI",
+      "state": "JOHOR",
+      "parentCode": "P. 134",
+      "parentName": "SRI GADING",
+      "winner": "BN - UMNO",
+      "group": "BN",
+      "winnerCandidate": "HAMZAH BIN RAMLI",
+      "winnerParty": "UMNO",
+      "majority": 9583,
+      "turnout": 74.91,
+      "electorate": 27136,
+      "validVotes": 19687,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "HAMZAH BIN RAMLI",
+          "party": "UMNO",
+          "votes": 14635,
+          "coalition": "BN",
+          "sourcePartyLabel": "UMNO"
+        },
+        {
+          "name": "BAHARUDDIN BIN MOHD SALLEH",
+          "party": "PAS",
+          "votes": 5052,
+          "sourcePartyLabel": "PAS"
+        }
+      ],
+      "year": 1999,
+      "auditFlags": []
+    },
+    {
+      "id": "N.20",
+      "code": "N.20",
+      "name": "PARIT RAJA",
+      "state": "JOHOR",
+      "parentCode": "P. 134",
+      "parentName": "SRI GADING",
+      "winner": "BN - UMNO",
+      "group": "BN",
+      "winnerCandidate": "ALI BIN SHIKH AHMAD",
+      "winnerParty": "UMNO",
+      "majority": 7502,
+      "turnout": 74.67,
+      "electorate": 28574,
+      "validVotes": 20756,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "ALI BIN SHIKH AHMAD",
+          "party": "UMNO",
+          "votes": 14129,
+          "coalition": "BN",
+          "sourcePartyLabel": "UMNO"
+        },
+        {
+          "name": "DR. SANUSI BIN DAING MARIOK",
+          "party": "PAS",
+          "votes": 6627,
+          "sourcePartyLabel": "PAS"
+        }
+      ],
+      "year": 1999,
+      "auditFlags": []
+    },
+    {
+      "id": "N.21",
+      "code": "N.21",
+      "name": "PENGGARAM",
+      "state": "JOHOR",
+      "parentCode": "P. 135",
+      "parentName": "BATU PAHAT",
+      "winner": "BN - MCA",
+      "group": "BN",
+      "winnerCandidate": "CHUA SOI LEK @ CHUA KIN SENG",
+      "winnerParty": "MCA",
+      "majority": 13460,
+      "turnout": 74.95,
+      "electorate": 39428,
+      "validVotes": 28158,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "CHUA SOI LEK @ CHUA KIN SENG",
+          "party": "MCA",
+          "votes": 20809,
+          "coalition": "BN",
+          "sourcePartyLabel": "MCA"
+        },
+        {
+          "name": "GAN PECK CHENG",
+          "party": "DAP",
+          "votes": 7349,
+          "sourcePartyLabel": "DAP"
+        }
+      ],
+      "year": 1999,
+      "auditFlags": []
+    },
+    {
+      "id": "N.22",
+      "code": "N.22",
+      "name": "RENGIT",
+      "state": "JOHOR",
+      "parentCode": "P. 135",
+      "parentName": "BATU PAHAT",
+      "winner": "BN - UMNO",
+      "group": "BN",
+      "winnerCandidate": "ZAINAL ABIDIN BIN MOHAMED ZIN",
+      "winnerParty": "UMNO",
+      "majority": 5347,
+      "turnout": 71.58,
+      "electorate": 24620,
+      "validVotes": 16979,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "ZAINAL ABIDIN BIN MOHAMED ZIN",
+          "party": "UMNO",
+          "votes": 11163,
+          "coalition": "BN",
+          "sourcePartyLabel": "UMNO"
+        },
+        {
+          "name": "HASANUDDIN BIN MOHD YUNUS",
+          "party": "PAS",
+          "votes": 5816,
+          "sourcePartyLabel": "PAS"
+        }
+      ],
+      "year": 1999,
+      "auditFlags": []
+    },
+    {
+      "id": "N.23",
+      "code": "N.23",
+      "name": "PANTI",
+      "state": "JOHOR",
+      "parentCode": "P. 136",
+      "parentName": "TENGGARA",
+      "winner": "BN - UMNO",
+      "group": "BN",
+      "winnerCandidate": "MOHAMAD AMERAN BIN SOHIRAN",
+      "winnerParty": "UMNO",
+      "majority": 6631,
+      "turnout": 75.34,
+      "electorate": 16629,
+      "validVotes": 11417,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "MOHAMAD AMERAN BIN SOHIRAN",
+          "party": "UMNO",
+          "votes": 9024,
+          "coalition": "BN",
+          "sourcePartyLabel": "UMNO"
+        },
+        {
+          "name": "ABD AZIZ BIN SARDAN",
+          "party": "PKN",
+          "votes": 2393,
+          "sourcePartyLabel": "PKN"
+        }
+      ],
+      "year": 1999,
+      "auditFlags": []
+    },
+    {
+      "id": "N.24",
+      "code": "N.24",
+      "name": "GUNUNG LAMBAK",
+      "state": "JOHOR",
+      "parentCode": "P. 136",
+      "parentName": "TENGGARA",
+      "winner": "BN - UMNO",
+      "group": "BN",
+      "winnerCandidate": "HALIMAH BINTI MOHD SADIQUE",
+      "winnerParty": "UMNO",
+      "majority": 14368,
+      "turnout": 79.48,
+      "electorate": 31832,
+      "validVotes": 24328,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "HALIMAH BINTI MOHD SADIQUE",
+          "party": "UMNO",
+          "votes": 19348,
+          "coalition": "BN",
+          "sourcePartyLabel": "UMNO"
+        },
+        {
+          "name": "SALLEH BIN FARMIN",
+          "party": "PAS",
+          "votes": 4980,
+          "sourcePartyLabel": "PAS"
+        }
+      ],
+      "year": 1999,
+      "auditFlags": []
+    },
+    {
+      "id": "N.25",
+      "code": "N.25",
+      "name": "SIMPANG RENGGAM",
+      "state": "JOHOR",
+      "parentCode": "P. 137",
+      "parentName": "SUNGAI BENUT",
+      "winner": "BN - MCA",
+      "group": "BN",
+      "winnerCandidate": "LAW BOON KING @ LOW BOON HONG",
+      "winnerParty": "MCA",
+      "majority": 11578,
+      "turnout": 72.07,
+      "electorate": 34071,
+      "validVotes": 23490,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "LAW BOON KING @ LOW BOON HONG",
+          "party": "MCA",
+          "votes": 17534,
+          "coalition": "BN",
+          "sourcePartyLabel": "MCA"
+        },
+        {
+          "name": "NOR'AINI BIN SAIDI",
+          "party": "PKN",
+          "votes": 5956,
+          "sourcePartyLabel": "PKN"
+        }
+      ],
+      "year": 1999,
+      "auditFlags": []
+    },
+    {
+      "id": "N.26",
+      "code": "N.26",
+      "name": "BENUT",
+      "state": "JOHOR",
+      "parentCode": "P. 137",
+      "parentName": "SUNGAI BENUT",
+      "winner": "BN - UMNO",
+      "group": "BN",
+      "winnerCandidate": "SALEHON BIN SENGOT",
+      "winnerParty": "UMNO",
+      "majority": 7269,
+      "turnout": 73.32,
+      "electorate": 23575,
+      "validVotes": 16671,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "SALEHON BIN SENGOT",
+          "party": "UMNO",
+          "votes": 11970,
+          "coalition": "BN",
+          "sourcePartyLabel": "UMNO"
+        },
+        {
+          "name": "SALAHUDDIN BIN AYUB",
+          "party": "PAS",
+          "votes": 4701,
+          "sourcePartyLabel": "PAS"
+        }
+      ],
+      "year": 1999,
+      "auditFlags": []
+    },
+    {
+      "id": "N.27",
+      "code": "N.27",
+      "name": "KULAI",
+      "state": "JOHOR",
+      "parentCode": "P. 138",
+      "parentName": "SENAI",
+      "winner": "BN - GERAKAN",
+      "group": "BN",
+      "winnerCandidate": "KHOO CHE WAT",
+      "winnerParty": "GERAKAN",
+      "majority": 7336,
+      "turnout": 75.6,
+      "electorate": 37974,
+      "validVotes": 27816,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "KHOO CHE WAT",
+          "party": "GERAKAN",
+          "votes": 17576,
+          "coalition": "BN",
+          "sourcePartyLabel": "GERAKAN"
+        },
+        {
+          "name": "WONG KOK FONG",
+          "party": "DAP",
+          "votes": 10240,
+          "sourcePartyLabel": "DAP"
+        }
+      ],
+      "year": 1999,
+      "auditFlags": []
+    },
+    {
+      "id": "N.28",
+      "code": "N.28",
+      "name": "BUKIT PERMAI",
+      "state": "JOHOR",
+      "parentCode": "P. 138",
+      "parentName": "SENAI",
+      "winner": "BN - UMNO",
+      "group": "BN",
+      "winnerCandidate": "ADAM BIN ABDUL HAMID",
+      "winnerParty": "UMNO",
+      "majority": 10170,
+      "turnout": 74.12,
+      "electorate": 26779,
+      "validVotes": 19002,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "ADAM BIN ABDUL HAMID",
+          "party": "UMNO",
+          "votes": 14586,
+          "coalition": "BN",
+          "sourcePartyLabel": "UMNO"
+        },
+        {
+          "name": "MAZLAN BIN ALIMAN",
+          "party": "PAS",
+          "votes": 4416,
+          "sourcePartyLabel": "PAS"
+        }
+      ],
+      "year": 1999,
+      "auditFlags": []
+    },
+    {
+      "id": "N.29",
+      "code": "N.29",
+      "name": "SEDILI",
+      "state": "JOHOR",
+      "parentCode": "P. 139",
+      "parentName": "KOTA TINGGI",
+      "winner": "BN - UMNO",
+      "group": "BN",
+      "winnerCandidate": "ASIAH BINTI MD. ARIFF",
+      "winnerParty": "UMNO",
+      "majority": 14174,
+      "turnout": 77.3,
+      "electorate": 27902,
+      "validVotes": 20788,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "ASIAH BINTI MD. ARIFF",
+          "party": "UMNO",
+          "votes": 17481,
+          "coalition": "BN",
+          "sourcePartyLabel": "UMNO"
+        },
+        {
+          "name": "HAJI ABDULLAH BIN SHAHADAN",
+          "party": "PAS",
+          "votes": 3307,
+          "sourcePartyLabel": "PAS"
+        }
+      ],
+      "year": 1999,
+      "auditFlags": []
+    },
+    {
+      "id": "N.30",
+      "code": "N.30",
+      "name": "PENGERANG",
+      "state": "JOHOR",
+      "parentCode": "P. 139",
+      "parentName": "KOTA TINGGI",
+      "winner": "BN - UMNO",
+      "group": "BN",
+      "winnerCandidate": "HARUN BIN ABDULLAH",
+      "winnerParty": "UMNO",
+      "majority": 17273,
+      "turnout": 78.96,
+      "electorate": 29669,
+      "validVotes": 22565,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "HARUN BIN ABDULLAH",
+          "party": "UMNO",
+          "votes": 19919,
+          "coalition": "BN",
+          "sourcePartyLabel": "UMNO"
+        },
+        {
+          "name": "ABD. RAZAK BIN ESA",
+          "party": "PKN",
+          "votes": 2646,
+          "sourcePartyLabel": "PKN"
+        }
+      ],
+      "year": 1999,
+      "auditFlags": []
+    },
+    {
+      "id": "N.31",
+      "code": "N.31",
+      "name": "TIRAM",
+      "state": "JOHOR",
+      "parentCode": "P. 140",
+      "parentName": "TEBRAU",
+      "winner": "BN - UMNO",
+      "group": "BN",
+      "winnerCandidate": "MOHAMAD BIN DOLMAT",
+      "winnerParty": "UMNO",
+      "majority": 16550,
+      "turnout": 74.97,
+      "electorate": 40534,
+      "validVotes": 28702,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "MOHAMAD BIN DOLMAT",
+          "party": "UMNO",
+          "votes": 22626,
+          "coalition": "BN",
+          "sourcePartyLabel": "UMNO"
+        },
+        {
+          "name": "MOHD SALLEH BIN AHMAD",
+          "party": "PRM",
+          "votes": 6076,
+          "sourcePartyLabel": "PRM"
+        }
+      ],
+      "year": 1999,
+      "auditFlags": []
+    },
+    {
+      "id": "N.32",
+      "code": "N.32",
+      "name": "PASIR GUDANG",
+      "state": "JOHOR",
+      "parentCode": "P. 140",
+      "parentName": "TEBRAU",
+      "winner": "BN - MIC",
+      "group": "BN",
+      "winnerCandidate": "PALIKSINA SIWALINGGAM @ DATUK K.S. BALAKRISHNAN",
+      "winnerParty": "MIC",
+      "majority": 17307,
+      "turnout": 75.4,
+      "electorate": 46668,
+      "validVotes": 34075,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "PALIKSINA SIWALINGGAM @ DATUK K.S. BALAKRISHNAN",
+          "party": "MIC",
+          "votes": 25691,
+          "coalition": "BN",
+          "sourcePartyLabel": "MIC"
+        },
+        {
+          "name": "AZAM BIN HARON",
+          "party": "PAS",
+          "votes": 8384,
+          "sourcePartyLabel": "PAS"
+        }
+      ],
+      "year": 1999,
+      "auditFlags": []
+    },
+    {
+      "id": "N.33",
+      "code": "N.33",
+      "name": "TANJONG PUTERI",
+      "state": "JOHOR",
+      "parentCode": "P. 141",
+      "parentName": "JOHOR BAHRU",
+      "winner": "BN - UMNO",
+      "group": "BN",
+      "winnerCandidate": "MOHAMAD BIN KASBI",
+      "winnerParty": "UMNO",
+      "majority": 9843,
+      "turnout": 69.05,
+      "electorate": 36280,
+      "validVotes": 24363,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "MOHAMAD BIN KASBI",
+          "party": "UMNO",
+          "votes": 17103,
+          "coalition": "BN",
+          "sourcePartyLabel": "UMNO"
+        },
+        {
+          "name": "A. RAZAK AHMAD",
+          "party": "PRM",
+          "votes": 7260,
+          "sourcePartyLabel": "PRM"
+        }
+      ],
+      "year": 1999,
+      "auditFlags": []
+    },
+    {
+      "id": "N.34",
+      "code": "N.34",
+      "name": "STULANG",
+      "state": "JOHOR",
+      "parentCode": "P. 141",
+      "parentName": "JOHOR BAHRU",
+      "winner": "BN - MCA",
+      "group": "BN",
+      "winnerCandidate": "FREDDIE LONG HOO HIN",
+      "winnerParty": "MCA",
+      "majority": 14727,
+      "turnout": 71.27,
+      "electorate": 41557,
+      "validVotes": 27699,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "FREDDIE LONG HOO HIN",
+          "party": "MCA",
+          "votes": 21213,
+          "coalition": "BN",
+          "sourcePartyLabel": "MCA"
+        },
+        {
+          "name": "TEY TIAN FOO",
+          "party": "DAP",
+          "votes": 6486,
+          "sourcePartyLabel": "DAP"
+        }
+      ],
+      "year": 1999,
+      "auditFlags": []
+    },
+    {
+      "id": "N.35",
+      "code": "N.35",
+      "name": "TAMBATAN",
+      "state": "JOHOR",
+      "parentCode": "P. 142",
+      "parentName": "PULAI",
+      "winner": "BN - MCA",
+      "group": "BN",
+      "winnerCandidate": "LOW TEH HIAN",
+      "winnerParty": "MCA",
+      "majority": 8733,
+      "turnout": 61.21,
+      "electorate": 30610,
+      "validVotes": 18057,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "LOW TEH HIAN",
+          "party": "MCA",
+          "votes": 13395,
+          "coalition": "BN",
+          "sourcePartyLabel": "MCA"
+        },
+        {
+          "name": "S.K. SONG",
+          "party": "PRM",
+          "votes": 4662,
+          "sourcePartyLabel": "PRM"
+        }
+      ],
+      "year": 1999,
+      "auditFlags": []
+    },
+    {
+      "id": "N.36",
+      "code": "N.36",
+      "name": "KEMPAS",
+      "state": "JOHOR",
+      "parentCode": "P. 142",
+      "parentName": "PULAI",
+      "winner": "BN - UMNO",
+      "group": "BN",
+      "winnerCandidate": "OSMAN BIN HJ. SAPIAN",
+      "winnerParty": "UMNO",
+      "majority": 14288,
+      "turnout": 69.46,
+      "electorate": 41441,
+      "validVotes": 28068,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "OSMAN BIN HJ. SAPIAN",
+          "party": "UMNO",
+          "votes": 21178,
+          "coalition": "BN",
+          "sourcePartyLabel": "UMNO"
+        },
+        {
+          "name": "HJ MOHIDIN YAHYA SHAMSUDIN",
+          "party": "PAS",
+          "votes": 6890,
+          "sourcePartyLabel": "PAS"
+        }
+      ],
+      "year": 1999,
+      "auditFlags": []
+    },
+    {
+      "id": "N.37",
+      "code": "N.37",
+      "name": "TANJONG KUPANG",
+      "state": "JOHOR",
+      "parentCode": "P. 143",
+      "parentName": "GELANG PATAH",
+      "winner": "BN - UMNO",
+      "group": "BN",
+      "winnerCandidate": "HAJI BAHAROM BIN ABDUL GHANI",
+      "winnerParty": "UMNO",
+      "majority": 11324,
+      "turnout": 74.42,
+      "electorate": 27334,
+      "validVotes": 19622,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "HAJI BAHAROM BIN ABDUL GHANI",
+          "party": "UMNO",
+          "votes": 15473,
+          "coalition": "BN",
+          "sourcePartyLabel": "UMNO"
+        },
+        {
+          "name": "ENCIK YA'AKOB BIN MOHD YUSOF",
+          "party": "PAS",
+          "votes": 4149,
+          "sourcePartyLabel": "PAS"
+        }
+      ],
+      "year": 1999,
+      "auditFlags": []
+    },
+    {
+      "id": "N.38",
+      "code": "N.38",
+      "name": "SKUDAI",
+      "state": "JOHOR",
+      "parentCode": "P. 143",
+      "parentName": "GELANG PATAH",
+      "winner": "BN - GERAKAN",
+      "group": "BN",
+      "winnerCandidate": "KHOO KONG EK",
+      "winnerParty": "GERAKAN",
+      "majority": 11167,
+      "turnout": 75.63,
+      "electorate": 47226,
+      "validVotes": 34917,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "KHOO KONG EK",
+          "party": "GERAKAN",
+          "votes": 23042,
+          "coalition": "BN",
+          "sourcePartyLabel": "GERAKAN"
+        },
+        {
+          "name": "DR.BOO CHENG HAU",
+          "party": "DAP",
+          "votes": 11875,
+          "sourcePartyLabel": "DAP"
+        }
+      ],
+      "year": 1999,
+      "auditFlags": []
+    },
+    {
+      "id": "N.39",
+      "code": "N.39",
+      "name": "PULAI SEBATANG",
+      "state": "JOHOR",
+      "parentCode": "P. 144",
+      "parentName": "PONTIAN",
+      "winner": "BN - UMNO",
+      "group": "BN",
+      "winnerCandidate": "ABD. MALIK BIN IBRAHIM",
+      "winnerParty": "UMNO",
+      "majority": 15172,
+      "turnout": 74.96,
+      "electorate": 35534,
+      "validVotes": 25728,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "ABD. MALIK BIN IBRAHIM",
+          "party": "UMNO",
+          "votes": 20450,
+          "coalition": "BN",
+          "sourcePartyLabel": "UMNO"
+        },
+        {
+          "name": "HJ. SAROBO BIN PONOH",
+          "party": "PAS",
+          "votes": 5278,
+          "sourcePartyLabel": "PAS"
+        }
+      ],
+      "year": 1999,
+      "auditFlags": []
+    },
+    {
+      "id": "N.40",
+      "code": "N.40",
+      "name": "KUKUP",
+      "state": "JOHOR",
+      "parentCode": "P. 144",
+      "parentName": "PONTIAN",
+      "winner": "BN - UMNO",
+      "group": "BN",
+      "winnerCandidate": "JAMILAH ENDAN",
+      "winnerParty": "UMNO",
+      "majority": 12736,
+      "turnout": 73.78,
+      "electorate": 29023,
+      "validVotes": 20624,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "JAMILAH ENDAN",
+          "party": "UMNO",
+          "votes": 16680,
+          "coalition": "BN",
+          "sourcePartyLabel": "UMNO"
+        },
+        {
+          "name": "ROSDAN BIN DATO HJ. ABD. RAHMAN",
+          "party": "PKN",
+          "votes": 3944,
+          "sourcePartyLabel": "PKN"
+        }
+      ],
+      "year": 1999,
+      "auditFlags": []
+    }
+  ]
+}

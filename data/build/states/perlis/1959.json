@@ -1,0 +1,431 @@
+{
+  "schemaVersion": 1,
+  "level": "state",
+  "state": "Perlis",
+  "year": 1959,
+  "source": "Tindak Malaysia — HISTORICAL-ELECTION-RESULTS",
+  "sourceFile": "source/1959.csv",
+  "sourceUrl": null,
+  "rows": [
+    {
+      "id": "NO. 1",
+      "code": "NO. 1",
+      "name": "KAKI BUKIT",
+      "state": "PERLIS",
+      "parentCode": "P.103",
+      "parentName": "PERLIS UTARA",
+      "winner": "ALLIANCE - MCA",
+      "group": "ALLIANCE",
+      "winnerCandidate": "LOH AH TONG",
+      "winnerParty": "MCA",
+      "majority": 1495,
+      "turnout": 84.78,
+      "electorate": 3844,
+      "validVotes": 3205,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "LOH AH TONG",
+          "party": "MCA",
+          "votes": 2350,
+          "coalition": "ALLIANCE",
+          "sourcePartyLabel": "MCA"
+        },
+        {
+          "name": "YACOB BIN MOHAMED",
+          "party": "PMIP",
+          "votes": 855,
+          "sourcePartyLabel": "PMIP"
+        }
+      ],
+      "year": 1959,
+      "auditFlags": []
+    },
+    {
+      "id": "NO. 2",
+      "code": "NO. 2",
+      "name": "PAYA",
+      "state": "PERLIS",
+      "parentCode": "P.103",
+      "parentName": "PERLIS UTARA",
+      "winner": "ALLIANCE - UMNO",
+      "group": "ALLIANCE",
+      "winnerCandidate": "WAN AHMAD BIN WAN DAUD",
+      "winnerParty": "UMNO",
+      "majority": 799,
+      "turnout": 87,
+      "electorate": 3799,
+      "validVotes": 3261,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "WAN AHMAD BIN WAN DAUD",
+          "party": "UMNO",
+          "votes": 2030,
+          "coalition": "ALLIANCE",
+          "sourcePartyLabel": "UMNO"
+        },
+        {
+          "name": "ABDULLAH BIN AHMAD",
+          "party": "PMIP",
+          "votes": 1231,
+          "sourcePartyLabel": "PMIP"
+        }
+      ],
+      "year": 1959,
+      "auditFlags": []
+    },
+    {
+      "id": "NO. 3",
+      "code": "NO. 3",
+      "name": "MATA AYER",
+      "state": "PERLIS",
+      "parentCode": "P.103",
+      "parentName": "PERLIS UTARA",
+      "winner": "ALLIANCE - UMNO",
+      "group": "ALLIANCE",
+      "winnerCandidate": "MAHAYUDDIN BIN DATO' HABIB",
+      "winnerParty": "UMNO",
+      "majority": 798,
+      "turnout": 79.93,
+      "electorate": 3218,
+      "validVotes": 2442,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "MAHAYUDDIN BIN DATO' HABIB",
+          "party": "UMNO",
+          "votes": 1509,
+          "coalition": "ALLIANCE",
+          "sourcePartyLabel": "UMNO"
+        },
+        {
+          "name": "WAN KHADZIM B. WAN DIN",
+          "party": "PRM",
+          "votes": 222,
+          "sourcePartyLabel": "PRM"
+        },
+        {
+          "name": "SHAIK ALI BA JUNID",
+          "party": "Independent",
+          "votes": 711,
+          "sourcePartyLabel": "INDEPENDENT - UMBRELLA"
+        }
+      ],
+      "year": 1959,
+      "auditFlags": []
+    },
+    {
+      "id": "NO. 4",
+      "code": "NO. 4",
+      "name": "KANGAR TOWN",
+      "state": "PERLIS",
+      "parentCode": "P.103",
+      "parentName": "PERLIS UTARA",
+      "winner": "ALLIANCE - MCA",
+      "group": "ALLIANCE",
+      "winnerCandidate": "MR. POR SWEE GIAP",
+      "winnerParty": "MCA",
+      "majority": 889,
+      "turnout": 73.23,
+      "electorate": 1965,
+      "validVotes": 1423,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "MR. POR SWEE GIAP",
+          "party": "MCA",
+          "votes": 1156,
+          "coalition": "ALLIANCE",
+          "sourcePartyLabel": "MCA"
+        },
+        {
+          "name": "CHE MATT BIN HAJI KASSIM",
+          "party": "Independent",
+          "votes": 267,
+          "sourcePartyLabel": "INDEPENDENT - UMBRELLA"
+        }
+      ],
+      "year": 1959,
+      "auditFlags": []
+    },
+    {
+      "id": "NO. 5",
+      "code": "NO. 5",
+      "name": "SENA",
+      "state": "PERLIS",
+      "parentCode": "P.103",
+      "parentName": "PERLIS UTARA",
+      "winner": "ALLIANCE - UMNO",
+      "group": "ALLIANCE",
+      "winnerCandidate": "WAN AHMAD BIN HAJI WAN KASSIM",
+      "winnerParty": "UMNO",
+      "majority": 838,
+      "turnout": 82.44,
+      "electorate": 3024,
+      "validVotes": 2470,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "WAN AHMAD BIN HAJI WAN KASSIM",
+          "party": "UMNO",
+          "votes": 1654,
+          "coalition": "ALLIANCE",
+          "sourcePartyLabel": "UMNO"
+        },
+        {
+          "name": "MAT BIN MD. ISA",
+          "party": "PMIP",
+          "votes": 816,
+          "sourcePartyLabel": "PMIP"
+        }
+      ],
+      "year": 1959,
+      "auditFlags": []
+    },
+    {
+      "id": "NO. 6",
+      "code": "NO. 6",
+      "name": "BINTONG",
+      "state": "PERLIS",
+      "parentCode": "P.103",
+      "parentName": "PERLIS UTARA",
+      "winner": "ALLIANCE - UMNO",
+      "group": "ALLIANCE",
+      "winnerCandidate": "SHEIKH AHMAD",
+      "winnerParty": "UMNO",
+      "majority": 798,
+      "turnout": 84.56,
+      "electorate": 3710,
+      "validVotes": 3098,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "SHEIKH AHMAD",
+          "party": "UMNO",
+          "votes": 1948,
+          "coalition": "ALLIANCE",
+          "sourcePartyLabel": "UMNO"
+        },
+        {
+          "name": "SHAFII BIN OMAR",
+          "party": "PMIP",
+          "votes": 1150,
+          "sourcePartyLabel": "PMIP"
+        }
+      ],
+      "year": 1959,
+      "auditFlags": []
+    },
+    {
+      "id": "NO. 7",
+      "code": "NO. 7",
+      "name": "KURONG ANAI",
+      "state": "PERLIS",
+      "parentCode": "P.104",
+      "parentName": "PERLIS SELATAN",
+      "winner": "ALLIANCE - UMNO",
+      "group": "ALLIANCE",
+      "winnerCandidate": "HAJI MOKHTAR B. HAJI ISMAIL",
+      "winnerParty": "UMNO",
+      "majority": 606,
+      "turnout": 78.91,
+      "electorate": 3115,
+      "validVotes": 2384,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "HAJI MOKHTAR B. HAJI ISMAIL",
+          "party": "UMNO",
+          "votes": 1495,
+          "coalition": "ALLIANCE",
+          "sourcePartyLabel": "UMNO"
+        },
+        {
+          "name": "IBRAHIM BIN YASIN",
+          "party": "PMIP",
+          "votes": 889,
+          "sourcePartyLabel": "PMIP"
+        }
+      ],
+      "year": 1959,
+      "auditFlags": []
+    },
+    {
+      "id": "NO. 8",
+      "code": "NO. 8",
+      "name": "ARAU",
+      "state": "PERLIS",
+      "parentCode": "P.104",
+      "parentName": "PERLIS SELATAN",
+      "winner": "ALLIANCE - UMNO",
+      "group": "ALLIANCE",
+      "winnerCandidate": "TENGKU ADNAN",
+      "winnerParty": "UMNO",
+      "majority": 354,
+      "turnout": 77.41,
+      "electorate": 3209,
+      "validVotes": 2394,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "TENGKU ADNAN",
+          "party": "UMNO",
+          "votes": 1374,
+          "coalition": "ALLIANCE",
+          "sourcePartyLabel": "UMNO"
+        },
+        {
+          "name": "ABDULRAHMAN BIN OSMAN",
+          "party": "PMIP",
+          "votes": 1020,
+          "sourcePartyLabel": "PMIP"
+        }
+      ],
+      "year": 1959,
+      "auditFlags": []
+    },
+    {
+      "id": "NO. 9",
+      "code": "NO. 9",
+      "name": "HUTAN AJI",
+      "state": "PERLIS",
+      "parentCode": "P.104",
+      "parentName": "PERLIS SELATAN",
+      "winner": "ALLIANCE - UMNO",
+      "group": "ALLIANCE",
+      "winnerCandidate": "SYED DARUS BIN SYED HASHIM",
+      "winnerParty": "UMNO",
+      "majority": 271,
+      "turnout": 78.25,
+      "electorate": 3223,
+      "validVotes": 2461,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "SYED DARUS BIN SYED HASHIM",
+          "party": "UMNO",
+          "votes": 1366,
+          "coalition": "ALLIANCE",
+          "sourcePartyLabel": "UMNO"
+        },
+        {
+          "name": "AHMAD BIN SALLEH",
+          "party": "PMIP",
+          "votes": 1095,
+          "sourcePartyLabel": "PMIP"
+        }
+      ],
+      "year": 1959,
+      "auditFlags": []
+    },
+    {
+      "id": "NO. 10",
+      "code": "NO. 10",
+      "name": "KAYANG",
+      "state": "PERLIS",
+      "parentCode": "P.104",
+      "parentName": "PERLIS SELATAN",
+      "winner": "ALLIANCE - UMNO",
+      "group": "ALLIANCE",
+      "winnerCandidate": "HAJI KERIA BIN WAN NIK",
+      "winnerParty": "UMNO",
+      "majority": 617,
+      "turnout": 82.29,
+      "electorate": 3174,
+      "validVotes": 2566,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "HAJI KERIA BIN WAN NIK",
+          "party": "UMNO",
+          "votes": 1506,
+          "coalition": "ALLIANCE",
+          "sourcePartyLabel": "UMNO"
+        },
+        {
+          "name": "ZAKARIA BIN ISHAK",
+          "party": "PRM",
+          "votes": 171,
+          "sourcePartyLabel": "PRM"
+        },
+        {
+          "name": "ABU BAKAR BIN HAJI AWANG",
+          "party": "PMIP",
+          "votes": 889,
+          "sourcePartyLabel": "PMIP"
+        }
+      ],
+      "year": 1959,
+      "auditFlags": []
+    },
+    {
+      "id": "NO. 11",
+      "code": "NO. 11",
+      "name": "KUALA PERLIS",
+      "state": "PERLIS",
+      "parentCode": "P.104",
+      "parentName": "PERLIS SELATAN",
+      "winner": "ALLIANCE - UMNO",
+      "group": "ALLIANCE",
+      "winnerCandidate": "YUSOFF BIN ABU BAKAR",
+      "winnerParty": "UMNO",
+      "majority": 1021,
+      "turnout": 82.5,
+      "electorate": 2577,
+      "validVotes": 2091,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "YUSOFF BIN ABU BAKAR",
+          "party": "UMNO",
+          "votes": 1556,
+          "coalition": "ALLIANCE",
+          "sourcePartyLabel": "UMNO"
+        },
+        {
+          "name": "OMAR BIN MD. SAID",
+          "party": "PMIP",
+          "votes": 535,
+          "sourcePartyLabel": "PMIP"
+        }
+      ],
+      "year": 1959,
+      "auditFlags": []
+    },
+    {
+      "id": "NO. 12",
+      "code": "NO. 12",
+      "name": "SANGLANG",
+      "state": "PERLIS",
+      "parentCode": "P.104",
+      "parentName": "PERLIS SELATAN",
+      "winner": "ALLIANCE - UMNO",
+      "group": "ALLIANCE",
+      "winnerCandidate": "AHMAD BIN MUSA",
+      "winnerParty": "UMNO",
+      "majority": 360,
+      "turnout": 80.75,
+      "electorate": 3497,
+      "validVotes": 2794,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "AHMAD BIN MUSA",
+          "party": "UMNO",
+          "votes": 1577,
+          "coalition": "ALLIANCE",
+          "sourcePartyLabel": "UMNO"
+        },
+        {
+          "name": "LEBAI ADNAN B. ABDULLAH",
+          "party": "PMIP",
+          "votes": 1217,
+          "sourcePartyLabel": "PMIP"
+        }
+      ],
+      "year": 1959,
+      "auditFlags": []
+    }
+  ]
+}

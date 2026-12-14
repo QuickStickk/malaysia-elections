@@ -1,0 +1,544 @@
+{
+  "schemaVersion": 1,
+  "level": "state",
+  "state": "Johor",
+  "year": 1954,
+  "source": "Tindak Malaysia — HISTORICAL-ELECTION-RESULTS",
+  "sourceFile": "source/1954-johor.csv",
+  "sourceUrl": null,
+  "rows": [
+    {
+      "id": "Seat 1",
+      "code": "Seat 1",
+      "name": "JOHORE BAHRU CENTRAL",
+      "state": "JOHORE",
+      "parentCode": "",
+      "parentName": "",
+      "winner": "ALLIANCE - UMNO",
+      "group": "ALLIANCE",
+      "winnerCandidate": "SULEIMAN BIN ABDUL RAHMAN",
+      "winnerParty": "UMNO",
+      "majority": null,
+      "turnout": 75,
+      "electorate": 6224,
+      "validVotes": 4575,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "SULEIMAN BIN ABDUL RAHMAN",
+          "party": "UMNO",
+          "votes": 3749,
+          "coalition": "ALLIANCE",
+          "sourcePartyLabel": "UMNO"
+        },
+        {
+          "name": "MOKHTAR BIN ZAM ZAM",
+          "party": "NEGARA",
+          "votes": 826,
+          "sourcePartyLabel": "NEGARA"
+        }
+      ],
+      "year": 1954,
+      "auditFlags": []
+    },
+    {
+      "id": "Seat 2",
+      "code": "Seat 2",
+      "name": "JOHORE BAHRU COASTAL",
+      "state": "JOHORE",
+      "parentCode": "",
+      "parentName": "",
+      "winner": "ALLIANCE - UMNO",
+      "group": "ALLIANCE",
+      "winnerCandidate": "HAJI MOHAMED AMIN BIN AMRAN",
+      "winnerParty": "UMNO",
+      "majority": null,
+      "turnout": 81.85,
+      "electorate": 6039,
+      "validVotes": 4705,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "HAJI MOHAMED AMIN BIN AMRAN",
+          "party": "UMNO",
+          "votes": 3995,
+          "coalition": "ALLIANCE",
+          "sourcePartyLabel": "UMNO"
+        },
+        {
+          "name": "HAJI ANWAR BIN HAJI ABDUL MALEK",
+          "party": "NEGARA",
+          "votes": 710,
+          "sourcePartyLabel": "NEGARA"
+        }
+      ],
+      "year": 1954,
+      "auditFlags": []
+    },
+    {
+      "id": "Seat 3",
+      "code": "Seat 3",
+      "name": "JOHORE BAHRU INLAND",
+      "state": "JOHORE",
+      "parentCode": "",
+      "parentName": "",
+      "winner": "ALLIANCE - MCA",
+      "group": "ALLIANCE",
+      "winnerCandidate": "YAP KIM HOCK",
+      "winnerParty": "MCA",
+      "majority": null,
+      "turnout": 72.33,
+      "electorate": 1612,
+      "validVotes": 1123,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "YAP KIM HOCK",
+          "party": "MCA",
+          "votes": 1022,
+          "coalition": "ALLIANCE",
+          "sourcePartyLabel": "MCA"
+        },
+        {
+          "name": "HAJI ARSHAD BIN AWANG",
+          "party": "NEGARA",
+          "votes": 101,
+          "sourcePartyLabel": "NEGARA"
+        }
+      ],
+      "year": 1954,
+      "auditFlags": []
+    },
+    {
+      "id": "Seat 4",
+      "code": "Seat 4",
+      "name": "KOTA TINGGI",
+      "state": "JOHORE",
+      "parentCode": "",
+      "parentName": "",
+      "winner": "ALLIANCE - UMNO",
+      "group": "ALLIANCE",
+      "winnerCandidate": "INCHE MOHAMED YASIN BIN ABDUL RAHMAN",
+      "winnerParty": "UMNO",
+      "majority": null,
+      "turnout": null,
+      "electorate": null,
+      "validVotes": null,
+      "uncontested": true,
+      "candidates": [
+        {
+          "name": "INCHE MOHAMED YASIN BIN ABDUL RAHMAN",
+          "party": "UMNO",
+          "votes": null,
+          "coalition": "ALLIANCE",
+          "sourcePartyLabel": "UMNO"
+        }
+      ],
+      "year": 1954,
+      "auditFlags": []
+    },
+    {
+      "id": "Seat 5",
+      "code": "Seat 5",
+      "name": "BATU PAHAT CENTRAL",
+      "state": "JOHORE",
+      "parentCode": "",
+      "parentName": "",
+      "winner": "ALLIANCE - UMNO",
+      "group": "ALLIANCE",
+      "winnerCandidate": "CHELVASINGAM-MACINTYRE",
+      "winnerParty": "UMNO",
+      "majority": null,
+      "turnout": 85.01,
+      "electorate": 11083,
+      "validVotes": 9228,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "CHELVASINGAM-MACINTYRE",
+          "party": "UMNO",
+          "votes": 8623,
+          "coalition": "ALLIANCE",
+          "sourcePartyLabel": "UMNO"
+        },
+        {
+          "name": "FRANK TAN AH MONG",
+          "party": "Independent",
+          "votes": 605,
+          "sourcePartyLabel": "INDEPENDENT - PERAMBULATOR"
+        }
+      ],
+      "year": 1954,
+      "auditFlags": []
+    },
+    {
+      "id": "Seat 6",
+      "code": "Seat 6",
+      "name": "BATU PAHAT COASTAL",
+      "state": "JOHORE",
+      "parentCode": "",
+      "parentName": "",
+      "winner": "ALLIANCE - UMNO",
+      "group": "ALLIANCE",
+      "winnerCandidate": "TUAN HAJI TAHA BIN HAJI ZAKARIA",
+      "winnerParty": "UMNO",
+      "majority": null,
+      "turnout": null,
+      "electorate": null,
+      "validVotes": null,
+      "uncontested": true,
+      "candidates": [
+        {
+          "name": "TUAN HAJI TAHA BIN HAJI ZAKARIA",
+          "party": "UMNO",
+          "votes": null,
+          "coalition": "ALLIANCE",
+          "sourcePartyLabel": "UMNO"
+        }
+      ],
+      "year": 1954,
+      "auditFlags": []
+    },
+    {
+      "id": "Seat 7",
+      "code": "Seat 7",
+      "name": "BATU PAHAT INLAND",
+      "state": "JOHORE",
+      "parentCode": "",
+      "parentName": "",
+      "winner": "ALLIANCE - MCA",
+      "group": "ALLIANCE",
+      "winnerCandidate": "TAN SUAN KOK",
+      "winnerParty": "MCA",
+      "majority": null,
+      "turnout": 83.35,
+      "electorate": 12009,
+      "validVotes": 9809,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "TAN SUAN KOK",
+          "party": "MCA",
+          "votes": 9256,
+          "coalition": "ALLIANCE",
+          "sourcePartyLabel": "MCA"
+        },
+        {
+          "name": "UNGKU ABDUL MAJID BIN ALI",
+          "party": "Independent",
+          "votes": 553,
+          "sourcePartyLabel": "INDEPENDENT - TABLE"
+        },
+        {
+          "name": "HARON BIN SAMAN",
+          "party": "Independent",
+          "votes": 1001,
+          "sourcePartyLabel": "INDEPENDENT - BANANA"
+        }
+      ],
+      "year": 1954,
+      "auditFlags": [
+        {
+          "type": "candidate_votes_do_not_sum_to_valid_votes",
+          "candidateVotesTotal": 10810,
+          "sourceValidVotes": 9809,
+          "difference": 1001
+        }
+      ]
+    },
+    {
+      "id": "Seat 8",
+      "code": "Seat 8",
+      "name": "PONTIAN",
+      "state": "JOHORE",
+      "parentCode": "",
+      "parentName": "",
+      "winner": "ALLIANCE - UMNO",
+      "group": "ALLIANCE",
+      "winnerCandidate": "PENGHULU ABDULLAH BIN MOHSIN",
+      "winnerParty": "UMNO",
+      "majority": null,
+      "turnout": null,
+      "electorate": null,
+      "validVotes": null,
+      "uncontested": true,
+      "candidates": [
+        {
+          "name": "PENGHULU ABDULLAH BIN MOHSIN",
+          "party": "UMNO",
+          "votes": null,
+          "coalition": "ALLIANCE",
+          "sourcePartyLabel": "UMNO"
+        }
+      ],
+      "year": 1954,
+      "auditFlags": []
+    },
+    {
+      "id": "Seat 9",
+      "code": "Seat 9",
+      "name": "MUAR CENTRAL",
+      "state": "JOHORE",
+      "parentCode": "",
+      "parentName": "",
+      "winner": "ALLIANCE - MCA",
+      "group": "ALLIANCE",
+      "winnerCandidate": "CHAN SHI SHI",
+      "winnerParty": "MCA",
+      "majority": null,
+      "turnout": 82.91,
+      "electorate": 10942,
+      "validVotes": 8895,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "CHAN SHI SHI",
+          "party": "MCA",
+          "votes": 7559,
+          "coalition": "ALLIANCE",
+          "sourcePartyLabel": "MCA"
+        },
+        {
+          "name": "DATO OTHMAN BIN BUJANG",
+          "party": "NEGARA",
+          "votes": 1336,
+          "sourcePartyLabel": "NEGARA"
+        }
+      ],
+      "year": 1954,
+      "auditFlags": []
+    },
+    {
+      "id": "Seat 10",
+      "code": "Seat 10",
+      "name": "MUAR COASTAL",
+      "state": "JOHORE",
+      "parentCode": "",
+      "parentName": "",
+      "winner": "ALLIANCE - UMNO",
+      "group": "ALLIANCE",
+      "winnerCandidate": "SULEIMAN BIN NINAM SHAH",
+      "winnerParty": "UMNO",
+      "majority": null,
+      "turnout": 92.39,
+      "electorate": 19501,
+      "validVotes": 17475,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "SULEIMAN BIN NINAM SHAH",
+          "party": "UMNO",
+          "votes": 15450,
+          "coalition": "ALLIANCE",
+          "sourcePartyLabel": "UMNO"
+        },
+        {
+          "name": "OMAR BIN DATO AHMAD",
+          "party": "NEGARA",
+          "votes": 2025,
+          "sourcePartyLabel": "NEGARA"
+        }
+      ],
+      "year": 1954,
+      "auditFlags": []
+    },
+    {
+      "id": "Seat 11",
+      "code": "Seat 11",
+      "name": "MUAR INLAND",
+      "state": "JOHORE",
+      "parentCode": "",
+      "parentName": "",
+      "winner": "ALLIANCE - UMNO",
+      "group": "ALLIANCE",
+      "winnerCandidate": "HJ HASSAN BIN HAJI YUNOS",
+      "winnerParty": "UMNO",
+      "majority": null,
+      "turnout": 90.64,
+      "electorate": 13897,
+      "validVotes": 12257,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "HJ HASSAN BIN HAJI YUNOS",
+          "party": "UMNO",
+          "votes": 9959,
+          "coalition": "ALLIANCE",
+          "sourcePartyLabel": "UMNO"
+        },
+        {
+          "name": "DATO MAHMUD BIN MOHD. SHAH",
+          "party": "NEGARA",
+          "votes": 2298,
+          "sourcePartyLabel": "NEGARA"
+        }
+      ],
+      "year": 1954,
+      "auditFlags": []
+    },
+    {
+      "id": "Seat 12",
+      "code": "Seat 12",
+      "name": "TANGKAK",
+      "state": "JOHORE",
+      "parentCode": "",
+      "parentName": "",
+      "winner": "ALLIANCE - MCA",
+      "group": "ALLIANCE",
+      "winnerCandidate": "CHUA SONG LIM",
+      "winnerParty": "MCA",
+      "majority": null,
+      "turnout": 91.55,
+      "electorate": 11437,
+      "validVotes": 10193,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "CHUA SONG LIM",
+          "party": "MCA",
+          "votes": 8828,
+          "coalition": "ALLIANCE",
+          "sourcePartyLabel": "MCA"
+        },
+        {
+          "name": "OTHMAN BIN ABDULLAH",
+          "party": "NEGARA",
+          "votes": 394,
+          "sourcePartyLabel": "NEGARA"
+        },
+        {
+          "name": "ARUL CHINASAMY JOHN",
+          "party": "Independent",
+          "votes": 971,
+          "sourcePartyLabel": "INDEPENDENT - TORCHLIGHT"
+        }
+      ],
+      "year": 1954,
+      "auditFlags": []
+    },
+    {
+      "id": "Seat 13",
+      "code": "Seat 13",
+      "name": "SEGAMAT NORTH",
+      "state": "JOHORE",
+      "parentCode": "",
+      "parentName": "",
+      "winner": "ALLIANCE - UMNO",
+      "group": "ALLIANCE",
+      "winnerCandidate": "HAJI MOHAMED NOAH BIN OMAR",
+      "winnerParty": "UMNO",
+      "majority": null,
+      "turnout": 88.54,
+      "electorate": 9788,
+      "validVotes": 8460,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "HAJI MOHAMED NOAH BIN OMAR",
+          "party": "UMNO",
+          "votes": 7210,
+          "coalition": "ALLIANCE",
+          "sourcePartyLabel": "UMNO"
+        },
+        {
+          "name": "HAJI AHMAD BIN DAHLAN",
+          "party": "NEGARA",
+          "votes": 1250,
+          "sourcePartyLabel": "NEGARA"
+        }
+      ],
+      "year": 1954,
+      "auditFlags": []
+    },
+    {
+      "id": "Seat 14",
+      "code": "Seat 14",
+      "name": "SEGAMAT SOUTH",
+      "state": "JOHORE",
+      "parentCode": "",
+      "parentName": "",
+      "winner": "ALLIANCE - MCA",
+      "group": "ALLIANCE",
+      "winnerCandidate": "CHIA CHIN KOON",
+      "winnerParty": "MCA",
+      "majority": null,
+      "turnout": 84.99,
+      "electorate": 5291,
+      "validVotes": 4327,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "CHIA CHIN KOON",
+          "party": "MCA",
+          "votes": 3094,
+          "coalition": "ALLIANCE",
+          "sourcePartyLabel": "MCA"
+        },
+        {
+          "name": "PONNIAH S/O KURUNATHAR",
+          "party": "NEGARA",
+          "votes": 1233,
+          "sourcePartyLabel": "NEGARA"
+        }
+      ],
+      "year": 1954,
+      "auditFlags": []
+    },
+    {
+      "id": "Seat 15",
+      "code": "Seat 15",
+      "name": "KLUANG",
+      "state": "JOHORE",
+      "parentCode": "",
+      "parentName": "",
+      "winner": "ALLIANCE - UMNO",
+      "group": "ALLIANCE",
+      "winnerCandidate": "INCHE SARDON BIN HAJI JUBIR",
+      "winnerParty": "UMNO",
+      "majority": null,
+      "turnout": null,
+      "electorate": null,
+      "validVotes": null,
+      "uncontested": true,
+      "candidates": [
+        {
+          "name": "INCHE SARDON BIN HAJI JUBIR",
+          "party": "UMNO",
+          "votes": null,
+          "coalition": "ALLIANCE",
+          "sourcePartyLabel": "UMNO"
+        }
+      ],
+      "year": 1954,
+      "auditFlags": []
+    },
+    {
+      "id": "Seat 16",
+      "code": "Seat 16",
+      "name": "MERSING",
+      "state": "JOHORE",
+      "parentCode": "",
+      "parentName": "",
+      "winner": "ALLIANCE - UMNO",
+      "group": "ALLIANCE",
+      "winnerCandidate": "INCHE ABDUL GHANI BIN ALIAS",
+      "winnerParty": "UMNO",
+      "majority": null,
+      "turnout": null,
+      "electorate": null,
+      "validVotes": null,
+      "uncontested": true,
+      "candidates": [
+        {
+          "name": "INCHE ABDUL GHANI BIN ALIAS",
+          "party": "UMNO",
+          "votes": null,
+          "coalition": "ALLIANCE",
+          "sourcePartyLabel": "UMNO"
+        }
+      ],
+      "year": 1954,
+      "auditFlags": []
+    }
+  ]
+}

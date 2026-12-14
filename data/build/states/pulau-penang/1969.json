@@ -1,0 +1,887 @@
+{
+  "schemaVersion": 1,
+  "level": "state",
+  "state": "Pulau Pinang",
+  "year": 1969,
+  "source": "Tindak Malaysia — HISTORICAL-ELECTION-RESULTS",
+  "sourceFile": "source/1969.csv",
+  "sourceUrl": null,
+  "rows": [
+    {
+      "id": "S. 1",
+      "code": "S. 1",
+      "name": "BUTTERWORTH",
+      "state": "PENANG",
+      "parentCode": "P. 31",
+      "parentName": "BAGAN",
+      "winner": "GERAKAN",
+      "group": "GERAKAN",
+      "winnerCandidate": "OOI AH BEE",
+      "winnerParty": "GERAKAN",
+      "majority": 2209,
+      "turnout": 76.59,
+      "electorate": 10809,
+      "validVotes": 8135,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "DAVID WILLIAMS",
+          "party": "MIC",
+          "votes": 2963,
+          "coalition": "ALLIANCE",
+          "sourcePartyLabel": "MIC"
+        },
+        {
+          "name": "OOI AH BEE",
+          "party": "GERAKAN",
+          "votes": 5172,
+          "sourcePartyLabel": "GERAKAN"
+        }
+      ],
+      "year": 1969,
+      "auditFlags": []
+    },
+    {
+      "id": "S. 2",
+      "code": "S. 2",
+      "name": "BAGAN AJAM",
+      "state": "PENANG",
+      "parentCode": "P. 31",
+      "parentName": "BAGAN",
+      "winner": "GERAKAN",
+      "group": "GERAKAN",
+      "winnerCandidate": "ONG YI HOW",
+      "winnerParty": "GERAKAN",
+      "majority": 1849,
+      "turnout": 76.22,
+      "electorate": 13984,
+      "validVotes": 10401,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "PHE JOO TEIK",
+          "party": "MCA",
+          "votes": 4276,
+          "coalition": "ALLIANCE",
+          "sourcePartyLabel": "MCA"
+        },
+        {
+          "name": "ONG YI HOW",
+          "party": "GERAKAN",
+          "votes": 6125,
+          "sourcePartyLabel": "GERAKAN"
+        }
+      ],
+      "year": 1969,
+      "auditFlags": []
+    },
+    {
+      "id": "S. 3",
+      "code": "S. 3",
+      "name": "PERMATANG PAUH",
+      "state": "PENANG",
+      "parentCode": "P. 32",
+      "parentName": "SEBERANG TENGAH",
+      "winner": "ALLIANCE - UMNO",
+      "group": "ALLIANCE",
+      "winnerCandidate": "HAJI MOHAMAD NOR BIN HAJI BAKAR",
+      "winnerParty": "UMNO",
+      "majority": 627,
+      "turnout": 74.37,
+      "electorate": 14548,
+      "validVotes": 9633,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "HAJI MOHAMAD NOR BIN HAJI BAKAR",
+          "party": "UMNO",
+          "votes": 5130,
+          "coalition": "ALLIANCE",
+          "sourcePartyLabel": "UMNO"
+        },
+        {
+          "name": "MUSA BIN HAJI MOHD. YATIM",
+          "party": "PMIP",
+          "votes": 4503,
+          "sourcePartyLabel": "PMIP"
+        }
+      ],
+      "year": 1969,
+      "auditFlags": []
+    },
+    {
+      "id": "S. 4",
+      "code": "S. 4",
+      "name": "BUKIT MERTAJAM",
+      "state": "PENANG",
+      "parentCode": "P. 32",
+      "parentName": "SEBERANG TENGAH",
+      "winner": "GERAKAN",
+      "group": "GERAKAN",
+      "winnerCandidate": "OOH CHOOI CHENG",
+      "winnerParty": "GERAKAN",
+      "majority": 4420,
+      "turnout": 75.51,
+      "electorate": 13690,
+      "validVotes": 9776,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "WONG POW NEE",
+          "party": "MCA",
+          "votes": 2678,
+          "coalition": "ALLIANCE",
+          "sourcePartyLabel": "MCA"
+        },
+        {
+          "name": "OOH CHOOI CHENG",
+          "party": "GERAKAN",
+          "votes": 7098,
+          "sourcePartyLabel": "GERAKAN"
+        }
+      ],
+      "year": 1969,
+      "auditFlags": []
+    },
+    {
+      "id": "S. 5",
+      "code": "S. 5",
+      "name": "ALMA",
+      "state": "PENANG",
+      "parentCode": "P. 32",
+      "parentName": "SEBERANG TENGAH",
+      "winner": "GERAKAN",
+      "group": "GERAKAN",
+      "winnerCandidate": "HARUN BIN SIRAT",
+      "winnerParty": "GERAKAN",
+      "majority": 1860,
+      "turnout": 78.04,
+      "electorate": 13081,
+      "validVotes": 9497,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "HAJI SULAIMAN BIN HAJI AHMAD",
+          "party": "UMNO",
+          "votes": 3046,
+          "coalition": "ALLIANCE",
+          "sourcePartyLabel": "UMNO"
+        },
+        {
+          "name": "ISMAIL BIN ABDUL LATIF",
+          "party": "PMIP",
+          "votes": 1545,
+          "sourcePartyLabel": "PMIP"
+        },
+        {
+          "name": "HARUN BIN SIRAT",
+          "party": "GERAKAN",
+          "votes": 4906,
+          "sourcePartyLabel": "GERAKAN"
+        }
+      ],
+      "year": 1969,
+      "auditFlags": []
+    },
+    {
+      "id": "S. 6",
+      "code": "S. 6",
+      "name": "SUNGEI BAKAP",
+      "state": "PENANG",
+      "parentCode": "P. 33",
+      "parentName": "SEBERANG SELATAN",
+      "winner": "GERAKAN",
+      "group": "GERAKAN",
+      "winnerCandidate": "VEERAPEN A/L VEERATHEN",
+      "winnerParty": "GERAKAN",
+      "majority": 2484,
+      "turnout": 80.62,
+      "electorate": 14085,
+      "validVotes": 10722,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "KEE YONG CHIN",
+          "party": "MCA",
+          "votes": 3115,
+          "coalition": "ALLIANCE",
+          "sourcePartyLabel": "MCA"
+        },
+        {
+          "name": "VEERAPEN A/L VEERATHEN",
+          "party": "GERAKAN",
+          "votes": 5599,
+          "sourcePartyLabel": "GERAKAN"
+        },
+        {
+          "name": "MD. NOOR BIN MAHMOOD",
+          "party": "Independent",
+          "votes": 2008,
+          "sourcePartyLabel": "INDEPENDENT"
+        }
+      ],
+      "year": 1969,
+      "auditFlags": []
+    },
+    {
+      "id": "S. 7",
+      "code": "S. 7",
+      "name": "NIBONG TEBAL",
+      "state": "PENANG",
+      "parentCode": "P. 33",
+      "parentName": "SEBERANG SELATAN",
+      "winner": "GERAKAN",
+      "group": "GERAKAN",
+      "winnerCandidate": "TEOH CHUNG HOR @ TEOH KOOI SNEAH",
+      "winnerParty": "GERAKAN",
+      "majority": 266,
+      "turnout": 77.74,
+      "electorate": 10488,
+      "validVotes": 7672,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "HAJI SAHID BIN HASSAN",
+          "party": "UMNO",
+          "votes": 3602,
+          "coalition": "ALLIANCE",
+          "sourcePartyLabel": "UMNO"
+        },
+        {
+          "name": "TEOH CHUNG HOR @ TEOH KOOI SNEAH",
+          "party": "GERAKAN",
+          "votes": 3868,
+          "sourcePartyLabel": "GERAKAN"
+        },
+        {
+          "name": "SEOW HUN BOO",
+          "party": "Independent",
+          "votes": 202,
+          "sourcePartyLabel": "INDEPENDENT"
+        }
+      ],
+      "year": 1969,
+      "auditFlags": []
+    },
+    {
+      "id": "S. 8",
+      "code": "S. 8",
+      "name": "KELAWAI",
+      "state": "PENANG",
+      "parentCode": "P. 34",
+      "parentName": "PENANG UTARA",
+      "winner": "DAP",
+      "group": "DAP",
+      "winnerCandidate": "YEAP CHIM GUAN",
+      "winnerParty": "DAP",
+      "majority": 2389,
+      "turnout": 76.22,
+      "electorate": 8239,
+      "validVotes": 6089,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "TAN KHIM HOE",
+          "party": "MCA",
+          "votes": 1850,
+          "coalition": "ALLIANCE",
+          "sourcePartyLabel": "MCA"
+        },
+        {
+          "name": "YEAP CHIM GUAN",
+          "party": "DAP",
+          "votes": 4239,
+          "sourcePartyLabel": "DAP"
+        }
+      ],
+      "year": 1969,
+      "auditFlags": []
+    },
+    {
+      "id": "S. 9",
+      "code": "S. 9",
+      "name": "DHOBY GHAUT",
+      "state": "PENANG",
+      "parentCode": "P. 34",
+      "parentName": "PENANG UTARA",
+      "winner": "GERAKAN",
+      "group": "GERAKAN",
+      "winnerCandidate": "KHOO TENG CHYE",
+      "winnerParty": "GERAKAN",
+      "majority": 3923,
+      "turnout": 79.48,
+      "electorate": 12775,
+      "validVotes": 9841,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "S.M. MOHD. IDRIS",
+          "party": "UMNO",
+          "votes": 2959,
+          "coalition": "ALLIANCE",
+          "sourcePartyLabel": "UMNO"
+        },
+        {
+          "name": "KHOO TENG CHYE",
+          "party": "GERAKAN",
+          "votes": 6882,
+          "sourcePartyLabel": "GERAKAN"
+        }
+      ],
+      "year": 1969,
+      "auditFlags": []
+    },
+    {
+      "id": "S. 10",
+      "code": "S. 10",
+      "name": "TANJONG BUNGAH",
+      "state": "PENANG",
+      "parentCode": "P. 34",
+      "parentName": "PENANG UTARA",
+      "winner": "DAP",
+      "group": "DAP",
+      "winnerCandidate": "KHOO SOO GIAP",
+      "winnerParty": "DAP",
+      "majority": 219,
+      "turnout": 73.92,
+      "electorate": 13699,
+      "validVotes": 9491,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "CHOONG EWE LEONG",
+          "party": "MCA",
+          "votes": 4636,
+          "coalition": "ALLIANCE",
+          "sourcePartyLabel": "MCA"
+        },
+        {
+          "name": "KHOO SOO GIAP",
+          "party": "DAP",
+          "votes": 4855,
+          "sourcePartyLabel": "DAP"
+        }
+      ],
+      "year": 1969,
+      "auditFlags": []
+    },
+    {
+      "id": "S. 11",
+      "code": "S. 11",
+      "name": "AYER ITAM",
+      "state": "PENANG",
+      "parentCode": "P. 34",
+      "parentName": "PENANG UTARA",
+      "winner": "GERAKAN",
+      "group": "GERAKAN",
+      "winnerCandidate": "TAN PHOOK KIN",
+      "winnerParty": "GERAKAN",
+      "majority": 4895,
+      "turnout": 76.6,
+      "electorate": 12370,
+      "validVotes": 9133,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "KHOO LEON HUN",
+          "party": "MCA",
+          "votes": 2119,
+          "coalition": "ALLIANCE",
+          "sourcePartyLabel": "MCA"
+        },
+        {
+          "name": "TAN PHOOK KIN",
+          "party": "GERAKAN",
+          "votes": 7014,
+          "sourcePartyLabel": "GERAKAN"
+        }
+      ],
+      "year": 1969,
+      "auditFlags": []
+    },
+    {
+      "id": "S. 12",
+      "code": "S. 12",
+      "name": "JELUTONG",
+      "state": "PENANG",
+      "parentCode": "P. 35",
+      "parentName": "PENANG SELATAN",
+      "winner": "DAP",
+      "group": "DAP",
+      "winnerCandidate": "KOAY BOON SENG",
+      "winnerParty": "DAP",
+      "majority": 5010,
+      "turnout": 75.77,
+      "electorate": 16208,
+      "validVotes": 11474,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "CHOONG TEIK SENG @ CH'NG TEIK SENG",
+          "party": "MCA",
+          "votes": 3232,
+          "coalition": "ALLIANCE",
+          "sourcePartyLabel": "MCA"
+        },
+        {
+          "name": "KOAY BOON SENG",
+          "party": "DAP",
+          "votes": 8242,
+          "sourcePartyLabel": "DAP"
+        }
+      ],
+      "year": 1969,
+      "auditFlags": []
+    },
+    {
+      "id": "S. 13",
+      "code": "S. 13",
+      "name": "GLUGOR",
+      "state": "PENANG",
+      "parentCode": "P. 35",
+      "parentName": "PENANG SELATAN",
+      "winner": "GERAKAN",
+      "group": "GERAKAN",
+      "winnerCandidate": "STEWART DENIS CONNOLLY",
+      "winnerParty": "GERAKAN",
+      "majority": 1407,
+      "turnout": 74.11,
+      "electorate": 12800,
+      "validVotes": 8929,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "AZIZ IBRAHIM",
+          "party": "UMNO",
+          "votes": 3761,
+          "coalition": "ALLIANCE",
+          "sourcePartyLabel": "UMNO"
+        },
+        {
+          "name": "STEWART DENIS CONNOLLY",
+          "party": "GERAKAN",
+          "votes": 5168,
+          "sourcePartyLabel": "GERAKAN"
+        }
+      ],
+      "year": 1969,
+      "auditFlags": []
+    },
+    {
+      "id": "S. 14",
+      "code": "S. 14",
+      "name": "BALIK PULAU",
+      "state": "PENANG",
+      "parentCode": "P. 35",
+      "parentName": "PENANG SELATAN",
+      "winner": "PRM",
+      "group": "PRM",
+      "winnerCandidate": "ABDUL RAHMAN BIN HAJI YUNUS",
+      "winnerParty": "PRM",
+      "majority": 157,
+      "turnout": 82.46,
+      "electorate": 7641,
+      "validVotes": 5950,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "MOHD. YUSSOF BIN ABDUL LATIFF",
+          "party": "UMNO",
+          "votes": 2233,
+          "coalition": "ALLIANCE",
+          "sourcePartyLabel": "UMNO"
+        },
+        {
+          "name": "ABDUL RAHMAN BIN HAJI YUNUS",
+          "party": "PRM",
+          "votes": 2390,
+          "sourcePartyLabel": "PRM"
+        },
+        {
+          "name": "TAN JIT SENG",
+          "party": "Independent",
+          "votes": 1327,
+          "sourcePartyLabel": "INDEPENDENT"
+        }
+      ],
+      "year": 1969,
+      "auditFlags": []
+    },
+    {
+      "id": "S. 15",
+      "code": "S. 15",
+      "name": "BAYAN LEPAS",
+      "state": "PENANG",
+      "parentCode": "P. 35",
+      "parentName": "PENANG SELATAN",
+      "winner": "ALLIANCE - UMNO",
+      "group": "ALLIANCE",
+      "winnerCandidate": "ISMAIL BIN HASHIM",
+      "winnerParty": "UMNO",
+      "majority": 892,
+      "turnout": 82.04,
+      "electorate": 10815,
+      "validVotes": 8300,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "ISMAIL BIN HASHIM",
+          "party": "UMNO",
+          "votes": 3783,
+          "coalition": "ALLIANCE",
+          "sourcePartyLabel": "UMNO"
+        },
+        {
+          "name": "HAJI YUSOF BIN HAJI ABDULLAH",
+          "party": "PMIP",
+          "votes": 1626,
+          "sourcePartyLabel": "PMIP"
+        },
+        {
+          "name": "SHAIK AHMAD BIN MOHAMED AINAJAREE",
+          "party": "GERAKAN",
+          "votes": 2891,
+          "sourcePartyLabel": "GERAKAN"
+        }
+      ],
+      "year": 1969,
+      "auditFlags": []
+    },
+    {
+      "id": "S. 16",
+      "code": "S. 16",
+      "name": "KOTA",
+      "state": "PENANG",
+      "parentCode": "P. 36",
+      "parentName": "TANJONG",
+      "winner": "GERAKAN",
+      "group": "GERAKAN",
+      "winnerCandidate": "LIM CHONG EU",
+      "winnerParty": "GERAKAN",
+      "majority": 4865,
+      "turnout": 74.58,
+      "electorate": 11057,
+      "validVotes": 8013,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "KHAW KOK CHWEE",
+          "party": "MCA",
+          "votes": 1443,
+          "coalition": "ALLIANCE",
+          "sourcePartyLabel": "MCA"
+        },
+        {
+          "name": "KHOO YAT SEE",
+          "party": "PPP",
+          "votes": 262,
+          "sourcePartyLabel": "PPP"
+        },
+        {
+          "name": "LIM CHONG EU",
+          "party": "GERAKAN",
+          "votes": 6308,
+          "sourcePartyLabel": "GERAKAN"
+        }
+      ],
+      "year": 1969,
+      "auditFlags": []
+    },
+    {
+      "id": "S. 17",
+      "code": "S. 17",
+      "name": "TANJONG TENGAH",
+      "state": "PENANG",
+      "parentCode": "P. 36",
+      "parentName": "TANJONG",
+      "winner": "GERAKAN",
+      "group": "GERAKAN",
+      "winnerCandidate": "TAN GIM KWA",
+      "winnerParty": "GERAKAN",
+      "majority": 5546,
+      "turnout": 81.54,
+      "electorate": 12249,
+      "validVotes": 9644,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "MAH CHEOK TAT",
+          "party": "MCA",
+          "votes": 1889,
+          "coalition": "ALLIANCE",
+          "sourcePartyLabel": "MCA"
+        },
+        {
+          "name": "TEH GEOK KOOI",
+          "party": "PPP",
+          "votes": 320,
+          "sourcePartyLabel": "PPP"
+        },
+        {
+          "name": "TAN GIM KWA",
+          "party": "GERAKAN",
+          "votes": 7435,
+          "sourcePartyLabel": "GERAKAN"
+        }
+      ],
+      "year": 1969,
+      "auditFlags": []
+    },
+    {
+      "id": "S. 18",
+      "code": "S. 18",
+      "name": "TANJONG UTARA",
+      "state": "PENANG",
+      "parentCode": "P. 36",
+      "parentName": "TANJONG",
+      "winner": "GERAKAN",
+      "group": "GERAKAN",
+      "winnerCandidate": "KHOO KAY POR",
+      "winnerParty": "GERAKAN",
+      "majority": 4310,
+      "turnout": 75.63,
+      "electorate": 10441,
+      "validVotes": 7607,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "LAM WU CHONG",
+          "party": "MCA",
+          "votes": 1568,
+          "coalition": "ALLIANCE",
+          "sourcePartyLabel": "MCA"
+        },
+        {
+          "name": "CHEAH CHENG KEAT",
+          "party": "PPP",
+          "votes": 161,
+          "sourcePartyLabel": "PPP"
+        },
+        {
+          "name": "KHOO KAY POR",
+          "party": "GERAKAN",
+          "votes": 5878,
+          "sourcePartyLabel": "GERAKAN"
+        }
+      ],
+      "year": 1969,
+      "auditFlags": []
+    },
+    {
+      "id": "S. 19",
+      "code": "S. 19",
+      "name": "TANJONG BARAT",
+      "state": "PENANG",
+      "parentCode": "P. 37",
+      "parentName": "DATO KRAMAT",
+      "winner": "GERAKAN",
+      "group": "GERAKAN",
+      "winnerCandidate": "TEH EWE LIM",
+      "winnerParty": "GERAKAN",
+      "majority": 4835,
+      "turnout": 80.08,
+      "electorate": 8994,
+      "validVotes": 6923,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "OON HOOT EWE",
+          "party": "MCA",
+          "votes": 1044,
+          "coalition": "ALLIANCE",
+          "sourcePartyLabel": "MCA"
+        },
+        {
+          "name": "TEH EWE LIM",
+          "party": "GERAKAN",
+          "votes": 5879,
+          "sourcePartyLabel": "GERAKAN"
+        }
+      ],
+      "year": 1969,
+      "auditFlags": []
+    },
+    {
+      "id": "S. 20",
+      "code": "S. 20",
+      "name": "SUNGEI PINANG",
+      "state": "PENANG",
+      "parentCode": "P. 37",
+      "parentName": "DATO KRAMAT",
+      "winner": "GERAKAN",
+      "group": "GERAKAN",
+      "winnerCandidate": "CHELLIAH A/L POOSARY",
+      "winnerParty": "GERAKAN",
+      "majority": 1774,
+      "turnout": 74.87,
+      "electorate": 11769,
+      "validVotes": 8424,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "AMALADS PONNUSAMY",
+          "party": "MIC",
+          "votes": 3325,
+          "coalition": "ALLIANCE",
+          "sourcePartyLabel": "MIC"
+        },
+        {
+          "name": "CHELLIAH A/L POOSARY",
+          "party": "GERAKAN",
+          "votes": 5099,
+          "sourcePartyLabel": "GERAKAN"
+        }
+      ],
+      "year": 1969,
+      "auditFlags": []
+    },
+    {
+      "id": "S. 21",
+      "code": "S. 21",
+      "name": "TANJONG SELATAN",
+      "state": "PENANG",
+      "parentCode": "P. 37",
+      "parentName": "DATO KRAMAT",
+      "winner": "GERAKAN",
+      "group": "GERAKAN",
+      "winnerCandidate": "WONG CHOONG WOH",
+      "winnerParty": "GERAKAN",
+      "majority": 5242,
+      "turnout": 76.83,
+      "electorate": 10290,
+      "validVotes": 7440,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "TEH CHENG LIM",
+          "party": "MCA",
+          "votes": 1099,
+          "coalition": "ALLIANCE",
+          "sourcePartyLabel": "MCA"
+        },
+        {
+          "name": "WONG CHOONG WOH",
+          "party": "GERAKAN",
+          "votes": 6341,
+          "sourcePartyLabel": "GERAKAN"
+        }
+      ],
+      "year": 1969,
+      "auditFlags": []
+    },
+    {
+      "id": "S. 22",
+      "code": "S. 22",
+      "name": "MUDA",
+      "state": "PENANG",
+      "parentCode": "P. 38",
+      "parentName": "SEBERANG UTARA",
+      "winner": "ALLIANCE - UMNO",
+      "group": "ALLIANCE",
+      "winnerCandidate": "HAJI ISMAIL BIN CHE CHIK",
+      "winnerParty": "UMNO",
+      "majority": 709,
+      "turnout": 83.32,
+      "electorate": 12014,
+      "validVotes": 9292,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "HAJI ISMAIL BIN CHE CHIK",
+          "party": "UMNO",
+          "votes": 4611,
+          "coalition": "ALLIANCE",
+          "sourcePartyLabel": "UMNO"
+        },
+        {
+          "name": "SAID BIN TAIB",
+          "party": "PMIP",
+          "votes": 3902,
+          "sourcePartyLabel": "PMIP"
+        },
+        {
+          "name": "ARSHAD BIN AHMAD",
+          "party": "GERAKAN",
+          "votes": 779,
+          "sourcePartyLabel": "GERAKAN"
+        }
+      ],
+      "year": 1969,
+      "auditFlags": []
+    },
+    {
+      "id": "S. 23",
+      "code": "S. 23",
+      "name": "KEPALA BATAS",
+      "state": "PENANG",
+      "parentCode": "P. 38",
+      "parentName": "SEBERANG UTARA",
+      "winner": "ALLIANCE - UMNO",
+      "group": "ALLIANCE",
+      "winnerCandidate": "HAJI AHMAD BIN HAJI A. FAHIN (HAJI AHMAD BIN ABDULLAH)",
+      "winnerParty": "UMNO",
+      "majority": 920,
+      "turnout": 82.29,
+      "electorate": 10029,
+      "validVotes": 7751,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "HAJI AHMAD BIN HAJI A. FAHIN (HAJI AHMAD BIN ABDULLAH)",
+          "party": "UMNO",
+          "votes": 3858,
+          "coalition": "ALLIANCE",
+          "sourcePartyLabel": "UMNO"
+        },
+        {
+          "name": "YAHYA BIN HASSAN",
+          "party": "PMIP",
+          "votes": 2938,
+          "sourcePartyLabel": "PMIP"
+        },
+        {
+          "name": "ABDUL MULOK BIN ABU BAKAR",
+          "party": "GERAKAN",
+          "votes": 955,
+          "sourcePartyLabel": "GERAKAN"
+        }
+      ],
+      "year": 1969,
+      "auditFlags": []
+    },
+    {
+      "id": "S. 24",
+      "code": "S. 24",
+      "name": "TASEK GLUGOR",
+      "state": "PENANG",
+      "parentCode": "P. 38",
+      "parentName": "SEBERANG UTARA",
+      "winner": "GERAKAN",
+      "group": "GERAKAN",
+      "winnerCandidate": "MUSTAPHA BIN HUSSAIN",
+      "winnerParty": "GERAKAN",
+      "majority": 194,
+      "turnout": 79,
+      "electorate": 10326,
+      "validVotes": 7298,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "AHMAD KHIR @ AHMAD BIN HAJI JAMIL",
+          "party": "UMNO",
+          "votes": 3552,
+          "coalition": "ALLIANCE",
+          "sourcePartyLabel": "UMNO"
+        },
+        {
+          "name": "MUSTAPHA BIN HUSSAIN",
+          "party": "GERAKAN",
+          "votes": 3746,
+          "sourcePartyLabel": "GERAKAN"
+        }
+      ],
+      "year": 1969,
+      "auditFlags": []
+    }
+  ]
+}

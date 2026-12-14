@@ -1,0 +1,1263 @@
+{
+  "schemaVersion": 1,
+  "level": "state",
+  "state": "Kelantan",
+  "year": 1982,
+  "source": "Tindak Malaysia — HISTORICAL-ELECTION-RESULTS",
+  "sourceFile": "source/1982.csv",
+  "sourceUrl": null,
+  "rows": [
+    {
+      "id": "N.1",
+      "code": "N.1",
+      "name": "SIMPANGAN",
+      "state": "KELANTAN",
+      "parentCode": "P.16",
+      "parentName": "TUMPAT",
+      "winner": "BN - BERJASA",
+      "group": "BN",
+      "winnerCandidate": "TAHIR BIN ABDUL AZIZ",
+      "winnerParty": "BERJASA",
+      "majority": 564,
+      "turnout": 75.64,
+      "electorate": 12713,
+      "validVotes": 9384,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "TAHIR BIN ABDUL AZIZ",
+          "party": "BERJASA",
+          "votes": 4974,
+          "coalition": "BN",
+          "sourcePartyLabel": "BERJASA"
+        },
+        {
+          "name": "NIK ABDUL RAHMAN BIN NIK MOHAMED",
+          "party": "PAS",
+          "votes": 4410,
+          "sourcePartyLabel": "PAS"
+        }
+      ],
+      "year": 1982,
+      "auditFlags": []
+    },
+    {
+      "id": "N.2",
+      "code": "N.2",
+      "name": "SUNGAI PINANG",
+      "state": "KELANTAN",
+      "parentCode": "P.16",
+      "parentName": "TUMPAT",
+      "winner": "BN - UMNO",
+      "group": "BN",
+      "winnerCandidate": "TENGKU NOOR ASIAH BINTI TENGKU AHMED",
+      "winnerParty": "UMNO",
+      "majority": 483,
+      "turnout": 75.36,
+      "electorate": 13241,
+      "validVotes": 9690,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "TENGKU NOOR ASIAH BINTI TENGKU AHMED",
+          "party": "UMNO",
+          "votes": 4932,
+          "coalition": "BN",
+          "sourcePartyLabel": "UMNO"
+        },
+        {
+          "name": "MUHAMED BIN ABDUL RAHMAN",
+          "party": "PAS",
+          "votes": 4449,
+          "sourcePartyLabel": "PAS"
+        },
+        {
+          "name": "MOHAMAD BIN SAMAT",
+          "party": "Independent",
+          "votes": 309,
+          "sourcePartyLabel": "INDEPENDENT"
+        }
+      ],
+      "year": 1982,
+      "auditFlags": []
+    },
+    {
+      "id": "N.3",
+      "code": "N.3",
+      "name": "WAKAF BAHARU",
+      "state": "KELANTAN",
+      "parentCode": "P.16",
+      "parentName": "TUMPAT",
+      "winner": "BN - UMNO",
+      "group": "BN",
+      "winnerCandidate": "OMAR BIN AWANG KECHIK",
+      "winnerParty": "UMNO",
+      "majority": 1365,
+      "turnout": 79.96,
+      "electorate": 14548,
+      "validVotes": 11287,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "OMAR BIN AWANG KECHIK",
+          "party": "UMNO",
+          "votes": 6326,
+          "coalition": "BN",
+          "sourcePartyLabel": "UMNO"
+        },
+        {
+          "name": "RAMLI BIN ABU BAKAR",
+          "party": "PAS",
+          "votes": 4961,
+          "sourcePartyLabel": "PAS"
+        }
+      ],
+      "year": 1982,
+      "auditFlags": []
+    },
+    {
+      "id": "N.4",
+      "code": "N.4",
+      "name": "SEMUT API",
+      "state": "KELANTAN",
+      "parentCode": "P.17",
+      "parentName": "PENGKALAN CHEPA",
+      "winner": "PAS",
+      "group": "PAS",
+      "winnerCandidate": "WAN MAMAT BIN WAN YUSOFF",
+      "winnerParty": "PAS",
+      "majority": 2689,
+      "turnout": 79.34,
+      "electorate": 13375,
+      "validVotes": 10367,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "NIK ABDUL AZIZ HAJI NIK HUSSIN",
+          "party": "UMNO",
+          "votes": 3839,
+          "coalition": "BN",
+          "sourcePartyLabel": "UMNO"
+        },
+        {
+          "name": "WAN MAMAT BIN WAN YUSOFF",
+          "party": "PAS",
+          "votes": 6528,
+          "sourcePartyLabel": "PAS"
+        }
+      ],
+      "year": 1982,
+      "auditFlags": []
+    },
+    {
+      "id": "N.5",
+      "code": "N.5",
+      "name": "KEMUMIN",
+      "state": "KELANTAN",
+      "parentCode": "P.17",
+      "parentName": "PENGKALAN CHEPA",
+      "winner": "PAS",
+      "group": "PAS",
+      "winnerCandidate": "CHE HASSAN BIN CHE ISHAK",
+      "winnerParty": "PAS",
+      "majority": null,
+      "turnout": null,
+      "electorate": 11795,
+      "validVotes": null,
+      "uncontested": true,
+      "candidates": [
+        {
+          "name": "CHE HASSAN BIN CHE ISHAK",
+          "party": "PAS",
+          "votes": null,
+          "sourcePartyLabel": "PAS"
+        }
+      ],
+      "year": 1982,
+      "auditFlags": []
+    },
+    {
+      "id": "N.6",
+      "code": "N.6",
+      "name": "SERING",
+      "state": "KELANTAN",
+      "parentCode": "P.17",
+      "parentName": "PENGKALAN CHEPA",
+      "winner": "PAS",
+      "group": "PAS",
+      "winnerCandidate": "DAUD BIN IBRAHIM",
+      "winnerParty": "PAS",
+      "majority": 1464,
+      "turnout": 83.37,
+      "electorate": 11546,
+      "validVotes": 9430,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "AB. HAMID BIN AHMAD",
+          "party": "BERJASA",
+          "votes": 3983,
+          "coalition": "BN",
+          "sourcePartyLabel": "BERJASA"
+        },
+        {
+          "name": "DAUD BIN IBRAHIM",
+          "party": "PAS",
+          "votes": 5447,
+          "sourcePartyLabel": "PAS"
+        }
+      ],
+      "year": 1982,
+      "auditFlags": []
+    },
+    {
+      "id": "N.7",
+      "code": "N.7",
+      "name": "TENDONG",
+      "state": "KELANTAN",
+      "parentCode": "P.18",
+      "parentName": "PASIR MAS",
+      "winner": "BN - BERJASA",
+      "group": "BN",
+      "winnerCandidate": "ABD. GHANI BIN HJ. MAHMOOD",
+      "winnerParty": "BERJASA",
+      "majority": 1468,
+      "turnout": 80.57,
+      "electorate": 12898,
+      "validVotes": 10142,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "ABD. GHANI BIN HJ. MAHMOOD",
+          "party": "BERJASA",
+          "votes": 5805,
+          "coalition": "BN",
+          "sourcePartyLabel": "BERJASA"
+        },
+        {
+          "name": "HAJI ZAKARIA BIN ISMAIL",
+          "party": "PAS",
+          "votes": 4337,
+          "sourcePartyLabel": "PAS"
+        }
+      ],
+      "year": 1982,
+      "auditFlags": []
+    },
+    {
+      "id": "N.8",
+      "code": "N.8",
+      "name": "MERANTI",
+      "state": "KELANTAN",
+      "parentCode": "P.18",
+      "parentName": "PASIR MAS",
+      "winner": "PAS",
+      "group": "PAS",
+      "winnerCandidate": "NIK MAN BIN NIK MOHAMED",
+      "winnerParty": "PAS",
+      "majority": 1937,
+      "turnout": 78.85,
+      "electorate": 11035,
+      "validVotes": 8537,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "HANIFA BIN AHMAD",
+          "party": "BERJASA",
+          "votes": 3300,
+          "coalition": "BN",
+          "sourcePartyLabel": "BERJASA"
+        },
+        {
+          "name": "NIK MAN BIN NIK MOHAMED",
+          "party": "PAS",
+          "votes": 5237,
+          "sourcePartyLabel": "PAS"
+        }
+      ],
+      "year": 1982,
+      "auditFlags": []
+    },
+    {
+      "id": "N.9",
+      "code": "N.9",
+      "name": "BANDAR PASIR MAS",
+      "state": "KELANTAN",
+      "parentCode": "P.18",
+      "parentName": "PASIR MAS",
+      "winner": "BN - UMNO",
+      "group": "BN",
+      "winnerCandidate": "MOHD HASSAN CHE WAIL @ HASSAN BIN ISMAIL",
+      "winnerParty": "UMNO",
+      "majority": 1494,
+      "turnout": 73.92,
+      "electorate": 13449,
+      "validVotes": 9844,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "MOHD HASSAN CHE WAIL @ HASSAN BIN ISMAIL",
+          "party": "UMNO",
+          "votes": 5669,
+          "coalition": "BN",
+          "sourcePartyLabel": "UMNO"
+        },
+        {
+          "name": "HASHIM BIN HAJI OMAR",
+          "party": "PAS",
+          "votes": 4175,
+          "sourcePartyLabel": "PAS"
+        }
+      ],
+      "year": 1982,
+      "auditFlags": []
+    },
+    {
+      "id": "N.10",
+      "code": "N.10",
+      "name": "SUNGAI KELADI",
+      "state": "KELANTAN",
+      "parentCode": "P.19",
+      "parentName": "KOTA BAHARU",
+      "winner": "BN - MCA",
+      "group": "BN",
+      "winnerCandidate": "FOO CHOW YONG",
+      "winnerParty": "MCA",
+      "majority": 2564,
+      "turnout": 73.19,
+      "electorate": 18714,
+      "validVotes": 13505,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "FOO CHOW YONG",
+          "party": "MCA",
+          "votes": 7652,
+          "coalition": "BN",
+          "sourcePartyLabel": "MCA"
+        },
+        {
+          "name": "KANG SAM CHUAN",
+          "party": "DAP",
+          "votes": 765,
+          "sourcePartyLabel": "DAP"
+        },
+        {
+          "name": "AB. HALIM BIN AB. RAHMAN",
+          "party": "PAS",
+          "votes": 5088,
+          "sourcePartyLabel": "PAS"
+        }
+      ],
+      "year": 1982,
+      "auditFlags": []
+    },
+    {
+      "id": "N.11",
+      "code": "N.11",
+      "name": "TELIPOK",
+      "state": "KELANTAN",
+      "parentCode": "P.19",
+      "parentName": "KOTA BAHARU",
+      "winner": "BN - UMNO",
+      "group": "BN",
+      "winnerCandidate": "AHMAD RASTOM HAJI AHMAD MAHER",
+      "winnerParty": "UMNO",
+      "majority": 1566,
+      "turnout": 74.15,
+      "electorate": 16017,
+      "validVotes": 11714,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "AHMAD RASTOM HAJI AHMAD MAHER",
+          "party": "UMNO",
+          "votes": 6462,
+          "coalition": "BN",
+          "sourcePartyLabel": "UMNO"
+        },
+        {
+          "name": "YA'ACOB BIN ABDULLAH",
+          "party": "DAP",
+          "votes": 356,
+          "sourcePartyLabel": "DAP"
+        },
+        {
+          "name": "MOHD NASSIM BIN DATO' HAJI MOHD. SALLEH",
+          "party": "PAS",
+          "votes": 4896,
+          "sourcePartyLabel": "PAS"
+        }
+      ],
+      "year": 1982,
+      "auditFlags": []
+    },
+    {
+      "id": "N.12",
+      "code": "N.12",
+      "name": "KUBANG KERIAN",
+      "state": "KELANTAN",
+      "parentCode": "P.19",
+      "parentName": "KOTA BAHARU",
+      "winner": "PAS",
+      "group": "PAS",
+      "winnerCandidate": "MOHD. ASRI BIN HAJI MUDA",
+      "winnerParty": "PAS",
+      "majority": 914,
+      "turnout": 77.67,
+      "electorate": 15507,
+      "validVotes": 11876,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "MUHAMAD @ MOHAMAD RASIDI BIN HAJI ABDULLAH",
+          "party": "BERJASA",
+          "votes": 5481,
+          "coalition": "BN",
+          "sourcePartyLabel": "BERJASA"
+        },
+        {
+          "name": "MOHD. ASRI BIN HAJI MUDA",
+          "party": "PAS",
+          "votes": 6395,
+          "sourcePartyLabel": "PAS"
+        }
+      ],
+      "year": 1982,
+      "auditFlags": []
+    },
+    {
+      "id": "N.13",
+      "code": "N.13",
+      "name": "TAWANG",
+      "state": "KELANTAN",
+      "parentCode": "P.20",
+      "parentName": "BACHOK",
+      "winner": "PAS",
+      "group": "PAS",
+      "winnerCandidate": "IDRIS BIN AHMAD",
+      "winnerParty": "PAS",
+      "majority": 547,
+      "turnout": 85.04,
+      "electorate": 13272,
+      "validVotes": 11021,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "HASSAN BIN ABDULLAH",
+          "party": "BERJASA",
+          "votes": 5237,
+          "coalition": "BN",
+          "sourcePartyLabel": "BERJASA"
+        },
+        {
+          "name": "IDRIS BIN AHMAD",
+          "party": "PAS",
+          "votes": 5784,
+          "sourcePartyLabel": "PAS"
+        }
+      ],
+      "year": 1982,
+      "auditFlags": []
+    },
+    {
+      "id": "N.14",
+      "code": "N.14",
+      "name": "PERUPOK",
+      "state": "KELANTAN",
+      "parentCode": "P.20",
+      "parentName": "BACHOK",
+      "winner": "PAS",
+      "group": "PAS",
+      "winnerCandidate": "MAMAT BIN AWANG @ MOHD NOR B. AWANG",
+      "winnerParty": "PAS",
+      "majority": 704,
+      "turnout": 82.7,
+      "electorate": 11359,
+      "validVotes": 9182,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "ABDUL FATTAH BIN HAJI IDRIS",
+          "party": "BERJASA",
+          "votes": 4239,
+          "coalition": "BN",
+          "sourcePartyLabel": "BERJASA"
+        },
+        {
+          "name": "MAMAT BIN AWANG @ MOHD NOR B. AWANG",
+          "party": "PAS",
+          "votes": 4943,
+          "sourcePartyLabel": "PAS"
+        }
+      ],
+      "year": 1982,
+      "auditFlags": []
+    },
+    {
+      "id": "N.15",
+      "code": "N.15",
+      "name": "JELAWAT",
+      "state": "KELANTAN",
+      "parentCode": "P.20",
+      "parentName": "BACHOK",
+      "winner": "BN - UMNO",
+      "group": "BN",
+      "winnerCandidate": "MOHAMAD BIN HAJI HASSAN",
+      "winnerParty": "UMNO",
+      "majority": 200,
+      "turnout": 82.43,
+      "electorate": 12955,
+      "validVotes": 10497,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "MOHAMAD BIN HAJI HASSAN",
+          "party": "UMNO",
+          "votes": 5184,
+          "coalition": "BN",
+          "sourcePartyLabel": "UMNO"
+        },
+        {
+          "name": "SHAARY BIN HAJI AWANG",
+          "party": "PAS",
+          "votes": 4984,
+          "sourcePartyLabel": "PAS"
+        },
+        {
+          "name": "MOHD. ZAIN BIN ABDULLAH",
+          "party": "Independent",
+          "votes": 329,
+          "sourcePartyLabel": "INDEPENDENT"
+        }
+      ],
+      "year": 1982,
+      "auditFlags": []
+    },
+    {
+      "id": "N.16",
+      "code": "N.16",
+      "name": "GUAL PERIOK",
+      "state": "KELANTAN",
+      "parentCode": "P.21",
+      "parentName": "RANTAU PANJANG",
+      "winner": "BN - UMNO",
+      "group": "BN",
+      "winnerCandidate": "ZAKARIA BIN BOTOK",
+      "winnerParty": "UMNO",
+      "majority": 142,
+      "turnout": 77.18,
+      "electorate": 9424,
+      "validVotes": 7178,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "ZAKARIA BIN BOTOK",
+          "party": "UMNO",
+          "votes": 3660,
+          "coalition": "BN",
+          "sourcePartyLabel": "UMNO"
+        },
+        {
+          "name": "MOHD. SAARI BIN AWANG ALI",
+          "party": "PAS",
+          "votes": 3518,
+          "sourcePartyLabel": "PAS"
+        }
+      ],
+      "year": 1982,
+      "auditFlags": []
+    },
+    {
+      "id": "N.17",
+      "code": "N.17",
+      "name": "LEMAL",
+      "state": "KELANTAN",
+      "parentCode": "P.21",
+      "parentName": "RANTAU PANJANG",
+      "winner": "PAS",
+      "group": "PAS",
+      "winnerCandidate": "ABDUL FATAH BIN HAJI HARON",
+      "winnerParty": "PAS",
+      "majority": 258,
+      "turnout": 78.17,
+      "electorate": 9140,
+      "validVotes": 7018,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "NOOR MOHAMED BIN MOHAMED DIN",
+          "party": "BERJASA",
+          "votes": 3380,
+          "coalition": "BN",
+          "sourcePartyLabel": "BERJASA"
+        },
+        {
+          "name": "ABDUL FATAH BIN HAJI HARON",
+          "party": "PAS",
+          "votes": 3638,
+          "sourcePartyLabel": "PAS"
+        }
+      ],
+      "year": 1982,
+      "auditFlags": []
+    },
+    {
+      "id": "N.18",
+      "code": "N.18",
+      "name": "TOK UBAN",
+      "state": "KELANTAN",
+      "parentCode": "P.21",
+      "parentName": "RANTAU PANJANG",
+      "winner": "BN - BERJASA",
+      "group": "BN",
+      "winnerCandidate": "DAUD @ DAUD YATIMEE BIN AHMAD",
+      "winnerParty": "BERJASA",
+      "majority": 27,
+      "turnout": 82.02,
+      "electorate": 9929,
+      "validVotes": 7927,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "DAUD @ DAUD YATIMEE BIN AHMAD",
+          "party": "BERJASA",
+          "votes": 3977,
+          "coalition": "BN",
+          "sourcePartyLabel": "BERJASA"
+        },
+        {
+          "name": "AB. GHANI BIN AB. RAHMAN",
+          "party": "PAS",
+          "votes": 3950,
+          "sourcePartyLabel": "PAS"
+        }
+      ],
+      "year": 1982,
+      "auditFlags": []
+    },
+    {
+      "id": "N.19",
+      "code": "N.19",
+      "name": "SALOR",
+      "state": "KELANTAN",
+      "parentCode": "P.22",
+      "parentName": "NILAM PURI",
+      "winner": "PAS",
+      "group": "PAS",
+      "winnerCandidate": "MUSTAPHA BIN IBRAHIM",
+      "winnerParty": "PAS",
+      "majority": 498,
+      "turnout": 82.63,
+      "electorate": 13002,
+      "validVotes": 10558,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "MUSTAPHA BIN IBRAHIM",
+          "party": "PAS",
+          "votes": 5528,
+          "sourcePartyLabel": "PAS"
+        },
+        {
+          "name": "MUHAMAD TAHAR JALAADIN BIN HUSIN",
+          "party": "Independent",
+          "votes": 5030,
+          "sourcePartyLabel": "INDEPENDENT"
+        }
+      ],
+      "year": 1982,
+      "auditFlags": []
+    },
+    {
+      "id": "N.20",
+      "code": "N.20",
+      "name": "KETEREH",
+      "state": "KELANTAN",
+      "parentCode": "P.22",
+      "parentName": "NILAM PURI",
+      "winner": "BN - UMNO",
+      "group": "BN",
+      "winnerCandidate": "ARIFFIN BIN MAHMOOD",
+      "winnerParty": "UMNO",
+      "majority": 1015,
+      "turnout": 83.61,
+      "electorate": 11558,
+      "validVotes": 9529,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "ARIFFIN BIN MAHMOOD",
+          "party": "UMNO",
+          "votes": 5272,
+          "coalition": "BN",
+          "sourcePartyLabel": "UMNO"
+        },
+        {
+          "name": "CHE WIL BIN CHE ALI",
+          "party": "PAS",
+          "votes": 4257,
+          "sourcePartyLabel": "PAS"
+        }
+      ],
+      "year": 1982,
+      "auditFlags": []
+    },
+    {
+      "id": "N.21",
+      "code": "N.21",
+      "name": "PERINGAT",
+      "state": "KELANTAN",
+      "parentCode": "P.22",
+      "parentName": "NILAM PURI",
+      "winner": "BN - BERJASA",
+      "group": "BN",
+      "winnerCandidate": "WAN HASHIM BIN HAJI WAN AHMAD",
+      "winnerParty": "BERJASA",
+      "majority": 536,
+      "turnout": 81.6,
+      "electorate": 11398,
+      "validVotes": 9182,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "WAN HASHIM BIN HAJI WAN AHMAD",
+          "party": "BERJASA",
+          "votes": 4859,
+          "coalition": "BN",
+          "sourcePartyLabel": "BERJASA"
+        },
+        {
+          "name": "WAN DAUD BIN WAN JUSOH",
+          "party": "PAS",
+          "votes": 4323,
+          "sourcePartyLabel": "PAS"
+        }
+      ],
+      "year": 1982,
+      "auditFlags": []
+    },
+    {
+      "id": "N.22",
+      "code": "N.22",
+      "name": "BUKIT PANAU",
+      "state": "KELANTAN",
+      "parentCode": "P.23",
+      "parentName": "TANAH MERAH",
+      "winner": "BN - UMNO",
+      "group": "BN",
+      "winnerCandidate": "AB. LATIF BIN HAJI AB. RAHMAN",
+      "winnerParty": "UMNO",
+      "majority": 645,
+      "turnout": 82.65,
+      "electorate": 11629,
+      "validVotes": 9483,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "AB. LATIF BIN HAJI AB. RAHMAN",
+          "party": "UMNO",
+          "votes": 5064,
+          "coalition": "BN",
+          "sourcePartyLabel": "UMNO"
+        },
+        {
+          "name": "IBRAHIM @ WAN YUSOFF BIN HAJI WAN MARMAT",
+          "party": "PAS",
+          "votes": 4419,
+          "sourcePartyLabel": "PAS"
+        }
+      ],
+      "year": 1982,
+      "auditFlags": []
+    },
+    {
+      "id": "N.23",
+      "code": "N.23",
+      "name": "LANAS",
+      "state": "KELANTAN",
+      "parentCode": "P.23",
+      "parentName": "TANAH MERAH",
+      "winner": "BN - UMNO",
+      "group": "BN",
+      "winnerCandidate": "MOHAMED BIN YA'ACOB",
+      "winnerParty": "UMNO",
+      "majority": 863,
+      "turnout": 85.36,
+      "electorate": 10489,
+      "validVotes": 8831,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "MOHAMED BIN YA'ACOB",
+          "party": "UMNO",
+          "votes": 4847,
+          "coalition": "BN",
+          "sourcePartyLabel": "UMNO"
+        },
+        {
+          "name": "ABDULLAH BIN CHE HASSAN",
+          "party": "PAS",
+          "votes": 3984,
+          "sourcePartyLabel": "PAS"
+        }
+      ],
+      "year": 1982,
+      "auditFlags": []
+    },
+    {
+      "id": "N.24",
+      "code": "N.24",
+      "name": "GUAL IPOH",
+      "state": "KELANTAN",
+      "parentCode": "P.23",
+      "parentName": "TANAH MERAH",
+      "winner": "BN - UMNO",
+      "group": "BN",
+      "winnerCandidate": "MUSTAFA BIN YAAKUB",
+      "winnerParty": "UMNO",
+      "majority": 2047,
+      "turnout": 84.86,
+      "electorate": 8929,
+      "validVotes": 7441,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "MUSTAFA BIN YAAKUB",
+          "party": "UMNO",
+          "votes": 4744,
+          "coalition": "BN",
+          "sourcePartyLabel": "UMNO"
+        },
+        {
+          "name": "HAJI OTHMAN BIN HAJI HASSAN",
+          "party": "PAS",
+          "votes": 2697,
+          "sourcePartyLabel": "PAS"
+        }
+      ],
+      "year": 1982,
+      "auditFlags": []
+    },
+    {
+      "id": "N.25",
+      "code": "N.25",
+      "name": "PULAI CHONDONG",
+      "state": "KELANTAN",
+      "parentCode": "P.24",
+      "parentName": "MACHANG",
+      "winner": "BN - UMNO",
+      "group": "BN",
+      "winnerCandidate": "ABDULLAH BIN HJ. MOHAMED",
+      "winnerParty": "UMNO",
+      "majority": 1137,
+      "turnout": 85.14,
+      "electorate": 9265,
+      "validVotes": 7746,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "ABDULLAH BIN HJ. MOHAMED",
+          "party": "UMNO",
+          "votes": 4442,
+          "coalition": "BN",
+          "sourcePartyLabel": "UMNO"
+        },
+        {
+          "name": "ARSHAD BIN MAMAT",
+          "party": "PAS",
+          "votes": 3304,
+          "sourcePartyLabel": "PAS"
+        }
+      ],
+      "year": 1982,
+      "auditFlags": [
+        {
+          "type": "recorded_majority_differs_from_candidate_votes",
+          "calculatedMajority": 1138,
+          "sourceMajority": 1137,
+          "difference": -1
+        }
+      ]
+    },
+    {
+      "id": "N.26",
+      "code": "N.26",
+      "name": "BANDAR MACHANG",
+      "state": "KELANTAN",
+      "parentCode": "P.24",
+      "parentName": "MACHANG",
+      "winner": "BN - UMNO",
+      "group": "BN",
+      "winnerCandidate": "IBRAHIM BIN MOHAMED",
+      "winnerParty": "UMNO",
+      "majority": 351,
+      "turnout": 81.64,
+      "electorate": 12743,
+      "validVotes": 10205,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "IBRAHIM BIN MOHAMED",
+          "party": "UMNO",
+          "votes": 5278,
+          "coalition": "BN",
+          "sourcePartyLabel": "UMNO"
+        },
+        {
+          "name": "ABDUL MANAN BIN MOHAMED",
+          "party": "PAS",
+          "votes": 4927,
+          "sourcePartyLabel": "PAS"
+        }
+      ],
+      "year": 1982,
+      "auditFlags": []
+    },
+    {
+      "id": "N.27",
+      "code": "N.27",
+      "name": "SUNGAI RASAU",
+      "state": "KELANTAN",
+      "parentCode": "P.24",
+      "parentName": "MACHANG",
+      "winner": "BN - UMNO",
+      "group": "BN",
+      "winnerCandidate": "YAHYA BIN HJ. YUSOFF",
+      "winnerParty": "UMNO",
+      "majority": 957,
+      "turnout": 82.74,
+      "electorate": 7433,
+      "validVotes": 6063,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "YAHYA BIN HJ. YUSOFF",
+          "party": "UMNO",
+          "votes": 3510,
+          "coalition": "BN",
+          "sourcePartyLabel": "UMNO"
+        },
+        {
+          "name": "NAWAWI BIN HJ. MUHAMMAD",
+          "party": "PAS",
+          "votes": 2553,
+          "sourcePartyLabel": "PAS"
+        }
+      ],
+      "year": 1982,
+      "auditFlags": []
+    },
+    {
+      "id": "N.28",
+      "code": "N.28",
+      "name": "SELISING",
+      "state": "KELANTAN",
+      "parentCode": "P.25",
+      "parentName": "PASIR PUTEH",
+      "winner": "PAS",
+      "group": "PAS",
+      "winnerCandidate": "ABD. RAHMAN BIN HAJI AHMAD",
+      "winnerParty": "PAS",
+      "majority": null,
+      "turnout": null,
+      "electorate": 12320,
+      "validVotes": null,
+      "uncontested": true,
+      "candidates": [
+        {
+          "name": "ABD. RAHMAN BIN HAJI AHMAD",
+          "party": "PAS",
+          "votes": null,
+          "sourcePartyLabel": "PAS"
+        }
+      ],
+      "year": 1982,
+      "auditFlags": []
+    },
+    {
+      "id": "N.29",
+      "code": "N.29",
+      "name": "BANDAR PASIR PUTEH",
+      "state": "KELANTAN",
+      "parentCode": "P.25",
+      "parentName": "PASIR PUTEH",
+      "winner": "BN - UMNO",
+      "group": "BN",
+      "winnerCandidate": "RAJA MAHMUD BIN RAJA MAMAT",
+      "winnerParty": "UMNO",
+      "majority": 1227,
+      "turnout": 76.94,
+      "electorate": 10601,
+      "validVotes": 8060,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "RAJA MAHMUD BIN RAJA MAMAT",
+          "party": "UMNO",
+          "votes": 4567,
+          "coalition": "BN",
+          "sourcePartyLabel": "UMNO"
+        },
+        {
+          "name": "MUSTAFFA BIN HUSSAIN",
+          "party": "PAS",
+          "votes": 3340,
+          "sourcePartyLabel": "PAS"
+        },
+        {
+          "name": "MOHD NOOR BIN MOHAMED",
+          "party": "Independent",
+          "votes": 153,
+          "sourcePartyLabel": "INDEPENDENT"
+        }
+      ],
+      "year": 1982,
+      "auditFlags": []
+    },
+    {
+      "id": "N.30",
+      "code": "N.30",
+      "name": "CHERANG RUKU",
+      "state": "KELANTAN",
+      "parentCode": "P.25",
+      "parentName": "PASIR PUTEH",
+      "winner": "BN - UMNO",
+      "group": "BN",
+      "winnerCandidate": "MAT JELANI @ MOHAMMED JELANI BIN JAAFAR",
+      "winnerParty": "UMNO",
+      "majority": 931,
+      "turnout": 84.14,
+      "electorate": 11163,
+      "validVotes": 9281,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "MAT JELANI @ MOHAMMED JELANI BIN JAAFAR",
+          "party": "UMNO",
+          "votes": 5106,
+          "coalition": "BN",
+          "sourcePartyLabel": "UMNO"
+        },
+        {
+          "name": "MAT NOOR BIN MAMAT",
+          "party": "PAS",
+          "votes": 4175,
+          "sourcePartyLabel": "PAS"
+        }
+      ],
+      "year": 1982,
+      "auditFlags": []
+    },
+    {
+      "id": "N.31",
+      "code": "N.31",
+      "name": "TEMANGAN",
+      "state": "KELANTAN",
+      "parentCode": "P.26",
+      "parentName": "KUALA KERAI",
+      "winner": "BN - UMNO",
+      "group": "BN",
+      "winnerCandidate": "SALLEH BIN CHE HARUN",
+      "winnerParty": "UMNO",
+      "majority": 1177,
+      "turnout": 84.8,
+      "electorate": 7526,
+      "validVotes": 6287,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "SALLEH BIN CHE HARUN",
+          "party": "UMNO",
+          "votes": 3732,
+          "coalition": "BN",
+          "sourcePartyLabel": "UMNO"
+        },
+        {
+          "name": "MOHD NOOR BIN HAJI YAAKUB",
+          "party": "PAS",
+          "votes": 2555,
+          "sourcePartyLabel": "PAS"
+        }
+      ],
+      "year": 1982,
+      "auditFlags": []
+    },
+    {
+      "id": "N.32",
+      "code": "N.32",
+      "name": "GUCHIL",
+      "state": "KELANTAN",
+      "parentCode": "P.26",
+      "parentName": "KUALA KERAI",
+      "winner": "BN - UMNO",
+      "group": "BN",
+      "winnerCandidate": "MOHAMED BIN ISA",
+      "winnerParty": "UMNO",
+      "majority": 133,
+      "turnout": 84.18,
+      "electorate": 8887,
+      "validVotes": 7325,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "MOHAMED BIN ISA",
+          "party": "UMNO",
+          "votes": 3729,
+          "coalition": "BN",
+          "sourcePartyLabel": "UMNO"
+        },
+        {
+          "name": "WAN HASAN BIN WAN YUSOF",
+          "party": "PAS",
+          "votes": 3596,
+          "sourcePartyLabel": "PAS"
+        }
+      ],
+      "year": 1982,
+      "auditFlags": []
+    },
+    {
+      "id": "N.33",
+      "code": "N.33",
+      "name": "PAHI",
+      "state": "KELANTAN",
+      "parentCode": "P.26",
+      "parentName": "KUALA KERAI",
+      "winner": "BN - UMNO",
+      "group": "BN",
+      "winnerCandidate": "AB. AZIZ BIN TALIB",
+      "winnerParty": "UMNO",
+      "majority": 1357,
+      "turnout": 79.56,
+      "electorate": 8032,
+      "validVotes": 6254,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "AB. AZIZ BIN TALIB",
+          "party": "UMNO",
+          "votes": 3710,
+          "coalition": "BN",
+          "sourcePartyLabel": "UMNO"
+        },
+        {
+          "name": "MOHD. ZAHARI BIN AWANG",
+          "party": "PAS",
+          "votes": 2353,
+          "sourcePartyLabel": "PAS"
+        },
+        {
+          "name": "LEE PONG HIN @ LEE KHOON HENG",
+          "party": "Independent",
+          "votes": 191,
+          "sourcePartyLabel": "INDEPENDENT"
+        }
+      ],
+      "year": 1982,
+      "auditFlags": []
+    },
+    {
+      "id": "N.34",
+      "code": "N.34",
+      "name": "JELI",
+      "state": "KELANTAN",
+      "parentCode": "P.27",
+      "parentName": "ULU KELANTAN",
+      "winner": "BN - UMNO",
+      "group": "BN",
+      "winnerCandidate": "AB. SAMAT BIN HAJI DRAHMAN",
+      "winnerParty": "UMNO",
+      "majority": 751,
+      "turnout": 86.33,
+      "electorate": 8634,
+      "validVotes": 7323,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "AB. SAMAT BIN HAJI DRAHMAN",
+          "party": "UMNO",
+          "votes": 4037,
+          "coalition": "BN",
+          "sourcePartyLabel": "UMNO"
+        },
+        {
+          "name": "HAJI ZAINAL ABIDIN HAJI YACOB",
+          "party": "PAS",
+          "votes": 3286,
+          "sourcePartyLabel": "PAS"
+        }
+      ],
+      "year": 1982,
+      "auditFlags": []
+    },
+    {
+      "id": "N.35",
+      "code": "N.35",
+      "name": "GUA MUSANG",
+      "state": "KELANTAN",
+      "parentCode": "P.27",
+      "parentName": "ULU KELANTAN",
+      "winner": "BN - UMNO",
+      "group": "BN",
+      "winnerCandidate": "ABDUL GHANI BIN ABU BAKAR",
+      "winnerParty": "UMNO",
+      "majority": 3726,
+      "turnout": 76.58,
+      "electorate": 13574,
+      "validVotes": 10146,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "ABDUL GHANI BIN ABU BAKAR",
+          "party": "UMNO",
+          "votes": 6936,
+          "coalition": "BN",
+          "sourcePartyLabel": "UMNO"
+        },
+        {
+          "name": "BUNIYAMIN BIN YAAKOB",
+          "party": "PAS",
+          "votes": 3210,
+          "sourcePartyLabel": "PAS"
+        }
+      ],
+      "year": 1982,
+      "auditFlags": []
+    },
+    {
+      "id": "N.36",
+      "code": "N.36",
+      "name": "MANEK URAI",
+      "state": "KELANTAN",
+      "parentCode": "P.27",
+      "parentName": "ULU KELANTAN",
+      "winner": "BN - UMNO",
+      "group": "BN",
+      "winnerCandidate": "ARIFFIN BIN SAID",
+      "winnerParty": "UMNO",
+      "majority": 1042,
+      "turnout": 81.63,
+      "electorate": 10142,
+      "validVotes": 8126,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "ARIFFIN BIN SAID",
+          "party": "UMNO",
+          "votes": 4584,
+          "coalition": "BN",
+          "sourcePartyLabel": "UMNO"
+        },
+        {
+          "name": "WAN ABDULLAH BIN WAN SU",
+          "party": "PAS",
+          "votes": 3542,
+          "sourcePartyLabel": "PAS"
+        }
+      ],
+      "year": 1982,
+      "auditFlags": []
+    }
+  ]
+}

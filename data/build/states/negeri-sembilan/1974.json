@@ -1,0 +1,911 @@
+{
+  "schemaVersion": 1,
+  "level": "state",
+  "state": "Negeri Sembilan",
+  "year": 1974,
+  "source": "Tindak Malaysia — HISTORICAL-ELECTION-RESULTS",
+  "sourceFile": "source/1974.csv",
+  "sourceUrl": null,
+  "rows": [
+    {
+      "id": "N.1",
+      "code": "N.1",
+      "name": "KUALA KLAWANG",
+      "state": "NEGERI SEMBILAN",
+      "parentCode": "P.89",
+      "parentName": "JELEBU",
+      "winner": "BN - MCA",
+      "group": "BN",
+      "winnerCandidate": "LIM KIM KEE",
+      "winnerParty": "MCA",
+      "majority": 2363,
+      "turnout": 79.42,
+      "electorate": 7945,
+      "validVotes": 5983,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "LIM KIM KEE",
+          "party": "MCA",
+          "votes": 4173,
+          "coalition": "BN",
+          "sourcePartyLabel": "MCA"
+        },
+        {
+          "name": "ABDUL MULUK BIN DAUD",
+          "party": "DAP",
+          "votes": 1810,
+          "sourcePartyLabel": "DAP"
+        }
+      ],
+      "year": 1974,
+      "auditFlags": []
+    },
+    {
+      "id": "N.2",
+      "code": "N.2",
+      "name": "PERTANG",
+      "state": "NEGERI SEMBILAN",
+      "parentCode": "P.89",
+      "parentName": "JELEBU",
+      "winner": "BN - UMNO",
+      "group": "BN",
+      "winnerCandidate": "AMINUDDIN BIN ABD. MANAAF",
+      "winnerParty": "UMNO",
+      "majority": 11,
+      "turnout": 82.39,
+      "electorate": 5475,
+      "validVotes": 4232,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "AMINUDDIN BIN ABD. MANAAF",
+          "party": "UMNO",
+          "votes": 1902,
+          "coalition": "BN",
+          "sourcePartyLabel": "UMNO"
+        },
+        {
+          "name": "DAUD BIN HAJI AHMAD",
+          "party": "DAP",
+          "votes": 439,
+          "sourcePartyLabel": "DAP"
+        },
+        {
+          "name": "DATO' EMPAT SAAT",
+          "party": "Independent",
+          "votes": 1891,
+          "sourcePartyLabel": "INDEPENDENT - TRACTOR"
+        }
+      ],
+      "year": 1974,
+      "auditFlags": []
+    },
+    {
+      "id": "N.3",
+      "code": "N.3",
+      "name": "BAHAU",
+      "state": "NEGERI SEMBILAN",
+      "parentCode": "P.89",
+      "parentName": "JELEBU",
+      "winner": "BN - MCA",
+      "group": "BN",
+      "winnerCandidate": "THONG HIANG KIM",
+      "winnerParty": "MCA",
+      "majority": 3834,
+      "turnout": 79.6,
+      "electorate": 7305,
+      "validVotes": 5606,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "THONG HIANG KIM",
+          "party": "MCA",
+          "votes": 4540,
+          "coalition": "BN",
+          "sourcePartyLabel": "MCA"
+        },
+        {
+          "name": "MOHD. JANOR BIN TAHAR",
+          "party": "DAP",
+          "votes": 706,
+          "sourcePartyLabel": "DAP"
+        },
+        {
+          "name": "A. RAHAMAN HAJI MOHAMAD",
+          "party": "Independent",
+          "votes": 360,
+          "sourcePartyLabel": "INDEPENDENT - AEROPLANE"
+        }
+      ],
+      "year": 1974,
+      "auditFlags": []
+    },
+    {
+      "id": "N.4",
+      "code": "N.4",
+      "name": "JEMPOL",
+      "state": "NEGERI SEMBILAN",
+      "parentCode": "P.89",
+      "parentName": "JELEBU",
+      "winner": "BN - UMNO",
+      "group": "BN",
+      "winnerCandidate": "MD. YASIN BIN OTHMAN",
+      "winnerParty": "UMNO",
+      "majority": 1760,
+      "turnout": 79.28,
+      "electorate": 4787,
+      "validVotes": 3534,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "MD. YASIN BIN OTHMAN",
+          "party": "UMNO",
+          "votes": 2647,
+          "coalition": "BN",
+          "sourcePartyLabel": "UMNO"
+        },
+        {
+          "name": "ABAS BIN JASIN",
+          "party": "DAP",
+          "votes": 887,
+          "sourcePartyLabel": "DAP"
+        }
+      ],
+      "year": 1974,
+      "auditFlags": []
+    },
+    {
+      "id": "N.5",
+      "code": "N.5",
+      "name": "LENGGENG",
+      "state": "NEGERI SEMBILAN",
+      "parentCode": "P.90",
+      "parentName": "MANTIN",
+      "winner": "BN - MCA",
+      "group": "BN",
+      "winnerCandidate": "SIOW SOONG SANG @ YUN SANG",
+      "winnerParty": "MCA",
+      "majority": 2032,
+      "turnout": 80.86,
+      "electorate": 9119,
+      "validVotes": 7022,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "SIOW SOONG SANG @ YUN SANG",
+          "party": "MCA",
+          "votes": 4029,
+          "coalition": "BN",
+          "sourcePartyLabel": "MCA"
+        },
+        {
+          "name": "YIM CHEE CHONG",
+          "party": "PSRM",
+          "votes": 1997,
+          "sourcePartyLabel": "PSRM"
+        },
+        {
+          "name": "MOKHTAR BIN HITAM",
+          "party": "PEKEMAS",
+          "votes": 338,
+          "sourcePartyLabel": "PEKEMAS"
+        },
+        {
+          "name": "HAJI MOHD SHARIFF",
+          "party": "DAP",
+          "votes": 437,
+          "sourcePartyLabel": "DAP"
+        },
+        {
+          "name": "JALALUDDIN BIN SHAMSUDDIN",
+          "party": "I.P.P.P",
+          "votes": 221,
+          "sourcePartyLabel": "I.P.P.P"
+        }
+      ],
+      "year": 1974,
+      "auditFlags": []
+    },
+    {
+      "id": "N.6",
+      "code": "N.6",
+      "name": "PANTAI",
+      "state": "NEGERI SEMBILAN",
+      "parentCode": "P.90",
+      "parentName": "MANTIN",
+      "winner": "BN - UMNO",
+      "group": "BN",
+      "winnerCandidate": "KHATIMAH BINTI HAJI IBRAHIM",
+      "winnerParty": "UMNO",
+      "majority": 2125,
+      "turnout": 73.79,
+      "electorate": 6059,
+      "validVotes": 4268,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "KHATIMAH BINTI HAJI IBRAHIM",
+          "party": "UMNO",
+          "votes": 3082,
+          "coalition": "BN",
+          "sourcePartyLabel": "UMNO"
+        },
+        {
+          "name": "CHOK PING",
+          "party": "PSRM",
+          "votes": 229,
+          "sourcePartyLabel": "PSRM"
+        },
+        {
+          "name": "P. BALAKRISHNAN",
+          "party": "DAP",
+          "votes": 957,
+          "sourcePartyLabel": "DAP"
+        }
+      ],
+      "year": 1974,
+      "auditFlags": []
+    },
+    {
+      "id": "N.7",
+      "code": "N.7",
+      "name": "LABU",
+      "state": "NEGERI SEMBILAN",
+      "parentCode": "P.90",
+      "parentName": "MANTIN",
+      "winner": "BN - UMNO",
+      "group": "BN",
+      "winnerCandidate": "SHAHARDIN BIN HASHIM",
+      "winnerParty": "UMNO",
+      "majority": 3282,
+      "turnout": 80.3,
+      "electorate": 7867,
+      "validVotes": 5871,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "SHAHARDIN BIN HASHIM",
+          "party": "UMNO",
+          "votes": 4090,
+          "coalition": "BN",
+          "sourcePartyLabel": "UMNO"
+        },
+        {
+          "name": "MOHD. NOR BIN MD SALLEH",
+          "party": "PSRM",
+          "votes": 808,
+          "sourcePartyLabel": "PSRM"
+        },
+        {
+          "name": "AHMAD BIN MANSOR",
+          "party": "PEKEMAS",
+          "votes": 198,
+          "sourcePartyLabel": "PEKEMAS"
+        },
+        {
+          "name": "M. KUPPUSAMY",
+          "party": "DAP",
+          "votes": 452,
+          "sourcePartyLabel": "DAP"
+        },
+        {
+          "name": "CHEN HUN CHONG",
+          "party": "Independent",
+          "votes": 323,
+          "sourcePartyLabel": "INDEPENDENT - BUS"
+        }
+      ],
+      "year": 1974,
+      "auditFlags": []
+    },
+    {
+      "id": "N.8",
+      "code": "N.8",
+      "name": "RANTAU",
+      "state": "NEGERI SEMBILAN",
+      "parentCode": "P.90",
+      "parentName": "MANTIN",
+      "winner": "BN - UMNO",
+      "group": "BN",
+      "winnerCandidate": "SHEIKH MD. HAMID BIN MOHD. SAID",
+      "winnerParty": "UMNO",
+      "majority": 1243,
+      "turnout": 79.88,
+      "electorate": 4825,
+      "validVotes": 3643,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "SHEIKH MD. HAMID BIN MOHD. SAID",
+          "party": "UMNO",
+          "votes": 2273,
+          "coalition": "BN",
+          "sourcePartyLabel": "UMNO"
+        },
+        {
+          "name": "MAIR KARISTAN @ KRISHNAN S/O M.APPU",
+          "party": "PSRM",
+          "votes": 246,
+          "sourcePartyLabel": "PSRM"
+        },
+        {
+          "name": "K. RAMAN",
+          "party": "DAP",
+          "votes": 1030,
+          "sourcePartyLabel": "DAP"
+        },
+        {
+          "name": "V. SINNATHAMY",
+          "party": "I.P.P.P",
+          "votes": 94,
+          "sourcePartyLabel": "I.P.P.P"
+        }
+      ],
+      "year": 1974,
+      "auditFlags": []
+    },
+    {
+      "id": "N.9",
+      "code": "N.9",
+      "name": "RASAH",
+      "state": "NEGERI SEMBILAN",
+      "parentCode": "P.91",
+      "parentName": "SEREMBAN",
+      "winner": "DAP",
+      "group": "DAP",
+      "winnerCandidate": "JOHN FERNANDEZ",
+      "winnerParty": "DAP",
+      "majority": 1229,
+      "turnout": 76.23,
+      "electorate": 9332,
+      "validVotes": 6589,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "WOO THONG",
+          "party": "MCA",
+          "votes": 2680,
+          "coalition": "BN",
+          "sourcePartyLabel": "MCA"
+        },
+        {
+          "name": "JOHN FERNANDEZ",
+          "party": "DAP",
+          "votes": 3909,
+          "sourcePartyLabel": "DAP"
+        }
+      ],
+      "year": 1974,
+      "auditFlags": []
+    },
+    {
+      "id": "N.10",
+      "code": "N.10",
+      "name": "RAHANG",
+      "state": "NEGERI SEMBILAN",
+      "parentCode": "P.91",
+      "parentName": "SEREMBAN",
+      "winner": "DAP",
+      "group": "DAP",
+      "winnerCandidate": "CHEN MAN HIN",
+      "winnerParty": "DAP",
+      "majority": 2751,
+      "turnout": 76.8,
+      "electorate": 13391,
+      "validVotes": 9669,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "OH HER SANG",
+          "party": "MCA",
+          "votes": 3459,
+          "coalition": "BN",
+          "sourcePartyLabel": "MCA"
+        },
+        {
+          "name": "CHEN MAN HIN",
+          "party": "DAP",
+          "votes": 6210,
+          "sourcePartyLabel": "DAP"
+        }
+      ],
+      "year": 1974,
+      "auditFlags": []
+    },
+    {
+      "id": "N.11",
+      "code": "N.11",
+      "name": "SUNGAI UJONG",
+      "state": "NEGERI SEMBILAN",
+      "parentCode": "P.91",
+      "parentName": "SEREMBAN",
+      "winner": "DAP",
+      "group": "DAP",
+      "winnerCandidate": "LIEW AH KIM",
+      "winnerParty": "DAP",
+      "majority": 591,
+      "turnout": 74.24,
+      "electorate": 11833,
+      "validVotes": 8237,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "WONG CHANG YEE",
+          "party": "MCA",
+          "votes": 3823,
+          "coalition": "BN",
+          "sourcePartyLabel": "MCA"
+        },
+        {
+          "name": "LIEW AH KIM",
+          "party": "DAP",
+          "votes": 4414,
+          "sourcePartyLabel": "DAP"
+        }
+      ],
+      "year": 1974,
+      "auditFlags": []
+    },
+    {
+      "id": "N.12",
+      "code": "N.12",
+      "name": "TERENTANG",
+      "state": "NEGERI SEMBILAN",
+      "parentCode": "P.91",
+      "parentName": "SEREMBAN",
+      "winner": "BN - UMNO",
+      "group": "BN",
+      "winnerCandidate": "YAZID BABA",
+      "winnerParty": "UMNO",
+      "majority": 2088,
+      "turnout": 77.62,
+      "electorate": 6175,
+      "validVotes": 4418,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "YAZID BABA",
+          "party": "UMNO",
+          "votes": 3253,
+          "coalition": "BN",
+          "sourcePartyLabel": "UMNO"
+        },
+        {
+          "name": "JAMIL BIN MD. DERUS",
+          "party": "DAP",
+          "votes": 1165,
+          "sourcePartyLabel": "DAP"
+        }
+      ],
+      "year": 1974,
+      "auditFlags": []
+    },
+    {
+      "id": "N.13",
+      "code": "N.13",
+      "name": "SERI MENANTI",
+      "state": "NEGERI SEMBILAN",
+      "parentCode": "P.92",
+      "parentName": "KUALA PILAH",
+      "winner": "BN - UMNO",
+      "group": "BN",
+      "winnerCandidate": "MANSOR B. OTHMAN",
+      "winnerParty": "UMNO",
+      "majority": 2061,
+      "turnout": 78.68,
+      "electorate": 5675,
+      "validVotes": 4367,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "MANSOR B. OTHMAN",
+          "party": "UMNO",
+          "votes": 3214,
+          "coalition": "BN",
+          "sourcePartyLabel": "UMNO"
+        },
+        {
+          "name": "ZAINAL ABIDIN BADOR",
+          "party": "Independent",
+          "votes": 1153,
+          "sourcePartyLabel": "INDEPENDENT - CANDLE"
+        }
+      ],
+      "year": 1974,
+      "auditFlags": []
+    },
+    {
+      "id": "N.14",
+      "code": "N.14",
+      "name": "ULU MUAR",
+      "state": "NEGERI SEMBILAN",
+      "parentCode": "P.92",
+      "parentName": "KUALA PILAH",
+      "winner": "BN - UMNO",
+      "group": "BN",
+      "winnerCandidate": "ABD. KADIR BIN ABDULLAH",
+      "winnerParty": "UMNO",
+      "majority": null,
+      "turnout": null,
+      "electorate": 5848,
+      "validVotes": null,
+      "uncontested": true,
+      "candidates": [
+        {
+          "name": "ABD. KADIR BIN ABDULLAH",
+          "party": "UMNO",
+          "votes": null,
+          "coalition": "BN",
+          "sourcePartyLabel": "UMNO"
+        }
+      ],
+      "year": 1974,
+      "auditFlags": []
+    },
+    {
+      "id": "N.15",
+      "code": "N.15",
+      "name": "PILAH",
+      "state": "NEGERI SEMBILAN",
+      "parentCode": "P.92",
+      "parentName": "KUALA PILAH",
+      "winner": "BN - UMNO",
+      "group": "BN",
+      "winnerCandidate": "TUNKU KALSOM BINTI TUNKU MUDA CHIK",
+      "winnerParty": "UMNO",
+      "majority": 271,
+      "turnout": 78.1,
+      "electorate": 8677,
+      "validVotes": 6617,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "TUNKU KALSOM BINTI TUNKU MUDA CHIK",
+          "party": "UMNO",
+          "votes": 3444,
+          "coalition": "BN",
+          "sourcePartyLabel": "UMNO"
+        },
+        {
+          "name": "SUHAIME SHAMSUDDIN",
+          "party": "Independent",
+          "votes": 3173,
+          "sourcePartyLabel": "INDEPENDENT - TRACTOR"
+        }
+      ],
+      "year": 1974,
+      "auditFlags": []
+    },
+    {
+      "id": "N.16",
+      "code": "N.16",
+      "name": "JOHOL",
+      "state": "NEGERI SEMBILAN",
+      "parentCode": "P.92",
+      "parentName": "KUALA PILAH",
+      "winner": "BN - UMNO",
+      "group": "BN",
+      "winnerCandidate": "HAMZAH BIN YATIM",
+      "winnerParty": "UMNO",
+      "majority": null,
+      "turnout": null,
+      "electorate": 5819,
+      "validVotes": null,
+      "uncontested": true,
+      "candidates": [
+        {
+          "name": "HAMZAH BIN YATIM",
+          "party": "UMNO",
+          "votes": null,
+          "coalition": "BN",
+          "sourcePartyLabel": "UMNO"
+        }
+      ],
+      "year": 1974,
+      "auditFlags": []
+    },
+    {
+      "id": "N.17",
+      "code": "N.17",
+      "name": "JIMAH",
+      "state": "NEGERI SEMBILAN",
+      "parentCode": "P.93",
+      "parentName": "TELOK KEMANG",
+      "winner": "BN - MCA",
+      "group": "BN",
+      "winnerCandidate": "YAP AH PENG @ YAP AUN PING",
+      "winnerParty": "MCA",
+      "majority": 793,
+      "turnout": 81.38,
+      "electorate": 7187,
+      "validVotes": 5554,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "YAP AH PENG @ YAP AUN PING",
+          "party": "MCA",
+          "votes": 2971,
+          "coalition": "BN",
+          "sourcePartyLabel": "MCA"
+        },
+        {
+          "name": "A. S. MANIAM",
+          "party": "PEKEMAS",
+          "votes": 90,
+          "sourcePartyLabel": "PEKEMAS"
+        },
+        {
+          "name": "ONG KENG SENG",
+          "party": "DAP",
+          "votes": 2178,
+          "sourcePartyLabel": "DAP"
+        },
+        {
+          "name": "YAP KAT BOON",
+          "party": "I.P.P.P",
+          "votes": 315,
+          "sourcePartyLabel": "I.P.P.P"
+        }
+      ],
+      "year": 1974,
+      "auditFlags": []
+    },
+    {
+      "id": "N.18",
+      "code": "N.18",
+      "name": "SI RUSA",
+      "state": "NEGERI SEMBILAN",
+      "parentCode": "P.93",
+      "parentName": "TELOK KEMANG",
+      "winner": "BN - MIC",
+      "group": "BN",
+      "winnerCandidate": "A. PONNIAH",
+      "winnerParty": "MIC",
+      "majority": 1289,
+      "turnout": 77.34,
+      "electorate": 7343,
+      "validVotes": 5495,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "A. PONNIAH",
+          "party": "MIC",
+          "votes": 3083,
+          "coalition": "BN",
+          "sourcePartyLabel": "MIC"
+        },
+        {
+          "name": "LEONG GHEE HO",
+          "party": "DAP",
+          "votes": 1794,
+          "sourcePartyLabel": "DAP"
+        },
+        {
+          "name": "J. NADCHATHIRAM",
+          "party": "I.P.P.P",
+          "votes": 618,
+          "sourcePartyLabel": "I.P.P.P"
+        }
+      ],
+      "year": 1974,
+      "auditFlags": []
+    },
+    {
+      "id": "N.19",
+      "code": "N.19",
+      "name": "PASIR PANJANG",
+      "state": "NEGERI SEMBILAN",
+      "parentCode": "P.93",
+      "parentName": "TELOK KEMANG",
+      "winner": "BN - PAS",
+      "group": "BN",
+      "winnerCandidate": "AZAHARI BIN HAMZAH",
+      "winnerParty": "PAS",
+      "majority": 2123,
+      "turnout": 70.53,
+      "electorate": 6003,
+      "validVotes": 4101,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "AZAHARI BIN HAMZAH",
+          "party": "PAS",
+          "votes": 2917,
+          "coalition": "BN",
+          "sourcePartyLabel": "PAS"
+        },
+        {
+          "name": "ABDUL LATIF BIN HJ. AHMAD",
+          "party": "DAP",
+          "votes": 794,
+          "sourcePartyLabel": "DAP"
+        },
+        {
+          "name": "LIM YEOW KONG",
+          "party": "I.P.P.P",
+          "votes": 390,
+          "sourcePartyLabel": "I.P.P.P"
+        }
+      ],
+      "year": 1974,
+      "auditFlags": []
+    },
+    {
+      "id": "N.20",
+      "code": "N.20",
+      "name": "LINGGI",
+      "state": "NEGERI SEMBILAN",
+      "parentCode": "P.93",
+      "parentName": "TELOK KEMANG",
+      "winner": "BN - UMNO",
+      "group": "BN",
+      "winnerCandidate": "SAMAD BIN SAID",
+      "winnerParty": "UMNO",
+      "majority": 2366,
+      "turnout": 83.21,
+      "electorate": 6451,
+      "validVotes": 5137,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "SAMAD BIN SAID",
+          "party": "UMNO",
+          "votes": 3678,
+          "coalition": "BN",
+          "sourcePartyLabel": "UMNO"
+        },
+        {
+          "name": "RETNA GHANDI",
+          "party": "DAP",
+          "votes": 1312,
+          "sourcePartyLabel": "DAP"
+        },
+        {
+          "name": "SULAIMAN BIN ZAINAL",
+          "party": "I.P.P.P",
+          "votes": 147,
+          "sourcePartyLabel": "I.P.P.P"
+        }
+      ],
+      "year": 1974,
+      "auditFlags": []
+    },
+    {
+      "id": "N.21",
+      "code": "N.21",
+      "name": "KOTA",
+      "state": "NEGERI SEMBILAN",
+      "parentCode": "P.94",
+      "parentName": "TAMPIN",
+      "winner": "BN - UMNO",
+      "group": "BN",
+      "winnerCandidate": "DAHALAN B. AMAN",
+      "winnerParty": "UMNO",
+      "majority": 3185,
+      "turnout": 81.09,
+      "electorate": 7360,
+      "validVotes": 5831,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "DAHALAN B. AMAN",
+          "party": "UMNO",
+          "votes": 4508,
+          "coalition": "BN",
+          "sourcePartyLabel": "UMNO"
+        },
+        {
+          "name": "SHAMSUDDIN B. DEWA",
+          "party": "Independent",
+          "votes": 1323,
+          "sourcePartyLabel": "INDEPENDENT - TRACTOR"
+        }
+      ],
+      "year": 1974,
+      "auditFlags": []
+    },
+    {
+      "id": "N.22",
+      "code": "N.22",
+      "name": "GEMENCHEH",
+      "state": "NEGERI SEMBILAN",
+      "parentCode": "P.94",
+      "parentName": "TAMPIN",
+      "winner": "BN - UMNO",
+      "group": "BN",
+      "winnerCandidate": "TAHA BIN ABD. TALIB",
+      "winnerParty": "UMNO",
+      "majority": null,
+      "turnout": null,
+      "electorate": 9817,
+      "validVotes": null,
+      "uncontested": true,
+      "candidates": [
+        {
+          "name": "TAHA BIN ABD. TALIB",
+          "party": "UMNO",
+          "votes": null,
+          "coalition": "BN",
+          "sourcePartyLabel": "UMNO"
+        }
+      ],
+      "year": 1974,
+      "auditFlags": []
+    },
+    {
+      "id": "N.23",
+      "code": "N.23",
+      "name": "GEMAS",
+      "state": "NEGERI SEMBILAN",
+      "parentCode": "P.94",
+      "parentName": "TAMPIN",
+      "winner": "BN - UMNO",
+      "group": "BN",
+      "winnerCandidate": "MD. SALLEH BIN MD. HASHIM",
+      "winnerParty": "UMNO",
+      "majority": 4017,
+      "turnout": 78.98,
+      "electorate": 8264,
+      "validVotes": 6375,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "MD. SALLEH BIN MD. HASHIM",
+          "party": "UMNO",
+          "votes": 5196,
+          "coalition": "BN",
+          "sourcePartyLabel": "UMNO"
+        },
+        {
+          "name": "SYED ZIN BIN SYED HUSIN",
+          "party": "Independent",
+          "votes": 1179,
+          "sourcePartyLabel": "INDEPENDENT - KEY"
+        }
+      ],
+      "year": 1974,
+      "auditFlags": []
+    },
+    {
+      "id": "N.24",
+      "code": "N.24",
+      "name": "ROMPIN",
+      "state": "NEGERI SEMBILAN",
+      "parentCode": "P.94",
+      "parentName": "TAMPIN",
+      "winner": "BN - MCA",
+      "group": "BN",
+      "winnerCandidate": "YEE KOK CHING",
+      "winnerParty": "MCA",
+      "majority": 119,
+      "turnout": 75.89,
+      "electorate": 6160,
+      "validVotes": 4603,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "YEE KOK CHING",
+          "party": "MCA",
+          "votes": 2304,
+          "coalition": "BN",
+          "sourcePartyLabel": "MCA"
+        },
+        {
+          "name": "CHAI YAU FOH @ CHAI POO",
+          "party": "PSRM",
+          "votes": 114,
+          "sourcePartyLabel": "PSRM"
+        },
+        {
+          "name": "HU SE PANG",
+          "party": "DAP",
+          "votes": 2185,
+          "sourcePartyLabel": "DAP"
+        }
+      ],
+      "year": 1974,
+      "auditFlags": []
+    }
+  ]
+}

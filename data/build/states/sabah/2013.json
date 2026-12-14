@@ -1,0 +1,2909 @@
+{
+  "schemaVersion": 1,
+  "level": "state",
+  "state": "Sabah",
+  "year": 2013,
+  "source": "SRonaldooo/sabah-election-atlas (migrated source data)",
+  "sourceFile": "history/sabah.json",
+  "sourceUrl": null,
+  "rows": [
+    {
+      "code": "N.01",
+      "name": "BANGGI",
+      "state": "Sabah",
+      "parentCode": "P.167",
+      "parentName": "KUDAT",
+      "winner": "BN - UMNO",
+      "group": "BN",
+      "winnerCandidate": "ABD MIJUL BIN UNAINI",
+      "winnerParty": "UMNO",
+      "majority": 3239,
+      "turnout": 73.59,
+      "electorate": 9861,
+      "validVotes": 7001,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "ABD MIJUL BIN UNAINI",
+          "party": "UMNO",
+          "coalition": "BN",
+          "votes": 4293
+        },
+        {
+          "name": "DATU ABDUL RAZAK BIN DATU ABDUL SALAM",
+          "party": "PKR",
+          "coalition": "PR",
+          "votes": 1054
+        },
+        {
+          "name": "MURSALIM BIN TANJUL",
+          "party": "Independent",
+          "coalition": "INDEPENDENT - HOUSE",
+          "votes": 642
+        },
+        {
+          "name": "JAE-LY BIN MEDONG",
+          "party": "SAPP",
+          "coalition": "SAPP",
+          "votes": 536
+        },
+        {
+          "name": "DATU MOHD ARIFIN BIN DATU ABDUL SALAM",
+          "party": "STAR",
+          "coalition": "STAR",
+          "votes": 476
+        }
+      ],
+      "year": 2013,
+      "originalId": "P.167_N.1",
+      "mappedCodes": [],
+      "auditFlags": []
+    },
+    {
+      "code": "N.02",
+      "name": "TANJONG KAPOR",
+      "state": "Sabah",
+      "parentCode": "P.167",
+      "parentName": "KUDAT",
+      "winner": "BN - LDP",
+      "group": "BN",
+      "winnerCandidate": "TEO CHEE KANG",
+      "winnerParty": "LDP",
+      "majority": 1985,
+      "turnout": 77.42,
+      "electorate": 22476,
+      "validVotes": 16966,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "TEO CHEE KANG",
+          "party": "LDP",
+          "coalition": "BN",
+          "votes": 8890
+        },
+        {
+          "name": "CHIN CHUNG KUI @ WILLIAM CHIN",
+          "party": "PKR",
+          "coalition": "PR",
+          "votes": 6905
+        },
+        {
+          "name": "TSEN HENG CHONG @ PETER TSEN",
+          "party": "SAPP",
+          "coalition": "SAPP",
+          "votes": 500
+        },
+        {
+          "name": "ZAINAL BIN HJ. NASIRUDDIN",
+          "party": "BERSAMA",
+          "coalition": "BERSAMA",
+          "votes": 363
+        },
+        {
+          "name": "HENDIRI @ HENDRY BIN MINAR",
+          "party": "STAR",
+          "coalition": "STAR",
+          "votes": 273
+        },
+        {
+          "name": "ALEX WONG",
+          "party": "Independent",
+          "coalition": "INDEPENDENT - AEROPLANE",
+          "votes": 35
+        }
+      ],
+      "year": 2013,
+      "originalId": "P.167_N.2",
+      "mappedCodes": [],
+      "auditFlags": []
+    },
+    {
+      "code": "N.03",
+      "name": "PITAS",
+      "state": "Sabah",
+      "parentCode": "P.167",
+      "parentName": "KUDAT",
+      "winner": "BN - UMNO",
+      "group": "BN",
+      "winnerCandidate": "DATUK BOLKIAH BIN HJ ISMAIL",
+      "winnerParty": "UMNO",
+      "majority": 3823,
+      "turnout": 78.88,
+      "electorate": 14912,
+      "validVotes": 11391,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "DATUK BOLKIAH BIN HJ ISMAIL",
+          "party": "UMNO",
+          "coalition": "BN",
+          "votes": 6934
+        },
+        {
+          "name": "MAKLIN BIN MASIAU",
+          "party": "STAR",
+          "coalition": "STAR",
+          "votes": 3111
+        },
+        {
+          "name": "DAUSIEH BINTI QUECK @ PARAMAN",
+          "party": "PAS",
+          "coalition": "PR",
+          "votes": 976
+        },
+        {
+          "name": "JOHNES @ ONIS BIN PIUT",
+          "party": "SAPP",
+          "coalition": "SAPP",
+          "votes": 232
+        },
+        {
+          "name": "AWANG LATIP BIN ABDUL SALAM",
+          "party": "KITA",
+          "coalition": "KITA",
+          "votes": 138
+        }
+      ],
+      "year": 2013,
+      "originalId": "P.167_N.3",
+      "mappedCodes": [],
+      "auditFlags": []
+    },
+    {
+      "code": "N.04",
+      "name": "MATUNGGONG",
+      "state": "Sabah",
+      "parentCode": "P.168",
+      "parentName": "KOTA MARUDU",
+      "winner": "PR - PKR",
+      "group": "PH",
+      "winnerCandidate": "JELANI BIN HAMDAN",
+      "winnerParty": "PKR",
+      "majority": 320,
+      "turnout": 79.63,
+      "electorate": 19977,
+      "validVotes": 15531,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "JELANI BIN HAMDAN",
+          "party": "PKR",
+          "coalition": "PR",
+          "votes": 6947
+        },
+        {
+          "name": "SARAPIN BIN MAGANA",
+          "party": "PBS",
+          "coalition": "BN",
+          "votes": 6627
+        },
+        {
+          "name": "MARUNSAI BIN DAWAI",
+          "party": "STAR",
+          "coalition": "STAR",
+          "votes": 1536
+        },
+        {
+          "name": "RICHARD BIN JIUN",
+          "party": "SAPP",
+          "coalition": "SAPP",
+          "votes": 367
+        },
+        {
+          "name": "JOLIUS BIN MAJAWAI",
+          "party": "Independent",
+          "coalition": "INDEPENDENT - TREE",
+          "votes": 54
+        }
+      ],
+      "year": 2013,
+      "originalId": "P.168_N.4",
+      "mappedCodes": [],
+      "auditFlags": []
+    },
+    {
+      "code": "N.05",
+      "name": "TANDEK",
+      "state": "Sabah",
+      "parentCode": "P.168",
+      "parentName": "KOTA MARUDU",
+      "winner": "BN - PBS",
+      "group": "BN",
+      "winnerCandidate": "ANITA BARANTING",
+      "winnerParty": "PBS",
+      "majority": 5275,
+      "turnout": 77.48,
+      "electorate": 22220,
+      "validVotes": 16571,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "ANITA BARANTING",
+          "party": "PBS",
+          "coalition": "BN",
+          "votes": 9399
+        },
+        {
+          "name": "ANTHONY MANDIAU",
+          "party": "PKR",
+          "coalition": "PR",
+          "votes": 4124
+        },
+        {
+          "name": "JEBON JANAUN",
+          "party": "STAR",
+          "coalition": "STAR",
+          "votes": 2668
+        },
+        {
+          "name": "HENRY YAPOLAI",
+          "party": "SAPP",
+          "coalition": "SAPP",
+          "votes": 380
+        }
+      ],
+      "year": 2013,
+      "originalId": "P.168_N.5",
+      "mappedCodes": [],
+      "auditFlags": []
+    },
+    {
+      "code": "N.06",
+      "name": "TEMPASUK",
+      "state": "Sabah",
+      "parentCode": "P.169",
+      "parentName": "KOTA BELUD",
+      "winner": "BN - UMNO",
+      "group": "BN",
+      "winnerCandidate": "DATUK MUSBAH JAMLI",
+      "winnerParty": "UMNO",
+      "majority": 5210,
+      "turnout": 84.32,
+      "electorate": 16866,
+      "validVotes": 13868,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "DATUK MUSBAH JAMLI",
+          "party": "UMNO",
+          "coalition": "BN",
+          "votes": 8495
+        },
+        {
+          "name": "HJ. AG. LAIMAN BIN HJ. IKIN",
+          "party": "PAS",
+          "coalition": "PR",
+          "votes": 3285
+        },
+        {
+          "name": "SUWAH BIN BULEH @ BULLEH",
+          "party": "STAR",
+          "coalition": "STAR",
+          "votes": 1769
+        },
+        {
+          "name": "ABDUL MALIK BIN MOHED",
+          "party": "SAPP",
+          "coalition": "SAPP",
+          "votes": 319
+        }
+      ],
+      "year": 2013,
+      "originalId": "P.169_N.6",
+      "mappedCodes": [],
+      "auditFlags": []
+    },
+    {
+      "code": "N.07",
+      "name": "KADAMAIAN",
+      "state": "Sabah",
+      "parentCode": "P.169",
+      "parentName": "KOTA BELUD",
+      "winner": "PR - PKR",
+      "group": "PH",
+      "winnerCandidate": "UKOH @ JEREMMY BIN MALAJAD @ MALAZAD",
+      "winnerParty": "PKR",
+      "majority": 889,
+      "turnout": 85.8,
+      "electorate": 15903,
+      "validVotes": 13289,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "UKOH @ JEREMMY BIN MALAJAD @ MALAZAD",
+          "party": "PKR",
+          "coalition": "PR",
+          "votes": 5877
+        },
+        {
+          "name": "HERBERT TIMBON LAGADAN",
+          "party": "PBS",
+          "coalition": "BN",
+          "votes": 4988
+        },
+        {
+          "name": "RUBBIN BIN GURIBAH",
+          "party": "STAR",
+          "coalition": "STAR",
+          "votes": 1877
+        },
+        {
+          "name": "PETER MARAJIN",
+          "party": "SAPP",
+          "coalition": "SAPP",
+          "votes": 547
+        }
+      ],
+      "year": 2013,
+      "originalId": "P.169_N.7",
+      "mappedCodes": [],
+      "auditFlags": []
+    },
+    {
+      "code": "N.08",
+      "name": "USUKAN",
+      "state": "Sabah",
+      "parentCode": "P.169",
+      "parentName": "KOTA BELUD",
+      "winner": "BN - UMNO",
+      "group": "BN",
+      "winnerCandidate": "SALLEH SAID KERUAK",
+      "winnerParty": "UMNO",
+      "majority": 6812,
+      "turnout": 83.62,
+      "electorate": 18698,
+      "validVotes": 15231,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "SALLEH SAID KERUAK",
+          "party": "UMNO",
+          "coalition": "BN",
+          "votes": 10879
+        },
+        {
+          "name": "HAJI MUSTAPHA BIN HAJI SAKMUD",
+          "party": "PKR",
+          "coalition": "PR",
+          "votes": 4067
+        },
+        {
+          "name": "BAKHRUDDIN BIN ISMAIL",
+          "party": "STAR",
+          "coalition": "STAR",
+          "votes": 285
+        }
+      ],
+      "year": 2013,
+      "originalId": "P.169_N.8",
+      "mappedCodes": [],
+      "auditFlags": []
+    },
+    {
+      "code": "N.09",
+      "name": "TAMPARULI",
+      "state": "Sabah",
+      "parentCode": "P.170",
+      "parentName": "TUARAN",
+      "winner": "PR - PKR",
+      "group": "PH",
+      "winnerCandidate": "DATUK SERI PANGLIMA WILFRED M. BUMBURING",
+      "winnerParty": "PKR",
+      "majority": 383,
+      "turnout": 83.81,
+      "electorate": 17265,
+      "validVotes": 14241,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "DATUK SERI PANGLIMA WILFRED M. BUMBURING",
+          "party": "PKR",
+          "coalition": "PR",
+          "votes": 6862
+        },
+        {
+          "name": "JAHID JAHIM",
+          "party": "PBS",
+          "coalition": "BN",
+          "votes": 6479
+        },
+        {
+          "name": "LINGGU @ EDWARD BIN BUKUT",
+          "party": "STAR",
+          "coalition": "STAR",
+          "votes": 589
+        },
+        {
+          "name": "STEPHAN BIN GAIMIN",
+          "party": "SAPP",
+          "coalition": "SAPP",
+          "votes": 185
+        },
+        {
+          "name": "DR. JAMES ONGKILI JR.",
+          "party": "Independent",
+          "coalition": "INDEPENDENT - KEY",
+          "votes": 126
+        }
+      ],
+      "year": 2013,
+      "originalId": "P.170_N.9",
+      "mappedCodes": [],
+      "auditFlags": []
+    },
+    {
+      "code": "N.10",
+      "name": "SULAMAN",
+      "state": "Sabah",
+      "parentCode": "P.170",
+      "parentName": "TUARAN",
+      "winner": "BN - UMNO",
+      "group": "BN",
+      "winnerCandidate": "HAJIJI BIN HAJI NOOR",
+      "winnerParty": "UMNO",
+      "majority": 10441,
+      "turnout": 87.13,
+      "electorate": 19587,
+      "validVotes": 16595,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "HAJIJI BIN HAJI NOOR",
+          "party": "UMNO",
+          "coalition": "BN",
+          "votes": 13065
+        },
+        {
+          "name": "GULABDIN @ GHULABDIN BIN ENJIH",
+          "party": "PKR",
+          "coalition": "PR",
+          "votes": 2624
+        },
+        {
+          "name": "ALI AKBAR KAWI",
+          "party": "Independent",
+          "coalition": "INDEPENDENT - HIBISCUS",
+          "votes": 615
+        },
+        {
+          "name": "DAVID BIN OROK",
+          "party": "STAR",
+          "coalition": "STAR",
+          "votes": 225
+        },
+        {
+          "name": "ARIFIN BIN HARITH",
+          "party": "Independent",
+          "coalition": "INDEPENDENT - BOOK",
+          "votes": 66
+        }
+      ],
+      "year": 2013,
+      "originalId": "P.170_N.10",
+      "mappedCodes": [],
+      "auditFlags": []
+    },
+    {
+      "code": "N.11",
+      "name": "KIULU",
+      "state": "Sabah",
+      "parentCode": "P.170",
+      "parentName": "TUARAN",
+      "winner": "BN - PBS",
+      "group": "BN",
+      "winnerCandidate": "JONISTON BIN LUMAI @ BANGKUAI",
+      "winnerParty": "PBS",
+      "majority": 44,
+      "turnout": 81.53,
+      "electorate": 11424,
+      "validVotes": 9117,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "JONISTON BIN LUMAI @ BANGKUAI",
+          "party": "PBS",
+          "coalition": "BN",
+          "votes": 3745
+        },
+        {
+          "name": "RHODES BIN PANILAU",
+          "party": "PKR",
+          "coalition": "PR",
+          "votes": 3701
+        },
+        {
+          "name": "TERENCE SINTI",
+          "party": "STAR",
+          "coalition": "STAR",
+          "votes": 1025
+        },
+        {
+          "name": "JOHN BIN HUSSEIN",
+          "party": "Independent",
+          "coalition": "INDEPENDENT - FISH",
+          "votes": 517
+        },
+        {
+          "name": "TINDIL BIN GONSOBIL @ SINDIN",
+          "party": "SAPP",
+          "coalition": "SAPP",
+          "votes": 129
+        }
+      ],
+      "year": 2013,
+      "originalId": "P.170_N.11",
+      "mappedCodes": [],
+      "auditFlags": []
+    },
+    {
+      "code": "N.12",
+      "name": "KARAMBUNAI",
+      "state": "Sabah",
+      "parentCode": "P.171",
+      "parentName": "SEPANGGAR",
+      "winner": "BN - UMNO",
+      "group": "BN",
+      "winnerCandidate": "JAINAB BINTI AHMAD",
+      "winnerParty": "UMNO",
+      "majority": 9276,
+      "turnout": 80.75,
+      "electorate": 28971,
+      "validVotes": 22680,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "JAINAB BINTI AHMAD",
+          "party": "UMNO",
+          "coalition": "BN",
+          "votes": 14818
+        },
+        {
+          "name": "MUALI BIN ACHING",
+          "party": "PKR",
+          "coalition": "PR",
+          "votes": 5542
+        },
+        {
+          "name": "AZIZ BIN IBRAHIM",
+          "party": "SAPP",
+          "coalition": "SAPP",
+          "votes": 1977
+        },
+        {
+          "name": "RANO BIN SUSULAN",
+          "party": "Independent",
+          "coalition": "INDEPENDENT - CANOE",
+          "votes": 172
+        },
+        {
+          "name": "AG. MAIDIN BIN AG. APONG",
+          "party": "Independent",
+          "coalition": "INDEPENDENT - HIBISCUS",
+          "votes": 171
+        }
+      ],
+      "year": 2013,
+      "originalId": "P.171_N.12",
+      "mappedCodes": [],
+      "auditFlags": []
+    },
+    {
+      "code": "N.13",
+      "name": "INANAM",
+      "state": "Sabah",
+      "parentCode": "P.171",
+      "parentName": "SEPANGGAR",
+      "winner": "PR - PKR",
+      "group": "PH",
+      "winnerCandidate": "DR. ROLAND CHIA MING SHEN",
+      "winnerParty": "PKR",
+      "majority": 3202,
+      "turnout": 82.39,
+      "electorate": 24403,
+      "validVotes": 19653,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "DR. ROLAND CHIA MING SHEN",
+          "party": "PKR",
+          "coalition": "PR",
+          "votes": 8926
+        },
+        {
+          "name": "JOSEPH P. LANTIP",
+          "party": "PBS",
+          "coalition": "BN",
+          "votes": 5724
+        },
+        {
+          "name": "ERIC E. MAJIMBUN",
+          "party": "SAPP",
+          "coalition": "SAPP",
+          "votes": 5003
+        }
+      ],
+      "year": 2013,
+      "originalId": "P.171_N.13",
+      "mappedCodes": [],
+      "auditFlags": []
+    },
+    {
+      "code": "N.14",
+      "name": "LIKAS",
+      "state": "Sabah",
+      "parentCode": "P.172",
+      "parentName": "KOTA KINABALU",
+      "winner": "PR - DAP",
+      "group": "PH",
+      "winnerCandidate": "WONG HONG JUN",
+      "winnerParty": "DAP",
+      "majority": 5652,
+      "turnout": 75.82,
+      "electorate": 15294,
+      "validVotes": 11482,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "WONG HONG JUN",
+          "party": "DAP",
+          "coalition": "PR",
+          "votes": 7746
+        },
+        {
+          "name": "CHIN SHU YING",
+          "party": "LDP",
+          "coalition": "BN",
+          "votes": 2094
+        },
+        {
+          "name": "YONG TECK LEE",
+          "party": "SAPP",
+          "coalition": "SAPP",
+          "votes": 1487
+        },
+        {
+          "name": "PROF DR MARTIN HO",
+          "party": "STAR",
+          "coalition": "STAR",
+          "votes": 155
+        }
+      ],
+      "year": 2013,
+      "originalId": "P.172_N.14",
+      "mappedCodes": [],
+      "auditFlags": []
+    },
+    {
+      "code": "N.15",
+      "name": "API-API",
+      "state": "Sabah",
+      "parentCode": "P.172",
+      "parentName": "KOTA KINABALU",
+      "winner": "PR - PKR",
+      "group": "PH",
+      "winnerCandidate": "CHRISTINA LIEW",
+      "winnerParty": "PKR",
+      "majority": 795,
+      "turnout": 80.19,
+      "electorate": 15103,
+      "validVotes": 11790,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "CHRISTINA LIEW",
+          "party": "PKR",
+          "coalition": "PR",
+          "votes": 5853
+        },
+        {
+          "name": "DR YEE MOH CHAI",
+          "party": "PBS",
+          "coalition": "BN",
+          "votes": 5058
+        },
+        {
+          "name": "WONG YIT MING",
+          "party": "SAPP",
+          "coalition": "SAPP",
+          "votes": 713
+        },
+        {
+          "name": "FELIX CHONG KAT FAH",
+          "party": "STAR",
+          "coalition": "STAR",
+          "votes": 152
+        },
+        {
+          "name": "MARCEL JUDE A/L MS JOSEPH",
+          "party": "Independent",
+          "coalition": "INDEPENDENT - TV",
+          "votes": 14
+        }
+      ],
+      "year": 2013,
+      "originalId": "P.172_N.15",
+      "mappedCodes": [],
+      "auditFlags": []
+    },
+    {
+      "code": "N.16",
+      "name": "LUYANG",
+      "state": "Sabah",
+      "parentCode": "P.172",
+      "parentName": "KOTA KINABALU",
+      "winner": "PR - DAP",
+      "group": "PH",
+      "winnerCandidate": "HIEW KING CHEU",
+      "winnerParty": "DAP",
+      "majority": 8676,
+      "turnout": 78.74,
+      "electorate": 20119,
+      "validVotes": 15703,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "HIEW KING CHEU",
+          "party": "DAP",
+          "coalition": "PR",
+          "votes": 11213
+        },
+        {
+          "name": "AGNES SHIM TSHIN NYUK",
+          "party": "MCA",
+          "coalition": "BN",
+          "votes": 2537
+        },
+        {
+          "name": "MELANIE CHIA CHUI KET",
+          "party": "SAPP",
+          "coalition": "SAPP",
+          "votes": 1694
+        },
+        {
+          "name": "JAFERY J. @ JET FEI LEE",
+          "party": "STAR",
+          "coalition": "STAR",
+          "votes": 259
+        }
+      ],
+      "year": 2013,
+      "originalId": "P.172_N.16",
+      "mappedCodes": [],
+      "auditFlags": []
+    },
+    {
+      "code": "N.17",
+      "name": "TANJONG ARU",
+      "state": "Sabah",
+      "parentCode": "P.173",
+      "parentName": "PUTATAN",
+      "winner": "BN - PBS",
+      "group": "BN",
+      "winnerCandidate": "IR. EDWARD YONG OUI FAH",
+      "winnerParty": "PBS",
+      "majority": 3690,
+      "turnout": 77.6,
+      "electorate": 21973,
+      "validVotes": 16591,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "IR. EDWARD YONG OUI FAH",
+          "party": "PBS",
+          "coalition": "BN",
+          "votes": 9099
+        },
+        {
+          "name": "HAMID BIN ISMAIL",
+          "party": "PAS",
+          "coalition": "PR",
+          "votes": 5409
+        },
+        {
+          "name": "RICHARD YONG WE KONG",
+          "party": "SAPP",
+          "coalition": "SAPP",
+          "votes": 1333
+        },
+        {
+          "name": "SALLEH BIN TIASI @ TIASEH",
+          "party": "STAR",
+          "coalition": "STAR",
+          "votes": 750
+        }
+      ],
+      "year": 2013,
+      "originalId": "P.173_N.17",
+      "mappedCodes": [],
+      "auditFlags": []
+    },
+    {
+      "code": "N.18",
+      "name": "PETAGAS",
+      "state": "Sabah",
+      "parentCode": "P.173",
+      "parentName": "PUTATAN",
+      "winner": "BN - UMNO",
+      "group": "BN",
+      "winnerCandidate": "YAHYAH @ YAHYA BIN HUSSIN @ AG HUSIN",
+      "winnerParty": "UMNO",
+      "majority": 5653,
+      "turnout": 83.03,
+      "electorate": 15517,
+      "validVotes": 12466,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "YAHYAH @ YAHYA BIN HUSSIN @ AG HUSIN",
+          "party": "UMNO",
+          "coalition": "BN",
+          "votes": 8504
+        },
+        {
+          "name": "MAT YUNIN @ MOHD YUNIN BIN ATIN",
+          "party": "PKR",
+          "coalition": "PR",
+          "votes": 2851
+        },
+        {
+          "name": "AWANG AHMAD SAH",
+          "party": "STAR",
+          "coalition": "STAR",
+          "votes": 1111
+        }
+      ],
+      "year": 2013,
+      "originalId": "P.173_N.18",
+      "mappedCodes": [],
+      "auditFlags": []
+    },
+    {
+      "code": "N.19",
+      "name": "KAPAYAN",
+      "state": "Sabah",
+      "parentCode": "P.174",
+      "parentName": "PENAMPANG",
+      "winner": "PR - DAP",
+      "group": "PH",
+      "winnerCandidate": "DR EDWIN @ JACK BOSI",
+      "winnerParty": "DAP",
+      "majority": 7287,
+      "turnout": 82.31,
+      "electorate": 26767,
+      "validVotes": 21503,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "DR EDWIN @ JACK BOSI",
+          "party": "DAP",
+          "coalition": "PR",
+          "votes": 13020
+        },
+        {
+          "name": "EDWARD KHOO KEOK HAI",
+          "party": "MCA",
+          "coalition": "BN",
+          "votes": 5733
+        },
+        {
+          "name": "CHONG PIT FAH",
+          "party": "SAPP",
+          "coalition": "SAPP",
+          "votes": 2030
+        },
+        {
+          "name": "PHILLIP AMONG @ DANIEL DELL FIDELIS",
+          "party": "STAR",
+          "coalition": "STAR",
+          "votes": 720
+        }
+      ],
+      "year": 2013,
+      "originalId": "P.174_N.19",
+      "mappedCodes": [],
+      "auditFlags": []
+    },
+    {
+      "code": "N.20",
+      "name": "MOYOG",
+      "state": "Sabah",
+      "parentCode": "P.174",
+      "parentName": "PENAMPANG",
+      "winner": "PR - PKR",
+      "group": "PH",
+      "winnerCandidate": "TERRENCE ALON SIAMBUN",
+      "winnerParty": "PKR",
+      "majority": 1682,
+      "turnout": 84.59,
+      "electorate": 17556,
+      "validVotes": 14624,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "TERRENCE ALON SIAMBUN",
+          "party": "PKR",
+          "coalition": "PR",
+          "votes": 7462
+        },
+        {
+          "name": "DATUK PHILIP BENEDICT LASIMBANG",
+          "party": "UPKO",
+          "coalition": "BN",
+          "votes": 5780
+        },
+        {
+          "name": "DANIM @ ALOYSIUS BIN SIAP",
+          "party": "SAPP",
+          "coalition": "SAPP",
+          "votes": 779
+        },
+        {
+          "name": "BERNARD LAWRENCE SOLIBUN",
+          "party": "STAR",
+          "coalition": "STAR",
+          "votes": 603
+        }
+      ],
+      "year": 2013,
+      "originalId": "P.174_N.20",
+      "mappedCodes": [],
+      "auditFlags": []
+    },
+    {
+      "code": "N.21",
+      "name": "KAWANG",
+      "state": "Sabah",
+      "parentCode": "P.175",
+      "parentName": "PAPAR",
+      "winner": "BN - UMNO",
+      "group": "BN",
+      "winnerCandidate": "DATUK GULAMHAIDAR @ YUSOF BIN KHAN BAHADAR",
+      "winnerParty": "UMNO",
+      "majority": 8900,
+      "turnout": 86.07,
+      "electorate": 19901,
+      "validVotes": 16856,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "DATUK GULAMHAIDAR @ YUSOF BIN KHAN BAHADAR",
+          "party": "UMNO",
+          "coalition": "BN",
+          "votes": 12301
+        },
+        {
+          "name": "DZULKEFLI SAFAR",
+          "party": "PKR",
+          "coalition": "PR",
+          "votes": 3401
+        },
+        {
+          "name": "EDWARD DAGUL",
+          "party": "SAPP",
+          "coalition": "SAPP",
+          "votes": 906
+        },
+        {
+          "name": "AKOP BIN DAMSAH @ YAKUP BIN DAMSAH",
+          "party": "STAR",
+          "coalition": "STAR",
+          "votes": 248
+        }
+      ],
+      "year": 2013,
+      "originalId": "P.175_N.21",
+      "mappedCodes": [],
+      "auditFlags": []
+    },
+    {
+      "code": "N.22",
+      "name": "PANTAI MANIS",
+      "state": "Sabah",
+      "parentCode": "P.175",
+      "parentName": "PAPAR",
+      "winner": "BN - UMNO",
+      "group": "BN",
+      "winnerCandidate": "ABDUL RAHIM BIN ISMAIL",
+      "winnerParty": "UMNO",
+      "majority": 4409,
+      "turnout": 85.5,
+      "electorate": 18870,
+      "validVotes": 15875,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "ABDUL RAHIM BIN ISMAIL",
+          "party": "UMNO",
+          "coalition": "BN",
+          "votes": 9639
+        },
+        {
+          "name": "FRED BIN GABRIEL",
+          "party": "PKR",
+          "coalition": "PR",
+          "votes": 5230
+        },
+        {
+          "name": "BAHARUDIN @ BAHARUDDIN BIN NAYAN",
+          "party": "STAR",
+          "coalition": "STAR",
+          "votes": 603
+        },
+        {
+          "name": "NORAIZAL BIN MOHD NOOR",
+          "party": "SAPP",
+          "coalition": "SAPP",
+          "votes": 403
+        }
+      ],
+      "year": 2013,
+      "originalId": "P.175_N.22",
+      "mappedCodes": [],
+      "auditFlags": []
+    },
+    {
+      "code": "N.23",
+      "name": "BONGAWAN",
+      "state": "Sabah",
+      "parentCode": "P.176",
+      "parentName": "KIMANIS",
+      "winner": "BN - UMNO",
+      "group": "BN",
+      "winnerCandidate": "MOHAMAD BIN HAJI ALAMIN",
+      "winnerParty": "UMNO",
+      "majority": 3392,
+      "turnout": 86.8,
+      "electorate": 14851,
+      "validVotes": 12605,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "MOHAMAD BIN HAJI ALAMIN",
+          "party": "UMNO",
+          "coalition": "BN",
+          "votes": 7443
+        },
+        {
+          "name": "TAN SRI IBRAHIM BIN MENUDIN",
+          "party": "PKR",
+          "coalition": "PR",
+          "votes": 4051
+        },
+        {
+          "name": "AK ALIUDDIN",
+          "party": "Independent",
+          "coalition": "INDEPENDENT - HIBISCUS",
+          "votes": 455
+        },
+        {
+          "name": "AWANG TALIP BIN AWANG BAGUL",
+          "party": "SAPP",
+          "coalition": "SAPP",
+          "votes": 335
+        },
+        {
+          "name": "ASSIM @ HASSIM BIN MATALI",
+          "party": "STAR",
+          "coalition": "STAR",
+          "votes": 321
+        }
+      ],
+      "year": 2013,
+      "originalId": "P.176_N.23",
+      "mappedCodes": [],
+      "auditFlags": []
+    },
+    {
+      "code": "N.24",
+      "name": "MEMBAKUT",
+      "state": "Sabah",
+      "parentCode": "P.176",
+      "parentName": "KIMANIS",
+      "winner": "BN - UMNO",
+      "group": "BN",
+      "winnerCandidate": "MOHD ARIFIN BIN MOHD ARIF",
+      "winnerParty": "UMNO",
+      "majority": 3510,
+      "turnout": 87.28,
+      "electorate": 11777,
+      "validVotes": 10023,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "MOHD ARIFIN BIN MOHD ARIF",
+          "party": "UMNO",
+          "coalition": "BN",
+          "votes": 6547
+        },
+        {
+          "name": "NARAWI @ SINAR BIN AHMAD",
+          "party": "PKR",
+          "coalition": "PR",
+          "votes": 3037
+        },
+        {
+          "name": "BANJIMIN ONDOI",
+          "party": "SAPP",
+          "coalition": "SAPP",
+          "votes": 300
+        },
+        {
+          "name": "JAAPAR BIN AG GADOR",
+          "party": "STAR",
+          "coalition": "STAR",
+          "votes": 139
+        }
+      ],
+      "year": 2013,
+      "originalId": "P.176_N.24",
+      "mappedCodes": [],
+      "auditFlags": []
+    },
+    {
+      "code": "N.25",
+      "name": "KLIAS",
+      "state": "Sabah",
+      "parentCode": "P.177",
+      "parentName": "BEAUFORT",
+      "winner": "PR - PKR",
+      "group": "PH",
+      "winnerCandidate": "LAJIM BIN UKIN",
+      "winnerParty": "PKR",
+      "majority": 179,
+      "turnout": 85.31,
+      "electorate": 15338,
+      "validVotes": 12722,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "LAJIM BIN UKIN",
+          "party": "PKR",
+          "coalition": "PR",
+          "votes": 6324
+        },
+        {
+          "name": "ISNIN BIN HJ. ALIASNIH",
+          "party": "UMNO",
+          "coalition": "BN",
+          "votes": 6145
+        },
+        {
+          "name": "MOHD. SANUSI BIN TARIPIN",
+          "party": "SAPP",
+          "coalition": "SAPP",
+          "votes": 182
+        },
+        {
+          "name": "ALIAPA BIN OSMAN",
+          "party": "STAR",
+          "coalition": "STAR",
+          "votes": 71
+        }
+      ],
+      "year": 2013,
+      "originalId": "P.177_N.25",
+      "mappedCodes": [],
+      "auditFlags": []
+    },
+    {
+      "code": "N.26",
+      "name": "KUALA PENYU",
+      "state": "Sabah",
+      "parentCode": "P.177",
+      "parentName": "BEAUFORT",
+      "winner": "BN - UPKO",
+      "group": "BN",
+      "winnerCandidate": "LIMUS BIN JURY",
+      "winnerParty": "UPKO",
+      "majority": 2273,
+      "turnout": 87.51,
+      "electorate": 14759,
+      "validVotes": 12639,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "LIMUS BIN JURY",
+          "party": "UPKO",
+          "coalition": "BN",
+          "votes": 7311
+        },
+        {
+          "name": "JOHN GHANI",
+          "party": "PKR",
+          "coalition": "PR",
+          "votes": 5038
+        },
+        {
+          "name": "INING BIN SINTEN @ ALEXANDER SINTIN",
+          "party": "STAR",
+          "coalition": "STAR",
+          "votes": 154
+        },
+        {
+          "name": "HAJI MD. TAJUDDIN BIN HJ. MD. WALLI",
+          "party": "Independent",
+          "coalition": "INDEPENDENT - ALARM CLOCK",
+          "votes": 92
+        },
+        {
+          "name": "JUSBIAN BIN KENNETH",
+          "party": "Independent",
+          "coalition": "INDEPENDENT - KEY",
+          "votes": 44
+        }
+      ],
+      "year": 2013,
+      "originalId": "P.177_N.26",
+      "mappedCodes": [],
+      "auditFlags": []
+    },
+    {
+      "code": "N.27",
+      "name": "LUMADAN",
+      "state": "Sabah",
+      "parentCode": "P.178",
+      "parentName": "SIPITANG",
+      "winner": "BN - UMNO",
+      "group": "BN",
+      "winnerCandidate": "KAMARLIN BIN OMBI",
+      "winnerParty": "UMNO",
+      "majority": 3862,
+      "turnout": 85.5,
+      "electorate": 13777,
+      "validVotes": 11476,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "KAMARLIN BIN OMBI",
+          "party": "UMNO",
+          "coalition": "BN",
+          "votes": 6338
+        },
+        {
+          "name": "RAPAHI BIN EDRIS",
+          "party": "Independent",
+          "coalition": "INDEPENDENT - HIBISCUS",
+          "votes": 2476
+        },
+        {
+          "name": "ABDUL RAHMAN BIN MD YAKUB",
+          "party": "PKR",
+          "coalition": "PR",
+          "votes": 2303
+        },
+        {
+          "name": "MOHD JAAFAR BIN IBRAHIM",
+          "party": "STAR",
+          "coalition": "STAR",
+          "votes": 147
+        },
+        {
+          "name": "JAMAIN BIN SARUDIN",
+          "party": "SAPP",
+          "coalition": "SAPP",
+          "votes": 143
+        },
+        {
+          "name": "HJ SAUDI BIN SUHAILI",
+          "party": "Independent",
+          "coalition": "INDEPENDENT - SPECTACLES",
+          "votes": 69
+        }
+      ],
+      "year": 2013,
+      "originalId": "P.178_N.27",
+      "mappedCodes": [],
+      "auditFlags": []
+    },
+    {
+      "code": "N.28",
+      "name": "SINDUMIN",
+      "state": "Sabah",
+      "parentCode": "P.178",
+      "parentName": "SIPITANG",
+      "winner": "BN - UMNO",
+      "group": "BN",
+      "winnerCandidate": "HJ AHMAD HJ BUJANG",
+      "winnerParty": "UMNO",
+      "majority": 4323,
+      "turnout": 81.86,
+      "electorate": 15400,
+      "validVotes": 12247,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "HJ AHMAD HJ BUJANG",
+          "party": "UMNO",
+          "coalition": "BN",
+          "votes": 8024
+        },
+        {
+          "name": "HARUNSAH BIN IBRAHIM",
+          "party": "PKR",
+          "coalition": "PR",
+          "votes": 3701
+        },
+        {
+          "name": "AMDE @ HAMDI BIN SIDIK",
+          "party": "SAPP",
+          "coalition": "SAPP",
+          "votes": 357
+        },
+        {
+          "name": "SEMION @ FRED SEMION BIN SAKAI",
+          "party": "STAR",
+          "coalition": "STAR",
+          "votes": 165
+        }
+      ],
+      "year": 2013,
+      "originalId": "P.178_N.28",
+      "mappedCodes": [],
+      "auditFlags": []
+    },
+    {
+      "code": "N.29",
+      "name": "KUNDASANG",
+      "state": "Sabah",
+      "parentCode": "P.179",
+      "parentName": "RANAU",
+      "winner": "BN - PBS",
+      "group": "BN",
+      "winnerCandidate": "JOACHIM GUNSALAM",
+      "winnerParty": "PBS",
+      "majority": 1975,
+      "turnout": 77.37,
+      "electorate": 13322,
+      "validVotes": 10031,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "JOACHIM GUNSALAM",
+          "party": "PBS",
+          "coalition": "BN",
+          "votes": 4206
+        },
+        {
+          "name": "SATIOL BIN INDONG",
+          "party": "PKR",
+          "coalition": "PR",
+          "votes": 2231
+        },
+        {
+          "name": "JAPIRIL BIN SUHAIMIN",
+          "party": "SAPP",
+          "coalition": "SAPP",
+          "votes": 2102
+        },
+        {
+          "name": "JAIN SAUTING",
+          "party": "STAR",
+          "coalition": "STAR",
+          "votes": 1117
+        },
+        {
+          "name": "SAM HONDOU",
+          "party": "Independent",
+          "coalition": "INDEPENDENT - KEY",
+          "votes": 288
+        },
+        {
+          "name": "CLEFTUS STEPHEN SPINE",
+          "party": "Independent",
+          "coalition": "INDEPENDENT - ELEPHANT",
+          "votes": 87
+        }
+      ],
+      "year": 2013,
+      "originalId": "P.179_N.29",
+      "mappedCodes": [],
+      "auditFlags": []
+    },
+    {
+      "code": "N.30",
+      "name": "KARANAAN",
+      "state": "Sabah",
+      "parentCode": "P.179",
+      "parentName": "RANAU",
+      "winner": "BN - UMNO",
+      "group": "BN",
+      "winnerCandidate": "DATUK MASIDI MANJUN",
+      "winnerParty": "UMNO",
+      "majority": 3500,
+      "turnout": 83.12,
+      "electorate": 12456,
+      "validVotes": 10182,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "DATUK MASIDI MANJUN",
+          "party": "UMNO",
+          "coalition": "BN",
+          "votes": 6292
+        },
+        {
+          "name": "MUHIDDIN YUSIN",
+          "party": "PKR",
+          "coalition": "PR",
+          "votes": 2792
+        },
+        {
+          "name": "JALIBIN BIN PAIDI",
+          "party": "STAR",
+          "coalition": "STAR",
+          "votes": 1067
+        },
+        {
+          "name": "MAT JAILI SAMAT",
+          "party": "Independent",
+          "coalition": "INDEPENDENT - HIBISCUS",
+          "votes": 31
+        }
+      ],
+      "year": 2013,
+      "originalId": "P.179_N.30",
+      "mappedCodes": [],
+      "auditFlags": []
+    },
+    {
+      "code": "N.31",
+      "name": "PAGINATAN",
+      "state": "Sabah",
+      "parentCode": "P.179",
+      "parentName": "RANAU",
+      "winner": "BN - UPKO",
+      "group": "BN",
+      "winnerCandidate": "DATUK SIRINGAN GUBAT",
+      "winnerParty": "UPKO",
+      "majority": 979,
+      "turnout": 81.34,
+      "electorate": 13275,
+      "validVotes": 10598,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "DATUK SIRINGAN GUBAT",
+          "party": "UPKO",
+          "coalition": "BN",
+          "votes": 5142
+        },
+        {
+          "name": "AMRU BIN ABD KADIR",
+          "party": "PKR",
+          "coalition": "PR",
+          "votes": 4163
+        },
+        {
+          "name": "PEDDERIN @ FEDDRIN BIN TULIANG @ TULING",
+          "party": "STAR",
+          "coalition": "STAR",
+          "votes": 1139
+        },
+        {
+          "name": "YAZID BIN SAHJINAN",
+          "party": "Independent",
+          "coalition": "INDEPENDENT - KEY",
+          "votes": 154
+        }
+      ],
+      "year": 2013,
+      "originalId": "P.179_N.31",
+      "mappedCodes": [],
+      "auditFlags": []
+    },
+    {
+      "code": "N.32",
+      "name": "TAMBUNAN",
+      "state": "Sabah",
+      "parentCode": "P.180",
+      "parentName": "KENINGAU",
+      "winner": "BN - PBS",
+      "group": "BN",
+      "winnerCandidate": "JOSEPH PAIRIN KITINGAN",
+      "winnerParty": "PBS",
+      "majority": 2079,
+      "turnout": 85.07,
+      "electorate": 13757,
+      "validVotes": 11491,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "JOSEPH PAIRIN KITINGAN",
+          "party": "PBS",
+          "coalition": "BN",
+          "votes": 5586
+        },
+        {
+          "name": "NESTOR BIN JOANNES",
+          "party": "STAR",
+          "coalition": "STAR",
+          "votes": 3507
+        },
+        {
+          "name": "WILFRED WIN BIN PONIL",
+          "party": "PKR",
+          "coalition": "PR",
+          "votes": 1744
+        },
+        {
+          "name": "JUSTIN BIN YONSODING",
+          "party": "Independent",
+          "coalition": "INDEPENDENT - SPECTACLES",
+          "votes": 591
+        },
+        {
+          "name": "FRANCIS KOH",
+          "party": "Independent",
+          "coalition": "INDEPENDENT - BOOK",
+          "votes": 63
+        }
+      ],
+      "year": 2013,
+      "originalId": "P.180_N.32",
+      "mappedCodes": [],
+      "auditFlags": []
+    },
+    {
+      "code": "N.33",
+      "name": "BINGKOR",
+      "state": "Sabah",
+      "parentCode": "P.180",
+      "parentName": "KENINGAU",
+      "winner": "STAR",
+      "group": "STAR",
+      "winnerCandidate": "DATUK DR. JEFFREY KITINGAN",
+      "winnerParty": "STAR",
+      "majority": 456,
+      "turnout": 81.39,
+      "electorate": 15878,
+      "validVotes": 12723,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "DATUK DR. JEFFREY KITINGAN",
+          "party": "STAR",
+          "coalition": "STAR",
+          "votes": 5350
+        },
+        {
+          "name": "KENNEDY JOHN ANGIAN",
+          "party": "UPKO",
+          "coalition": "BN",
+          "votes": 4894
+        },
+        {
+          "name": "AHMAD SHAH TAMBAKAU",
+          "party": "PKR",
+          "coalition": "PR",
+          "votes": 2368
+        },
+        {
+          "name": "RICKY @ ROLAND SEDOMON",
+          "party": "Independent",
+          "coalition": "INDEPENDENT - HORSE",
+          "votes": 111
+        }
+      ],
+      "year": 2013,
+      "originalId": "P.180_N.33",
+      "mappedCodes": [],
+      "auditFlags": []
+    },
+    {
+      "code": "N.34",
+      "name": "LIAWAN",
+      "state": "Sabah",
+      "parentCode": "P.180",
+      "parentName": "KENINGAU",
+      "winner": "BN - UMNO",
+      "group": "BN",
+      "winnerCandidate": "SAIRIN BIN KARNO",
+      "winnerParty": "UMNO",
+      "majority": 1752,
+      "turnout": 81.94,
+      "electorate": 14056,
+      "validVotes": 11335,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "SAIRIN BIN KARNO",
+          "party": "UMNO",
+          "coalition": "BN",
+          "votes": 5383
+        },
+        {
+          "name": "PAUL BUNSU BIN GITANG @ PAUL GITANG",
+          "party": "PKR",
+          "coalition": "PR",
+          "votes": 3631
+        },
+        {
+          "name": "NICHOLAS JAMES GUNTOBON",
+          "party": "STAR",
+          "coalition": "STAR",
+          "votes": 2067
+        },
+        {
+          "name": "JOHARI TAHIR",
+          "party": "SAPP",
+          "coalition": "SAPP",
+          "votes": 236
+        },
+        {
+          "name": "NUSLEH BIN MADARAK",
+          "party": "Independent",
+          "coalition": "INDEPENDENT - TREE",
+          "votes": 18
+        }
+      ],
+      "year": 2013,
+      "originalId": "P.180_N.34",
+      "mappedCodes": [],
+      "auditFlags": []
+    },
+    {
+      "code": "N.35",
+      "name": "MELALAP",
+      "state": "Sabah",
+      "parentCode": "P.181",
+      "parentName": "TENOM",
+      "winner": "BN - PBS",
+      "group": "BN",
+      "winnerCandidate": "DATUK RADIN MALLEH",
+      "winnerParty": "PBS",
+      "majority": 2599,
+      "turnout": 81.43,
+      "electorate": 12074,
+      "validVotes": 9603,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "DATUK RADIN MALLEH",
+          "party": "PBS",
+          "coalition": "BN",
+          "votes": 4643
+        },
+        {
+          "name": "ROGER BIN STIMIN",
+          "party": "SAPP",
+          "coalition": "SAPP",
+          "votes": 2044
+        },
+        {
+          "name": "NOORITA BINTI SUAL",
+          "party": "DAP",
+          "coalition": "PR",
+          "votes": 1992
+        },
+        {
+          "name": "KONG FUI SENG",
+          "party": "STAR",
+          "coalition": "STAR",
+          "votes": 924
+        }
+      ],
+      "year": 2013,
+      "originalId": "P.181_N.35",
+      "mappedCodes": [],
+      "auditFlags": []
+    },
+    {
+      "code": "N.36",
+      "name": "KEMABONG",
+      "state": "Sabah",
+      "parentCode": "P.181",
+      "parentName": "TENOM",
+      "winner": "BN - UMNO",
+      "group": "BN",
+      "winnerCandidate": "RUBIN BIN BALANG",
+      "winnerParty": "UMNO",
+      "majority": 3032,
+      "turnout": 83.99,
+      "electorate": 13230,
+      "validVotes": 10700,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "RUBIN BIN BALANG",
+          "party": "UMNO",
+          "coalition": "BN",
+          "votes": 5765
+        },
+        {
+          "name": "BIOU BIN SUYAN",
+          "party": "PKR",
+          "coalition": "PR",
+          "votes": 2733
+        },
+        {
+          "name": "TAY JIN KIONG @ ALFRED",
+          "party": "STAR",
+          "coalition": "STAR",
+          "votes": 1155
+        },
+        {
+          "name": "WILLIAM ENSOR BIN TINGKALOR",
+          "party": "SAPP",
+          "coalition": "SAPP",
+          "votes": 1047
+        }
+      ],
+      "year": 2013,
+      "originalId": "P.181_N.36",
+      "mappedCodes": [],
+      "auditFlags": []
+    },
+    {
+      "code": "N.37",
+      "name": "SOOK",
+      "state": "Sabah",
+      "parentCode": "P.182",
+      "parentName": "PENSIANGAN",
+      "winner": "BN - PBRS",
+      "group": "BN",
+      "winnerCandidate": "ELLRON BIN ANGIN",
+      "winnerParty": "PBRS",
+      "majority": 4395,
+      "turnout": 82.83,
+      "electorate": 16354,
+      "validVotes": 13234,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "ELLRON BIN ANGIN",
+          "party": "PBRS",
+          "coalition": "BN",
+          "votes": 7223
+        },
+        {
+          "name": "KUSTIN BIN LADI",
+          "party": "STAR",
+          "coalition": "STAR",
+          "votes": 2828
+        },
+        {
+          "name": "LIBERTY @ ALIBI BIN LOPOG",
+          "party": "PKR",
+          "coalition": "PR",
+          "votes": 1911
+        },
+        {
+          "name": "CHONG YU CHEE @ FRANKI",
+          "party": "SAPP",
+          "coalition": "SAPP",
+          "votes": 1226
+        },
+        {
+          "name": "RUSAYIDI BIN ABDULLAH",
+          "party": "Independent",
+          "coalition": "INDEPENDENT - HIBISCUS",
+          "votes": 46
+        }
+      ],
+      "year": 2013,
+      "originalId": "P.182_N.37",
+      "mappedCodes": [],
+      "auditFlags": []
+    },
+    {
+      "code": "N.38",
+      "name": "NABAWAN",
+      "state": "Sabah",
+      "parentCode": "P.182",
+      "parentName": "PENSIANGAN",
+      "winner": "BN - UPKO",
+      "group": "BN",
+      "winnerCandidate": "DATUK BOBBEY SUAN",
+      "winnerParty": "UPKO",
+      "majority": 342,
+      "turnout": 79.73,
+      "electorate": 9840,
+      "validVotes": 7659,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "DATUK BOBBEY SUAN",
+          "party": "UPKO",
+          "coalition": "BN",
+          "votes": 3816
+        },
+        {
+          "name": "RAYMOND BIN AHUAR",
+          "party": "PKR",
+          "coalition": "PR",
+          "votes": 3474
+        },
+        {
+          "name": "GEORGE ERAM @ GEORGE IRAM",
+          "party": "STAR",
+          "coalition": "STAR",
+          "votes": 310
+        },
+        {
+          "name": "SIDUM BIN MANJIN",
+          "party": "BERSAMA",
+          "coalition": "BERSAMA",
+          "votes": 41
+        },
+        {
+          "name": "FATIMAH BINTI AGITOR @ MOHD DAUD",
+          "party": "Independent",
+          "coalition": "INDEPENDENT - HIBISCUS",
+          "votes": 18
+        }
+      ],
+      "year": 2013,
+      "originalId": "P.182_N.38",
+      "mappedCodes": [],
+      "auditFlags": []
+    },
+    {
+      "code": "N.39",
+      "name": "SUGUT",
+      "state": "Sabah",
+      "parentCode": "P.183",
+      "parentName": "BELURAN",
+      "winner": "BN - UMNO",
+      "group": "BN",
+      "winnerCandidate": "DATUK JAMES BIN RATIB",
+      "winnerParty": "UMNO",
+      "majority": 2820,
+      "turnout": 74.19,
+      "electorate": 9675,
+      "validVotes": 6849,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "DATUK JAMES BIN RATIB",
+          "party": "UMNO",
+          "coalition": "BN",
+          "votes": 4285
+        },
+        {
+          "name": "ABDUL RAHMAN BIN ATANG",
+          "party": "Independent",
+          "coalition": "INDEPENDENT - HIBISCUS",
+          "votes": 1465
+        },
+        {
+          "name": "PAGRIOS @ PETRUS BIN ZABANG",
+          "party": "PKR",
+          "coalition": "PR",
+          "votes": 647
+        },
+        {
+          "name": "MASIAWAN KUNCHING",
+          "party": "STAR",
+          "coalition": "STAR",
+          "votes": 341
+        },
+        {
+          "name": "DATU KAMARUDDIN BIN DATU MUSTAPHA",
+          "party": "Independent",
+          "coalition": "INDEPENDENT - ELEPHANT",
+          "votes": 111
+        }
+      ],
+      "year": 2013,
+      "originalId": "P.183_N.39",
+      "mappedCodes": [],
+      "auditFlags": []
+    },
+    {
+      "code": "N.40",
+      "name": "LABUK",
+      "state": "Sabah",
+      "parentCode": "P.183",
+      "parentName": "BELURAN",
+      "winner": "BN - PBS",
+      "group": "BN",
+      "winnerCandidate": "METAH @ MICHEAL BIN ASANG",
+      "winnerParty": "PBS",
+      "majority": 4526,
+      "turnout": 78.18,
+      "electorate": 15013,
+      "validVotes": 11528,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "METAH @ MICHEAL BIN ASANG",
+          "party": "PBS",
+          "coalition": "BN",
+          "votes": 7408
+        },
+        {
+          "name": "DATUK TAN YONG GEE",
+          "party": "PKR",
+          "coalition": "PR",
+          "votes": 2882
+        },
+        {
+          "name": "PINUS BIN GONDILI",
+          "party": "STAR",
+          "coalition": "STAR",
+          "votes": 1238
+        }
+      ],
+      "year": 2013,
+      "originalId": "P.183_N.40",
+      "mappedCodes": [],
+      "auditFlags": []
+    },
+    {
+      "code": "N.41",
+      "name": "GUM-GUM",
+      "state": "Sabah",
+      "parentCode": "P.184",
+      "parentName": "LIBARAN",
+      "winner": "BN - UMNO",
+      "group": "BN",
+      "winnerCandidate": "ZAKARIA BIN MOHD. EDRIS",
+      "winnerParty": "UMNO",
+      "majority": 2357,
+      "turnout": 78.81,
+      "electorate": 11734,
+      "validVotes": 9040,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "ZAKARIA BIN MOHD. EDRIS",
+          "party": "UMNO",
+          "coalition": "BN",
+          "votes": 5548
+        },
+        {
+          "name": "AHMAD THAMRIN",
+          "party": "PKR",
+          "coalition": "PR",
+          "votes": 3191
+        },
+        {
+          "name": "HASSAN BIN HAMI @ HAMID",
+          "party": "STAR",
+          "coalition": "STAR",
+          "votes": 301
+        }
+      ],
+      "year": 2013,
+      "originalId": "P.184_N.41",
+      "mappedCodes": [],
+      "auditFlags": []
+    },
+    {
+      "code": "N.42",
+      "name": "SUNGAI SIBUGA",
+      "state": "Sabah",
+      "parentCode": "P.184",
+      "parentName": "LIBARAN",
+      "winner": "BN - UMNO",
+      "group": "BN",
+      "winnerCandidate": "MUSA BIN AMAN",
+      "winnerParty": "UMNO",
+      "majority": 11569,
+      "turnout": 81.57,
+      "electorate": 28038,
+      "validVotes": 22386,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "MUSA BIN AMAN",
+          "party": "UMNO",
+          "coalition": "BN",
+          "votes": 16637
+        },
+        {
+          "name": "IRWANSHAH BIN MUSTAPA",
+          "party": "PKR",
+          "coalition": "PR",
+          "votes": 5068
+        },
+        {
+          "name": "A.M. JAFFAR BIN JUANA",
+          "party": "SAPP",
+          "coalition": "SAPP",
+          "votes": 265
+        },
+        {
+          "name": "MOHD ROSLAN BIN YUSSOF",
+          "party": "STAR",
+          "coalition": "STAR",
+          "votes": 215
+        },
+        {
+          "name": "MOHD ARSHAD BIN ABDUL",
+          "party": "Independent",
+          "coalition": "INDEPENDENT - HIBISCUS",
+          "votes": 201
+        }
+      ],
+      "year": 2013,
+      "originalId": "P.184_N.42",
+      "mappedCodes": [],
+      "auditFlags": []
+    },
+    {
+      "code": "N.43",
+      "name": "SEKONG",
+      "state": "Sabah",
+      "parentCode": "P.185",
+      "parentName": "BATU SAPI",
+      "winner": "BN - UMNO",
+      "group": "BN",
+      "winnerCandidate": "SAMSUDIN BIN YAHYA",
+      "winnerParty": "UMNO",
+      "majority": 3530,
+      "turnout": 78.19,
+      "electorate": 14247,
+      "validVotes": 10770,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "SAMSUDIN BIN YAHYA",
+          "party": "UMNO",
+          "coalition": "BN",
+          "votes": 6898
+        },
+        {
+          "name": "MUSAH BIN GHANI",
+          "party": "PKR",
+          "coalition": "PR",
+          "votes": 3368
+        },
+        {
+          "name": "HJ. AWANG BIN HJ. OTHMAN",
+          "party": "SAPP",
+          "coalition": "SAPP",
+          "votes": 354
+        },
+        {
+          "name": "AHMAD BIN IBRAHIM",
+          "party": "STAR",
+          "coalition": "STAR",
+          "votes": 100
+        },
+        {
+          "name": "DATU ILAHAN BIN DATU AMILBANGSA",
+          "party": "Independent",
+          "coalition": "INDEPENDENT - HOUSE",
+          "votes": 50
+        }
+      ],
+      "year": 2013,
+      "originalId": "P.185_N.43",
+      "mappedCodes": [],
+      "auditFlags": []
+    },
+    {
+      "code": "N.44",
+      "name": "KARAMUNTING",
+      "state": "Sabah",
+      "parentCode": "P.185",
+      "parentName": "BATU SAPI",
+      "winner": "BN - LDP",
+      "group": "BN",
+      "winnerCandidate": "CHARLES O PANG",
+      "winnerParty": "LDP",
+      "majority": 855,
+      "turnout": 76.86,
+      "electorate": 15952,
+      "validVotes": 11967,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "CHARLES O PANG",
+          "party": "LDP",
+          "coalition": "BN",
+          "votes": 6235
+        },
+        {
+          "name": "CHONG KET KIUN",
+          "party": "DAP",
+          "coalition": "PR",
+          "votes": 5380
+        },
+        {
+          "name": "YONG VUI MIN",
+          "party": "SAPP",
+          "coalition": "SAPP",
+          "votes": 352
+        }
+      ],
+      "year": 2013,
+      "originalId": "P.185_N.44",
+      "mappedCodes": [],
+      "auditFlags": []
+    },
+    {
+      "code": "N.45",
+      "name": "ELOPURA",
+      "state": "Sabah",
+      "parentCode": "P.186",
+      "parentName": "SANDAKAN",
+      "winner": "BN - GERAKAN",
+      "group": "BN",
+      "winnerCandidate": "AU KAM WAH",
+      "winnerParty": "GERAKAN",
+      "majority": 251,
+      "turnout": 74.96,
+      "electorate": 22317,
+      "validVotes": 16428,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "AU KAM WAH",
+          "party": "GERAKAN",
+          "coalition": "BN",
+          "votes": 8105
+        },
+        {
+          "name": "HIEW VUN ZIN",
+          "party": "DAP",
+          "coalition": "PR",
+          "votes": 7854
+        },
+        {
+          "name": "LIAU FOOK FONG",
+          "party": "SAPP",
+          "coalition": "SAPP",
+          "votes": 469
+        }
+      ],
+      "year": 2013,
+      "originalId": "P.186_N.45",
+      "mappedCodes": [],
+      "auditFlags": []
+    },
+    {
+      "code": "N.46",
+      "name": "TANJONG PAPAT",
+      "state": "Sabah",
+      "parentCode": "P.186",
+      "parentName": "SANDAKAN",
+      "winner": "BN - GERAKAN",
+      "group": "BN",
+      "winnerCandidate": "RAYMOND TAN SHU KIAH",
+      "winnerParty": "GERAKAN",
+      "majority": 1522,
+      "turnout": 75.94,
+      "electorate": 14741,
+      "validVotes": 10975,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "RAYMOND TAN SHU KIAH",
+          "party": "GERAKAN",
+          "coalition": "BN",
+          "votes": 6153
+        },
+        {
+          "name": "FRANKIE POON",
+          "party": "DAP",
+          "coalition": "PR",
+          "votes": 4631
+        },
+        {
+          "name": "KEN YONG CHIE MAN",
+          "party": "SAPP",
+          "coalition": "SAPP",
+          "votes": 191
+        }
+      ],
+      "year": 2013,
+      "originalId": "P.186_N.46",
+      "mappedCodes": [],
+      "auditFlags": []
+    },
+    {
+      "code": "N.47",
+      "name": "KUAMUT",
+      "state": "Sabah",
+      "parentCode": "P.187",
+      "parentName": "KINABATANGAN",
+      "winner": "BN - UPKO",
+      "group": "BN",
+      "winnerCandidate": "MASIUNG BANAH",
+      "winnerParty": "UPKO",
+      "majority": 4618,
+      "turnout": 81.61,
+      "electorate": 14915,
+      "validVotes": 11792,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "MASIUNG BANAH",
+          "party": "UPKO",
+          "coalition": "BN",
+          "votes": 7607
+        },
+        {
+          "name": "MUSTAPA BIN DATU TAMBUYONG",
+          "party": "PKR",
+          "coalition": "PR",
+          "votes": 2989
+        },
+        {
+          "name": "EDWARD PODOK",
+          "party": "STAR",
+          "coalition": "STAR",
+          "votes": 1196
+        }
+      ],
+      "year": 2013,
+      "originalId": "P.187_N.47",
+      "mappedCodes": [],
+      "auditFlags": []
+    },
+    {
+      "code": "N.48",
+      "name": "SUKAU",
+      "state": "Sabah",
+      "parentCode": "P.187",
+      "parentName": "KINABATANGAN",
+      "winner": "BN - UMNO",
+      "group": "BN",
+      "winnerCandidate": "DATUK SADDI BIN ABDU RAHMAN",
+      "winnerParty": "UMNO",
+      "majority": 4419,
+      "turnout": 79.58,
+      "electorate": 9833,
+      "validVotes": 7569,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "DATUK SADDI BIN ABDU RAHMAN",
+          "party": "UMNO",
+          "coalition": "BN",
+          "votes": 5851
+        },
+        {
+          "name": "HJ AHDAH BIN HJ SULAIMAN",
+          "party": "PAS",
+          "coalition": "PR",
+          "votes": 1432
+        },
+        {
+          "name": "JUHORI BIN PARITAI",
+          "party": "STAR",
+          "coalition": "STAR",
+          "votes": 197
+        },
+        {
+          "name": "APRIN BIN MUSIN",
+          "party": "SAPP",
+          "coalition": "SAPP",
+          "votes": 89
+        }
+      ],
+      "year": 2013,
+      "originalId": "P.187_N.48",
+      "mappedCodes": [],
+      "auditFlags": []
+    },
+    {
+      "code": "N.49",
+      "name": "TUNGKU",
+      "state": "Sabah",
+      "parentCode": "P.188",
+      "parentName": "SILAM",
+      "winner": "BN - UMNO",
+      "group": "BN",
+      "winnerCandidate": "DATUK MOHD SUHAILI BIN SAID",
+      "winnerParty": "UMNO",
+      "majority": 5484,
+      "turnout": 77.34,
+      "electorate": 14626,
+      "validVotes": 11018,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "DATUK MOHD SUHAILI BIN SAID",
+          "party": "UMNO",
+          "coalition": "BN",
+          "votes": 7848
+        },
+        {
+          "name": "JOHANI BIN ABD HALIM",
+          "party": "PKR",
+          "coalition": "PR",
+          "votes": 2364
+        },
+        {
+          "name": "DATO SHUAIB BIN DATO MUTALIB",
+          "party": "SAPP",
+          "coalition": "SAPP",
+          "votes": 373
+        },
+        {
+          "name": "JOHAN BIN NUL",
+          "party": "STAR",
+          "coalition": "STAR",
+          "votes": 337
+        },
+        {
+          "name": "MOHD. AZLAN TSEN ABDULLAH",
+          "party": "Independent",
+          "coalition": "INDEPENDENT - HOUSE",
+          "votes": 96
+        }
+      ],
+      "year": 2013,
+      "originalId": "P.188_N.49",
+      "mappedCodes": [],
+      "auditFlags": []
+    },
+    {
+      "code": "N.50",
+      "name": "LAHAD DATU",
+      "state": "Sabah",
+      "parentCode": "P.188",
+      "parentName": "SILAM",
+      "winner": "BN - UMNO",
+      "group": "BN",
+      "winnerCandidate": "DATO’ HAJI MOHAMMAD YUSOF HAJI APDAL",
+      "winnerParty": "UMNO",
+      "majority": 8415,
+      "turnout": 76.17,
+      "electorate": 25232,
+      "validVotes": 18736,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "DATO’ HAJI MOHAMMAD YUSOF HAJI APDAL",
+          "party": "UMNO",
+          "coalition": "BN",
+          "votes": 12949
+        },
+        {
+          "name": "HAMID AWONG @ ABDUL HAMID AWONG",
+          "party": "PKR",
+          "coalition": "PR",
+          "votes": 4534
+        },
+        {
+          "name": "ALI ANDU ENJIL",
+          "party": "SAPP",
+          "coalition": "SAPP",
+          "votes": 912
+        },
+        {
+          "name": "ARIFFIN BIN HAMID @ ALFA HAMID",
+          "party": "STAR",
+          "coalition": "STAR",
+          "votes": 341
+        }
+      ],
+      "year": 2013,
+      "originalId": "P.188_N.50",
+      "mappedCodes": [],
+      "auditFlags": []
+    },
+    {
+      "code": "N.51",
+      "name": "KUNAK",
+      "state": "Sabah",
+      "parentCode": "P.188",
+      "parentName": "SILAM",
+      "winner": "BN - UMNO",
+      "group": "BN",
+      "winnerCandidate": "DATUK NILWAN BIN KABANG",
+      "winnerParty": "UMNO",
+      "majority": 5360,
+      "turnout": 77.36,
+      "electorate": 11804,
+      "validVotes": 8811,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "DATUK NILWAN BIN KABANG",
+          "party": "UMNO",
+          "coalition": "BN",
+          "votes": 6394
+        },
+        {
+          "name": "HUSSEIN BIN IBNU HASSAN",
+          "party": "Independent",
+          "coalition": "INDEPENDENT - TREE",
+          "votes": 1034
+        },
+        {
+          "name": "KASMAN BIN KARATE",
+          "party": "PAS",
+          "coalition": "PR",
+          "votes": 1002
+        },
+        {
+          "name": "VALENTINE @ RENGERS SEBASTIAN",
+          "party": "STAR",
+          "coalition": "STAR",
+          "votes": 200
+        },
+        {
+          "name": "SHARIF SHAMSUDDIN SH. SAGAF",
+          "party": "Independent",
+          "coalition": "INDEPENDENT - ALARM CLOCK",
+          "votes": 117
+        },
+        {
+          "name": "ABD. SATTAL SHAFIEE",
+          "party": "Independent",
+          "coalition": "INDEPENDENT - HOUSE",
+          "votes": 64
+        }
+      ],
+      "year": 2013,
+      "originalId": "P.188_N.51",
+      "mappedCodes": [],
+      "auditFlags": []
+    },
+    {
+      "code": "N.52",
+      "name": "SULABAYAN",
+      "state": "Sabah",
+      "parentCode": "P.189",
+      "parentName": "SEMPORNA",
+      "winner": "BN - UMNO",
+      "group": "BN",
+      "winnerCandidate": "DATO’ HJ JAUJAN BIN HJ SAMBAKONG",
+      "winnerParty": "UMNO",
+      "majority": 5129,
+      "turnout": 74.8,
+      "electorate": 12642,
+      "validVotes": 8914,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "DATO’ HJ JAUJAN BIN HJ SAMBAKONG",
+          "party": "UMNO",
+          "coalition": "BN",
+          "votes": 6546
+        },
+        {
+          "name": "HERMENY BIN MURGAL",
+          "party": "PKR",
+          "coalition": "PR",
+          "votes": 1417
+        },
+        {
+          "name": "HUSSEIN BIN MUMAKIL",
+          "party": "Independent",
+          "coalition": "INDEPENDENT - TREE",
+          "votes": 347
+        },
+        {
+          "name": "HASAMAN BIN SAGARAN",
+          "party": "BERSAMA",
+          "coalition": "BERSAMA",
+          "votes": 227
+        },
+        {
+          "name": "GHAZALIE B PENGHULU HINDI",
+          "party": "Independent",
+          "coalition": "INDEPENDENT - CANOE",
+          "votes": 196
+        },
+        {
+          "name": "JULKALANI BIN ABD. RAHMAN",
+          "party": "Independent",
+          "coalition": "INDEPENDENT - ALARM CLOCK",
+          "votes": 107
+        },
+        {
+          "name": "MAMAT BARHANA",
+          "party": "Independent",
+          "coalition": "INDEPENDENT - CHAIR",
+          "votes": 74
+        }
+      ],
+      "year": 2013,
+      "originalId": "P.189_N.52",
+      "mappedCodes": [],
+      "auditFlags": []
+    },
+    {
+      "code": "N.53",
+      "name": "SENALLANG",
+      "state": "Sabah",
+      "parentCode": "P.189",
+      "parentName": "SEMPORNA",
+      "winner": "BN - UMNO",
+      "group": "BN",
+      "winnerCandidate": "DATUK NASIR BIN SAKARAN",
+      "winnerParty": "UMNO",
+      "majority": 5909,
+      "turnout": 76.81,
+      "electorate": 13210,
+      "validVotes": 9796,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "DATUK NASIR BIN SAKARAN",
+          "party": "UMNO",
+          "coalition": "BN",
+          "votes": 7425
+        },
+        {
+          "name": "MOHD AMIN BIN ABDUL MEN",
+          "party": "PKR",
+          "coalition": "PR",
+          "votes": 1516
+        },
+        {
+          "name": "ABDUL MANANG BIN HATIB LAWARI @ OSMAN",
+          "party": "Independent",
+          "coalition": "INDEPENDENT - BOOK",
+          "votes": 546
+        },
+        {
+          "name": "DATU BADARUDDIN TUN MUSTAPHA",
+          "party": "Independent",
+          "coalition": "INDEPENDENT - HOUSE",
+          "votes": 164
+        },
+        {
+          "name": "AB KARIM BIN TALIP",
+          "party": "Independent",
+          "coalition": "INDEPENDENT - HIBISCUS",
+          "votes": 145
+        }
+      ],
+      "year": 2013,
+      "originalId": "P.189_N.53",
+      "mappedCodes": [],
+      "auditFlags": []
+    },
+    {
+      "code": "N.54",
+      "name": "BUGAYA",
+      "state": "Sabah",
+      "parentCode": "P.189",
+      "parentName": "SEMPORNA",
+      "winner": "BN - UMNO",
+      "group": "BN",
+      "winnerCandidate": "DATUK RAMLEE MARAHABAN",
+      "winnerParty": "UMNO",
+      "majority": 3503,
+      "turnout": 76.4,
+      "electorate": 15697,
+      "validVotes": 11513,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "DATUK RAMLEE MARAHABAN",
+          "party": "UMNO",
+          "coalition": "BN",
+          "votes": 6642
+        },
+        {
+          "name": "ABDUL HUSSIN BIN KIAMSIN",
+          "party": "Independent",
+          "coalition": "INDEPENDENT - KEY",
+          "votes": 3139
+        },
+        {
+          "name": "HASAI BIN TUDAI",
+          "party": "PAS",
+          "coalition": "PR",
+          "votes": 702
+        },
+        {
+          "name": "ALIMIN BIN BUDIN",
+          "party": "Independent",
+          "coalition": "INDEPENDENT - FISH",
+          "votes": 638
+        },
+        {
+          "name": "ATAL MUHAMMAD BIN K.K ABD MENANG",
+          "party": "Independent",
+          "coalition": "INDEPENDENT - ELEPHANT",
+          "votes": 201
+        },
+        {
+          "name": "ABDULLAH SANI BIN ABDUL SALLEH",
+          "party": "Independent",
+          "coalition": "INDEPENDENT - SHIRT",
+          "votes": 191
+        }
+      ],
+      "year": 2013,
+      "originalId": "P.189_N.54",
+      "mappedCodes": [],
+      "auditFlags": []
+    },
+    {
+      "code": "N.55",
+      "name": "BALUNG",
+      "state": "Sabah",
+      "parentCode": "P.190",
+      "parentName": "TAWAU",
+      "winner": "BN - UMNO",
+      "group": "BN",
+      "winnerCandidate": "S. ABAS BIN S. ALI",
+      "winnerParty": "UMNO",
+      "majority": 5569,
+      "turnout": 79.08,
+      "electorate": 13526,
+      "validVotes": 10497,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "S. ABAS BIN S. ALI",
+          "party": "UMNO",
+          "coalition": "BN",
+          "votes": 7843
+        },
+        {
+          "name": "AHMAD FRANK SALAZAR",
+          "party": "PKR",
+          "coalition": "PR",
+          "votes": 2274
+        },
+        {
+          "name": "ABD. HAMID BIN MOHD. NOOR",
+          "party": "SAPP",
+          "coalition": "SAPP",
+          "votes": 200
+        },
+        {
+          "name": "ABDILLAH",
+          "party": "Independent",
+          "coalition": "INDEPENDENT - HOUSE",
+          "votes": 180
+        }
+      ],
+      "year": 2013,
+      "originalId": "P.190_N.55",
+      "mappedCodes": [],
+      "auditFlags": []
+    },
+    {
+      "code": "N.56",
+      "name": "APAS",
+      "state": "Sabah",
+      "parentCode": "P.190",
+      "parentName": "TAWAU",
+      "winner": "BN - UMNO",
+      "group": "BN",
+      "winnerCandidate": "DATUK TAWFIQ ABU BAKAR TITINGAN",
+      "winnerParty": "UMNO",
+      "majority": 6122,
+      "turnout": 78.8,
+      "electorate": 15837,
+      "validVotes": 12128,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "DATUK TAWFIQ ABU BAKAR TITINGAN",
+          "party": "UMNO",
+          "coalition": "BN",
+          "votes": 9013
+        },
+        {
+          "name": "ALIZAMAN BIN JIJURAHMAN",
+          "party": "PKR",
+          "coalition": "PR",
+          "votes": 2891
+        },
+        {
+          "name": "TAHIR BIN DAHU",
+          "party": "SAPP",
+          "coalition": "SAPP",
+          "votes": 149
+        },
+        {
+          "name": "CHOK YIT MIN",
+          "party": "STAR",
+          "coalition": "STAR",
+          "votes": 75
+        }
+      ],
+      "year": 2013,
+      "originalId": "P.190_N.56",
+      "mappedCodes": [],
+      "auditFlags": []
+    },
+    {
+      "code": "N.57",
+      "name": "SRI TANJONG",
+      "state": "Sabah",
+      "parentCode": "P.190",
+      "parentName": "TAWAU",
+      "winner": "PR - DAP",
+      "group": "PH",
+      "winnerCandidate": "CHAN FOONG HIN",
+      "winnerParty": "DAP",
+      "majority": 5927,
+      "turnout": 74.91,
+      "electorate": 22175,
+      "validVotes": 16357,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "CHAN FOONG HIN",
+          "party": "DAP",
+          "coalition": "PR",
+          "votes": 10948
+        },
+        {
+          "name": "FUNG LEN FUI",
+          "party": "PBS",
+          "coalition": "BN",
+          "votes": 5021
+        },
+        {
+          "name": "YONG CHONG KIM",
+          "party": "SAPP",
+          "coalition": "SAPP",
+          "votes": 260
+        },
+        {
+          "name": "OLIVIA CHONG OI YUN",
+          "party": "STAR",
+          "coalition": "STAR",
+          "votes": 128
+        }
+      ],
+      "year": 2013,
+      "originalId": "P.190_N.57",
+      "mappedCodes": [],
+      "auditFlags": []
+    },
+    {
+      "code": "N.58",
+      "name": "MEROTAI",
+      "state": "Sabah",
+      "parentCode": "P.191",
+      "parentName": "KALABAKAN",
+      "winner": "BN - LDP",
+      "group": "BN",
+      "winnerCandidate": "PANG YUK MIN",
+      "winnerParty": "LDP",
+      "majority": 4088,
+      "turnout": 77.74,
+      "electorate": 18317,
+      "validVotes": 13924,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "PANG YUK MIN",
+          "party": "LDP",
+          "coalition": "BN",
+          "votes": 8045
+        },
+        {
+          "name": "HJ AHMAD DULLAH",
+          "party": "PAS",
+          "coalition": "PR",
+          "votes": 3957
+        },
+        {
+          "name": "CHIN CHEE SYN",
+          "party": "Independent",
+          "coalition": "INDEPENDENT - HIBISCUS",
+          "votes": 1255
+        },
+        {
+          "name": "MOHD BIN MANUKE",
+          "party": "Independent",
+          "coalition": "INDEPENDENT - CHAIR",
+          "votes": 342
+        },
+        {
+          "name": "HO SHAU VUI",
+          "party": "SAPP",
+          "coalition": "SAPP",
+          "votes": 221
+        },
+        {
+          "name": "RITA RUDIANSAH BIN ABU BAKAR",
+          "party": "Independent",
+          "coalition": "INDEPENDENT - HOE",
+          "votes": 104
+        }
+      ],
+      "year": 2013,
+      "originalId": "P.191_N.58",
+      "mappedCodes": [],
+      "auditFlags": []
+    },
+    {
+      "code": "N.59",
+      "name": "TANJONG BATU",
+      "state": "Sabah",
+      "parentCode": "P.191",
+      "parentName": "KALABAKAN",
+      "winner": "BN - UMNO",
+      "group": "BN",
+      "winnerCandidate": "HAMISA BINTI SAMAT",
+      "winnerParty": "UMNO",
+      "majority": 7630,
+      "turnout": 78.18,
+      "electorate": 18386,
+      "validVotes": 14086,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "HAMISA BINTI SAMAT",
+          "party": "UMNO",
+          "coalition": "BN",
+          "votes": 10858
+        },
+        {
+          "name": "FATMAWATY MOHD YUSUF",
+          "party": "PAS",
+          "coalition": "PR",
+          "votes": 3228
+        }
+      ],
+      "year": 2013,
+      "originalId": "P.191_N.59",
+      "mappedCodes": [],
+      "auditFlags": []
+    },
+    {
+      "code": "N.60",
+      "name": "SEBATIK",
+      "state": "Sabah",
+      "parentCode": "P.191",
+      "parentName": "KALABAKAN",
+      "winner": "BN - UMNO",
+      "group": "BN",
+      "winnerCandidate": "ABD MUIS BIN PICHO",
+      "winnerParty": "UMNO",
+      "majority": 4140,
+      "turnout": 75.48,
+      "electorate": 10090,
+      "validVotes": 7302,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "ABD MUIS BIN PICHO",
+          "party": "UMNO",
+          "coalition": "BN",
+          "votes": 5484
+        },
+        {
+          "name": "DAUD BIN JALALUDDIN",
+          "party": "PAS",
+          "coalition": "PR",
+          "votes": 1344
+        },
+        {
+          "name": "MOHAMAD YUSUP BIN LEWAH",
+          "party": "Independent",
+          "coalition": "INDEPENDENT - CANOE",
+          "votes": 249
+        },
+        {
+          "name": "MOHAMMAD JEFFRY BIN ROSMAN",
+          "party": "STAR",
+          "coalition": "STAR",
+          "votes": 225
+        }
+      ],
+      "year": 2013,
+      "originalId": "P.191_N.60",
+      "mappedCodes": [],
+      "auditFlags": []
+    }
+  ]
+}

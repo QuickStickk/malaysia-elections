@@ -1,0 +1,967 @@
+{
+  "schemaVersion": 1,
+  "level": "state",
+  "state": "Kedah",
+  "year": 1978,
+  "source": "Tindak Malaysia — HISTORICAL-ELECTION-RESULTS",
+  "sourceFile": "source/1978.csv",
+  "sourceUrl": null,
+  "rows": [
+    {
+      "id": "N.1",
+      "code": "N.1",
+      "name": "LANGKAWI",
+      "state": "KEDAH",
+      "parentCode": "P.3",
+      "parentName": "JERLUN-LANGKAWI",
+      "winner": "BN - UMNO",
+      "group": "BN",
+      "winnerCandidate": "SYED NAHAR BIN TUN SYED SHEH SHAHABUDIN",
+      "winnerParty": "UMNO",
+      "majority": 2211,
+      "turnout": 81.91,
+      "electorate": 11811,
+      "validVotes": 9197,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "SYED NAHAR BIN TUN SYED SHEH SHAHABUDIN",
+          "party": "UMNO",
+          "votes": 5704,
+          "coalition": "BN",
+          "sourcePartyLabel": "BN - UMNO"
+        },
+        {
+          "name": "MOHAMMAD BIN NYAK OSMAN",
+          "party": "PAS",
+          "votes": 3493,
+          "sourcePartyLabel": "PAS"
+        }
+      ],
+      "year": 1978,
+      "auditFlags": []
+    },
+    {
+      "id": "N.2",
+      "code": "N.2",
+      "name": "JERLUN",
+      "state": "KEDAH",
+      "parentCode": "P.3",
+      "parentName": "JERLUN-LANGKAWI",
+      "winner": "PAS",
+      "group": "PAS",
+      "winnerCandidate": "ABU BAKAR BIN UMAR",
+      "winnerParty": "PAS",
+      "majority": 1129,
+      "turnout": 73.89,
+      "electorate": 21605,
+      "validVotes": 15199,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "MAHAMUD BIN ABD. JALIL",
+          "party": "UMNO",
+          "votes": 7035,
+          "coalition": "BN",
+          "sourcePartyLabel": "BN - UMNO"
+        },
+        {
+          "name": "ABU BAKAR BIN UMAR",
+          "party": "PAS",
+          "votes": 8164,
+          "sourcePartyLabel": "PAS"
+        }
+      ],
+      "year": 1978,
+      "auditFlags": []
+    },
+    {
+      "id": "N.3",
+      "code": "N.3",
+      "name": "TUNJANG",
+      "state": "KEDAH",
+      "parentCode": "P.4",
+      "parentName": "KUBANG PASU",
+      "winner": "BN - UMNO",
+      "group": "BN",
+      "winnerCandidate": "HANAFI BIN RAMLI",
+      "winnerParty": "UMNO",
+      "majority": 3892,
+      "turnout": 80.06,
+      "electorate": 18731,
+      "validVotes": 14352,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "HANAFI BIN RAMLI",
+          "party": "UMNO",
+          "votes": 9122,
+          "coalition": "BN",
+          "sourcePartyLabel": "BN - UMNO"
+        },
+        {
+          "name": "ISMAIL BIN HANAFI",
+          "party": "PAS",
+          "votes": 5230,
+          "sourcePartyLabel": "PAS"
+        }
+      ],
+      "year": 1978,
+      "auditFlags": []
+    },
+    {
+      "id": "N.4",
+      "code": "N.4",
+      "name": "JITRA",
+      "state": "KEDAH",
+      "parentCode": "P.4",
+      "parentName": "KUBANG PASU",
+      "winner": "BN - UMNO",
+      "group": "BN",
+      "winnerCandidate": "OSMAN @ MD. DAUD BIN AROFF",
+      "winnerParty": "UMNO",
+      "majority": 3640,
+      "turnout": 76.75,
+      "electorate": 18291,
+      "validVotes": 13376,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "OSMAN @ MD. DAUD BIN AROFF",
+          "party": "UMNO",
+          "votes": 8508,
+          "coalition": "BN",
+          "sourcePartyLabel": "BN - UMNO"
+        },
+        {
+          "name": "AHMAD BIN YUSOF",
+          "party": "PAS",
+          "votes": 4868,
+          "sourcePartyLabel": "PAS"
+        }
+      ],
+      "year": 1978,
+      "auditFlags": []
+    },
+    {
+      "id": "N.5",
+      "code": "N.5",
+      "name": "KUALA NERANG",
+      "state": "KEDAH",
+      "parentCode": "P.5",
+      "parentName": "PADANG TERAP",
+      "winner": "BN - UMNO",
+      "group": "BN",
+      "winnerCandidate": "AZIZAH BINTI L. TAIB",
+      "winnerParty": "UMNO",
+      "majority": 627,
+      "turnout": 83.14,
+      "electorate": 15385,
+      "validVotes": 12221,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "AZIZAH BINTI L. TAIB",
+          "party": "UMNO",
+          "votes": 6424,
+          "coalition": "BN",
+          "sourcePartyLabel": "BN - UMNO"
+        },
+        {
+          "name": "MUHAUDIN BIN HAJI AHMAD",
+          "party": "PAS",
+          "votes": 5797,
+          "sourcePartyLabel": "PAS"
+        }
+      ],
+      "year": 1978,
+      "auditFlags": []
+    },
+    {
+      "id": "N.6",
+      "code": "N.6",
+      "name": "POKOK SENA",
+      "state": "KEDAH",
+      "parentCode": "P.5",
+      "parentName": "PADANG TERAP",
+      "winner": "BN - UMNO",
+      "group": "BN",
+      "winnerCandidate": "BAHAROM BIN HAJI BAKAR",
+      "winnerParty": "UMNO",
+      "majority": null,
+      "turnout": null,
+      "electorate": 17634,
+      "validVotes": null,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "BAHAROM BIN HAJI BAKAR",
+          "party": "UMNO",
+          "votes": null,
+          "coalition": "BN",
+          "sourcePartyLabel": "BN - UMNO"
+        }
+      ],
+      "year": 1978,
+      "auditFlags": []
+    },
+    {
+      "id": "N.7",
+      "code": "N.7",
+      "name": "ANAK BUKIT",
+      "state": "KEDAH",
+      "parentCode": "P.6",
+      "parentName": "KUALA KEDAH",
+      "winner": "PAS",
+      "group": "PAS",
+      "winnerCandidate": "WAHAB BIN SULAIMAN",
+      "winnerParty": "PAS",
+      "majority": 1174,
+      "turnout": 76.63,
+      "electorate": 18841,
+      "validVotes": 13774,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "ISMAIL BIN MD. NOOR",
+          "party": "UMNO",
+          "votes": 6300,
+          "coalition": "BN",
+          "sourcePartyLabel": "BN - UMNO"
+        },
+        {
+          "name": "WAHAB BIN SULAIMAN",
+          "party": "PAS",
+          "votes": 7474,
+          "sourcePartyLabel": "PAS"
+        }
+      ],
+      "year": 1978,
+      "auditFlags": []
+    },
+    {
+      "id": "N.8",
+      "code": "N.8",
+      "name": "PENGKALAN KUNDOR",
+      "state": "KEDAH",
+      "parentCode": "P.6",
+      "parentName": "KUALA KEDAH",
+      "winner": "BN - UMNO",
+      "group": "BN",
+      "winnerCandidate": "HAJI JAMALUDIN BIN LEBAI BAKAR",
+      "winnerParty": "UMNO",
+      "majority": 2128,
+      "turnout": 72.44,
+      "electorate": 21604,
+      "validVotes": 14950,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "HAJI JAMALUDIN BIN LEBAI BAKAR",
+          "party": "UMNO",
+          "votes": 8539,
+          "coalition": "BN",
+          "sourcePartyLabel": "BN - UMNO"
+        },
+        {
+          "name": "AHMAD BIN AWANG",
+          "party": "PAS",
+          "votes": 6411,
+          "sourcePartyLabel": "PAS"
+        }
+      ],
+      "year": 1978,
+      "auditFlags": []
+    },
+    {
+      "id": "N.9",
+      "code": "N.9",
+      "name": "ALOR MERAH",
+      "state": "KEDAH",
+      "parentCode": "P.7",
+      "parentName": "ALOR SETAR",
+      "winner": "BN - UMNO",
+      "group": "BN",
+      "winnerCandidate": "MOHAMAD ABU BAKAR BIN RAUTIN IBRAHIM",
+      "winnerParty": "UMNO",
+      "majority": 809,
+      "turnout": 73.23,
+      "electorate": 18403,
+      "validVotes": 12983,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "MOHAMAD ABU BAKAR BIN RAUTIN IBRAHIM",
+          "party": "UMNO",
+          "votes": 6896,
+          "coalition": "BN",
+          "sourcePartyLabel": "BN - UMNO"
+        },
+        {
+          "name": "ALI @ FADZIL BIN MD. NOOR",
+          "party": "PAS",
+          "votes": 6087,
+          "sourcePartyLabel": "PAS"
+        }
+      ],
+      "year": 1978,
+      "auditFlags": []
+    },
+    {
+      "id": "N.10",
+      "code": "N.10",
+      "name": "BANDAR ALOR SETAR",
+      "state": "KEDAH",
+      "parentCode": "P.7",
+      "parentName": "ALOR SETAR",
+      "winner": "BN - MCA",
+      "group": "BN",
+      "winnerCandidate": "CHEA KIM HOE @ CHEAH CHONG CHIEW",
+      "winnerParty": "MCA",
+      "majority": 3086,
+      "turnout": 72.03,
+      "electorate": 28952,
+      "validVotes": 20268,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "CHEA KIM HOE @ CHEAH CHONG CHIEW",
+          "party": "MCA",
+          "votes": 8959,
+          "coalition": "BN",
+          "sourcePartyLabel": "BN - MCA"
+        },
+        {
+          "name": "C. SHANMUGIAH A/L CHELLIAH",
+          "party": "DAP",
+          "votes": 2198,
+          "sourcePartyLabel": "DAP"
+        },
+        {
+          "name": "RAMLEE BIN KARIM",
+          "party": "PAS",
+          "votes": 3238,
+          "sourcePartyLabel": "PAS"
+        },
+        {
+          "name": "CHANG BOON HOE",
+          "party": "Independent",
+          "votes": 5873,
+          "sourcePartyLabel": "INDEPENDENT"
+        }
+      ],
+      "year": 1978,
+      "auditFlags": []
+    },
+    {
+      "id": "N.11",
+      "code": "N.11",
+      "name": "LANGGAR-LIMBONG",
+      "state": "KEDAH",
+      "parentCode": "P.8",
+      "parentName": "KOTA SETAR",
+      "winner": "PAS",
+      "group": "PAS",
+      "winnerCandidate": "SUDIN BIN WAHAB",
+      "winnerParty": "PAS",
+      "majority": 2165,
+      "turnout": 83.48,
+      "electorate": 15606,
+      "validVotes": 12617,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "TUAN HAJI AHMAD BIN HAJI ABDULLAH",
+          "party": "UMNO",
+          "votes": 5226,
+          "coalition": "BN",
+          "sourcePartyLabel": "BN - UMNO"
+        },
+        {
+          "name": "SUDIN BIN WAHAB",
+          "party": "PAS",
+          "votes": 7391,
+          "sourcePartyLabel": "PAS"
+        }
+      ],
+      "year": 1978,
+      "auditFlags": []
+    },
+    {
+      "id": "N.12",
+      "code": "N.12",
+      "name": "BUKIT RAYA",
+      "state": "KEDAH",
+      "parentCode": "P.8",
+      "parentName": "KOTA SETAR",
+      "winner": "PAS",
+      "group": "PAS",
+      "winnerCandidate": "ISMAIL @ SHAFIEE BIN KASSIM",
+      "winnerParty": "PAS",
+      "majority": 1101,
+      "turnout": 81.39,
+      "electorate": 15745,
+      "validVotes": 12385,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "ABD. AZIZ BIN ALI",
+          "party": "UMNO",
+          "votes": 5591,
+          "coalition": "BN",
+          "sourcePartyLabel": "BN - UMNO"
+        },
+        {
+          "name": "ISMAIL @ SHAFIEE BIN KASSIM",
+          "party": "PAS",
+          "votes": 6692,
+          "sourcePartyLabel": "PAS"
+        },
+        {
+          "name": "HAJI AHMAD BIN L. SENAWI",
+          "party": "Independent",
+          "votes": 102,
+          "sourcePartyLabel": "INDEPENDENT"
+        }
+      ],
+      "year": 1978,
+      "auditFlags": []
+    },
+    {
+      "id": "N.13",
+      "code": "N.13",
+      "name": "SIK",
+      "state": "KEDAH",
+      "parentCode": "P.9",
+      "parentName": "ULU MUDA",
+      "winner": "PAS",
+      "group": "PAS",
+      "winnerCandidate": "HAMZAH BIN ABDUL LATIF",
+      "winnerParty": "PAS",
+      "majority": 506,
+      "turnout": 78.87,
+      "electorate": 10110,
+      "validVotes": 7588,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "HAJI SAFIROL BIN HAJI HASHIM",
+          "party": "UMNO",
+          "votes": 3487,
+          "coalition": "BN",
+          "sourcePartyLabel": "BN - UMNO"
+        },
+        {
+          "name": "HAMZAH BIN ABDUL LATIF",
+          "party": "PAS",
+          "votes": 3993,
+          "sourcePartyLabel": "PAS"
+        },
+        {
+          "name": "MOKHTAR BIN ABDULLAH",
+          "party": "Independent",
+          "votes": 108,
+          "sourcePartyLabel": "INDEPENDENT"
+        }
+      ],
+      "year": 1978,
+      "auditFlags": []
+    },
+    {
+      "id": "N.14",
+      "code": "N.14",
+      "name": "PENDANG",
+      "state": "KEDAH",
+      "parentCode": "P.9",
+      "parentName": "ULU MUDA",
+      "winner": "BN - UMNO",
+      "group": "BN",
+      "winnerCandidate": "HAJI SHAARI BIN ABU BAKAR",
+      "winnerParty": "UMNO",
+      "majority": 1738,
+      "turnout": 80.94,
+      "electorate": 17495,
+      "validVotes": 13671,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "HAJI SHAARI BIN ABU BAKAR",
+          "party": "UMNO",
+          "votes": 7623,
+          "coalition": "BN",
+          "sourcePartyLabel": "BN - UMNO"
+        },
+        {
+          "name": "ISMAIL BIN HAJI ELIAS",
+          "party": "PAS",
+          "votes": 5885,
+          "sourcePartyLabel": "PAS"
+        },
+        {
+          "name": "ABD. WAHAB BIN AWANG",
+          "party": "Independent",
+          "votes": 163,
+          "sourcePartyLabel": "INDEPENDENT"
+        }
+      ],
+      "year": 1978,
+      "auditFlags": []
+    },
+    {
+      "id": "N.15",
+      "code": "N.15",
+      "name": "BAYU",
+      "state": "KEDAH",
+      "parentCode": "P.10",
+      "parentName": "BALING",
+      "winner": "BN - UMNO",
+      "group": "BN",
+      "winnerCandidate": "HAJI SEROJI BIN HAJI HARON",
+      "winnerParty": "UMNO",
+      "majority": 368,
+      "turnout": 78.91,
+      "electorate": 17108,
+      "validVotes": 12873,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "HAJI SEROJI BIN HAJI HARON",
+          "party": "UMNO",
+          "votes": 6169,
+          "coalition": "BN",
+          "sourcePartyLabel": "BN - UMNO"
+        },
+        {
+          "name": "IBRAHIM BIN MOHAMOOD",
+          "party": "PAS",
+          "votes": 5801,
+          "sourcePartyLabel": "PAS"
+        },
+        {
+          "name": "ABU BAKAR BIN HAJI SARDA",
+          "party": "Independent",
+          "votes": 903,
+          "sourcePartyLabel": "INDEPENDENT"
+        }
+      ],
+      "year": 1978,
+      "auditFlags": []
+    },
+    {
+      "id": "N.16",
+      "code": "N.16",
+      "name": "KUPANG",
+      "state": "KEDAH",
+      "parentCode": "P.10",
+      "parentName": "BALING",
+      "winner": "PAS",
+      "group": "PAS",
+      "winnerCandidate": "MOHD. ROMLI BIN ABDULLAH",
+      "winnerParty": "PAS",
+      "majority": 407,
+      "turnout": 77.56,
+      "electorate": 19964,
+      "validVotes": 14897,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "MOHD. HUSSAIN BIN MOHD. ZAIN",
+          "party": "UMNO",
+          "votes": 7245,
+          "coalition": "BN",
+          "sourcePartyLabel": "BN - UMNO"
+        },
+        {
+          "name": "MOHD. ROMLI BIN ABDULLAH",
+          "party": "PAS",
+          "votes": 7652,
+          "sourcePartyLabel": "PAS"
+        }
+      ],
+      "year": 1978,
+      "auditFlags": []
+    },
+    {
+      "id": "N.17",
+      "code": "N.17",
+      "name": "SALA",
+      "state": "KEDAH",
+      "parentCode": "P.11",
+      "parentName": "JERAI",
+      "winner": "PAS",
+      "group": "PAS",
+      "winnerCandidate": "TUAN GURU YAHAYA",
+      "winnerParty": "PAS",
+      "majority": 631,
+      "turnout": 78.02,
+      "electorate": 14341,
+      "validVotes": 10649,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "AHMAD BIN HAJI AWANG",
+          "party": "UMNO",
+          "votes": 5009,
+          "coalition": "BN",
+          "sourcePartyLabel": "BN - UMNO"
+        },
+        {
+          "name": "TUAN GURU YAHAYA",
+          "party": "PAS",
+          "votes": 5640,
+          "sourcePartyLabel": "PAS"
+        }
+      ],
+      "year": 1978,
+      "auditFlags": []
+    },
+    {
+      "id": "N.18",
+      "code": "N.18",
+      "name": "YAN",
+      "state": "KEDAH",
+      "parentCode": "P.11",
+      "parentName": "JERAI",
+      "winner": "BN - UMNO",
+      "group": "BN",
+      "winnerCandidate": "ABDULLAH BIN HAJI ISMAIL",
+      "winnerParty": "UMNO",
+      "majority": 3738,
+      "turnout": 75.1,
+      "electorate": 18195,
+      "validVotes": 12952,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "ABDULLAH BIN HAJI ISMAIL",
+          "party": "UMNO",
+          "votes": 8345,
+          "coalition": "BN",
+          "sourcePartyLabel": "BN - UMNO"
+        },
+        {
+          "name": "CHE ME BIN AHMAD",
+          "party": "PAS",
+          "votes": 4607,
+          "sourcePartyLabel": "PAS"
+        }
+      ],
+      "year": 1978,
+      "auditFlags": []
+    },
+    {
+      "id": "N.19",
+      "code": "N.19",
+      "name": "JENIANG",
+      "state": "KEDAH",
+      "parentCode": "P.12",
+      "parentName": "KUALA MUDA",
+      "winner": "BN - UMNO",
+      "group": "BN",
+      "winnerCandidate": "ZAINOL ABIDIN BIN JOHARI",
+      "winnerParty": "UMNO",
+      "majority": 5313,
+      "turnout": 77.79,
+      "electorate": 16489,
+      "validVotes": 12142,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "ZAINOL ABIDIN BIN JOHARI",
+          "party": "UMNO",
+          "votes": 8444,
+          "coalition": "BN",
+          "sourcePartyLabel": "BN - UMNO"
+        },
+        {
+          "name": "ABDUL KADIR BIN ABDUL MUTALIB",
+          "party": "PAS",
+          "votes": 3131,
+          "sourcePartyLabel": "PAS"
+        },
+        {
+          "name": "AHMAD BIN ABDULLAH",
+          "party": "PSRM",
+          "votes": 567,
+          "sourcePartyLabel": "PSRM"
+        }
+      ],
+      "year": 1978,
+      "auditFlags": []
+    },
+    {
+      "id": "N.20",
+      "code": "N.20",
+      "name": "MERBOK",
+      "state": "KEDAH",
+      "parentCode": "P.12",
+      "parentName": "KUALA MUDA",
+      "winner": "BN - UMNO",
+      "group": "BN",
+      "winnerCandidate": "HASHIM BIN HAJI OSMAN",
+      "winnerParty": "UMNO",
+      "majority": 4756,
+      "turnout": 78.29,
+      "electorate": 17865,
+      "validVotes": 13332,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "HASHIM BIN HAJI OSMAN",
+          "party": "UMNO",
+          "votes": 9044,
+          "coalition": "BN",
+          "sourcePartyLabel": "BN - UMNO"
+        },
+        {
+          "name": "USTAZ GHAZALI",
+          "party": "PAS",
+          "votes": 4288,
+          "sourcePartyLabel": "PAS"
+        }
+      ],
+      "year": 1978,
+      "auditFlags": []
+    },
+    {
+      "id": "N.21",
+      "code": "N.21",
+      "name": "TIKAM BATU",
+      "state": "KEDAH",
+      "parentCode": "P.13",
+      "parentName": "SUNGAI PETANI",
+      "winner": "BN - GERAKAN",
+      "group": "BN",
+      "winnerCandidate": "ONG CHOW SONG",
+      "winnerParty": "GERAKAN",
+      "majority": 3172,
+      "turnout": 77.59,
+      "electorate": 32364,
+      "validVotes": 23832,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "ONG CHOW SONG",
+          "party": "GERAKAN",
+          "votes": 9862,
+          "coalition": "BN",
+          "sourcePartyLabel": "BN - GERAKAN"
+        },
+        {
+          "name": "ONG AUN BOON",
+          "party": "DAP",
+          "votes": 3399,
+          "sourcePartyLabel": "DAP"
+        },
+        {
+          "name": "BAKAR BIN HAJI AMHMUD",
+          "party": "PAS",
+          "votes": 6690,
+          "sourcePartyLabel": "PAS"
+        },
+        {
+          "name": "AHMAD KAMAL BIN OTHMAN",
+          "party": "SDP",
+          "votes": 54,
+          "sourcePartyLabel": "SDP"
+        },
+        {
+          "name": "BENG HENG SEONG",
+          "party": "Independent",
+          "votes": 3686,
+          "sourcePartyLabel": "INDEPENDENT"
+        },
+        {
+          "name": "WILLIAM JANSZ",
+          "party": "Independent",
+          "votes": 141,
+          "sourcePartyLabel": "INDEPENDENT"
+        }
+      ],
+      "year": 1978,
+      "auditFlags": []
+    },
+    {
+      "id": "N.22",
+      "code": "N.22",
+      "name": "KUALA KETIL",
+      "state": "KEDAH",
+      "parentCode": "P.13",
+      "parentName": "SUNGAI PETANI",
+      "winner": "BN - MIC",
+      "group": "BN",
+      "winnerCandidate": "SUBRAMANIAM S/O ANNASAMY PILLAI",
+      "winnerParty": "MIC",
+      "majority": 3556,
+      "turnout": 76.57,
+      "electorate": 13491,
+      "validVotes": 9914,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "SUBRAMANIAM S/O ANNASAMY PILLAI",
+          "party": "MIC",
+          "votes": 6735,
+          "coalition": "BN",
+          "sourcePartyLabel": "BN - MIC"
+        },
+        {
+          "name": "MAT HASSAN ABDUL",
+          "party": "PAS",
+          "votes": 3179,
+          "sourcePartyLabel": "PAS"
+        }
+      ],
+      "year": 1978,
+      "auditFlags": []
+    },
+    {
+      "id": "N.23",
+      "code": "N.23",
+      "name": "LUNAS",
+      "state": "KEDAH",
+      "parentCode": "P.14",
+      "parentName": "PADANG SERAI",
+      "winner": "BN - MCA",
+      "group": "BN",
+      "winnerCandidate": "FANG CHOK SEONG",
+      "winnerParty": "MCA",
+      "majority": 4193,
+      "turnout": 80.18,
+      "electorate": 18565,
+      "validVotes": 14130,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "FANG CHOK SEONG",
+          "party": "MCA",
+          "votes": 8910,
+          "coalition": "BN",
+          "sourcePartyLabel": "BN - MCA"
+        },
+        {
+          "name": "HAJI ARIFFIN BIN HAJI KECHIK",
+          "party": "PAS",
+          "votes": 4717,
+          "sourcePartyLabel": "PAS"
+        },
+        {
+          "name": "KANAN S/O KUJUMBU",
+          "party": "KITA",
+          "votes": 503,
+          "sourcePartyLabel": "KITA"
+        }
+      ],
+      "year": 1978,
+      "auditFlags": []
+    },
+    {
+      "id": "N.24",
+      "code": "N.24",
+      "name": "MERBAU PULAS",
+      "state": "KEDAH",
+      "parentCode": "P.14",
+      "parentName": "PADANG SERAI",
+      "winner": "BN - UMNO",
+      "group": "BN",
+      "winnerCandidate": "MUSTAFFA BIN KASSIM",
+      "winnerParty": "UMNO",
+      "majority": 2541,
+      "turnout": 76.71,
+      "electorate": 10879,
+      "validVotes": 7859,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "MUSTAFFA BIN KASSIM",
+          "party": "UMNO",
+          "votes": 5084,
+          "coalition": "BN",
+          "sourcePartyLabel": "BN - UMNO"
+        },
+        {
+          "name": "USTAZ KHATIB",
+          "party": "PAS",
+          "votes": 2543,
+          "sourcePartyLabel": "PAS"
+        },
+        {
+          "name": "ANNAMALAY S/O VADAPPAH",
+          "party": "KITA",
+          "votes": 232,
+          "sourcePartyLabel": "KITA"
+        }
+      ],
+      "year": 1978,
+      "auditFlags": []
+    },
+    {
+      "id": "N.25",
+      "code": "N.25",
+      "name": "KULIM",
+      "state": "KEDAH",
+      "parentCode": "P.15",
+      "parentName": "KULIM-BANDAR BAHARU",
+      "winner": "BN - MCA",
+      "group": "BN",
+      "winnerCandidate": "LEONG MAN KAI",
+      "winnerParty": "MCA",
+      "majority": 6816,
+      "turnout": 73.01,
+      "electorate": 16665,
+      "validVotes": 11544,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "LEONG MAN KAI",
+          "party": "MCA",
+          "votes": 9180,
+          "coalition": "BN",
+          "sourcePartyLabel": "BN - MCA"
+        },
+        {
+          "name": "ABDUL AZIZ BIN HAJI KASSIM",
+          "party": "PAS",
+          "votes": 2364,
+          "sourcePartyLabel": "PAS"
+        }
+      ],
+      "year": 1978,
+      "auditFlags": []
+    },
+    {
+      "id": "N.26",
+      "code": "N.26",
+      "name": "SERDANG",
+      "state": "KEDAH",
+      "parentCode": "P.15",
+      "parentName": "KULIM-BANDAR BAHARU",
+      "winner": "BN - UMNO",
+      "group": "BN",
+      "winnerCandidate": "HAJI MOHAMED MUSLIM BIN HAJI OTHMAN",
+      "winnerParty": "UMNO",
+      "majority": 2747,
+      "turnout": 75.36,
+      "electorate": 15151,
+      "validVotes": 10769,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "HAJI MOHAMED MUSLIM BIN HAJI OTHMAN",
+          "party": "UMNO",
+          "votes": 6758,
+          "coalition": "BN",
+          "sourcePartyLabel": "BN - UMNO"
+        },
+        {
+          "name": "USTAZ GHAZALI NAJIB",
+          "party": "PAS",
+          "votes": 4011,
+          "sourcePartyLabel": "PAS"
+        }
+      ],
+      "year": 1978,
+      "auditFlags": []
+    }
+  ]
+}

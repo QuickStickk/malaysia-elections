@@ -1,0 +1,194 @@
+{
+  "schemaVersion": 1,
+  "source": "ElectionData.MY open data lake — CC0 TopoJSON boundary layers",
+  "observedAt": "2026-11-30",
+  "observedCommit": "68796c2dde4c07a1102329e23ab710f3a0e7762a",
+  "assetCount": 37,
+  "assets": {
+    "peninsular_1954_parlimen.topojson": {
+      "sha256": "8d0559ed57e74653b734a354230714494136f7aa5e74800c8b70a8bbeebf485e",
+      "featureCount": 52,
+      "bytes": 256747
+    },
+    "peninsular_1958_dun.topojson": {
+      "sha256": "18e0af6a6c780c20e1923dd23d0d30ba51233c6851775216fca30ae422035e8c",
+      "featureCount": 282,
+      "bytes": 426572
+    },
+    "peninsular_1958_parlimen.topojson": {
+      "sha256": "69e495bfdb7098b6f181887fdfbfe71dee88ff0d9cf91ebd4719a572d1313f84",
+      "featureCount": 104,
+      "bytes": 309487
+    },
+    "peninsular_1974_dun.topojson": {
+      "sha256": "7656ea3e808f5861c4108781cc73980ab7ca3c1d06fdb81dc9e091484ff69925",
+      "featureCount": 312,
+      "bytes": 481700
+    },
+    "peninsular_1974_parlimen.topojson": {
+      "sha256": "e3ebcb609db6e57933a77629151d8f0a05e371e0aa0dec3176a5b1df5e637b65",
+      "featureCount": 114,
+      "bytes": 321448
+    },
+    "peninsular_1984_dun.topojson": {
+      "sha256": "8ea6f8bc08073f0ed734e6aa0f03e9bcc1e028d0c0fe1f4993e6a162df995662",
+      "featureCount": 351,
+      "bytes": 573403
+    },
+    "peninsular_1984_parlimen.topojson": {
+      "sha256": "9032e732eefc7913f4a2ecdd40b7bb84c1a38091f5904fcefcc20c1359e54dc3",
+      "featureCount": 133,
+      "bytes": 384474
+    },
+    "peninsular_1994_dun.topojson": {
+      "sha256": "257425f2f066dfd8367c0be8bd5e213144a5bd774361c161a1f7eefe76aaa20c",
+      "featureCount": 394,
+      "bytes": 622101
+    },
+    "peninsular_1994_parlimen.topojson": {
+      "sha256": "2e39f3dea5e9d78c15396f7936b0cbfc447f6aa6cebc2dc5a2ecfccc2c0dd2eb",
+      "featureCount": 145,
+      "bytes": 400183
+    },
+    "peninsular_2003_dun.topojson": {
+      "sha256": "65db8eb842f8db05ff093233e10f655458d89b4ef44b0c419a8e4a198c31e820",
+      "featureCount": 445,
+      "bytes": 657791
+    },
+    "peninsular_2003_parlimen.topojson": {
+      "sha256": "2bc991aed0a2e71ab102afad667831f72a0293e7c1fd997585815ce75a06dae4",
+      "featureCount": 166,
+      "bytes": 433532
+    },
+    "peninsular_2018_dun.topojson": {
+      "sha256": "1db9d2720181db988456a85792a29f97e76e17639b064c18d1da0582148277ba",
+      "featureCount": 445,
+      "bytes": 1373744
+    },
+    "peninsular_2018_parlimen.topojson": {
+      "sha256": "ed1ad4e4092c7a995967c1a9cddbcb951c25b643551ed8a568f3202e644a96b8",
+      "featureCount": 166,
+      "bytes": 1294338
+    },
+    "sabah_1966_dun.topojson": {
+      "sha256": "51067208af201c4361293f41f2af36d77b3fd50642d425a497a2270b44513abd",
+      "featureCount": 32,
+      "bytes": 166088
+    },
+    "sabah_1966_parlimen.topojson": {
+      "sha256": "a23a91702ebe9d4a6a8fd744a81a78f1d4a9730687a601e8ca10a8cc1a8c4359",
+      "featureCount": 16,
+      "bytes": 152162
+    },
+    "sabah_1974_dun.topojson": {
+      "sha256": "593f4505a8b40911254a63445ba20be67ffc425511c64b843d09c4168d0272a4",
+      "featureCount": 48,
+      "bytes": 173692
+    },
+    "sabah_1974_parlimen.topojson": {
+      "sha256": "7b4df19c499bd654020a9525525c9ec766f9631f62fac8fe915544f63ae39520",
+      "featureCount": 16,
+      "bytes": 150516
+    },
+    "sabah_1984_dun.topojson": {
+      "sha256": "93a424307ad64f31ff3048c520300adf989abc51e4d7f056a9985ac829ee106c",
+      "featureCount": 48,
+      "bytes": 187446
+    },
+    "sabah_1984_parlimen.topojson": {
+      "sha256": "37fe3df55695a21c7c47d7460267beb79e437370e8db488a1fbed2e2cce5e49b",
+      "featureCount": 20,
+      "bytes": 163088
+    },
+    "sabah_1994_dun.topojson": {
+      "sha256": "833e95b2ebe8b9ff916e1dcae7caa017cf1ee5ac5135d1122c752191ffb2255e",
+      "featureCount": 48,
+      "bytes": 182356
+    },
+    "sabah_1994_parlimen.topojson": {
+      "sha256": "e25d974d91cf3a0edf08f6a72c957496e291f89c02fddb50055259a176b3767e",
+      "featureCount": 20,
+      "bytes": 162058
+    },
+    "sabah_2003_dun.topojson": {
+      "sha256": "f16edd579fdc1589c71ef4a1c11e98c5c278081afe2684ea25818c464d122006",
+      "featureCount": 60,
+      "bytes": 200765
+    },
+    "sabah_2003_parlimen.topojson": {
+      "sha256": "11e3e353a2e21b1c858dbe1b53b769b8027668d543538c49bc6e3edc81226753",
+      "featureCount": 25,
+      "bytes": 172778
+    },
+    "sabah_2019_dun.topojson": {
+      "sha256": "8a24a3d2e71e678d61b2d72f5b6abcd95e4fb04e83c5ff30f0d76aef013ccc48",
+      "featureCount": 73,
+      "bytes": 729045
+    },
+    "sabah_2019_parlimen.topojson": {
+      "sha256": "be932a1e936a9e251223205442a5bc0be539c80aba0d4c83351d8abcc00fd1f7",
+      "featureCount": 25,
+      "bytes": 562518
+    },
+    "sarawak_1968_dun.topojson": {
+      "sha256": "247049e70506fca3d4a46bcd2abf528fd3aa5431f07b8cd7196d998456bdfd25",
+      "featureCount": 48,
+      "bytes": 110419
+    },
+    "sarawak_1968_parlimen.topojson": {
+      "sha256": "4ce3584f66b42c70ec25815c1dc181b31eff6886d24e69031761d3f9e9892230",
+      "featureCount": 24,
+      "bytes": 94353
+    },
+    "sarawak_1977_dun.topojson": {
+      "sha256": "c3d0fac0b42eab7b869fb1c682d03c16441bca37acacb0a1ac053a44a66c5a2b",
+      "featureCount": 48,
+      "bytes": 122296
+    },
+    "sarawak_1977_parlimen.topojson": {
+      "sha256": "15653d4915638acb8d06aa1a6ec96decbe7849cc6fed59b55b3c4438e538ff4f",
+      "featureCount": 24,
+      "bytes": 102124
+    },
+    "sarawak_1987_dun.topojson": {
+      "sha256": "cda603408df9a85c8afa0653abe070e7741f688959d91d2f74d1f8a032c98dcf",
+      "featureCount": 56,
+      "bytes": 126711
+    },
+    "sarawak_1987_parlimen.topojson": {
+      "sha256": "04bb0536b857930c98a721d78e972d7bdcd14028e26e4bda5b8b243d3a67a6be",
+      "featureCount": 27,
+      "bytes": 104407
+    },
+    "sarawak_1996_dun.topojson": {
+      "sha256": "9224135391b313f4754f23b550944739a38caa5176c2b3c9e8f327595df3663f",
+      "featureCount": 62,
+      "bytes": 180955
+    },
+    "sarawak_1996_parlimen.topojson": {
+      "sha256": "cbafa6ff8c2586127e88620210ea3e79a012953e5b332c08b511be68490e70ac",
+      "featureCount": 28,
+      "bytes": 156260
+    },
+    "sarawak_2005_dun.topojson": {
+      "sha256": "2016fe131eb342ce88310ce4006e0a073b235291ea2cb4ee80baeebae7e8e2e7",
+      "featureCount": 71,
+      "bytes": 207151
+    },
+    "sarawak_2005_parlimen.topojson": {
+      "sha256": "2d9c81a82d960265cee7a0386330ed9197b3bab2424b13b13791616211ec5c90",
+      "featureCount": 31,
+      "bytes": 160125
+    },
+    "sarawak_2015_dun.topojson": {
+      "sha256": "748ec9e1fc502214e8725ce0ff6d8ca71f4f35675624ad262e00160249d42380",
+      "featureCount": 82,
+      "bytes": 5003522
+    },
+    "sarawak_2015_parlimen.topojson": {
+      "sha256": "21db48da9dab22ae9885bdc830a38e0549a62dd1c9c604dad4c80ce8d3d3d36c",
+      "featureCount": 31,
+      "bytes": 2758579
+    }
+  }
+}

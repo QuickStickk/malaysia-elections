@@ -1,0 +1,149 @@
+// HTML renderers. Everything that comes from data goes through esc().
+import {
+  esc, fmt, pct, tallyKey, seatGroup, seatParty, auditMessages, candidateShare, majorityOf,
+} from "./lib.js";
+import { partyColour, inkOn } from "./palette.js";
+
+const chip = (label) => `<span class="chip"><i style="background:${partyColour(label)}"></i>${esc(label)}</span>`;
+
+export function statsHTML(doc, rows) {
+  const flagged = rows.filter((r) => Array.isArray(r.auditFlags) && r.auditFlags.length).length;
+  const uncontested = rows.filter((r) => r.uncontested).length;
+  const items = [
+    ["Seats", fmt(rows.length)],
+    ["For a majority", fmt(majorityOf(rows.length))],
+    ["Won unopposed", fmt(uncontested)],
+  ];
+  const html = items.map(([k, v]) => `<div><dt>${esc(k)}</dt><dd>${esc(v)}</dd></div>`).join("");
+  return html + (flagged
+    ? `<div class="flag"><dt>Seats with source flags</dt><dd>${fmt(flagged)}</dd></div>` : "");
+}
+
+export function barsHTML({ result, selected, compare, mode, showAll }) {
+  const { entries, seats, majority } = result;
+  const limit = showAll ? entries.length : 8;
+  const left = (majority / seats) * 100;
+  const items = entries.slice(0, limit).map((entry, i) => {
+    const colour = partyColour(entry.key);
+    const d = compare && compare.delta.get(entry.key);
+    const delta = d
+      ? `<span class="delta ${d.diff > 0 ? "up" : d.diff < 0 ? "down" : "flat"}" title="${esc(`${d.before} seats in the comparison election`)}">${d.diff > 0 ? "▲ +" : d.diff < 0 ? "▼ −" : "● "}${Math.abs(d.diff)}</span>` : "";
+    const marker = i === 0 ? `<span class="majority-label" style="left:${left}%">majority ${majority}</span>` : "";
+    return `<li><button type="button" class="bar" draggable="true" data-key="${esc(entry.key)}" aria-pressed="${selected.has(entry.key)}"
+      aria-label="${esc(entry.key)}: ${entry.count} of ${seats} seats">
+      <span class="bar-count">${entry.count}</span>
+      <span class="bar-body">
+        <span class="bar-name"><span>${esc(entry.key)}</span>${delta}</span>
+        <span class="track">${marker}<span class="fill" style="width:${(entry.count / seats) * 100}%;background:${colour}"></span><span class="majority-line" style="left:${left}%"></span></span>
+      </span></button></li>`;
+  });
+  // droppedOut: groups in the comparison election that won nothing now
+  if (compare) {
+    for (const [key, d] of compare.delta) {
+      if (d.now === 0 && d.before > 0 && showAll) {
+        items.push(`<li><div class="bar" aria-label="${esc(key)}: no seats now"><span class="bar-count">0</span><span class="bar-body"><span class="bar-name"><span>${esc(key)}</span><span class="delta down">▼ −${d.before}</span></span><span class="track"><span class="majority-line" style="left:${left}%"></span></span></span></div></li>`);
+      }
+    }
+  }
+  return items.join("");
+}
+
+export function coalitionHTML({ result, selected }) {
+  if (!selected.size) return "";
+  const chosen = result.entries.filter((e) => selected.has(e.key));
+  const total = chosen.reduce((n, e) => n + e.count, 0);
+  const short = result.majority - total;
+  const verdict = short <= 0
+    ? `<p class="verdict ok">Reaches a majority with ${total - result.majority} to spare (${result.majority} needed).</p>`
+    : `<p class="verdict">${short} short of a majority (${result.majority} of ${result.seats} needed).</p>`;
+  return `<div><span class="hint">Coalition</span><br><strong>${total}</strong> seats</div>
+    <div class="chips">${chosen.map((e) => chip(e.key)).join("")}</div>${verdict}
+    <button type="button" class="link" data-action="clear-coalition">Clear selection</button>`;
+}
+
+export function legendHTML(result, selected) {
+  const shown = result.entries.filter((e) => !selected.size || selected.has(e.key)).slice(0, 14);
+  return shown.map((e) => `<li><i style="background:${partyColour(e.key)}"></i>${esc(e.key)} <b>${e.count}</b></li>`).join("")
+    + `<li><i style="background:var(--neutral)"></i>No result joined</li>`;
+}
+
+export function changedHTML(compare, mode, years, successors = [], useSuccessors = true) {
+  if (!compare) return "";
+  const list = compare.changed;
+  const succ = mode === "group" && successors.length
+    ? `<label class="check"><input type="checkbox" data-action="successors"${useSuccessors ? " checked" : ""}> Count ${successors.map((x) => `${esc(x.from)} as ${esc(x.to)}`).join(" and ")} (successor)</label>
+       <span class="hint">${successors.map((x) => esc(x.reason)).join(" ")}</span>` : "";
+  const head = `${succ}<p><strong>${list.length} seats won by a different party</strong> between ${esc(Math.min(...years))} and ${esc(Math.max(...years))}</p>
+    <span class="hint">among ${compare.comparable} seats whose name appears once in both elections. Seat boundaries may differ, so this is a guide, not a count.</span>`;
+  if (!list.length) return head;
+  return head + `<ul>${list.slice(0, 120).map((c, i) => `<li><button type="button" data-changed="${i}">
+    <b>${esc(c.row.name)}</b> <span title="${esc(c.fromGroup)}">${chip(c.from)}</span> → <span title="${esc(c.toGroup)}">${chip(c.to)}</span></button></li>`).join("")}</ul>`;
+}
+
+export function seatRowsHTML(rows, mode, selectedCode, level) {
+  if (!rows.length) return `<li class="empty">No seats match.</li>`;
+  return rows.map((row) => {
+    const key = tallyKey(row, mode);
+    const flagged = Array.isArray(row.auditFlags) && row.auditFlags.length;
+    const sub = level === "state"
+      ? (row.parentName ? `${esc(row.parentName)} (${esc(row.parentCode)})` : "")
+      : esc(row.state || "");
+    return `<li><button type="button" class="seat-row" data-code="${esc(row.code)}" aria-current="${row.code === selectedCode}">
+      <span class="code">${esc(row.code)}</span>
+      <span class="name">${esc(row.name)}${flagged ? `<span class="flag-badge" title="Source data flagged" aria-label="Source data flagged">!</span>` : ""}
+        <span class="sub">${sub}</span></span>
+      <span class="maj">${chip(key)}<br>${row.majority != null ? fmt(row.majority) : row.uncontested ? "unopposed" : "—"}</span>
+    </button></li>`;
+  }).join("");
+}
+
+export function cardHTML(row, { mode, level, doc, prev, prevYear }) {
+  const key = tallyKey(row, mode);
+  const colour = partyColour(seatGroup(row));
+  const ink = inkOn(colour);
+  const cands = Array.isArray(row.candidates) ? [...row.candidates].sort((a, b) => (b.votes ?? -1) - (a.votes ?? -1)) : [];
+  const top = Math.max(1, ...cands.map((c) => c.votes || 0));
+  const winnerName = String(row.winnerCandidate || "").trim().toUpperCase();
+  const messages = auditMessages(row);
+  const notes = Array.isArray(row.correctionNotes) ? row.correctionNotes : [];
+  const parent = level === "state" && row.parentName ? ` · in parliamentary seat ${esc(row.parentName)} (${esc(row.parentCode)})` : "";
+  return `
+    <p class="sub">${esc(row.code)} · ${esc(row.state || doc.state || "")} · ${esc(doc.year)}${parent}</p>
+    <h2 id="cardTitle">${esc(row.name)}</h2>
+    <div class="winner" style="background:${colour};color:${ink}">
+      <small>${row.uncontested ? "Won unopposed" : "Winner"}</small>
+      <strong>${esc(row.winnerCandidate || "Not recorded")}</strong>
+      <small>${esc(seatParty(row))}${seatGroup(row) !== seatParty(row) ? " · " + esc(seatGroup(row)) : ""}</small>
+    </div>
+    <dl class="facts">
+      <div><dt>Majority</dt><dd>${fmt(row.majority)}</dd></div>
+      <div><dt>Turnout</dt><dd>${row.turnout != null ? pct(Number(row.turnout)) : "—"}</dd></div>
+      <div><dt>Valid votes</dt><dd>${fmt(row.validVotes)}</dd></div>
+      <div><dt>Electorate</dt><dd>${fmt(row.electorate)}</dd></div>
+    </dl>
+    ${cands.length ? `<h3 class="hint">Candidates</h3><ul class="cands">${cands.map((c) => {
+      const label = c.coalition || c.party || "—";
+      const share = candidateShare(c, row);
+      const isWinner = winnerName && String(c.name || "").trim().toUpperCase() === winnerName;
+      return `<li class="cand"><div class="row"><span class="who">${esc(c.name)}${isWinner ? '<span class="win">won</span>' : ""}</span>
+        <span>${c.votes != null ? fmt(c.votes, 0) : "—"}</span></div>
+        <div class="meta"><i class="swatch" style="background:${partyColour(label)}"></i>${esc(c.party || label)}${c.coalition && c.coalition !== c.party ? " · " + esc(c.coalition) : ""}${share != null ? ` · ${pct(share, 2)}` : ""}</div>
+        <div class="track"><div class="fill" style="width:${((c.votes || 0) / top) * 100}%;background:${partyColour(label)}"></div></div></li>`;
+    }).join("")}</ul>` : ""}
+    ${prev ? `<p class="samename">In ${esc(prevYear)}, a seat with the same name was won by <b>${esc(seatParty(prev))}</b> (${esc(prev._was || seatGroup(prev))})${prev.winnerCandidate ? ` (${esc(prev.winnerCandidate)})` : ""}. Boundaries may have changed, so treat this as a pointer.</p>` : ""}
+    ${messages.length ? `<div class="audit" role="note"><strong>Source-data audit</strong><ul>${messages.map((m) => `<li>${esc(m)}</li>`).join("")}</ul>
+      <p>Values are shown exactly as the source supplies them; nothing is silently corrected.</p></div>` : ""}
+    ${notes.length ? `<div class="correction" role="note"><strong>Documented correction</strong>${notes.map((n) => `<p>${esc(n.description || "")}</p>${
+      (n.sources || []).length ? `<ul>${n.sources.map((s) => `<li><a href="${esc(s.url)}" target="_blank" rel="noopener">${esc(s.label || s.url)}</a></li>`).join("")}</ul>` : ""}`).join("")}</div>` : ""}
+    <div class="card-actions">
+      <button type="button" class="btn primary" data-action="zoom">Show on map</button>
+      <button type="button" class="btn" data-action="copy">Copy link</button>
+    </div>`;
+}
+
+export function tooltipHTML(entry, mode) {
+  const row = entry.row;
+  if (!row) return `<b>${esc(entry.label)}</b><span>${esc(entry.code || "")}</span><span>No result joined to this shape</span>`;
+  return `<b>${esc(row.name)}</b><span>${esc(row.code)} · ${esc(tallyKey(row, mode))}</span>`
+    + `<span>${row.winnerCandidate ? esc(row.winnerCandidate) : ""}${row.majority != null ? " · majority " + fmt(row.majority) : ""}</span>`;
+}

@@ -1,0 +1,4525 @@
+{
+  "schemaVersion": 1,
+  "level": "state",
+  "state": "Sarawak",
+  "year": 2021,
+  "source": "Tindak Malaysia — HISTORICAL-ELECTION-RESULTS (via migrated history.json)",
+  "sourceFile": "history/sarawak.json",
+  "sourceUrl": null,
+  "rows": [
+    {
+      "code": "N. 01",
+      "name": "OPAR",
+      "state": "Sarawak",
+      "parentCode": "P.192",
+      "parentName": "MAS GADING",
+      "winner": "GPS - SUPP",
+      "group": "GPS",
+      "winnerCandidate": "BILLY ANAK SUJANG",
+      "winnerParty": "SUPP",
+      "majority": 1689,
+      "turnout": 69.59,
+      "electorate": 11436,
+      "validVotes": 7823,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "BILLY ANAK SUJANG",
+          "party": "SUPP",
+          "coalition": "GPS",
+          "votes": 3659,
+          "lostDeposit": false
+        },
+        {
+          "name": "RANUM ANAK MINA",
+          "party": "PSB",
+          "coalition": null,
+          "votes": 1970,
+          "lostDeposit": false
+        },
+        {
+          "name": "FREEDY ANAK MISID",
+          "party": "PBK",
+          "coalition": null,
+          "votes": 1487,
+          "lostDeposit": false
+        },
+        {
+          "name": "MENENG ANAK BIRIS",
+          "party": "PKR",
+          "coalition": "PH",
+          "votes": 327,
+          "lostDeposit": true
+        },
+        {
+          "name": "CIKGU SAINI ANAK KAKONG",
+          "party": "PBDSB",
+          "coalition": null,
+          "votes": 220,
+          "lostDeposit": true
+        },
+        {
+          "name": "BAYANG AK TERON",
+          "party": "SEDAR",
+          "coalition": null,
+          "votes": 160,
+          "lostDeposit": true
+        }
+      ],
+      "year": 2021,
+      "originalId": "P.192_N. 01",
+      "sourceSeat": "OPAR",
+      "relation": "Same 82-seat constituency layout",
+      "boundaryChanged": false,
+      "note": "",
+      "auditFlags": []
+    },
+    {
+      "code": "N. 02",
+      "name": "TASIK BIRU",
+      "state": "Sarawak",
+      "parentCode": "P.192",
+      "parentName": "MAS GADING",
+      "winner": "GPS - PDP",
+      "group": "GPS",
+      "winnerCandidate": "DATO HENRY HARRY JINEP",
+      "winnerParty": "PDP",
+      "majority": 4212,
+      "turnout": 64.14,
+      "electorate": 18715,
+      "validVotes": 11777,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "DATO HENRY HARRY JINEP",
+          "party": "PDP",
+          "coalition": "GPS",
+          "votes": 6325,
+          "lostDeposit": false
+        },
+        {
+          "name": "PAUL SHANON KENBELL BARIN",
+          "party": "PBK",
+          "coalition": null,
+          "votes": 2113,
+          "lostDeposit": false
+        },
+        {
+          "name": "DR TIKI ANAK LAFE",
+          "party": "PSB",
+          "coalition": null,
+          "votes": 1980,
+          "lostDeposit": false
+        },
+        {
+          "name": "GRANDA ANAK AING",
+          "party": "DAP",
+          "coalition": "PH",
+          "votes": 1359,
+          "lostDeposit": true
+        }
+      ],
+      "year": 2021,
+      "originalId": "P.192_N. 02",
+      "sourceSeat": "TASIK BIRU",
+      "relation": "Same 82-seat constituency layout",
+      "boundaryChanged": false,
+      "note": "",
+      "auditFlags": []
+    },
+    {
+      "code": "N. 03",
+      "name": "TANJONG DATU",
+      "state": "Sarawak",
+      "parentCode": "P.193",
+      "parentName": "SANTUBONG",
+      "winner": "GPS - PBB",
+      "group": "GPS",
+      "winnerCandidate": "AZIZUL ANNUAR BIN ADENAN",
+      "winnerParty": "PBB",
+      "majority": 4502,
+      "turnout": 61.29,
+      "electorate": 11384,
+      "validVotes": 6831,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "AZIZUL ANNUAR BIN ADENAN",
+          "party": "PBB",
+          "coalition": "GPS",
+          "votes": 5423,
+          "lostDeposit": false
+        },
+        {
+          "name": "JERY'IN BIN FAUZI",
+          "party": "PSB",
+          "coalition": null,
+          "votes": 921,
+          "lostDeposit": false
+        },
+        {
+          "name": "CIKGU TALIP",
+          "party": "Independent",
+          "coalition": null,
+          "votes": 261,
+          "lostDeposit": true
+        },
+        {
+          "name": "GOEM ANAK PIJAR",
+          "party": "PBK",
+          "coalition": null,
+          "votes": 226,
+          "lostDeposit": true
+        }
+      ],
+      "year": 2021,
+      "originalId": "P.193_N. 03",
+      "sourceSeat": "TANJONG DATU",
+      "relation": "Same 82-seat constituency layout",
+      "boundaryChanged": false,
+      "note": "",
+      "auditFlags": []
+    },
+    {
+      "code": "N. 04",
+      "name": "PANTAI DAMAI",
+      "state": "Sarawak",
+      "parentCode": "P.193",
+      "parentName": "SANTUBONG",
+      "winner": "GPS - PBB",
+      "group": "GPS",
+      "winnerCandidate": "DR ABDUL RAHMAN BIN JUNAIDI",
+      "winnerParty": "PBB",
+      "majority": 8381,
+      "turnout": 64.85,
+      "electorate": 20506,
+      "validVotes": 13017,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "DR ABDUL RAHMAN BIN JUNAIDI",
+          "party": "PBB",
+          "coalition": "GPS",
+          "votes": 10699,
+          "lostDeposit": false
+        },
+        {
+          "name": "MAHMUD BIN SABLI",
+          "party": "PSB",
+          "coalition": null,
+          "votes": 2318,
+          "lostDeposit": false
+        }
+      ],
+      "year": 2021,
+      "originalId": "P.193_N. 04",
+      "sourceSeat": "PANTAI DAMAI",
+      "relation": "Same 82-seat constituency layout",
+      "boundaryChanged": false,
+      "note": "",
+      "auditFlags": []
+    },
+    {
+      "code": "N. 05",
+      "name": "DEMAK LAUT",
+      "state": "Sarawak",
+      "parentCode": "P.193",
+      "parentName": "SANTUBONG",
+      "winner": "GPS - PBB",
+      "group": "GPS",
+      "winnerCandidate": "DR. HAZLAND B. ABG. HIPNI",
+      "winnerParty": "PBB",
+      "majority": 6399,
+      "turnout": 67.67,
+      "electorate": 14813,
+      "validVotes": 9759,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "DR. HAZLAND B. ABG. HIPNI",
+          "party": "PBB",
+          "coalition": "GPS",
+          "votes": 7636,
+          "lostDeposit": false
+        },
+        {
+          "name": "YATIKA BINTI JELANI",
+          "party": "PSB",
+          "coalition": null,
+          "votes": 1237,
+          "lostDeposit": false
+        },
+        {
+          "name": "KHAIRUL BIN AHMAT",
+          "party": "Independent",
+          "coalition": null,
+          "votes": 674,
+          "lostDeposit": true
+        },
+        {
+          "name": "JEN PELI",
+          "party": "AMANAH",
+          "coalition": "PH",
+          "votes": 212,
+          "lostDeposit": true
+        }
+      ],
+      "year": 2021,
+      "originalId": "P.193_N. 05",
+      "sourceSeat": "DEMAK LAUT",
+      "relation": "Same 82-seat constituency layout",
+      "boundaryChanged": false,
+      "note": "",
+      "auditFlags": []
+    },
+    {
+      "code": "N. 06",
+      "name": "TUPONG",
+      "state": "Sarawak",
+      "parentCode": "P.194",
+      "parentName": "PETRA JAYA",
+      "winner": "GPS - PBB",
+      "group": "GPS",
+      "winnerCandidate": "FAZZRUDIN BIN ABDUL RAHMAN",
+      "winnerParty": "PBB",
+      "majority": 11209,
+      "turnout": 57.57,
+      "electorate": 26004,
+      "validVotes": 14715,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "FAZZRUDIN BIN ABDUL RAHMAN",
+          "party": "PBB",
+          "coalition": "GPS",
+          "votes": 12544,
+          "lostDeposit": false
+        },
+        {
+          "name": "AHMAD NAZIB BIN JOHARI",
+          "party": "PKR",
+          "coalition": "PH",
+          "votes": 1335,
+          "lostDeposit": true
+        },
+        {
+          "name": "CHAN HAONG YEN",
+          "party": "PBK",
+          "coalition": null,
+          "votes": 836,
+          "lostDeposit": true
+        }
+      ],
+      "year": 2021,
+      "originalId": "P.194_N. 06",
+      "sourceSeat": "TUPONG",
+      "relation": "Same 82-seat constituency layout",
+      "boundaryChanged": false,
+      "note": "",
+      "auditFlags": []
+    },
+    {
+      "code": "N. 07",
+      "name": "SAMARIANG",
+      "state": "Sarawak",
+      "parentCode": "P.194",
+      "parentName": "PETRA JAYA",
+      "winner": "GPS - PBB",
+      "group": "GPS",
+      "winnerCandidate": "SHARIFAH HASIDAH BT SAYEED AMAN GHAZALI",
+      "winnerParty": "PBB",
+      "majority": 10283,
+      "turnout": 61.71,
+      "electorate": 21363,
+      "validVotes": 12960,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "SHARIFAH HASIDAH BT SAYEED AMAN GHAZALI",
+          "party": "PBB",
+          "coalition": "GPS",
+          "votes": 11354,
+          "lostDeposit": false
+        },
+        {
+          "name": "ABANG HALIL",
+          "party": "AMANAH",
+          "coalition": "PH",
+          "votes": 1071,
+          "lostDeposit": true
+        },
+        {
+          "name": "OTHMAN BIN ABDILLAH",
+          "party": "SEDAR",
+          "coalition": null,
+          "votes": 535,
+          "lostDeposit": true
+        }
+      ],
+      "year": 2021,
+      "originalId": "P.194_N. 07",
+      "sourceSeat": "SAMARIANG",
+      "relation": "Same 82-seat constituency layout",
+      "boundaryChanged": false,
+      "note": "",
+      "auditFlags": []
+    },
+    {
+      "code": "N. 08",
+      "name": "SATOK",
+      "state": "Sarawak",
+      "parentCode": "P.194",
+      "parentName": "PETRA JAYA",
+      "winner": "GPS - PBB",
+      "group": "GPS",
+      "winnerCandidate": "IBRAHIM BAKI",
+      "winnerParty": "PBB",
+      "majority": 6033,
+      "turnout": 59.29,
+      "electorate": 14314,
+      "validVotes": 8364,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "IBRAHIM BAKI",
+          "party": "PBB",
+          "coalition": "GPS",
+          "votes": 6991,
+          "lostDeposit": false
+        },
+        {
+          "name": "DR HAJI IRWAN",
+          "party": "PKR",
+          "coalition": "PH",
+          "votes": 958,
+          "lostDeposit": true
+        },
+        {
+          "name": "AWANG BADELE",
+          "party": "PBK",
+          "coalition": null,
+          "votes": 415,
+          "lostDeposit": true
+        }
+      ],
+      "year": 2021,
+      "originalId": "P.194_N. 08",
+      "sourceSeat": "SATOK",
+      "relation": "Same 82-seat constituency layout",
+      "boundaryChanged": false,
+      "note": "",
+      "auditFlags": []
+    },
+    {
+      "code": "N. 09",
+      "name": "PADUNGAN",
+      "state": "Sarawak",
+      "parentCode": "P.195",
+      "parentName": "BANDAR KUCHING",
+      "winner": "PH - DAP",
+      "group": "PH",
+      "winnerCandidate": "CHONG CHIENG JEN",
+      "winnerParty": "DAP",
+      "majority": 1198,
+      "turnout": 44.76,
+      "electorate": 20949,
+      "validVotes": 9297,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "CHONG CHIENG JEN",
+          "party": "DAP",
+          "coalition": "PH",
+          "votes": 4686,
+          "lostDeposit": false
+        },
+        {
+          "name": "WEE HONG SENG",
+          "party": "SUPP",
+          "coalition": "GPS",
+          "votes": 3488,
+          "lostDeposit": false
+        },
+        {
+          "name": "RAYMOND THONG EE YU",
+          "party": "PBK",
+          "coalition": null,
+          "votes": 930,
+          "lostDeposit": true
+        },
+        {
+          "name": "LINA SOO",
+          "party": "ASPIRASI",
+          "coalition": null,
+          "votes": 193,
+          "lostDeposit": true
+        }
+      ],
+      "year": 2021,
+      "originalId": "P.195_N. 09",
+      "sourceSeat": "PADUNGAN",
+      "relation": "Same 82-seat constituency layout",
+      "boundaryChanged": false,
+      "note": "",
+      "auditFlags": []
+    },
+    {
+      "code": "N. 10",
+      "name": "PENDING",
+      "state": "Sarawak",
+      "parentCode": "P.195",
+      "parentName": "BANDAR KUCHING",
+      "winner": "PH - DAP",
+      "group": "PH",
+      "winnerCandidate": "VIOLET YONG WUI WUI",
+      "winnerParty": "DAP",
+      "majority": 540,
+      "turnout": 43.76,
+      "electorate": 29747,
+      "validVotes": 12876,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "VIOLET YONG WUI WUI",
+          "party": "DAP",
+          "coalition": "PH",
+          "votes": 5188,
+          "lostDeposit": false
+        },
+        {
+          "name": "MILTON FOO TIANG WEE",
+          "party": "SUPP",
+          "coalition": "GPS",
+          "votes": 4648,
+          "lostDeposit": false
+        },
+        {
+          "name": "TAN KAY HOK",
+          "party": "PSB",
+          "coalition": null,
+          "votes": 1858,
+          "lostDeposit": false
+        },
+        {
+          "name": "TEO KUANG KIM",
+          "party": "PBK",
+          "coalition": null,
+          "votes": 978,
+          "lostDeposit": true
+        },
+        {
+          "name": "CHAN CHEE HIONG",
+          "party": "ASPIRASI",
+          "coalition": null,
+          "votes": 204,
+          "lostDeposit": true
+        }
+      ],
+      "year": 2021,
+      "originalId": "P.195_N. 10",
+      "sourceSeat": "PENDING",
+      "relation": "Same 82-seat constituency layout",
+      "boundaryChanged": false,
+      "note": "",
+      "auditFlags": []
+    },
+    {
+      "code": "N. 11",
+      "name": "BATU LINTANG",
+      "state": "Sarawak",
+      "parentCode": "P.195",
+      "parentName": "BANDAR KUCHING",
+      "winner": "PSB",
+      "group": "PSB",
+      "winnerCandidate": "SEE CHEE HOW",
+      "winnerParty": "PSB",
+      "majority": 93,
+      "turnout": 42.08,
+      "electorate": 29694,
+      "validVotes": 12327,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "SEE CHEE HOW",
+          "party": "PSB",
+          "coalition": null,
+          "votes": 4420,
+          "lostDeposit": false
+        },
+        {
+          "name": "SIH HUA TONG",
+          "party": "SUPP",
+          "coalition": "GPS",
+          "votes": 4327,
+          "lostDeposit": false
+        },
+        {
+          "name": "CHERISHE NG PHUAY HUI",
+          "party": "PKR",
+          "coalition": "PH",
+          "votes": 1823,
+          "lostDeposit": false
+        },
+        {
+          "name": "VOON LEE SHAN",
+          "party": "PBK",
+          "coalition": null,
+          "votes": 1570,
+          "lostDeposit": false
+        },
+        {
+          "name": "LEONG SHAOW TUNG",
+          "party": "ASPIRASI",
+          "coalition": null,
+          "votes": 187,
+          "lostDeposit": true
+        }
+      ],
+      "year": 2021,
+      "originalId": "P.195_N. 11",
+      "sourceSeat": "BATU LINTANG",
+      "relation": "Same 82-seat constituency layout",
+      "boundaryChanged": false,
+      "note": "",
+      "auditFlags": []
+    },
+    {
+      "code": "N. 12",
+      "name": "KOTA SENTOSA",
+      "state": "Sarawak",
+      "parentCode": "P.196",
+      "parentName": "STAMPIN",
+      "winner": "GPS - SUPP",
+      "group": "GPS",
+      "winnerCandidate": "YAP YAU SIN",
+      "winnerParty": "SUPP",
+      "majority": 1683,
+      "turnout": 48.25,
+      "electorate": 28392,
+      "validVotes": 13487,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "YAP YAU SIN",
+          "party": "SUPP",
+          "coalition": "GPS",
+          "votes": 5806,
+          "lostDeposit": false
+        },
+        {
+          "name": "MICHAEL KONG FENG NIAN",
+          "party": "DAP",
+          "coalition": "PH",
+          "votes": 4123,
+          "lostDeposit": false
+        },
+        {
+          "name": "LAU PANG HENG",
+          "party": "PSB",
+          "coalition": null,
+          "votes": 2328,
+          "lostDeposit": false
+        },
+        {
+          "name": "LUE CHENG HING",
+          "party": "PBK",
+          "coalition": null,
+          "votes": 1015,
+          "lostDeposit": true
+        },
+        {
+          "name": "TAN KOK CHIANG",
+          "party": "ASPIRASI",
+          "coalition": null,
+          "votes": 215,
+          "lostDeposit": true
+        }
+      ],
+      "year": 2021,
+      "originalId": "P.196_N. 12",
+      "sourceSeat": "KOTA SENTOSA",
+      "relation": "Same 82-seat constituency layout",
+      "boundaryChanged": false,
+      "note": "",
+      "auditFlags": []
+    },
+    {
+      "code": "N. 13",
+      "name": "BATU KITANG",
+      "state": "Sarawak",
+      "parentCode": "P.196",
+      "parentName": "STAMPIN",
+      "winner": "GPS - SUPP",
+      "group": "GPS",
+      "winnerCandidate": "LO KHERE CHIANG",
+      "winnerParty": "SUPP",
+      "majority": 4163,
+      "turnout": 53.29,
+      "electorate": 20820,
+      "validVotes": 10938,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "LO KHERE CHIANG",
+          "party": "SUPP",
+          "coalition": "GPS",
+          "votes": 6307,
+          "lostDeposit": false
+        },
+        {
+          "name": "ABDUL AZIZ ISA",
+          "party": "DAP",
+          "coalition": "PH",
+          "votes": 2144,
+          "lostDeposit": false
+        },
+        {
+          "name": "LIU THIAN LEONG",
+          "party": "PSB",
+          "coalition": null,
+          "votes": 1812,
+          "lostDeposit": false
+        },
+        {
+          "name": "WONG TUN TECK",
+          "party": "PBK",
+          "coalition": null,
+          "votes": 675,
+          "lostDeposit": true
+        }
+      ],
+      "year": 2021,
+      "originalId": "P.196_N. 13",
+      "sourceSeat": "BATU KITANG",
+      "relation": "Same 82-seat constituency layout",
+      "boundaryChanged": false,
+      "note": "",
+      "auditFlags": []
+    },
+    {
+      "code": "N. 14",
+      "name": "BATU KAWAH",
+      "state": "Sarawak",
+      "parentCode": "P.196",
+      "parentName": "STAMPIN",
+      "winner": "GPS - SUPP",
+      "group": "GPS",
+      "winnerCandidate": "DR. SIM KUI HIAN",
+      "winnerParty": "SUPP",
+      "majority": 5393,
+      "turnout": 54.63,
+      "electorate": 20681,
+      "validVotes": 11150,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "DR. SIM KUI HIAN",
+          "party": "SUPP",
+          "coalition": "GPS",
+          "votes": 7827,
+          "lostDeposit": false
+        },
+        {
+          "name": "KELVIN YII LEE WUEN",
+          "party": "DAP",
+          "coalition": "PH",
+          "votes": 2434,
+          "lostDeposit": false
+        },
+        {
+          "name": "CHAI KUEH KHUN",
+          "party": "PBK",
+          "coalition": null,
+          "votes": 756,
+          "lostDeposit": true
+        },
+        {
+          "name": "FONG PAU TECK",
+          "party": "ASPIRASI",
+          "coalition": null,
+          "votes": 133,
+          "lostDeposit": true
+        }
+      ],
+      "year": 2021,
+      "originalId": "P.196_N. 14",
+      "sourceSeat": "BATU KAWAH",
+      "relation": "Same 82-seat constituency layout",
+      "boundaryChanged": false,
+      "note": "",
+      "auditFlags": []
+    },
+    {
+      "code": "N. 15",
+      "name": "ASAJAYA",
+      "state": "Sarawak",
+      "parentCode": "P.197",
+      "parentName": "KOTA SAMARAHAN",
+      "winner": "GPS - PBB",
+      "group": "GPS",
+      "winnerCandidate": "ABD KARIM RAHMAN HAMZAH",
+      "winnerParty": "PBB",
+      "majority": 4531,
+      "turnout": 75.28,
+      "electorate": 12349,
+      "validVotes": 9109,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "ABD KARIM RAHMAN HAMZAH",
+          "party": "PBB",
+          "coalition": "GPS",
+          "votes": 6380,
+          "lostDeposit": false
+        },
+        {
+          "name": "ISHAK BIN BUJI",
+          "party": "PSB",
+          "coalition": null,
+          "votes": 1849,
+          "lostDeposit": false
+        },
+        {
+          "name": "MAHMUD BIN EPAH",
+          "party": "PKR",
+          "coalition": "PH",
+          "votes": 721,
+          "lostDeposit": true
+        },
+        {
+          "name": "MOHAMAD HAMDEEN BIN SAHARUDDIN",
+          "party": "PBK",
+          "coalition": null,
+          "votes": 159,
+          "lostDeposit": true
+        }
+      ],
+      "year": 2021,
+      "originalId": "P.197_N. 15",
+      "sourceSeat": "ASAJAYA",
+      "relation": "Same 82-seat constituency layout",
+      "boundaryChanged": false,
+      "note": "",
+      "auditFlags": []
+    },
+    {
+      "code": "N. 16",
+      "name": "MUARA TUANG",
+      "state": "Sarawak",
+      "parentCode": "P.197",
+      "parentName": "KOTA SAMARAHAN",
+      "winner": "GPS - PBB",
+      "group": "GPS",
+      "winnerCandidate": "DATO' IDRIS BUANG",
+      "winnerParty": "PBB",
+      "majority": 6237,
+      "turnout": 72.94,
+      "electorate": 18644,
+      "validVotes": 13257,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "DATO' IDRIS BUANG",
+          "party": "PBB",
+          "coalition": "GPS",
+          "votes": 8435,
+          "lostDeposit": false
+        },
+        {
+          "name": "ISMAWI BIN MUHAMMAD",
+          "party": "Independent",
+          "coalition": null,
+          "votes": 2198,
+          "lostDeposit": false
+        },
+        {
+          "name": "YAKUP BIN KHALID",
+          "party": "PSB",
+          "coalition": null,
+          "votes": 1838,
+          "lostDeposit": false
+        },
+        {
+          "name": "HIPNI BIN SULAIMAN",
+          "party": "SEDAR",
+          "coalition": null,
+          "votes": 357,
+          "lostDeposit": true
+        },
+        {
+          "name": "HJ. DAUD EALI",
+          "party": "AMANAH",
+          "coalition": "PH",
+          "votes": 239,
+          "lostDeposit": true
+        },
+        {
+          "name": "SIGANDAM BIN SULAIMAN",
+          "party": "PBK",
+          "coalition": null,
+          "votes": 190,
+          "lostDeposit": true
+        }
+      ],
+      "year": 2021,
+      "originalId": "P.197_N. 16",
+      "sourceSeat": "MUARA TUANG",
+      "relation": "Same 82-seat constituency layout",
+      "boundaryChanged": false,
+      "note": "",
+      "auditFlags": []
+    },
+    {
+      "code": "N. 17",
+      "name": "STAKAN",
+      "state": "Sarawak",
+      "parentCode": "P.197",
+      "parentName": "KOTA SAMARAHAN",
+      "winner": "GPS - PBB",
+      "group": "GPS",
+      "winnerCandidate": "HAMZAH BIN BRAHIM",
+      "winnerParty": "PBB",
+      "majority": 5807,
+      "turnout": 65.15,
+      "electorate": 16992,
+      "validVotes": 10840,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "HAMZAH BIN BRAHIM",
+          "party": "PBB",
+          "coalition": "GPS",
+          "votes": 7854,
+          "lostDeposit": false
+        },
+        {
+          "name": "GEORGE YOUNG SI RICORD JUNIOR",
+          "party": "PSB",
+          "coalition": null,
+          "votes": 2047,
+          "lostDeposit": false
+        },
+        {
+          "name": "LESLIE TING XIANG ZHI",
+          "party": "DAP",
+          "coalition": "PH",
+          "votes": 524,
+          "lostDeposit": true
+        },
+        {
+          "name": "ATET ANAK DEGO",
+          "party": "PBK",
+          "coalition": null,
+          "votes": 415,
+          "lostDeposit": true
+        }
+      ],
+      "year": 2021,
+      "originalId": "P.197_N. 17",
+      "sourceSeat": "STAKAN",
+      "relation": "Same 82-seat constituency layout",
+      "boundaryChanged": false,
+      "note": "",
+      "auditFlags": []
+    },
+    {
+      "code": "N. 18",
+      "name": "SEREMBU",
+      "state": "Sarawak",
+      "parentCode": "P.198",
+      "parentName": "PUNCAK BORNEO",
+      "winner": "GPS - PBB",
+      "group": "GPS",
+      "winnerCandidate": "MIRO ANAK SIMUH",
+      "winnerParty": "PBB",
+      "majority": 1650,
+      "turnout": 72.76,
+      "electorate": 9834,
+      "validVotes": 7052,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "MIRO ANAK SIMUH",
+          "party": "PBB",
+          "coalition": "GPS",
+          "votes": 4068,
+          "lostDeposit": false
+        },
+        {
+          "name": "IANA ANAK AKAM",
+          "party": "PSB",
+          "coalition": null,
+          "votes": 2418,
+          "lostDeposit": false
+        },
+        {
+          "name": "JECKY ANAK MISIENG",
+          "party": "PBK",
+          "coalition": null,
+          "votes": 257,
+          "lostDeposit": true
+        },
+        {
+          "name": "MICHAEL SAWENG",
+          "party": "PKR",
+          "coalition": "PH",
+          "votes": 217,
+          "lostDeposit": true
+        },
+        {
+          "name": "BULN RIBOS",
+          "party": "ASPIRASI",
+          "coalition": null,
+          "votes": 92,
+          "lostDeposit": true
+        }
+      ],
+      "year": 2021,
+      "originalId": "P.198_N. 18",
+      "sourceSeat": "SEREMBU",
+      "relation": "Same 82-seat constituency layout",
+      "boundaryChanged": false,
+      "note": "",
+      "auditFlags": []
+    },
+    {
+      "code": "N. 19",
+      "name": "MAMBONG",
+      "state": "Sarawak",
+      "parentCode": "P.198",
+      "parentName": "PUNCAK BORNEO",
+      "winner": "GPS - PBB",
+      "group": "GPS",
+      "winnerCandidate": "JERIP ANAK SUSIL",
+      "winnerParty": "PBB",
+      "majority": 3071,
+      "turnout": 59.45,
+      "electorate": 19315,
+      "validVotes": 11278,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "JERIP ANAK SUSIL",
+          "party": "PBB",
+          "coalition": "GPS",
+          "votes": 5865,
+          "lostDeposit": false
+        },
+        {
+          "name": "SANJAN ANAK DAIK",
+          "party": "PSB",
+          "coalition": null,
+          "votes": 2794,
+          "lostDeposit": false
+        },
+        {
+          "name": "CHANG HON HIUNG",
+          "party": "DAP",
+          "coalition": "PH",
+          "votes": 1517,
+          "lostDeposit": false
+        },
+        {
+          "name": "JOSHUA ROMAN",
+          "party": "PBK",
+          "coalition": null,
+          "votes": 958,
+          "lostDeposit": true
+        },
+        {
+          "name": "CHONG SIEW HUNG",
+          "party": "ASPIRASI",
+          "coalition": null,
+          "votes": 144,
+          "lostDeposit": true
+        }
+      ],
+      "year": 2021,
+      "originalId": "P.198_N. 19",
+      "sourceSeat": "MAMBONG",
+      "relation": "Same 82-seat constituency layout",
+      "boundaryChanged": false,
+      "note": "",
+      "auditFlags": []
+    },
+    {
+      "code": "N. 20",
+      "name": "TARAT",
+      "state": "Sarawak",
+      "parentCode": "P.198",
+      "parentName": "PUNCAK BORNEO",
+      "winner": "GPS - PBB",
+      "group": "GPS",
+      "winnerCandidate": "ROLAND SAGAH",
+      "winnerParty": "PBB",
+      "majority": 5008,
+      "turnout": 62.67,
+      "electorate": 17717,
+      "validVotes": 10788,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "ROLAND SAGAH",
+          "party": "PBB",
+          "coalition": "GPS",
+          "votes": 6500,
+          "lostDeposit": false
+        },
+        {
+          "name": "DADI @ TIAP ANAK JUUL",
+          "party": "PSB",
+          "coalition": null,
+          "votes": 1492,
+          "lostDeposit": false
+        },
+        {
+          "name": "CHRISTO ANAK MICHAEL",
+          "party": "PKR",
+          "coalition": "PH",
+          "votes": 1445,
+          "lostDeposit": false
+        },
+        {
+          "name": "EDISON JAMANG",
+          "party": "PBK",
+          "coalition": null,
+          "votes": 1182,
+          "lostDeposit": true
+        },
+        {
+          "name": "BAI @ UDIN ANAK DUNGAK",
+          "party": "Independent",
+          "coalition": null,
+          "votes": 169,
+          "lostDeposit": true
+        }
+      ],
+      "year": 2021,
+      "originalId": "P.198_N. 20",
+      "sourceSeat": "TARAT",
+      "relation": "Same 82-seat constituency layout",
+      "boundaryChanged": false,
+      "note": "",
+      "auditFlags": []
+    },
+    {
+      "code": "N. 21",
+      "name": "TEBEDU",
+      "state": "Sarawak",
+      "parentCode": "P.199",
+      "parentName": "SERIAN",
+      "winner": "GPS - PBB",
+      "group": "GPS",
+      "winnerCandidate": "DR. SIMON SINANG @ SINANG ANAK BADA",
+      "winnerParty": "PBB",
+      "majority": 3273,
+      "turnout": 69.46,
+      "electorate": 12040,
+      "validVotes": 8221,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "DR. SIMON SINANG @ SINANG ANAK BADA",
+          "party": "PBB",
+          "coalition": "GPS",
+          "votes": 5082,
+          "lostDeposit": false
+        },
+        {
+          "name": "CHEYNE KAMBENG @ RAYMOND ACHEN",
+          "party": "PSB",
+          "coalition": null,
+          "votes": 1809,
+          "lostDeposit": false
+        },
+        {
+          "name": "JONATHAN LANTIK OK",
+          "party": "PBK",
+          "coalition": null,
+          "votes": 614,
+          "lostDeposit": true
+        },
+        {
+          "name": "SENIOR ANAK WILLIAM RADE",
+          "party": "PKR",
+          "coalition": "PH",
+          "votes": 610,
+          "lostDeposit": true
+        },
+        {
+          "name": "ROLAND ANAK BANGU",
+          "party": "Independent",
+          "coalition": null,
+          "votes": 106,
+          "lostDeposit": true
+        }
+      ],
+      "year": 2021,
+      "originalId": "P.199_N. 21",
+      "sourceSeat": "TEBEDU",
+      "relation": "Same 82-seat constituency layout",
+      "boundaryChanged": false,
+      "note": "",
+      "auditFlags": []
+    },
+    {
+      "code": "N. 22",
+      "name": "KEDUP",
+      "state": "Sarawak",
+      "parentCode": "P.199",
+      "parentName": "SERIAN",
+      "winner": "GPS - PBB",
+      "group": "GPS",
+      "winnerCandidate": "MARTIN BEN",
+      "winnerParty": "PBB",
+      "majority": 3566,
+      "turnout": 74.3,
+      "electorate": 11202,
+      "validVotes": 8175,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "MARTIN BEN",
+          "party": "PBB",
+          "coalition": "GPS",
+          "votes": 5178,
+          "lostDeposit": false
+        },
+        {
+          "name": "DOMINIC DADO ANAK SAGIN",
+          "party": "PSB",
+          "coalition": null,
+          "votes": 1612,
+          "lostDeposit": false
+        },
+        {
+          "name": "DR. STEPHEN MORGAN SUNGAN",
+          "party": "PBK",
+          "coalition": null,
+          "votes": 745,
+          "lostDeposit": true
+        },
+        {
+          "name": "LEARRY ANAK JABUL",
+          "party": "DAP",
+          "coalition": "PH",
+          "votes": 640,
+          "lostDeposit": true
+        }
+      ],
+      "year": 2021,
+      "originalId": "P.199_N. 22",
+      "sourceSeat": "KEDUP",
+      "relation": "Same 82-seat constituency layout",
+      "boundaryChanged": false,
+      "note": "",
+      "auditFlags": []
+    },
+    {
+      "code": "N. 23",
+      "name": "BUKIT SEMUJA",
+      "state": "Sarawak",
+      "parentCode": "P.199",
+      "parentName": "SERIAN",
+      "winner": "GPS - PBB",
+      "group": "GPS",
+      "winnerCandidate": "JOHN ANAK ILUS",
+      "winnerParty": "PBB",
+      "majority": 4705,
+      "turnout": 59.91,
+      "electorate": 14893,
+      "validVotes": 8725,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "JOHN ANAK ILUS",
+          "party": "PBB",
+          "coalition": "GPS",
+          "votes": 6113,
+          "lostDeposit": false
+        },
+        {
+          "name": "ELSIY A/K TINGANG",
+          "party": "PSB",
+          "coalition": null,
+          "votes": 1408,
+          "lostDeposit": false
+        },
+        {
+          "name": "BROLIN NICHOLSION",
+          "party": "DAP",
+          "coalition": "PH",
+          "votes": 777,
+          "lostDeposit": true
+        },
+        {
+          "name": "EDWARD ANDREW LUWAK",
+          "party": "PBK",
+          "coalition": null,
+          "votes": 427,
+          "lostDeposit": true
+        }
+      ],
+      "year": 2021,
+      "originalId": "P.199_N. 23",
+      "sourceSeat": "BUKIT SEMUJA",
+      "relation": "Same 82-seat constituency layout",
+      "boundaryChanged": false,
+      "note": "",
+      "auditFlags": []
+    },
+    {
+      "code": "N. 24",
+      "name": "SADONG JAYA",
+      "state": "Sarawak",
+      "parentCode": "P.200",
+      "parentName": "BATANG SADONG",
+      "winner": "GPS - PBB",
+      "group": "GPS",
+      "winnerCandidate": "IR. AIDEL BIN LARIWOO",
+      "winnerParty": "PBB",
+      "majority": 3877,
+      "turnout": 69.27,
+      "electorate": 7653,
+      "validVotes": 5223,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "IR. AIDEL BIN LARIWOO",
+          "party": "PBB",
+          "coalition": "GPS",
+          "votes": 4333,
+          "lostDeposit": false
+        },
+        {
+          "name": "NUR KHAIRUNISA BINTI ABDULLAH",
+          "party": "PSB",
+          "coalition": null,
+          "votes": 456,
+          "lostDeposit": true
+        },
+        {
+          "name": "CIKGU PIEE",
+          "party": "PKR",
+          "coalition": "PH",
+          "votes": 319,
+          "lostDeposit": true
+        },
+        {
+          "name": "JOLHI HAJI BEE",
+          "party": "PBK",
+          "coalition": null,
+          "votes": 115,
+          "lostDeposit": true
+        }
+      ],
+      "year": 2021,
+      "originalId": "P.200_N. 24",
+      "sourceSeat": "SADONG JAYA",
+      "relation": "Same 82-seat constituency layout",
+      "boundaryChanged": false,
+      "note": "",
+      "auditFlags": []
+    },
+    {
+      "code": "N. 25",
+      "name": "SIMUNJAN",
+      "state": "Sarawak",
+      "parentCode": "P.200",
+      "parentName": "BATANG SADONG",
+      "winner": "GPS - PBB",
+      "group": "GPS",
+      "winnerCandidate": "AWLA BIN DRIS",
+      "winnerParty": "PBB",
+      "majority": 3351,
+      "turnout": 72.09,
+      "electorate": 8299,
+      "validVotes": 5856,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "AWLA BIN DRIS",
+          "party": "PBB",
+          "coalition": "GPS",
+          "votes": 4276,
+          "lostDeposit": false
+        },
+        {
+          "name": "RAILY @ RELI BIN ALI",
+          "party": "PSB",
+          "coalition": null,
+          "votes": 925,
+          "lostDeposit": false
+        },
+        {
+          "name": "HAPENI BIN FADIL",
+          "party": "PKR",
+          "coalition": "PH",
+          "votes": 518,
+          "lostDeposit": true
+        },
+        {
+          "name": "SAHARUDDIN BIN ABDULLAH",
+          "party": "PBK",
+          "coalition": null,
+          "votes": 137,
+          "lostDeposit": true
+        }
+      ],
+      "year": 2021,
+      "originalId": "P.200_N. 25",
+      "sourceSeat": "SIMUNJAN",
+      "relation": "Same 82-seat constituency layout",
+      "boundaryChanged": false,
+      "note": "",
+      "auditFlags": []
+    },
+    {
+      "code": "N. 26",
+      "name": "GEDONG",
+      "state": "Sarawak",
+      "parentCode": "P.200",
+      "parentName": "BATANG SADONG",
+      "winner": "GPS - PBB",
+      "group": "GPS",
+      "winnerCandidate": "DATUK PATINGGI TAN SRI ABG ABD RAHMAN ZOHARI",
+      "winnerParty": "PBB",
+      "majority": 3607,
+      "turnout": 74.15,
+      "electorate": 7208,
+      "validVotes": 5264,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "DATUK PATINGGI TAN SRI ABG ABD RAHMAN ZOHARI",
+          "party": "PBB",
+          "coalition": "GPS",
+          "votes": 4310,
+          "lostDeposit": false
+        },
+        {
+          "name": "MOHAMAD SOFIAN FARIZ BIN SHARBINI",
+          "party": "PSB",
+          "coalition": null,
+          "votes": 703,
+          "lostDeposit": false
+        },
+        {
+          "name": "TOMSON ANGO",
+          "party": "PBK",
+          "coalition": null,
+          "votes": 157,
+          "lostDeposit": true
+        },
+        {
+          "name": "CIKGU KAMAL",
+          "party": "AMANAH",
+          "coalition": "PH",
+          "votes": 94,
+          "lostDeposit": true
+        }
+      ],
+      "year": 2021,
+      "originalId": "P.200_N. 26",
+      "sourceSeat": "GEDONG",
+      "relation": "Same 82-seat constituency layout",
+      "boundaryChanged": false,
+      "note": "",
+      "auditFlags": []
+    },
+    {
+      "code": "N. 27",
+      "name": "SEBUYAU",
+      "state": "Sarawak",
+      "parentCode": "P.201",
+      "parentName": "BATANG LUPAR",
+      "winner": "GPS - PBB",
+      "group": "GPS",
+      "winnerCandidate": "DATUK JULAIHI NARAWI",
+      "winnerParty": "PBB",
+      "majority": 4134,
+      "turnout": 68.2,
+      "electorate": 9367,
+      "validVotes": 6226,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "DATUK JULAIHI NARAWI",
+          "party": "PBB",
+          "coalition": "GPS",
+          "votes": 4937,
+          "lostDeposit": false
+        },
+        {
+          "name": "WEL @ MAXWEL ANAK ROJIS",
+          "party": "AMANAH",
+          "coalition": "PH",
+          "votes": 803,
+          "lostDeposit": false
+        },
+        {
+          "name": "WAN CHEE BIN WAN MAHJA",
+          "party": "PBK",
+          "coalition": null,
+          "votes": 486,
+          "lostDeposit": true
+        }
+      ],
+      "year": 2021,
+      "originalId": "P.201_N. 27",
+      "sourceSeat": "SEBUYAU",
+      "relation": "Same 82-seat constituency layout",
+      "boundaryChanged": false,
+      "note": "",
+      "auditFlags": []
+    },
+    {
+      "code": "N. 28",
+      "name": "LINGGA",
+      "state": "Sarawak",
+      "parentCode": "P.201",
+      "parentName": "BATANG LUPAR",
+      "winner": "GPS - PBB",
+      "group": "GPS",
+      "winnerCandidate": "DAYANG NOORAZAH BTE AWANG SOHOR",
+      "winnerParty": "PBB",
+      "majority": 2273,
+      "turnout": 68.07,
+      "electorate": 9578,
+      "validVotes": 6368,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "DAYANG NOORAZAH BTE AWANG SOHOR",
+          "party": "PBB",
+          "coalition": "GPS",
+          "votes": 3700,
+          "lostDeposit": false
+        },
+        {
+          "name": "DATO WAN",
+          "party": "PSB",
+          "coalition": null,
+          "votes": 1427,
+          "lostDeposit": false
+        },
+        {
+          "name": "MOHD SEPIAN BIN ABANG DAUD",
+          "party": "Independent",
+          "coalition": null,
+          "votes": 880,
+          "lostDeposit": false
+        },
+        {
+          "name": "BAHA ANAK IMAM",
+          "party": "PBK",
+          "coalition": null,
+          "votes": 139,
+          "lostDeposit": true
+        },
+        {
+          "name": "ABG KASSIM ABG BUJANG",
+          "party": "PKR",
+          "coalition": "PH",
+          "votes": 130,
+          "lostDeposit": true
+        },
+        {
+          "name": "ABANG AHMAD BIN ABANG SUNI",
+          "party": "SEDAR",
+          "coalition": null,
+          "votes": 92,
+          "lostDeposit": true
+        }
+      ],
+      "year": 2021,
+      "originalId": "P.201_N. 28",
+      "sourceSeat": "LINGGA",
+      "relation": "Same 82-seat constituency layout",
+      "boundaryChanged": false,
+      "note": "",
+      "auditFlags": []
+    },
+    {
+      "code": "N. 29",
+      "name": "BETING MARO",
+      "state": "Sarawak",
+      "parentCode": "P.201",
+      "parentName": "BATANG LUPAR",
+      "winner": "GPS - PBB",
+      "group": "GPS",
+      "winnerCandidate": "RAZAILI BIN HAJI GAPOR",
+      "winnerParty": "PBB",
+      "majority": 1711,
+      "turnout": 67.75,
+      "electorate": 11094,
+      "validVotes": 7302,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "RAZAILI BIN HAJI GAPOR",
+          "party": "PBB",
+          "coalition": "GPS",
+          "votes": 3769,
+          "lostDeposit": false
+        },
+        {
+          "name": "ARIF PAIJO",
+          "party": "PAS",
+          "coalition": "PN",
+          "votes": 2058,
+          "lostDeposit": false
+        },
+        {
+          "name": "ABANG ZULKIFLI ABANG ENGKEH",
+          "party": "PKR",
+          "coalition": "PH",
+          "votes": 765,
+          "lostDeposit": true
+        },
+        {
+          "name": "SAFIUDIN BIN MATSAH",
+          "party": "Independent",
+          "coalition": null,
+          "votes": 636,
+          "lostDeposit": true
+        },
+        {
+          "name": "JACKY CHIEW SU CHEE",
+          "party": "PBK",
+          "coalition": null,
+          "votes": 74,
+          "lostDeposit": true
+        }
+      ],
+      "year": 2021,
+      "originalId": "P.201_N. 29",
+      "sourceSeat": "BETING MARO",
+      "relation": "Same 82-seat constituency layout",
+      "boundaryChanged": false,
+      "note": "",
+      "auditFlags": []
+    },
+    {
+      "code": "N. 30",
+      "name": "BALAI RINGIN",
+      "state": "Sarawak",
+      "parentCode": "P.202",
+      "parentName": "SRI AMAN",
+      "winner": "GPS - PRS",
+      "group": "GPS",
+      "winnerCandidate": "SNOWDAN LAWAN",
+      "winnerParty": "PRS",
+      "majority": 1285,
+      "turnout": 80.32,
+      "electorate": 10791,
+      "validVotes": 8542,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "SNOWDAN LAWAN",
+          "party": "PRS",
+          "coalition": "GPS",
+          "votes": 4816,
+          "lostDeposit": false
+        },
+        {
+          "name": "MASIR ANAK KUJAT",
+          "party": "PSB",
+          "coalition": null,
+          "votes": 3531,
+          "lostDeposit": false
+        },
+        {
+          "name": "KASIM ANAK MANA",
+          "party": "PBK",
+          "coalition": null,
+          "votes": 195,
+          "lostDeposit": true
+        }
+      ],
+      "year": 2021,
+      "originalId": "P.202_N. 30",
+      "sourceSeat": "BALAI RINGIN",
+      "relation": "Same 82-seat constituency layout",
+      "boundaryChanged": false,
+      "note": "",
+      "auditFlags": []
+    },
+    {
+      "code": "N. 31",
+      "name": "BUKIT BEGUNAN",
+      "state": "Sarawak",
+      "parentCode": "P.202",
+      "parentName": "SRI AMAN",
+      "winner": "GPS - PRS",
+      "group": "GPS",
+      "winnerCandidate": "MONG AK DAGANG",
+      "winnerParty": "PRS",
+      "majority": 1402,
+      "turnout": 72.89,
+      "electorate": 9632,
+      "validVotes": 6907,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "MONG AK DAGANG",
+          "party": "PRS",
+          "coalition": "GPS",
+          "votes": 4054,
+          "lostDeposit": false
+        },
+        {
+          "name": "NORINA UMOI ANAK UTOT",
+          "party": "PSB",
+          "coalition": null,
+          "votes": 2652,
+          "lostDeposit": false
+        },
+        {
+          "name": "ENTUSA ANAK IMAM",
+          "party": "PBDSB",
+          "coalition": null,
+          "votes": 115,
+          "lostDeposit": true
+        },
+        {
+          "name": "VINTON LANGANG ANAK SANGGA",
+          "party": "PBK",
+          "coalition": null,
+          "votes": 86,
+          "lostDeposit": true
+        }
+      ],
+      "year": 2021,
+      "originalId": "P.202_N. 31",
+      "sourceSeat": "BUKIT BEGUNAN",
+      "relation": "Same 82-seat constituency layout",
+      "boundaryChanged": false,
+      "note": "",
+      "auditFlags": []
+    },
+    {
+      "code": "N. 32",
+      "name": "SIMANGGANG",
+      "state": "Sarawak",
+      "parentCode": "P.202",
+      "parentName": "SRI AMAN",
+      "winner": "GPS - SUPP",
+      "group": "GPS",
+      "winnerCandidate": "FRANCIS HARDEN ANAK HOLLIS",
+      "winnerParty": "SUPP",
+      "majority": 175,
+      "turnout": 62.27,
+      "electorate": 13224,
+      "validVotes": 8080,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "FRANCIS HARDEN ANAK HOLLIS",
+          "party": "SUPP",
+          "coalition": "GPS",
+          "votes": 3954,
+          "lostDeposit": false
+        },
+        {
+          "name": "WALSIN @ WILSON ANAK ENTABANG",
+          "party": "PSB",
+          "coalition": null,
+          "votes": 3779,
+          "lostDeposit": false
+        },
+        {
+          "name": "LEON JIMAT DONALD",
+          "party": "DAP",
+          "coalition": "PH",
+          "votes": 212,
+          "lostDeposit": true
+        },
+        {
+          "name": "PELI ANAK ARON",
+          "party": "PBK",
+          "coalition": null,
+          "votes": 135,
+          "lostDeposit": true
+        }
+      ],
+      "year": 2021,
+      "originalId": "P.202_N. 32",
+      "sourceSeat": "SIMANGGANG",
+      "relation": "Same 82-seat constituency layout",
+      "boundaryChanged": false,
+      "note": "",
+      "auditFlags": []
+    },
+    {
+      "code": "N. 33",
+      "name": "ENGKILILI",
+      "state": "Sarawak",
+      "parentCode": "P.203",
+      "parentName": "LUBOK ANTU",
+      "winner": "PSB",
+      "group": "PSB",
+      "winnerCandidate": "JOHNICHAL RAYONG NGIPA",
+      "winnerParty": "PSB",
+      "majority": 1191,
+      "turnout": 68.51,
+      "electorate": 11039,
+      "validVotes": 7465,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "JOHNICHAL RAYONG NGIPA",
+          "party": "PSB",
+          "coalition": null,
+          "votes": 3246,
+          "lostDeposit": false
+        },
+        {
+          "name": "DESMOND SATENG ANAK SANJAN",
+          "party": "SUPP",
+          "coalition": "GPS",
+          "votes": 2055,
+          "lostDeposit": false
+        },
+        {
+          "name": "GEMONG ANAK BATU",
+          "party": "Independent",
+          "coalition": null,
+          "votes": 2013,
+          "lostDeposit": false
+        },
+        {
+          "name": "STEL ANAK DATU",
+          "party": "PBK",
+          "coalition": null,
+          "votes": 151,
+          "lostDeposit": true
+        }
+      ],
+      "year": 2021,
+      "originalId": "P.203_N. 33",
+      "sourceSeat": "ENGKILILI",
+      "relation": "Same 82-seat constituency layout",
+      "boundaryChanged": false,
+      "note": "",
+      "auditFlags": []
+    },
+    {
+      "code": "N. 34",
+      "name": "BATANG AI",
+      "state": "Sarawak",
+      "parentCode": "P.203",
+      "parentName": "LUBOK ANTU",
+      "winner": "GPS - PRS",
+      "group": "GPS",
+      "winnerCandidate": "MALCOLM MUSSEN ANAK LAMOH",
+      "winnerParty": "PRS",
+      "majority": 738,
+      "turnout": 73.29,
+      "electorate": 9929,
+      "validVotes": 7195,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "MALCOLM MUSSEN ANAK LAMOH",
+          "party": "PRS",
+          "coalition": "GPS",
+          "votes": 3208,
+          "lostDeposit": false
+        },
+        {
+          "name": "JOHN LINANG ANAK MEREEJON",
+          "party": "Independent",
+          "coalition": null,
+          "votes": 2470,
+          "lostDeposit": false
+        },
+        {
+          "name": "WILLIAM @ NYALLAU ANAK BADAK",
+          "party": "PSB",
+          "coalition": null,
+          "votes": 1366,
+          "lostDeposit": false
+        },
+        {
+          "name": "USUP AK ASUN",
+          "party": "PBK",
+          "coalition": null,
+          "votes": 151,
+          "lostDeposit": true
+        }
+      ],
+      "year": 2021,
+      "originalId": "P.203_N. 34",
+      "sourceSeat": "BATANG AI",
+      "relation": "Same 82-seat constituency layout",
+      "boundaryChanged": false,
+      "note": "",
+      "auditFlags": []
+    },
+    {
+      "code": "N. 35",
+      "name": "SARIBAS",
+      "state": "Sarawak",
+      "parentCode": "P.204",
+      "parentName": "BETONG",
+      "winner": "GPS - PBB",
+      "group": "GPS",
+      "winnerCandidate": "RICKY @ MOHAMMAD RAZI SITAM",
+      "winnerParty": "PBB",
+      "majority": 3236,
+      "turnout": 73.09,
+      "electorate": 10984,
+      "validVotes": 7842,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "RICKY @ MOHAMMAD RAZI SITAM",
+          "party": "PBB",
+          "coalition": "GPS",
+          "votes": 5138,
+          "lostDeposit": false
+        },
+        {
+          "name": "CIKGU PATEK @ PATRICK HAJI KAMIS",
+          "party": "PKR",
+          "coalition": "PH",
+          "votes": 1902,
+          "lostDeposit": false
+        },
+        {
+          "name": "MELAINIE BIN BOLHASSAN",
+          "party": "PSB",
+          "coalition": null,
+          "votes": 668,
+          "lostDeposit": true
+        },
+        {
+          "name": "SIM MIN LEONG",
+          "party": "PBK",
+          "coalition": null,
+          "votes": 74,
+          "lostDeposit": true
+        },
+        {
+          "name": "KURNAEN BIN BOBEN",
+          "party": "SEDAR",
+          "coalition": null,
+          "votes": 60,
+          "lostDeposit": true
+        }
+      ],
+      "year": 2021,
+      "originalId": "P.204_N. 35",
+      "sourceSeat": "SARIBAS",
+      "relation": "Same 82-seat constituency layout",
+      "boundaryChanged": false,
+      "note": "",
+      "auditFlags": []
+    },
+    {
+      "code": "N. 36",
+      "name": "LAYAR",
+      "state": "Sarawak",
+      "parentCode": "P.204",
+      "parentName": "BETONG",
+      "winner": "GPS - PBB",
+      "group": "GPS",
+      "winnerCandidate": "GERALD RENTAP JABU",
+      "winnerParty": "PBB",
+      "majority": 2039,
+      "turnout": 63.17,
+      "electorate": 9334,
+      "validVotes": 5743,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "GERALD RENTAP JABU",
+          "party": "PBB",
+          "coalition": "GPS",
+          "votes": 3891,
+          "lostDeposit": false
+        },
+        {
+          "name": "ISIK ANAK UTAU",
+          "party": "PSB",
+          "coalition": null,
+          "votes": 1852,
+          "lostDeposit": false
+        }
+      ],
+      "year": 2021,
+      "originalId": "P.204_N. 36",
+      "sourceSeat": "LAYAR",
+      "relation": "Same 82-seat constituency layout",
+      "boundaryChanged": false,
+      "note": "",
+      "auditFlags": []
+    },
+    {
+      "code": "N. 37",
+      "name": "BUKIT SABAN",
+      "state": "Sarawak",
+      "parentCode": "P.204",
+      "parentName": "BETONG",
+      "winner": "GPS - PBB",
+      "group": "GPS",
+      "winnerCandidate": "DOUGLAS UGGAH EMBAS",
+      "winnerParty": "PBB",
+      "majority": 3988,
+      "turnout": 73.53,
+      "electorate": 9523,
+      "validVotes": 6894,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "DOUGLAS UGGAH EMBAS",
+          "party": "PBB",
+          "coalition": "GPS",
+          "votes": 5373,
+          "lostDeposit": false
+        },
+        {
+          "name": "ANDRIA GELAYAN",
+          "party": "PSB",
+          "coalition": null,
+          "votes": 1385,
+          "lostDeposit": false
+        },
+        {
+          "name": "MIKHAIL MATHEW",
+          "party": "PKR",
+          "coalition": "PH",
+          "votes": 136,
+          "lostDeposit": true
+        }
+      ],
+      "year": 2021,
+      "originalId": "P.204_N. 37",
+      "sourceSeat": "BUKIT SABAN",
+      "relation": "Same 82-seat constituency layout",
+      "boundaryChanged": false,
+      "note": "",
+      "auditFlags": []
+    },
+    {
+      "code": "N. 38",
+      "name": "KALAKA",
+      "state": "Sarawak",
+      "parentCode": "P.205",
+      "parentName": "SARATOK",
+      "winner": "GPS - PBB",
+      "group": "GPS",
+      "winnerCandidate": "MOHAMAD BIN DURI",
+      "winnerParty": "PBB",
+      "majority": 2868,
+      "turnout": 68.78,
+      "electorate": 8052,
+      "validVotes": 5375,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "MOHAMAD BIN DURI",
+          "party": "PBB",
+          "coalition": "GPS",
+          "votes": 3893,
+          "lostDeposit": false
+        },
+        {
+          "name": "JOHN ANTAU ANAK LINGGANG",
+          "party": "PSB",
+          "coalition": null,
+          "votes": 1025,
+          "lostDeposit": false
+        },
+        {
+          "name": "LINANG ANAK CHAPUM",
+          "party": "PBK",
+          "coalition": null,
+          "votes": 457,
+          "lostDeposit": true
+        }
+      ],
+      "year": 2021,
+      "originalId": "P.205_N. 38",
+      "sourceSeat": "KALAKA",
+      "relation": "Same 82-seat constituency layout",
+      "boundaryChanged": false,
+      "note": "",
+      "auditFlags": []
+    },
+    {
+      "code": "N. 39",
+      "name": "KRIAN",
+      "state": "Sarawak",
+      "parentCode": "P.205",
+      "parentName": "SARATOK",
+      "winner": "GPS - PDP",
+      "group": "GPS",
+      "winnerCandidate": "FRIDAY ANAK BELIK",
+      "winnerParty": "PDP",
+      "majority": 932,
+      "turnout": 69.08,
+      "electorate": 13074,
+      "validVotes": 8897,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "FRIDAY ANAK BELIK",
+          "party": "PDP",
+          "coalition": "GPS",
+          "votes": 3885,
+          "lostDeposit": false
+        },
+        {
+          "name": "MUSA ANAK DINGGAT",
+          "party": "PSB",
+          "coalition": null,
+          "votes": 2953,
+          "lostDeposit": false
+        },
+        {
+          "name": "ALI BIJU",
+          "party": "Independent",
+          "coalition": null,
+          "votes": 1777,
+          "lostDeposit": false
+        },
+        {
+          "name": "DANNY KUAN",
+          "party": "PBK",
+          "coalition": null,
+          "votes": 282,
+          "lostDeposit": true
+        }
+      ],
+      "year": 2021,
+      "originalId": "P.205_N. 39",
+      "sourceSeat": "KRIAN",
+      "relation": "Same 82-seat constituency layout",
+      "boundaryChanged": false,
+      "note": "",
+      "auditFlags": []
+    },
+    {
+      "code": "N. 40",
+      "name": "KABONG",
+      "state": "Sarawak",
+      "parentCode": "P.205",
+      "parentName": "SARATOK",
+      "winner": "GPS - PBB",
+      "group": "GPS",
+      "winnerCandidate": "MOHD CHEE KADIR",
+      "winnerParty": "PBB",
+      "majority": 2763,
+      "turnout": 71.55,
+      "electorate": 10111,
+      "validVotes": 7114,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "MOHD CHEE KADIR",
+          "party": "PBB",
+          "coalition": "GPS",
+          "votes": 4789,
+          "lostDeposit": false
+        },
+        {
+          "name": "WAN MOHAMAD MADEHI BIN WAN ALI",
+          "party": "PSB",
+          "coalition": null,
+          "votes": 2026,
+          "lostDeposit": false
+        },
+        {
+          "name": "MOHAMAD ASRI BIN KASSIM",
+          "party": "PBK",
+          "coalition": null,
+          "votes": 208,
+          "lostDeposit": true
+        },
+        {
+          "name": "HUD ANDRI",
+          "party": "AMANAH",
+          "coalition": "PH",
+          "votes": 91,
+          "lostDeposit": true
+        }
+      ],
+      "year": 2021,
+      "originalId": "P.205_N. 40",
+      "sourceSeat": "KABONG",
+      "relation": "Same 82-seat constituency layout",
+      "boundaryChanged": false,
+      "note": "",
+      "auditFlags": []
+    },
+    {
+      "code": "N. 41",
+      "name": "KUALA RAJANG",
+      "state": "Sarawak",
+      "parentCode": "P.206",
+      "parentName": "TANJONG MANIS",
+      "winner": "GPS - PBB",
+      "group": "GPS",
+      "winnerCandidate": "TALIF @ LEN BIN SALLEH",
+      "winnerParty": "PBB",
+      "majority": 3325,
+      "turnout": 67.05,
+      "electorate": 11428,
+      "validVotes": 7488,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "TALIF @ LEN BIN SALLEH",
+          "party": "PBB",
+          "coalition": "GPS",
+          "votes": 5268,
+          "lostDeposit": false
+        },
+        {
+          "name": "DATO` SRI ABANG ADITAJAYA",
+          "party": "Independent",
+          "coalition": null,
+          "votes": 1943,
+          "lostDeposit": false
+        },
+        {
+          "name": "ABD MUTALIP BIN ABDULLAH",
+          "party": "Independent",
+          "coalition": null,
+          "votes": 168,
+          "lostDeposit": true
+        },
+        {
+          "name": "WONG LING CHING",
+          "party": "PBK",
+          "coalition": null,
+          "votes": 109,
+          "lostDeposit": true
+        }
+      ],
+      "year": 2021,
+      "originalId": "P.206_N. 41",
+      "sourceSeat": "KUALA RAJANG",
+      "relation": "Same 82-seat constituency layout",
+      "boundaryChanged": false,
+      "note": "",
+      "auditFlags": []
+    },
+    {
+      "code": "N. 42",
+      "name": "SEMOP",
+      "state": "Sarawak",
+      "parentCode": "P.206",
+      "parentName": "TANJONG MANIS",
+      "winner": "GPS - PBB",
+      "group": "GPS",
+      "winnerCandidate": "ABDULLAH BIN SAIDOL",
+      "winnerParty": "PBB",
+      "majority": 3158,
+      "turnout": 66.64,
+      "electorate": 10297,
+      "validVotes": 6717,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "ABDULLAH BIN SAIDOL",
+          "party": "PBB",
+          "coalition": "GPS",
+          "votes": 4338,
+          "lostDeposit": false
+        },
+        {
+          "name": "ABDUL RAAFIDIN BIN MAJIDI",
+          "party": "PSB",
+          "coalition": null,
+          "votes": 1180,
+          "lostDeposit": false
+        },
+        {
+          "name": "MOHD ADENAN BIN ZULKEPPLI",
+          "party": "Independent",
+          "coalition": null,
+          "votes": 811,
+          "lostDeposit": true
+        },
+        {
+          "name": "FADILLAH SABALI",
+          "party": "AMANAH",
+          "coalition": "PH",
+          "votes": 270,
+          "lostDeposit": true
+        },
+        {
+          "name": "JENNY WONG KHING LING",
+          "party": "PBK",
+          "coalition": null,
+          "votes": 118,
+          "lostDeposit": true
+        }
+      ],
+      "year": 2021,
+      "originalId": "P.206_N. 42",
+      "sourceSeat": "SEMOP",
+      "relation": "Same 82-seat constituency layout",
+      "boundaryChanged": false,
+      "note": "",
+      "auditFlags": []
+    },
+    {
+      "code": "N. 43",
+      "name": "DARO",
+      "state": "Sarawak",
+      "parentCode": "P.207",
+      "parentName": "IGAN",
+      "winner": "GPS - PBB",
+      "group": "GPS",
+      "winnerCandidate": "SAFIEE BIN HAJI AHMAD",
+      "winnerParty": "PBB",
+      "majority": 5112,
+      "turnout": 63.4,
+      "electorate": 9195,
+      "validVotes": 5706,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "SAFIEE BIN HAJI AHMAD",
+          "party": "PBB",
+          "coalition": "GPS",
+          "votes": 5317,
+          "lostDeposit": false
+        },
+        {
+          "name": "CIKGU JAMAL IBRAHIM",
+          "party": "Independent",
+          "coalition": null,
+          "votes": 205,
+          "lostDeposit": true
+        },
+        {
+          "name": "TING ING HUA",
+          "party": "PBK",
+          "coalition": null,
+          "votes": 184,
+          "lostDeposit": true
+        }
+      ],
+      "year": 2021,
+      "originalId": "P.207_N. 43",
+      "sourceSeat": "DARO",
+      "relation": "Same 82-seat constituency layout",
+      "boundaryChanged": false,
+      "note": "",
+      "auditFlags": []
+    },
+    {
+      "code": "N. 44",
+      "name": "JEMORENG",
+      "state": "Sarawak",
+      "parentCode": "P.207",
+      "parentName": "IGAN",
+      "winner": "GPS - PBB",
+      "group": "GPS",
+      "winnerCandidate": "JUANDA BIN JAYA",
+      "winnerParty": "PBB",
+      "majority": 5012,
+      "turnout": 66.54,
+      "electorate": 9963,
+      "validVotes": 6478,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "JUANDA BIN JAYA",
+          "party": "PBB",
+          "coalition": "GPS",
+          "votes": 5623,
+          "lostDeposit": false
+        },
+        {
+          "name": "OSMAN BIN RAFAIE",
+          "party": "Independent",
+          "coalition": null,
+          "votes": 611,
+          "lostDeposit": true
+        },
+        {
+          "name": "USTAZAH ZAINAB",
+          "party": "AMANAH",
+          "coalition": "PH",
+          "votes": 244,
+          "lostDeposit": true
+        }
+      ],
+      "year": 2021,
+      "originalId": "P.207_N. 44",
+      "sourceSeat": "JEMORENG",
+      "relation": "Same 82-seat constituency layout",
+      "boundaryChanged": false,
+      "note": "",
+      "auditFlags": []
+    },
+    {
+      "code": "N. 45",
+      "name": "REPOK",
+      "state": "Sarawak",
+      "parentCode": "P.208",
+      "parentName": "SARIKEI",
+      "winner": "GPS - SUPP",
+      "group": "GPS",
+      "winnerCandidate": "HUANG TIONG SII",
+      "winnerParty": "SUPP",
+      "majority": 7308,
+      "turnout": 58.98,
+      "electorate": 23541,
+      "validVotes": 13722,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "HUANG TIONG SII",
+          "party": "SUPP",
+          "coalition": "GPS",
+          "votes": 10038,
+          "lostDeposit": false
+        },
+        {
+          "name": "WONG PAK MING",
+          "party": "DAP",
+          "coalition": "PH",
+          "votes": 2730,
+          "lostDeposit": false
+        },
+        {
+          "name": "JOSEPH WONG KUNG KING",
+          "party": "PBK",
+          "coalition": null,
+          "votes": 738,
+          "lostDeposit": true
+        },
+        {
+          "name": "WONG CHIN KING",
+          "party": "ASPIRASI",
+          "coalition": null,
+          "votes": 216,
+          "lostDeposit": true
+        }
+      ],
+      "year": 2021,
+      "originalId": "P.208_N. 45",
+      "sourceSeat": "REPOK",
+      "relation": "Same 82-seat constituency layout",
+      "boundaryChanged": false,
+      "note": "",
+      "auditFlags": []
+    },
+    {
+      "code": "N. 46",
+      "name": "MERADONG",
+      "state": "Sarawak",
+      "parentCode": "P.208",
+      "parentName": "SARIKEI",
+      "winner": "GPS - SUPP",
+      "group": "GPS",
+      "winnerCandidate": "DING KUONG HIING",
+      "winnerParty": "SUPP",
+      "majority": 3362,
+      "turnout": 65.76,
+      "electorate": 18156,
+      "validVotes": 11723,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "DING KUONG HIING",
+          "party": "SUPP",
+          "coalition": "GPS",
+          "votes": 6827,
+          "lostDeposit": false
+        },
+        {
+          "name": "HII RU YEE",
+          "party": "PSB",
+          "coalition": null,
+          "votes": 3465,
+          "lostDeposit": false
+        },
+        {
+          "name": "YONG SIEW WEI",
+          "party": "DAP",
+          "coalition": "PH",
+          "votes": 809,
+          "lostDeposit": true
+        },
+        {
+          "name": "MOH HIONG KING",
+          "party": "PBK",
+          "coalition": null,
+          "votes": 622,
+          "lostDeposit": true
+        }
+      ],
+      "year": 2021,
+      "originalId": "P.208_N. 46",
+      "sourceSeat": "MERADONG",
+      "relation": "Same 82-seat constituency layout",
+      "boundaryChanged": false,
+      "note": "",
+      "auditFlags": []
+    },
+    {
+      "code": "N. 47",
+      "name": "PAKAN",
+      "state": "Sarawak",
+      "parentCode": "P.209",
+      "parentName": "JULAU",
+      "winner": "GPS - PBB",
+      "group": "GPS",
+      "winnerCandidate": "WILLIAM IKOM",
+      "winnerParty": "PBB",
+      "majority": 714,
+      "turnout": 72.25,
+      "electorate": 11154,
+      "validVotes": 7945,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "WILLIAM IKOM",
+          "party": "PBB",
+          "coalition": "GPS",
+          "votes": 3268,
+          "lostDeposit": false
+        },
+        {
+          "name": "TEDONG AK CHAKAW",
+          "party": "Independent",
+          "coalition": null,
+          "votes": 2554,
+          "lostDeposit": false
+        },
+        {
+          "name": "HEREWARD GRAMONG ANAK JOSEPH ALLEN",
+          "party": "PSB",
+          "coalition": null,
+          "votes": 1484,
+          "lostDeposit": false
+        },
+        {
+          "name": "BRAWI ANGUONG",
+          "party": "Independent",
+          "coalition": null,
+          "votes": 506,
+          "lostDeposit": true
+        },
+        {
+          "name": "JEMELI ANAK KERAH",
+          "party": "PBK",
+          "coalition": null,
+          "votes": 133,
+          "lostDeposit": true
+        }
+      ],
+      "year": 2021,
+      "originalId": "P.209_N. 47",
+      "sourceSeat": "PAKAN",
+      "relation": "Same 82-seat constituency layout",
+      "boundaryChanged": false,
+      "note": "",
+      "auditFlags": []
+    },
+    {
+      "code": "N. 48",
+      "name": "MELUAN",
+      "state": "Sarawak",
+      "parentCode": "P.209",
+      "parentName": "JULAU",
+      "winner": "GPS - PDP",
+      "group": "GPS",
+      "winnerCandidate": "ROLLAND DUAT ANAK JUBIN",
+      "winnerParty": "PDP",
+      "majority": 822,
+      "turnout": 68.39,
+      "electorate": 14671,
+      "validVotes": 9902,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "ROLLAND DUAT ANAK JUBIN",
+          "party": "PDP",
+          "coalition": "GPS",
+          "votes": 5269,
+          "lostDeposit": false
+        },
+        {
+          "name": "ELLY LAWAI ANAK NGALAI",
+          "party": "PSB",
+          "coalition": null,
+          "votes": 4447,
+          "lostDeposit": false
+        },
+        {
+          "name": "ABDUL HAMID BIN SIONG",
+          "party": "PBK",
+          "coalition": null,
+          "votes": 186,
+          "lostDeposit": true
+        }
+      ],
+      "year": 2021,
+      "originalId": "P.209_N. 48",
+      "sourceSeat": "MELUAN",
+      "relation": "Same 82-seat constituency layout",
+      "boundaryChanged": false,
+      "note": "",
+      "auditFlags": []
+    },
+    {
+      "code": "N. 49",
+      "name": "NGEMAH",
+      "state": "Sarawak",
+      "parentCode": "P.210",
+      "parentName": "KANOWIT",
+      "winner": "GPS - PRS",
+      "group": "GPS",
+      "winnerCandidate": "ANYI ANAK JANA",
+      "winnerParty": "PRS",
+      "majority": 261,
+      "turnout": 71.5,
+      "electorate": 9853,
+      "validVotes": 6907,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "ANYI ANAK JANA",
+          "party": "PRS",
+          "coalition": "GPS",
+          "votes": 3193,
+          "lostDeposit": false
+        },
+        {
+          "name": "DR JOSEPH JAWA ANAK KENDAWANG",
+          "party": "PSB",
+          "coalition": null,
+          "votes": 2932,
+          "lostDeposit": false
+        },
+        {
+          "name": "LEO ANAK BUNSU",
+          "party": "PBDSB",
+          "coalition": null,
+          "votes": 354,
+          "lostDeposit": true
+        },
+        {
+          "name": "SATU ANCHOM",
+          "party": "PKR",
+          "coalition": "PH",
+          "votes": 259,
+          "lostDeposit": true
+        },
+        {
+          "name": "CHARLIE ANAK GENAM",
+          "party": "PBK",
+          "coalition": null,
+          "votes": 169,
+          "lostDeposit": true
+        }
+      ],
+      "year": 2021,
+      "originalId": "P.210_N. 49",
+      "sourceSeat": "NGEMAH",
+      "relation": "Same 82-seat constituency layout",
+      "boundaryChanged": false,
+      "note": "",
+      "auditFlags": []
+    },
+    {
+      "code": "N. 50",
+      "name": "MACHAN",
+      "state": "Sarawak",
+      "parentCode": "P.210",
+      "parentName": "KANOWIT",
+      "winner": "GPS - PBB",
+      "group": "GPS",
+      "winnerCandidate": "ALLAN SIDEN GRAMONG",
+      "winnerParty": "PBB",
+      "majority": 2089,
+      "turnout": 67.1,
+      "electorate": 11763,
+      "validVotes": 7743,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "ALLAN SIDEN GRAMONG",
+          "party": "PBB",
+          "coalition": "GPS",
+          "votes": 4155,
+          "lostDeposit": false
+        },
+        {
+          "name": "MADANG ANAK DIMBAB",
+          "party": "PSB",
+          "coalition": null,
+          "votes": 2066,
+          "lostDeposit": false
+        },
+        {
+          "name": "JOSEPH NYAMBONG",
+          "party": "PKR",
+          "coalition": "PH",
+          "votes": 1267,
+          "lostDeposit": false
+        },
+        {
+          "name": "MARY RITA ANAK MATHIAS",
+          "party": "PBK",
+          "coalition": null,
+          "votes": 203,
+          "lostDeposit": true
+        },
+        {
+          "name": "NGELAYANG ANAK UNAU",
+          "party": "ASPIRASI",
+          "coalition": null,
+          "votes": 52,
+          "lostDeposit": true
+        }
+      ],
+      "year": 2021,
+      "originalId": "P.210_N. 50",
+      "sourceSeat": "MACHAN",
+      "relation": "Same 82-seat constituency layout",
+      "boundaryChanged": false,
+      "note": "",
+      "auditFlags": []
+    },
+    {
+      "code": "N. 51",
+      "name": "BUKIT ASSEK",
+      "state": "Sarawak",
+      "parentCode": "P.211",
+      "parentName": "LANANG",
+      "winner": "GPS - SUPP",
+      "group": "GPS",
+      "winnerCandidate": "CHIENG JIN EK",
+      "winnerParty": "SUPP",
+      "majority": 874,
+      "turnout": 49.29,
+      "electorate": 27636,
+      "validVotes": 13404,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "CHIENG JIN EK",
+          "party": "SUPP",
+          "coalition": "GPS",
+          "votes": 4684,
+          "lostDeposit": false
+        },
+        {
+          "name": "IRENE CHANG",
+          "party": "DAP",
+          "coalition": "PH",
+          "votes": 3810,
+          "lostDeposit": false
+        },
+        {
+          "name": "PRISCILLA LAU",
+          "party": "PBK",
+          "coalition": null,
+          "votes": 2598,
+          "lostDeposit": false
+        },
+        {
+          "name": "TING KEE NGUAN",
+          "party": "PSB",
+          "coalition": null,
+          "votes": 1790,
+          "lostDeposit": false
+        },
+        {
+          "name": "HII TIONG HUAT",
+          "party": "Independent",
+          "coalition": null,
+          "votes": 313,
+          "lostDeposit": true
+        },
+        {
+          "name": "JESS LAU",
+          "party": "ASPIRASI",
+          "coalition": null,
+          "votes": 209,
+          "lostDeposit": true
+        }
+      ],
+      "year": 2021,
+      "originalId": "P.211_N. 51",
+      "sourceSeat": "BUKIT ASSEK",
+      "relation": "Same 82-seat constituency layout",
+      "boundaryChanged": false,
+      "note": "",
+      "auditFlags": []
+    },
+    {
+      "code": "N. 52",
+      "name": "DUDONG",
+      "state": "Sarawak",
+      "parentCode": "P.211",
+      "parentName": "LANANG",
+      "winner": "GPS - PDP",
+      "group": "GPS",
+      "winnerCandidate": "DATO SRI TIONG KING SING",
+      "winnerParty": "PDP",
+      "majority": 5806,
+      "turnout": 58.23,
+      "electorate": 34955,
+      "validVotes": 19985,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "DATO SRI TIONG KING SING",
+          "party": "PDP",
+          "coalition": "GPS",
+          "votes": 9390,
+          "lostDeposit": false
+        },
+        {
+          "name": "WONG HIE PING",
+          "party": "PSB",
+          "coalition": null,
+          "votes": 3584,
+          "lostDeposit": false
+        },
+        {
+          "name": "PAUL LING FONG",
+          "party": "DAP",
+          "coalition": "PH",
+          "votes": 2724,
+          "lostDeposit": false
+        },
+        {
+          "name": "JANE LAU SING YEE",
+          "party": "PBK",
+          "coalition": null,
+          "votes": 1779,
+          "lostDeposit": true
+        },
+        {
+          "name": "CARDOCK",
+          "party": "Independent",
+          "coalition": null,
+          "votes": 1178,
+          "lostDeposit": true
+        },
+        {
+          "name": "JULIUS ENCHANA ANAK JASPHER ANCHO",
+          "party": "PBDSB",
+          "coalition": null,
+          "votes": 893,
+          "lostDeposit": true
+        },
+        {
+          "name": "ENGGA ANAK UNCHAT",
+          "party": "Independent",
+          "coalition": null,
+          "votes": 225,
+          "lostDeposit": true
+        },
+        {
+          "name": "JOSEPHINE LAU",
+          "party": "ASPIRASI",
+          "coalition": null,
+          "votes": 212,
+          "lostDeposit": true
+        }
+      ],
+      "year": 2021,
+      "originalId": "P.211_N. 52",
+      "sourceSeat": "DUDONG",
+      "relation": "Same 82-seat constituency layout",
+      "boundaryChanged": false,
+      "note": "",
+      "auditFlags": []
+    },
+    {
+      "code": "N. 53",
+      "name": "BAWANG ASSAN",
+      "state": "Sarawak",
+      "parentCode": "P.212",
+      "parentName": "SIBU",
+      "winner": "PSB",
+      "group": "PSB",
+      "winnerCandidate": "WONG SOON KOH",
+      "winnerParty": "PSB",
+      "majority": 913,
+      "turnout": 71,
+      "electorate": 19650,
+      "validVotes": 13763,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "WONG SOON KOH",
+          "party": "PSB",
+          "coalition": null,
+          "votes": 5952,
+          "lostDeposit": false
+        },
+        {
+          "name": "ROBERT LAU HUI YEW",
+          "party": "SUPP",
+          "coalition": "GPS",
+          "votes": 5039,
+          "lostDeposit": false
+        },
+        {
+          "name": "AMY LAU BIK YIENG",
+          "party": "DAP",
+          "coalition": "PH",
+          "votes": 1173,
+          "lostDeposit": true
+        },
+        {
+          "name": "MICHELLE LING SHYAN MIH",
+          "party": "PBK",
+          "coalition": null,
+          "votes": 954,
+          "lostDeposit": true
+        },
+        {
+          "name": "RICKY ANAK ENTERI",
+          "party": "Independent",
+          "coalition": null,
+          "votes": 645,
+          "lostDeposit": true
+        }
+      ],
+      "year": 2021,
+      "originalId": "P.212_N. 53",
+      "sourceSeat": "BAWANG ASSAN",
+      "relation": "Same 82-seat constituency layout",
+      "boundaryChanged": false,
+      "note": "",
+      "auditFlags": []
+    },
+    {
+      "code": "N. 54",
+      "name": "PELAWAN",
+      "state": "Sarawak",
+      "parentCode": "P.212",
+      "parentName": "SIBU",
+      "winner": "GPS - SUPP",
+      "group": "GPS",
+      "winnerCandidate": "MICHAEL TIANG",
+      "winnerParty": "SUPP",
+      "majority": 100,
+      "turnout": 47.3,
+      "electorate": 34466,
+      "validVotes": 15931,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "MICHAEL TIANG",
+          "party": "SUPP",
+          "coalition": "GPS",
+          "votes": 4413,
+          "lostDeposit": false
+        },
+        {
+          "name": "DAVID WONG KEE WOAN",
+          "party": "DAP",
+          "coalition": "PH",
+          "votes": 4313,
+          "lostDeposit": false
+        },
+        {
+          "name": "DR. LOW CHONG NGUAN",
+          "party": "PSB",
+          "coalition": null,
+          "votes": 3757,
+          "lostDeposit": false
+        },
+        {
+          "name": "TIEW YEN HOUNG",
+          "party": "PBK",
+          "coalition": null,
+          "votes": 3146,
+          "lostDeposit": false
+        },
+        {
+          "name": "JANET LOH",
+          "party": "ASPIRASI",
+          "coalition": null,
+          "votes": 302,
+          "lostDeposit": true
+        }
+      ],
+      "year": 2021,
+      "originalId": "P.212_N. 54",
+      "sourceSeat": "PELAWAN",
+      "relation": "Same 82-seat constituency layout",
+      "boundaryChanged": false,
+      "note": "",
+      "auditFlags": []
+    },
+    {
+      "code": "N. 55",
+      "name": "NANGKA",
+      "state": "Sarawak",
+      "parentCode": "P.212",
+      "parentName": "SIBU",
+      "winner": "GPS - PBB",
+      "group": "GPS",
+      "winnerCandidate": "DR. ANNUAR RAPAEE",
+      "winnerParty": "PBB",
+      "majority": 10804,
+      "turnout": 63.03,
+      "electorate": 23092,
+      "validVotes": 14341,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "DR. ANNUAR RAPAEE",
+          "party": "PBB",
+          "coalition": "GPS",
+          "votes": 12059,
+          "lostDeposit": false
+        },
+        {
+          "name": "INTANURAZEAN BINTI WAN SAPUAN DAUD",
+          "party": "PSB",
+          "coalition": null,
+          "votes": 1255,
+          "lostDeposit": true
+        },
+        {
+          "name": "OLIVIA LIM WEN SIA",
+          "party": "PBK",
+          "coalition": null,
+          "votes": 1027,
+          "lostDeposit": true
+        }
+      ],
+      "year": 2021,
+      "originalId": "P.212_N. 55",
+      "sourceSeat": "NANGKA",
+      "relation": "Same 82-seat constituency layout",
+      "boundaryChanged": false,
+      "note": "",
+      "auditFlags": []
+    },
+    {
+      "code": "N. 56",
+      "name": "DALAT",
+      "state": "Sarawak",
+      "parentCode": "P.213",
+      "parentName": "MUKAH",
+      "winner": "GPS - PBB",
+      "group": "GPS",
+      "winnerCandidate": "DATO SRI HAJAH FATIMAH ABDULLAH",
+      "winnerParty": "PBB",
+      "majority": 6625,
+      "turnout": 61.24,
+      "electorate": 12503,
+      "validVotes": 7545,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "DATO SRI HAJAH FATIMAH ABDULLAH",
+          "party": "PBB",
+          "coalition": "GPS",
+          "votes": 7085,
+          "lostDeposit": false
+        },
+        {
+          "name": "SALLEH BIN MAHALI",
+          "party": "PBK",
+          "coalition": null,
+          "votes": 460,
+          "lostDeposit": true
+        }
+      ],
+      "year": 2021,
+      "originalId": "P.213_N. 56",
+      "sourceSeat": "DALAT",
+      "relation": "Same 82-seat constituency layout",
+      "boundaryChanged": false,
+      "note": "",
+      "auditFlags": []
+    },
+    {
+      "code": "N. 57",
+      "name": "TELLIAN",
+      "state": "Sarawak",
+      "parentCode": "P.213",
+      "parentName": "MUKAH",
+      "winner": "GPS - PBB",
+      "group": "GPS",
+      "winnerCandidate": "ROYSTON BIN VALENTINE",
+      "winnerParty": "PBB",
+      "majority": 2917,
+      "turnout": 61.69,
+      "electorate": 10059,
+      "validVotes": 6108,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "ROYSTON BIN VALENTINE",
+          "party": "PBB",
+          "coalition": "GPS",
+          "votes": 4282,
+          "lostDeposit": false
+        },
+        {
+          "name": "SAIT BIN JUNAIDI",
+          "party": "PSB",
+          "coalition": null,
+          "votes": 1365,
+          "lostDeposit": false
+        },
+        {
+          "name": "ARWIN LIM ABDULLAH",
+          "party": "PKR",
+          "coalition": "PH",
+          "votes": 287,
+          "lostDeposit": true
+        },
+        {
+          "name": "ZAINUDDIN BIN BUDUG",
+          "party": "PBK",
+          "coalition": null,
+          "votes": 174,
+          "lostDeposit": true
+        }
+      ],
+      "year": 2021,
+      "originalId": "P.213_N. 57",
+      "sourceSeat": "TELLIAN",
+      "relation": "Same 82-seat constituency layout",
+      "boundaryChanged": false,
+      "note": "",
+      "auditFlags": []
+    },
+    {
+      "code": "N. 58",
+      "name": "BALINGIAN",
+      "state": "Sarawak",
+      "parentCode": "P.213",
+      "parentName": "MUKAH",
+      "winner": "GPS - PBB",
+      "group": "GPS",
+      "winnerCandidate": "ABDUL YAKUB BIN ARBI",
+      "winnerParty": "PBB",
+      "majority": 2904,
+      "turnout": 66.45,
+      "electorate": 8704,
+      "validVotes": 5694,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "ABDUL YAKUB BIN ARBI",
+          "party": "PBB",
+          "coalition": "GPS",
+          "votes": 4050,
+          "lostDeposit": false
+        },
+        {
+          "name": "YUSUF ABDUL RAHMAN",
+          "party": "PSB",
+          "coalition": null,
+          "votes": 1146,
+          "lostDeposit": false
+        },
+        {
+          "name": "ABDUL JALIL BUJANG",
+          "party": "PKR",
+          "coalition": "PH",
+          "votes": 498,
+          "lostDeposit": true
+        }
+      ],
+      "year": 2021,
+      "originalId": "P.213_N. 58",
+      "sourceSeat": "BALINGIAN",
+      "relation": "Same 82-seat constituency layout",
+      "boundaryChanged": false,
+      "note": "",
+      "auditFlags": []
+    },
+    {
+      "code": "N. 59",
+      "name": "TAMIN",
+      "state": "Sarawak",
+      "parentCode": "P.214",
+      "parentName": "SELANGAU",
+      "winner": "GPS - PRS",
+      "group": "GPS",
+      "winnerCandidate": "IR CHRISTOPHER GIRA SAMBANG",
+      "winnerParty": "PRS",
+      "majority": 3588,
+      "turnout": 72.8,
+      "electorate": 16681,
+      "validVotes": 11968,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "IR CHRISTOPHER GIRA SAMBANG",
+          "party": "PRS",
+          "coalition": "GPS",
+          "votes": 7778,
+          "lostDeposit": false
+        },
+        {
+          "name": "DATUK JOSEPH ENTULU BELAUN",
+          "party": "PSB",
+          "coalition": null,
+          "votes": 4190,
+          "lostDeposit": false
+        }
+      ],
+      "year": 2021,
+      "originalId": "P.214_N. 59",
+      "sourceSeat": "TAMIN",
+      "relation": "Same 82-seat constituency layout",
+      "boundaryChanged": false,
+      "note": "",
+      "auditFlags": []
+    },
+    {
+      "code": "N. 60",
+      "name": "KAKUS",
+      "state": "Sarawak",
+      "parentCode": "P.214",
+      "parentName": "SELANGAU",
+      "winner": "GPS - PRS",
+      "group": "GPS",
+      "winnerCandidate": "DATUK JOHN SIKIE TAYAI",
+      "winnerParty": "PRS",
+      "majority": 1897,
+      "turnout": 71.31,
+      "electorate": 14416,
+      "validVotes": 10137,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "DATUK JOHN SIKIE TAYAI",
+          "party": "PRS",
+          "coalition": "GPS",
+          "votes": 5307,
+          "lostDeposit": false
+        },
+        {
+          "name": "PETER ANAK TUAN",
+          "party": "PSB",
+          "coalition": null,
+          "votes": 3410,
+          "lostDeposit": false
+        },
+        {
+          "name": "UGIK ANAK SELIPEH",
+          "party": "Independent",
+          "coalition": null,
+          "votes": 546,
+          "lostDeposit": true
+        },
+        {
+          "name": "JOSHUA JABENG",
+          "party": "PKR",
+          "coalition": "PH",
+          "votes": 375,
+          "lostDeposit": true
+        },
+        {
+          "name": "PHILIP KELANANG DIUNG",
+          "party": "PBK",
+          "coalition": null,
+          "votes": 337,
+          "lostDeposit": true
+        },
+        {
+          "name": "TIUN ANAK KANUN",
+          "party": "Independent",
+          "coalition": null,
+          "votes": 162,
+          "lostDeposit": true
+        }
+      ],
+      "year": 2021,
+      "originalId": "P.214_N. 60",
+      "sourceSeat": "KAKUS",
+      "relation": "Same 82-seat constituency layout",
+      "boundaryChanged": false,
+      "note": "",
+      "auditFlags": []
+    },
+    {
+      "code": "N. 61",
+      "name": "PELAGUS",
+      "state": "Sarawak",
+      "parentCode": "P.215",
+      "parentName": "KAPIT",
+      "winner": "GPS - PRS",
+      "group": "GPS",
+      "winnerCandidate": "WILSON NYABONG ANAK IJANG",
+      "winnerParty": "PRS",
+      "majority": 1049,
+      "turnout": 65.28,
+      "electorate": 7894,
+      "validVotes": 5051,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "WILSON NYABONG ANAK IJANG",
+          "party": "PRS",
+          "coalition": "GPS",
+          "votes": 2843,
+          "lostDeposit": false
+        },
+        {
+          "name": "KRISTOFFER NYUAK BAJOK",
+          "party": "PSB",
+          "coalition": null,
+          "votes": 1794,
+          "lostDeposit": false
+        },
+        {
+          "name": "SOLOMON ANAK KUMBONG",
+          "party": "DAP",
+          "coalition": "PH",
+          "votes": 250,
+          "lostDeposit": true
+        },
+        {
+          "name": "NYAMBONG ANAK SIBAT",
+          "party": "PBK",
+          "coalition": null,
+          "votes": 88,
+          "lostDeposit": true
+        },
+        {
+          "name": "MOSES ANAK RIPAI",
+          "party": "PBDSB",
+          "coalition": null,
+          "votes": 76,
+          "lostDeposit": true
+        }
+      ],
+      "year": 2021,
+      "originalId": "P.215_N. 61",
+      "sourceSeat": "PELAGUS",
+      "relation": "Same 82-seat constituency layout",
+      "boundaryChanged": false,
+      "note": "",
+      "auditFlags": []
+    },
+    {
+      "code": "N. 62",
+      "name": "KATIBAS",
+      "state": "Sarawak",
+      "parentCode": "P.215",
+      "parentName": "KAPIT",
+      "winner": "GPS - PBB",
+      "group": "GPS",
+      "winnerCandidate": "LIDAM ANAK ASSAN",
+      "winnerParty": "PBB",
+      "majority": 2997,
+      "turnout": 62.95,
+      "electorate": 10530,
+      "validVotes": 6496,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "LIDAM ANAK ASSAN",
+          "party": "PBB",
+          "coalition": "GPS",
+          "votes": 4198,
+          "lostDeposit": false
+        },
+        {
+          "name": "ROBERTSON MAWA",
+          "party": "PSB",
+          "coalition": null,
+          "votes": 1201,
+          "lostDeposit": false
+        },
+        {
+          "name": "MUNAN ANAK LAJA",
+          "party": "PKR",
+          "coalition": "PH",
+          "votes": 763,
+          "lostDeposit": true
+        },
+        {
+          "name": "YUNUS BIN BASRI",
+          "party": "PBK",
+          "coalition": null,
+          "votes": 149,
+          "lostDeposit": true
+        },
+        {
+          "name": "TENGKU ANAK GRUNA",
+          "party": "Independent",
+          "coalition": null,
+          "votes": 123,
+          "lostDeposit": true
+        },
+        {
+          "name": "SAI AK MALAKA",
+          "party": "PBDSB",
+          "coalition": null,
+          "votes": 62,
+          "lostDeposit": true
+        }
+      ],
+      "year": 2021,
+      "originalId": "P.215_N. 62",
+      "sourceSeat": "KATIBAS",
+      "relation": "Same 82-seat constituency layout",
+      "boundaryChanged": false,
+      "note": "",
+      "auditFlags": []
+    },
+    {
+      "code": "N. 63",
+      "name": "BUKIT GORAM",
+      "state": "Sarawak",
+      "parentCode": "P.215",
+      "parentName": "KAPIT",
+      "winner": "GPS - PBB",
+      "group": "GPS",
+      "winnerCandidate": "JEFFERSON JAMIT ANAK UNYAT",
+      "winnerParty": "PBB",
+      "majority": 3538,
+      "turnout": 52.51,
+      "electorate": 12150,
+      "validVotes": 6213,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "JEFFERSON JAMIT ANAK UNYAT",
+          "party": "PBB",
+          "coalition": "GPS",
+          "votes": 4253,
+          "lostDeposit": false
+        },
+        {
+          "name": "JOSEPH JINGGUT",
+          "party": "DAP",
+          "coalition": "PH",
+          "votes": 715,
+          "lostDeposit": true
+        },
+        {
+          "name": "ROBERT SEGIE",
+          "party": "PSB",
+          "coalition": null,
+          "votes": 689,
+          "lostDeposit": true
+        },
+        {
+          "name": "PUSO BIN BUJANG",
+          "party": "PBK",
+          "coalition": null,
+          "votes": 297,
+          "lostDeposit": true
+        },
+        {
+          "name": "ROBERT SAWENG",
+          "party": "PBDSB",
+          "coalition": null,
+          "votes": 259,
+          "lostDeposit": true
+        }
+      ],
+      "year": 2021,
+      "originalId": "P.215_N. 63",
+      "sourceSeat": "BUKIT GORAM",
+      "relation": "Same 82-seat constituency layout",
+      "boundaryChanged": false,
+      "note": "",
+      "auditFlags": []
+    },
+    {
+      "code": "N. 64",
+      "name": "BALEH",
+      "state": "Sarawak",
+      "parentCode": "P.216",
+      "parentName": "HULU RAJANG",
+      "winner": "GPS - PRS",
+      "group": "GPS",
+      "winnerCandidate": "NICHOLAS KUDI ANAK JANTAI",
+      "winnerParty": "PRS",
+      "majority": 1909,
+      "turnout": 57.53,
+      "electorate": 10137,
+      "validVotes": 5725,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "NICHOLAS KUDI ANAK JANTAI",
+          "party": "PRS",
+          "coalition": "GPS",
+          "votes": 3541,
+          "lostDeposit": false
+        },
+        {
+          "name": "KOH ANAK KUMBONG",
+          "party": "PSB",
+          "coalition": null,
+          "votes": 1632,
+          "lostDeposit": false
+        },
+        {
+          "name": "KENNETH USANG GEORGE",
+          "party": "DAP",
+          "coalition": "PH",
+          "votes": 470,
+          "lostDeposit": true
+        },
+        {
+          "name": "SUKARNO LAYAU",
+          "party": "PBK",
+          "coalition": null,
+          "votes": 82,
+          "lostDeposit": true
+        }
+      ],
+      "year": 2021,
+      "originalId": "P.216_N. 64",
+      "sourceSeat": "BALEH",
+      "relation": "Same 82-seat constituency layout",
+      "boundaryChanged": false,
+      "note": "",
+      "auditFlags": []
+    },
+    {
+      "code": "N. 65",
+      "name": "BELAGA",
+      "state": "Sarawak",
+      "parentCode": "P.216",
+      "parentName": "HULU RAJANG",
+      "winner": "GPS - PRS",
+      "group": "GPS",
+      "winnerCandidate": "LIWAN LAGANG",
+      "winnerParty": "PRS",
+      "majority": 2245,
+      "turnout": 63.68,
+      "electorate": 8003,
+      "validVotes": 5037,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "LIWAN LAGANG",
+          "party": "PRS",
+          "coalition": "GPS",
+          "votes": 3552,
+          "lostDeposit": false
+        },
+        {
+          "name": "HENRY USAT BIT",
+          "party": "PSB",
+          "coalition": null,
+          "votes": 1307,
+          "lostDeposit": false
+        },
+        {
+          "name": "JOHN BAMPA",
+          "party": "PBK",
+          "coalition": null,
+          "votes": 97,
+          "lostDeposit": true
+        },
+        {
+          "name": "SIKI BALARIK",
+          "party": "Independent",
+          "coalition": null,
+          "votes": 81,
+          "lostDeposit": true
+        }
+      ],
+      "year": 2021,
+      "originalId": "P.216_N. 65",
+      "sourceSeat": "BELAGA",
+      "relation": "Same 82-seat constituency layout",
+      "boundaryChanged": false,
+      "note": "",
+      "auditFlags": []
+    },
+    {
+      "code": "N. 66",
+      "name": "MURUM",
+      "state": "Sarawak",
+      "parentCode": "P.216",
+      "parentName": "HULU RAJANG",
+      "winner": "GPS - PRS",
+      "group": "GPS",
+      "winnerCandidate": "KENNEDY CHUKPAI UGON",
+      "winnerParty": "PRS",
+      "majority": 2919,
+      "turnout": 71.94,
+      "electorate": 9738,
+      "validVotes": 6921,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "KENNEDY CHUKPAI UGON",
+          "party": "PRS",
+          "coalition": "GPS",
+          "votes": 4584,
+          "lostDeposit": false
+        },
+        {
+          "name": "STANLEY AJANG BATOK",
+          "party": "PSB",
+          "coalition": null,
+          "votes": 1665,
+          "lostDeposit": false
+        },
+        {
+          "name": "ANIE AMAT",
+          "party": "PKR",
+          "coalition": "PH",
+          "votes": 513,
+          "lostDeposit": true
+        },
+        {
+          "name": "KENNETH ADAN SILEK",
+          "party": "PBDSB",
+          "coalition": null,
+          "votes": 159,
+          "lostDeposit": true
+        }
+      ],
+      "year": 2021,
+      "originalId": "P.216_N. 66",
+      "sourceSeat": "MURUM",
+      "relation": "Same 82-seat constituency layout",
+      "boundaryChanged": false,
+      "note": "",
+      "auditFlags": []
+    },
+    {
+      "code": "N. 67",
+      "name": "JEPAK",
+      "state": "Sarawak",
+      "parentCode": "P.217",
+      "parentName": "BINTULU",
+      "winner": "GPS - PBB",
+      "group": "GPS",
+      "winnerCandidate": "DATUK HAJI TALIB BIN ZULPILIP",
+      "winnerParty": "PBB",
+      "majority": 4243,
+      "turnout": 62.96,
+      "electorate": 14643,
+      "validVotes": 9039,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "DATUK HAJI TALIB BIN ZULPILIP",
+          "party": "PBB",
+          "coalition": "GPS",
+          "votes": 6277,
+          "lostDeposit": false
+        },
+        {
+          "name": "DR. RABA'AH BINTI TUDIN",
+          "party": "PSB",
+          "coalition": null,
+          "votes": 2034,
+          "lostDeposit": false
+        },
+        {
+          "name": "STEVENSON ANAK JOSEPH",
+          "party": "PBK",
+          "coalition": null,
+          "votes": 587,
+          "lostDeposit": true
+        },
+        {
+          "name": "TUAH KAZAN",
+          "party": "Independent",
+          "coalition": null,
+          "votes": 141,
+          "lostDeposit": true
+        }
+      ],
+      "year": 2021,
+      "originalId": "P.217_N. 67",
+      "sourceSeat": "JEPAK",
+      "relation": "Same 82-seat constituency layout",
+      "boundaryChanged": false,
+      "note": "",
+      "auditFlags": []
+    },
+    {
+      "code": "N. 68",
+      "name": "TANJONG BATU",
+      "state": "Sarawak",
+      "parentCode": "P.217",
+      "parentName": "BINTULU",
+      "winner": "GPS - SUPP",
+      "group": "GPS",
+      "winnerCandidate": "JOHNNY PANG LEONG MING",
+      "winnerParty": "SUPP",
+      "majority": 23,
+      "turnout": 51.38,
+      "electorate": 22743,
+      "validVotes": 11567,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "JOHNNY PANG LEONG MING",
+          "party": "SUPP",
+          "coalition": "GPS",
+          "votes": 4092,
+          "lostDeposit": false
+        },
+        {
+          "name": "CHIEW CHAN YEW",
+          "party": "DAP",
+          "coalition": "PH",
+          "votes": 4069,
+          "lostDeposit": false
+        },
+        {
+          "name": "YEK HOCK SIANG",
+          "party": "PBK",
+          "coalition": null,
+          "votes": 2204,
+          "lostDeposit": false
+        },
+        {
+          "name": "TANG ENG HUI",
+          "party": "PSB",
+          "coalition": null,
+          "votes": 1071,
+          "lostDeposit": true
+        },
+        {
+          "name": "CHIENG LEA PHING",
+          "party": "ASPIRASI",
+          "coalition": null,
+          "votes": 93,
+          "lostDeposit": true
+        },
+        {
+          "name": "WONG HAU MING",
+          "party": "Independent",
+          "coalition": null,
+          "votes": 38,
+          "lostDeposit": true
+        }
+      ],
+      "year": 2021,
+      "originalId": "P.217_N. 68",
+      "sourceSeat": "TANJONG BATU",
+      "relation": "Same 82-seat constituency layout",
+      "boundaryChanged": false,
+      "note": "",
+      "auditFlags": []
+    },
+    {
+      "code": "N. 69",
+      "name": "KEMENA",
+      "state": "Sarawak",
+      "parentCode": "P.217",
+      "parentName": "BINTULU",
+      "winner": "GPS - PBB",
+      "group": "GPS",
+      "winnerCandidate": "DATO SRI DR. STEPHEN RUNDI ANAK UTOM",
+      "winnerParty": "PBB",
+      "majority": 3611,
+      "turnout": 71.95,
+      "electorate": 14252,
+      "validVotes": 10091,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "DATO SRI DR. STEPHEN RUNDI ANAK UTOM",
+          "party": "PBB",
+          "coalition": "GPS",
+          "votes": 6339,
+          "lostDeposit": false
+        },
+        {
+          "name": "DR. BERNARD TAHIM ANAK BAEL",
+          "party": "PSB",
+          "coalition": null,
+          "votes": 2728,
+          "lostDeposit": false
+        },
+        {
+          "name": "DR. JOHN BRIAN ANTHONY",
+          "party": "DAP",
+          "coalition": "PH",
+          "votes": 399,
+          "lostDeposit": true
+        },
+        {
+          "name": "JAME STEPHEN",
+          "party": "Independent",
+          "coalition": null,
+          "votes": 331,
+          "lostDeposit": true
+        },
+        {
+          "name": "CHELEA VANESSA ANAK WILLIAM",
+          "party": "PBK",
+          "coalition": null,
+          "votes": 294,
+          "lostDeposit": true
+        }
+      ],
+      "year": 2021,
+      "originalId": "P.217_N. 69",
+      "sourceSeat": "KEMENA",
+      "relation": "Same 82-seat constituency layout",
+      "boundaryChanged": false,
+      "note": "",
+      "auditFlags": []
+    },
+    {
+      "code": "N. 70",
+      "name": "SAMALAJU",
+      "state": "Sarawak",
+      "parentCode": "P.217",
+      "parentName": "BINTULU",
+      "winner": "GPS - PRS",
+      "group": "GPS",
+      "winnerCandidate": "DATO MAJANG ANAK RENGGI",
+      "winnerParty": "PRS",
+      "majority": 6043,
+      "turnout": 63.68,
+      "electorate": 17981,
+      "validVotes": 11255,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "DATO MAJANG ANAK RENGGI",
+          "party": "PRS",
+          "coalition": "GPS",
+          "votes": 7547,
+          "lostDeposit": false
+        },
+        {
+          "name": "TONNY UNG",
+          "party": "DAP",
+          "coalition": "PH",
+          "votes": 1504,
+          "lostDeposit": false
+        },
+        {
+          "name": "REGGIE ANAK SUEL",
+          "party": "PSB",
+          "coalition": null,
+          "votes": 1496,
+          "lostDeposit": false
+        },
+        {
+          "name": "LEIGHTON ANAK MANJAH",
+          "party": "PBK",
+          "coalition": null,
+          "votes": 509,
+          "lostDeposit": true
+        },
+        {
+          "name": "BABA ANAK EMPERAN",
+          "party": "PBDSB",
+          "coalition": null,
+          "votes": 199,
+          "lostDeposit": true
+        }
+      ],
+      "year": 2021,
+      "originalId": "P.217_N. 70",
+      "sourceSeat": "SAMALAJU",
+      "relation": "Same 82-seat constituency layout",
+      "boundaryChanged": false,
+      "note": "",
+      "auditFlags": []
+    },
+    {
+      "code": "N. 71",
+      "name": "BEKENU",
+      "state": "Sarawak",
+      "parentCode": "P.218",
+      "parentName": "SIBUTI",
+      "winner": "GPS - PBB",
+      "group": "GPS",
+      "winnerCandidate": "DATUK HAJAH ROSEY HAJI YUNUS",
+      "winnerParty": "PBB",
+      "majority": 5397,
+      "turnout": 64.48,
+      "electorate": 12674,
+      "validVotes": 7984,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "DATUK HAJAH ROSEY HAJI YUNUS",
+          "party": "PBB",
+          "coalition": "GPS",
+          "votes": 6354,
+          "lostDeposit": false
+        },
+        {
+          "name": "NORHAFIZAH JOHARIE",
+          "party": "PKR",
+          "coalition": "PH",
+          "votes": 957,
+          "lostDeposit": true
+        },
+        {
+          "name": "ABU BAKAR BIN AMIT",
+          "party": "PSB",
+          "coalition": null,
+          "votes": 377,
+          "lostDeposit": true
+        },
+        {
+          "name": "DESMOND GANI",
+          "party": "PBK",
+          "coalition": null,
+          "votes": 296,
+          "lostDeposit": true
+        }
+      ],
+      "year": 2021,
+      "originalId": "P.218_N. 71",
+      "sourceSeat": "BEKENU",
+      "relation": "Same 82-seat constituency layout",
+      "boundaryChanged": false,
+      "note": "",
+      "auditFlags": []
+    },
+    {
+      "code": "N. 72",
+      "name": "LAMBIR",
+      "state": "Sarawak",
+      "parentCode": "P.218",
+      "parentName": "SIBUTI",
+      "winner": "GPS - PBB",
+      "group": "GPS",
+      "winnerCandidate": "DR RIPIN LAMAT",
+      "winnerParty": "PBB",
+      "majority": 5790,
+      "turnout": 51.51,
+      "electorate": 19907,
+      "validVotes": 10086,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "DR RIPIN LAMAT",
+          "party": "PBB",
+          "coalition": "GPS",
+          "votes": 6974,
+          "lostDeposit": false
+        },
+        {
+          "name": "LILA BINTI MOHAMAD",
+          "party": "PSB",
+          "coalition": null,
+          "votes": 1184,
+          "lostDeposit": false
+        },
+        {
+          "name": "ZULHAIDAH SUBOH",
+          "party": "PKR",
+          "coalition": "PH",
+          "votes": 1139,
+          "lostDeposit": true
+        },
+        {
+          "name": "DYANNE OSHIELD ANAK NICKSON",
+          "party": "PBK",
+          "coalition": null,
+          "votes": 789,
+          "lostDeposit": true
+        }
+      ],
+      "year": 2021,
+      "originalId": "P.218_N. 72",
+      "sourceSeat": "LAMBIR",
+      "relation": "Same 82-seat constituency layout",
+      "boundaryChanged": false,
+      "note": "",
+      "correctionNotes": [
+        {
+          "id": "sarawak-2021-lambir-official-corrigendum-majority",
+          "evidenceLevel": "official_corrigendum",
+          "description": "The official corrigendum to P.U. (B) 687, published as P.U. (B) 1/2022, corrects the N.72 Lambir majority from 5,562 to 5,790 and candidate totals for Dr Ripin Lamat and Lila Binti Mohamad. The preserved candidate votes already reflect the corrected values (6,974 and 1,184); this overlay corrects the stale majority field only.",
+          "sources": [
+            {
+              "label": "P.U. (B) 1/2022 — official Sarawak election-result corrigendum",
+              "url": "https://mylaw.my/legislation/keputusan-pilihan-raya-yang-dipertandingkan-dan-penyata-pengundian-selepas-penjumlahan-rasmi-undi-bahagian-pilihan-raya-negeri-bagi-negeri-sarawak-pembetulan-2022"
+            },
+            {
+              "label": "KuchingTalk Undi — N.72 Lambir (with corrigendum note)",
+              "url": "https://undi.kuchingtalk.cc/en/seats/N.72"
+            },
+            {
+              "label": "Tindak Malaysia — 2021 Sarawak DUN composition source",
+              "url": "https://github.com/TindakMalaysia/HISTORICAL-ELECTION-RESULTS/blob/main/2021-SARAWAK-STATE-ELECTIONS/SARAWAK_2021_DUN_COMPOSITION.csv"
+            }
+          ]
+        }
+      ],
+      "auditFlags": []
+    },
+    {
+      "code": "N. 73",
+      "name": "PIASAU",
+      "state": "Sarawak",
+      "parentCode": "P.219",
+      "parentName": "MIRI",
+      "winner": "GPS - SUPP",
+      "group": "GPS",
+      "winnerCandidate": "SEBASTIAN TING CHIEW YEW",
+      "winnerParty": "SUPP",
+      "majority": 4988,
+      "turnout": 48.07,
+      "electorate": 21377,
+      "validVotes": 10194,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "SEBASTIAN TING CHIEW YEW",
+          "party": "SUPP",
+          "coalition": "GPS",
+          "votes": 6790,
+          "lostDeposit": false
+        },
+        {
+          "name": "PETER HEE",
+          "party": "DAP",
+          "coalition": "PH",
+          "votes": 1802,
+          "lostDeposit": false
+        },
+        {
+          "name": "TEO JIA JUN",
+          "party": "PSB",
+          "coalition": null,
+          "votes": 816,
+          "lostDeposit": true
+        },
+        {
+          "name": "CHUNG SIEW YEN",
+          "party": "PBK",
+          "coalition": null,
+          "votes": 665,
+          "lostDeposit": true
+        },
+        {
+          "name": "HANIM BINTI JARAEE",
+          "party": "ASPIRASI",
+          "coalition": null,
+          "votes": 121,
+          "lostDeposit": true
+        }
+      ],
+      "year": 2021,
+      "originalId": "P.219_N. 73",
+      "sourceSeat": "PIASAU",
+      "relation": "Same 82-seat constituency layout",
+      "boundaryChanged": false,
+      "note": "",
+      "auditFlags": []
+    },
+    {
+      "code": "N. 74",
+      "name": "PUJUT",
+      "state": "Sarawak",
+      "parentCode": "P.219",
+      "parentName": "MIRI",
+      "winner": "GPS - SUPP",
+      "group": "GPS",
+      "winnerCandidate": "ADAM YII SIEW SANG",
+      "winnerParty": "SUPP",
+      "majority": 1566,
+      "turnout": 45.51,
+      "electorate": 27567,
+      "validVotes": 12391,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "ADAM YII SIEW SANG",
+          "party": "SUPP",
+          "coalition": "GPS",
+          "votes": 5558,
+          "lostDeposit": false
+        },
+        {
+          "name": "ALAN LING",
+          "party": "DAP",
+          "coalition": "PH",
+          "votes": 3992,
+          "lostDeposit": false
+        },
+        {
+          "name": "BRUCE CHAI KHIM CHEONG",
+          "party": "PSB",
+          "coalition": null,
+          "votes": 1667,
+          "lostDeposit": false
+        },
+        {
+          "name": "LESLIE TING SIONG NGIAP",
+          "party": "PBK",
+          "coalition": null,
+          "votes": 1022,
+          "lostDeposit": true
+        },
+        {
+          "name": "CHIN FEN SIONG",
+          "party": "ASPIRASI",
+          "coalition": null,
+          "votes": 152,
+          "lostDeposit": true
+        }
+      ],
+      "year": 2021,
+      "originalId": "P.219_N. 74",
+      "sourceSeat": "PUJUT",
+      "relation": "Same 82-seat constituency layout",
+      "boundaryChanged": false,
+      "note": "",
+      "auditFlags": []
+    },
+    {
+      "code": "N. 75",
+      "name": "SENADIN",
+      "state": "Sarawak",
+      "parentCode": "P.219",
+      "parentName": "MIRI",
+      "winner": "GPS - SUPP",
+      "group": "GPS",
+      "winnerCandidate": "LEE KIM SHIN",
+      "winnerParty": "SUPP",
+      "majority": 7591,
+      "turnout": 50.37,
+      "electorate": 34117,
+      "validVotes": 16909,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "LEE KIM SHIN",
+          "party": "SUPP",
+          "coalition": "GPS",
+          "votes": 10535,
+          "lostDeposit": false
+        },
+        {
+          "name": "MARCUS HUGO",
+          "party": "DAP",
+          "coalition": "PH",
+          "votes": 2944,
+          "lostDeposit": false
+        },
+        {
+          "name": "LEE TZE HA",
+          "party": "PSB",
+          "coalition": null,
+          "votes": 1896,
+          "lostDeposit": true
+        },
+        {
+          "name": "NGIENG SHENG CHUNG",
+          "party": "PBK",
+          "coalition": null,
+          "votes": 1023,
+          "lostDeposit": true
+        },
+        {
+          "name": "BOBBY ANAK WILLIAM",
+          "party": "PBDSB",
+          "coalition": null,
+          "votes": 511,
+          "lostDeposit": true
+        }
+      ],
+      "year": 2021,
+      "originalId": "P.219_N. 75",
+      "sourceSeat": "SENADIN",
+      "relation": "Same 82-seat constituency layout",
+      "boundaryChanged": false,
+      "note": "",
+      "auditFlags": []
+    },
+    {
+      "code": "N. 76",
+      "name": "MARUDI",
+      "state": "Sarawak",
+      "parentCode": "P.220",
+      "parentName": "BARAM",
+      "winner": "GPS - PDP",
+      "group": "GPS",
+      "winnerCandidate": "PENGUANG ANAK MANGGIL",
+      "winnerParty": "PDP",
+      "majority": 5976,
+      "turnout": 67.59,
+      "electorate": 16478,
+      "validVotes": 10960,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "PENGUANG ANAK MANGGIL",
+          "party": "PDP",
+          "coalition": "GPS",
+          "votes": 8169,
+          "lostDeposit": false
+        },
+        {
+          "name": "SYLVESTER ENTRI ANAK MURAN",
+          "party": "PSB",
+          "coalition": null,
+          "votes": 2193,
+          "lostDeposit": false
+        },
+        {
+          "name": "ELIAS LIPI ANAK MAT",
+          "party": "PKR",
+          "coalition": "PH",
+          "votes": 373,
+          "lostDeposit": true
+        },
+        {
+          "name": "SAWING ANAK KEDIT",
+          "party": "PBDSB",
+          "coalition": null,
+          "votes": 124,
+          "lostDeposit": true
+        },
+        {
+          "name": "GILBERT YOUNG",
+          "party": "PBK",
+          "coalition": null,
+          "votes": 101,
+          "lostDeposit": true
+        }
+      ],
+      "year": 2021,
+      "originalId": "P.220_N. 76",
+      "sourceSeat": "MARUDI",
+      "relation": "Same 82-seat constituency layout",
+      "boundaryChanged": false,
+      "note": "",
+      "auditFlags": []
+    },
+    {
+      "code": "N. 77",
+      "name": "TELANG USAN",
+      "state": "Sarawak",
+      "parentCode": "P.220",
+      "parentName": "BARAM",
+      "winner": "GPS - PBB",
+      "group": "GPS",
+      "winnerCandidate": "DENNIS NGAU",
+      "winnerParty": "PBB",
+      "majority": 2422,
+      "turnout": 57.24,
+      "electorate": 11465,
+      "validVotes": 6461,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "DENNIS NGAU",
+          "party": "PBB",
+          "coalition": "GPS",
+          "votes": 3861,
+          "lostDeposit": false
+        },
+        {
+          "name": "JAU JOK @ JENGGO",
+          "party": "PSB",
+          "coalition": null,
+          "votes": 1439,
+          "lostDeposit": false
+        },
+        {
+          "name": "PHILIP JAU DING",
+          "party": "PKR",
+          "coalition": "PH",
+          "votes": 1093,
+          "lostDeposit": false
+        },
+        {
+          "name": "GIA BALA",
+          "party": "PBK",
+          "coalition": null,
+          "votes": 68,
+          "lostDeposit": true
+        }
+      ],
+      "year": 2021,
+      "originalId": "P.220_N. 77",
+      "sourceSeat": "TELANG USAN",
+      "relation": "Same 82-seat constituency layout",
+      "boundaryChanged": false,
+      "note": "",
+      "auditFlags": []
+    },
+    {
+      "code": "N. 78",
+      "name": "MULU",
+      "state": "Sarawak",
+      "parentCode": "P.220",
+      "parentName": "BARAM",
+      "winner": "GPS - PBB",
+      "group": "GPS",
+      "winnerCandidate": "DATO GERAWAT GALA",
+      "winnerParty": "PBB",
+      "majority": 2875,
+      "turnout": 60.61,
+      "electorate": 9572,
+      "validVotes": 5596,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "DATO GERAWAT GALA",
+          "party": "PBB",
+          "coalition": "GPS",
+          "votes": 3731,
+          "lostDeposit": false
+        },
+        {
+          "name": "SON RADU",
+          "party": "PSB",
+          "coalition": null,
+          "votes": 856,
+          "lostDeposit": false
+        },
+        {
+          "name": "ROLAND ENGAN",
+          "party": "PKR",
+          "coalition": "PH",
+          "votes": 810,
+          "lostDeposit": false
+        },
+        {
+          "name": "RICHARD IBUH",
+          "party": "PBK",
+          "coalition": null,
+          "votes": 199,
+          "lostDeposit": true
+        }
+      ],
+      "year": 2021,
+      "originalId": "P.220_N. 78",
+      "sourceSeat": "MULU",
+      "relation": "Same 82-seat constituency layout",
+      "boundaryChanged": false,
+      "note": "",
+      "auditFlags": []
+    },
+    {
+      "code": "N. 79",
+      "name": "BUKIT KOTA",
+      "state": "Sarawak",
+      "parentCode": "P.221",
+      "parentName": "LIMBANG",
+      "winner": "GPS - PBB",
+      "group": "GPS",
+      "winnerCandidate": "DR. ABDUL RAHMAN ISMAIL",
+      "winnerParty": "PBB",
+      "majority": 4986,
+      "turnout": 48.97,
+      "electorate": 16975,
+      "validVotes": 8190,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "DR. ABDUL RAHMAN ISMAIL",
+          "party": "PBB",
+          "coalition": "GPS",
+          "votes": 6454,
+          "lostDeposit": false
+        },
+        {
+          "name": "ROSLI BIN AMAT",
+          "party": "PSB",
+          "coalition": null,
+          "votes": 1468,
+          "lostDeposit": false
+        },
+        {
+          "name": "CIKGU LIM LIAN HUN",
+          "party": "PBK",
+          "coalition": null,
+          "votes": 206,
+          "lostDeposit": true
+        },
+        {
+          "name": "HERUN BIN BUNGSU",
+          "party": "Independent",
+          "coalition": null,
+          "votes": 62,
+          "lostDeposit": true
+        }
+      ],
+      "year": 2021,
+      "originalId": "P.221_N. 79",
+      "sourceSeat": "BUKIT KOTA",
+      "relation": "Same 82-seat constituency layout",
+      "boundaryChanged": false,
+      "note": "",
+      "auditFlags": []
+    },
+    {
+      "code": "N. 80",
+      "name": "BATU DANAU",
+      "state": "Sarawak",
+      "parentCode": "P.221",
+      "parentName": "LIMBANG",
+      "winner": "GPS - PBB",
+      "group": "GPS",
+      "winnerCandidate": "PAULUS PALU GUMBANG",
+      "winnerParty": "PBB",
+      "majority": 706,
+      "turnout": 61.78,
+      "electorate": 9375,
+      "validVotes": 5702,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "PAULUS PALU GUMBANG",
+          "party": "PBB",
+          "coalition": "GPS",
+          "votes": 3030,
+          "lostDeposit": false
+        },
+        {
+          "name": "ALI ADAP",
+          "party": "PSB",
+          "coalition": null,
+          "votes": 2324,
+          "lostDeposit": false
+        },
+        {
+          "name": "RACHA BALANG",
+          "party": "PKR",
+          "coalition": "PH",
+          "votes": 268,
+          "lostDeposit": true
+        },
+        {
+          "name": "DR PETRUS BULAN",
+          "party": "PBK",
+          "coalition": null,
+          "votes": 80,
+          "lostDeposit": true
+        }
+      ],
+      "year": 2021,
+      "originalId": "P.221_N. 80",
+      "sourceSeat": "BATU DANAU",
+      "relation": "Same 82-seat constituency layout",
+      "boundaryChanged": false,
+      "note": "",
+      "auditFlags": []
+    },
+    {
+      "code": "N. 81",
+      "name": "BA`KELALAN",
+      "state": "Sarawak",
+      "parentCode": "P.222",
+      "parentName": "LAWAS",
+      "winner": "PSB",
+      "group": "PSB",
+      "winnerCandidate": "BARU BIAN",
+      "winnerParty": "PSB",
+      "majority": 680,
+      "turnout": 58.85,
+      "electorate": 8503,
+      "validVotes": 4916,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "BARU BIAN",
+          "party": "PSB",
+          "coalition": null,
+          "votes": 2687,
+          "lostDeposit": false
+        },
+        {
+          "name": "SAM LAYA",
+          "party": "PDP",
+          "coalition": "GPS",
+          "votes": 2007,
+          "lostDeposit": false
+        },
+        {
+          "name": "PITA ASUT @ PETER ASUT",
+          "party": "PBK",
+          "coalition": null,
+          "votes": 110,
+          "lostDeposit": true
+        },
+        {
+          "name": "MARTIN LABO",
+          "party": "PKR",
+          "coalition": "PH",
+          "votes": 57,
+          "lostDeposit": true
+        },
+        {
+          "name": "AGNES",
+          "party": "Independent",
+          "coalition": null,
+          "votes": 55,
+          "lostDeposit": true
+        }
+      ],
+      "year": 2021,
+      "originalId": "P.222_N. 81",
+      "sourceSeat": "BA`KELALAN",
+      "relation": "Same 82-seat constituency layout",
+      "boundaryChanged": false,
+      "note": "",
+      "auditFlags": []
+    },
+    {
+      "code": "N. 82",
+      "name": "BUKIT SARI",
+      "state": "Sarawak",
+      "parentCode": "P.222",
+      "parentName": "LAWAS",
+      "winner": "GPS - PBB",
+      "group": "GPS",
+      "winnerCandidate": "AWANG TENGAH BIN ALI HASAN",
+      "winnerParty": "PBB",
+      "majority": 5636,
+      "turnout": 57.01,
+      "electorate": 13054,
+      "validVotes": 7299,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "AWANG TENGAH BIN ALI HASAN",
+          "party": "PBB",
+          "coalition": "GPS",
+          "votes": 6385,
+          "lostDeposit": false
+        },
+        {
+          "name": "ALIAS BIN MAIL",
+          "party": "PSB",
+          "coalition": null,
+          "votes": 749,
+          "lostDeposit": true
+        },
+        {
+          "name": "RIYAH BIN BASRAH",
+          "party": "PBK",
+          "coalition": null,
+          "votes": 165,
+          "lostDeposit": true
+        }
+      ],
+      "year": 2021,
+      "originalId": "P.222_N. 82",
+      "sourceSeat": "BUKIT SARI",
+      "relation": "Same 82-seat constituency layout",
+      "boundaryChanged": false,
+      "note": "",
+      "auditFlags": []
+    }
+  ]
+}

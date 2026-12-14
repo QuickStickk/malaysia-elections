@@ -1,0 +1,1007 @@
+{
+  "schemaVersion": 1,
+  "level": "state",
+  "state": "Pulau Pinang",
+  "year": 1964,
+  "source": "Tindak Malaysia — HISTORICAL-ELECTION-RESULTS",
+  "sourceFile": "source/1964.csv",
+  "sourceUrl": null,
+  "rows": [
+    {
+      "id": "S. 1",
+      "code": "S. 1",
+      "name": "BUTTERWORTH",
+      "state": "PENANG",
+      "parentCode": "P. 31",
+      "parentName": "BAGAN",
+      "winner": "ALLIANCE - MIC",
+      "group": "ALLIANCE",
+      "winnerCandidate": "WILLIAMS DAVID",
+      "winnerParty": "MIC",
+      "majority": 1080,
+      "turnout": 78.51,
+      "electorate": 10495,
+      "validVotes": 8011,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "WILLIAMS DAVID",
+          "party": "MIC",
+          "votes": 4258,
+          "coalition": "ALLIANCE",
+          "sourcePartyLabel": "MIC"
+        },
+        {
+          "name": "M. VASUTHAVAN",
+          "party": "LPM",
+          "votes": 3178,
+          "sourcePartyLabel": "LPM"
+        },
+        {
+          "name": "M. P. MATHEW",
+          "party": "UDP",
+          "votes": 575,
+          "sourcePartyLabel": "UDP"
+        }
+      ],
+      "year": 1964,
+      "auditFlags": []
+    },
+    {
+      "id": "S. 2",
+      "code": "S. 2",
+      "name": "BAGAN AJAM",
+      "state": "PENANG",
+      "parentCode": "P. 31",
+      "parentName": "BAGAN",
+      "winner": "ALLIANCE - MCA",
+      "group": "ALLIANCE",
+      "winnerCandidate": "PHEE JOO TEIK",
+      "winnerParty": "MCA",
+      "majority": 1110,
+      "turnout": 77.24,
+      "electorate": 12310,
+      "validVotes": 9331,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "PHEE JOO TEIK",
+          "party": "MCA",
+          "votes": 4741,
+          "coalition": "ALLIANCE",
+          "sourcePartyLabel": "MCA"
+        },
+        {
+          "name": "OOI THIAM SIEW",
+          "party": "LPM",
+          "votes": 3631,
+          "sourcePartyLabel": "LPM"
+        },
+        {
+          "name": "YAHYA BIN ABDUL RAHMAN",
+          "party": "PMIP",
+          "votes": 756,
+          "sourcePartyLabel": "PMIP"
+        },
+        {
+          "name": "OOI KOOI LIM",
+          "party": "UDP",
+          "votes": 203,
+          "sourcePartyLabel": "UDP"
+        }
+      ],
+      "year": 1964,
+      "auditFlags": []
+    },
+    {
+      "id": "S. 3",
+      "code": "S. 3",
+      "name": "PERMATANG PAUH",
+      "state": "PENANG",
+      "parentCode": "P. 32",
+      "parentName": "SEBERANG TENGAH",
+      "winner": "ALLIANCE - UMNO",
+      "group": "ALLIANCE",
+      "winnerCandidate": "ARIFFIN BIN SHARIFF",
+      "winnerParty": "UMNO",
+      "majority": 4442,
+      "turnout": 81.17,
+      "electorate": 12768,
+      "validVotes": 9999,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "ARIFFIN BIN SHARIFF",
+          "party": "UMNO",
+          "votes": 6724,
+          "coalition": "ALLIANCE",
+          "sourcePartyLabel": "UMNO"
+        },
+        {
+          "name": "PAHARUDDIN BIN IBRAHIM",
+          "party": "PRM",
+          "votes": 2282,
+          "sourcePartyLabel": "PRM"
+        },
+        {
+          "name": "SYED HAJI ABDULLAH BIN SYED HAJI MOHAMED",
+          "party": "UDP",
+          "votes": 993,
+          "sourcePartyLabel": "UDP"
+        }
+      ],
+      "year": 1964,
+      "auditFlags": []
+    },
+    {
+      "id": "S. 4",
+      "code": "S. 4",
+      "name": "BUKIT MERTAJAM",
+      "state": "PENANG",
+      "parentCode": "P. 32",
+      "parentName": "SEBERANG TENGAH",
+      "winner": "ALLIANCE - MCA",
+      "group": "ALLIANCE",
+      "winnerCandidate": "WONG POW NEE",
+      "winnerParty": "MCA",
+      "majority": 1050,
+      "turnout": 80.86,
+      "electorate": 11938,
+      "validVotes": 9342,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "WONG POW NEE",
+          "party": "MCA",
+          "votes": 3967,
+          "coalition": "ALLIANCE",
+          "sourcePartyLabel": "MCA"
+        },
+        {
+          "name": "TAN CHONG BOO",
+          "party": "LPM",
+          "votes": 2917,
+          "sourcePartyLabel": "LPM"
+        },
+        {
+          "name": "OOI CHOOI CHENG",
+          "party": "UDP",
+          "votes": 2458,
+          "sourcePartyLabel": "UDP"
+        }
+      ],
+      "year": 1964,
+      "auditFlags": []
+    },
+    {
+      "id": "S. 5",
+      "code": "S. 5",
+      "name": "ALMA",
+      "state": "PENANG",
+      "parentCode": "P. 32",
+      "parentName": "SEBERANG TENGAH",
+      "winner": "ALLIANCE - UMNO",
+      "group": "ALLIANCE",
+      "winnerCandidate": "HAJI SULAIMAN BIN HAJI AHMAD",
+      "winnerParty": "UMNO",
+      "majority": 2763,
+      "turnout": 84.07,
+      "electorate": 11074,
+      "validVotes": 8958,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "HAJI SULAIMAN BIN HAJI AHMAD",
+          "party": "UMNO",
+          "votes": 5224,
+          "coalition": "ALLIANCE",
+          "sourcePartyLabel": "UMNO"
+        },
+        {
+          "name": "LEE CHONG SOON",
+          "party": "LPM",
+          "votes": 2461,
+          "sourcePartyLabel": "LPM"
+        },
+        {
+          "name": "HARUN BIN SIRAT",
+          "party": "UDP",
+          "votes": 1273,
+          "sourcePartyLabel": "UDP"
+        }
+      ],
+      "year": 1964,
+      "auditFlags": []
+    },
+    {
+      "id": "S. 6",
+      "code": "S. 6",
+      "name": "SUNGEI BAKAP",
+      "state": "PENANG",
+      "parentCode": "P. 33",
+      "parentName": "SEBERANG SELATAN",
+      "winner": "ALLIANCE - MCA",
+      "group": "ALLIANCE",
+      "winnerCandidate": "KEE YONG CHIN",
+      "winnerParty": "MCA",
+      "majority": 2720,
+      "turnout": 85.62,
+      "electorate": 12017,
+      "validVotes": 9886,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "KEE YONG CHIN",
+          "party": "MCA",
+          "votes": 6303,
+          "coalition": "ALLIANCE",
+          "sourcePartyLabel": "MCA"
+        },
+        {
+          "name": "SHAHADAT BIN HUSSAIN",
+          "party": "PRM",
+          "votes": 3583,
+          "sourcePartyLabel": "PRM"
+        }
+      ],
+      "year": 1964,
+      "auditFlags": []
+    },
+    {
+      "id": "S. 7",
+      "code": "S. 7",
+      "name": "NIBONG TEBAL",
+      "state": "PENANG",
+      "parentCode": "P. 33",
+      "parentName": "SEBERANG SELATAN",
+      "winner": "ALLIANCE - UMNO",
+      "group": "ALLIANCE",
+      "winnerCandidate": "HAJI SAHID BIN HASSAN",
+      "winnerParty": "UMNO",
+      "majority": 1278,
+      "turnout": 83.18,
+      "electorate": 9181,
+      "validVotes": 7366,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "HAJI SAHID BIN HASSAN",
+          "party": "UMNO",
+          "votes": 4322,
+          "coalition": "ALLIANCE",
+          "sourcePartyLabel": "UMNO"
+        },
+        {
+          "name": "SEOW HUN BOO",
+          "party": "LPM",
+          "votes": 3044,
+          "sourcePartyLabel": "LPM"
+        }
+      ],
+      "year": 1964,
+      "auditFlags": []
+    },
+    {
+      "id": "S. 8",
+      "code": "S. 8",
+      "name": "KELAWAI",
+      "state": "PENANG",
+      "parentCode": "P. 34",
+      "parentName": "PENANG UTARA",
+      "winner": "ALLIANCE - MCA",
+      "group": "ALLIANCE",
+      "winnerCandidate": "TAN KIM HOE",
+      "winnerParty": "MCA",
+      "majority": 1161,
+      "turnout": 81.93,
+      "electorate": 6818,
+      "validVotes": 5479,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "TAN KIM HOE",
+          "party": "MCA",
+          "votes": 2658,
+          "coalition": "ALLIANCE",
+          "sourcePartyLabel": "MCA"
+        },
+        {
+          "name": "TRIPTIPAL SINGH",
+          "party": "LPM",
+          "votes": 1324,
+          "sourcePartyLabel": "LPM"
+        },
+        {
+          "name": "LIM KEAN CHIE",
+          "party": "UDP",
+          "votes": 1497,
+          "sourcePartyLabel": "UDP"
+        }
+      ],
+      "year": 1964,
+      "auditFlags": []
+    },
+    {
+      "id": "S. 9",
+      "code": "S. 9",
+      "name": "DHOBY GHAUT",
+      "state": "PENANG",
+      "parentCode": "P. 34",
+      "parentName": "PENANG UTARA",
+      "winner": "ALLIANCE - UMNO",
+      "group": "ALLIANCE",
+      "winnerCandidate": "M. S. A. ZACHARIAH",
+      "winnerParty": "UMNO",
+      "majority": 2066,
+      "turnout": 83.12,
+      "electorate": 10714,
+      "validVotes": 8735,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "M. S. A. ZACHARIAH",
+          "party": "UMNO",
+          "votes": 4179,
+          "coalition": "ALLIANCE",
+          "sourcePartyLabel": "UMNO"
+        },
+        {
+          "name": "ARSHAD YUSOFF",
+          "party": "PRM",
+          "votes": 2113,
+          "sourcePartyLabel": "PRM"
+        },
+        {
+          "name": "CHEAH CHENG KEAT",
+          "party": "UDP",
+          "votes": 1773,
+          "sourcePartyLabel": "UDP"
+        },
+        {
+          "name": "KHOO YAT SEE",
+          "party": "PPP",
+          "votes": 670,
+          "sourcePartyLabel": "PPP"
+        }
+      ],
+      "year": 1964,
+      "auditFlags": []
+    },
+    {
+      "id": "S. 10",
+      "code": "S. 10",
+      "name": "TANJONG BUNGAH",
+      "state": "PENANG",
+      "parentCode": "P. 34",
+      "parentName": "PENANG UTARA",
+      "winner": "ALLIANCE - MCA",
+      "group": "ALLIANCE",
+      "winnerCandidate": "CHEAH SENG KHIM",
+      "winnerParty": "MCA",
+      "majority": 2472,
+      "turnout": 83.23,
+      "electorate": 11991,
+      "validVotes": 9710,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "CHEAH SENG KHIM",
+          "party": "MCA",
+          "votes": 5669,
+          "coalition": "ALLIANCE",
+          "sourcePartyLabel": "MCA"
+        },
+        {
+          "name": "OTHMAN BIN SALLEH",
+          "party": "PRM",
+          "votes": 3197,
+          "sourcePartyLabel": "PRM"
+        },
+        {
+          "name": "MOHD. SAID BIN SALLEH",
+          "party": "UDP",
+          "votes": 844,
+          "sourcePartyLabel": "UDP"
+        }
+      ],
+      "year": 1964,
+      "auditFlags": []
+    },
+    {
+      "id": "S. 11",
+      "code": "S. 11",
+      "name": "AYER ITAM",
+      "state": "PENANG",
+      "parentCode": "P. 34",
+      "parentName": "PENANG UTARA",
+      "winner": "ALLIANCE - MCA",
+      "group": "ALLIANCE",
+      "winnerCandidate": "CHOR SIN KHENG",
+      "winnerParty": "MCA",
+      "majority": 127,
+      "turnout": 85.29,
+      "electorate": 9608,
+      "validVotes": 8045,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "CHOR SIN KHENG",
+          "party": "MCA",
+          "votes": 3485,
+          "coalition": "ALLIANCE",
+          "sourcePartyLabel": "MCA"
+        },
+        {
+          "name": "LIM KEAN SIEW",
+          "party": "LPM",
+          "votes": 3358,
+          "sourcePartyLabel": "LPM"
+        },
+        {
+          "name": "TOH BOON KOOI",
+          "party": "UDP",
+          "votes": 1202,
+          "sourcePartyLabel": "UDP"
+        }
+      ],
+      "year": 1964,
+      "auditFlags": []
+    },
+    {
+      "id": "S. 12",
+      "code": "S. 12",
+      "name": "JELUTONG",
+      "state": "PENANG",
+      "parentCode": "P. 35",
+      "parentName": "PENANG SELATAN",
+      "winner": "SF - LPM",
+      "group": "SF",
+      "winnerCandidate": "TAN HOCK HIN",
+      "winnerParty": "LPM",
+      "majority": 1840,
+      "turnout": 83.89,
+      "electorate": 13057,
+      "validVotes": 10710,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "KHAW KOK CHWEE",
+          "party": "MCA",
+          "votes": 3159,
+          "coalition": "ALLIANCE",
+          "sourcePartyLabel": "MCA"
+        },
+        {
+          "name": "TAN HOCK HIN",
+          "party": "LPM",
+          "votes": 4999,
+          "sourcePartyLabel": "LPM"
+        },
+        {
+          "name": "CHANG LAI SUM",
+          "party": "UDP",
+          "votes": 2552,
+          "sourcePartyLabel": "UDP"
+        }
+      ],
+      "year": 1964,
+      "auditFlags": []
+    },
+    {
+      "id": "S. 13",
+      "code": "S. 13",
+      "name": "GLUGOR",
+      "state": "PENANG",
+      "parentCode": "P. 35",
+      "parentName": "PENANG SELATAN",
+      "winner": "ALLIANCE - UMNO",
+      "group": "ALLIANCE",
+      "winnerCandidate": "AZIZ IBRAHIM",
+      "winnerParty": "UMNO",
+      "majority": 1142,
+      "turnout": 83.99,
+      "electorate": 10355,
+      "validVotes": 8490,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "AZIZ IBRAHIM",
+          "party": "UMNO",
+          "votes": 4487,
+          "coalition": "ALLIANCE",
+          "sourcePartyLabel": "UMNO"
+        },
+        {
+          "name": "TAN PHOCK KIN",
+          "party": "LPM",
+          "votes": 3345,
+          "sourcePartyLabel": "LPM"
+        },
+        {
+          "name": "CHAN CHEE VOON",
+          "party": "UDP",
+          "votes": 658,
+          "sourcePartyLabel": "UDP"
+        }
+      ],
+      "year": 1964,
+      "auditFlags": []
+    },
+    {
+      "id": "S. 14",
+      "code": "S. 14",
+      "name": "BALIK PULAU",
+      "state": "PENANG",
+      "parentCode": "P. 35",
+      "parentName": "PENANG SELATAN",
+      "winner": "ALLIANCE - UMNO",
+      "group": "ALLIANCE",
+      "winnerCandidate": "HAJI AHMAD MD. TAIB",
+      "winnerParty": "UMNO",
+      "majority": 796,
+      "turnout": 86.54,
+      "electorate": 6960,
+      "validVotes": 5918,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "HAJI AHMAD MD. TAIB",
+          "party": "UMNO",
+          "votes": 3149,
+          "coalition": "ALLIANCE",
+          "sourcePartyLabel": "UMNO"
+        },
+        {
+          "name": "ABUBAKAR HASHIM",
+          "party": "PRM",
+          "votes": 2353,
+          "sourcePartyLabel": "PRM"
+        },
+        {
+          "name": "MOHAMED DALAL BIN HAJI SUBOH",
+          "party": "UDP",
+          "votes": 416,
+          "sourcePartyLabel": "UDP"
+        }
+      ],
+      "year": 1964,
+      "auditFlags": []
+    },
+    {
+      "id": "S. 15",
+      "code": "S. 15",
+      "name": "BAYAN LEPAS",
+      "state": "PENANG",
+      "parentCode": "P. 35",
+      "parentName": "PENANG SELATAN",
+      "winner": "ALLIANCE - UMNO",
+      "group": "ALLIANCE",
+      "winnerCandidate": "ISMAIL HASHIM",
+      "winnerParty": "UMNO",
+      "majority": 3203,
+      "turnout": 86.73,
+      "electorate": 9919,
+      "validVotes": 8377,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "ISMAIL HASHIM",
+          "party": "UMNO",
+          "votes": 5064,
+          "coalition": "ALLIANCE",
+          "sourcePartyLabel": "UMNO"
+        },
+        {
+          "name": "CHEW TATT CHENG @ CHEW TAI SENG",
+          "party": "LPM",
+          "votes": 1861,
+          "sourcePartyLabel": "LPM"
+        },
+        {
+          "name": "HUSSAIN BIN DRANI",
+          "party": "PMIP",
+          "votes": 491,
+          "sourcePartyLabel": "PMIP"
+        },
+        {
+          "name": "ISMAIL BIN IBRAHIM",
+          "party": "UDP",
+          "votes": 961,
+          "sourcePartyLabel": "UDP"
+        }
+      ],
+      "year": 1964,
+      "auditFlags": []
+    },
+    {
+      "id": "S. 16",
+      "code": "S. 16",
+      "name": "KOTA",
+      "state": "PENANG",
+      "parentCode": "P. 36",
+      "parentName": "TANJONG",
+      "winner": "UDP",
+      "group": "UDP",
+      "winnerCandidate": "DR. LIM CHONG EU",
+      "winnerParty": "UDP",
+      "majority": 1128,
+      "turnout": 81.91,
+      "electorate": 11375,
+      "validVotes": 9129,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "LIANG JUEN CHEW",
+          "party": "MCA",
+          "votes": 1962,
+          "coalition": "ALLIANCE",
+          "sourcePartyLabel": "MCA"
+        },
+        {
+          "name": "TAN PUAH KIM",
+          "party": "LPM",
+          "votes": 2937,
+          "sourcePartyLabel": "LPM"
+        },
+        {
+          "name": "DR. LIM CHONG EU",
+          "party": "UDP",
+          "votes": 4065,
+          "sourcePartyLabel": "UDP"
+        },
+        {
+          "name": "LIM EWE HOCK",
+          "party": "PAP",
+          "votes": 165,
+          "sourcePartyLabel": "PAP"
+        }
+      ],
+      "year": 1964,
+      "auditFlags": []
+    },
+    {
+      "id": "S. 17",
+      "code": "S. 17",
+      "name": "TANJONG TENGAH",
+      "state": "PENANG",
+      "parentCode": "P. 36",
+      "parentName": "TANJONG",
+      "winner": "UDP",
+      "group": "UDP",
+      "winnerCandidate": "TEH GEOK KOOI",
+      "winnerParty": "UDP",
+      "majority": 479,
+      "turnout": 84.65,
+      "electorate": 13018,
+      "validVotes": 10391,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "LEE WOON MUN",
+          "party": "MCA",
+          "votes": 2401,
+          "coalition": "ALLIANCE",
+          "sourcePartyLabel": "MCA"
+        },
+        {
+          "name": "WONG CHOONG WOH",
+          "party": "LPM",
+          "votes": 3576,
+          "sourcePartyLabel": "LPM"
+        },
+        {
+          "name": "TEH GEOK KOOI",
+          "party": "UDP",
+          "votes": 4055,
+          "sourcePartyLabel": "UDP"
+        },
+        {
+          "name": "KANG ENG WAH",
+          "party": "PAP",
+          "votes": 359,
+          "sourcePartyLabel": "PAP"
+        }
+      ],
+      "year": 1964,
+      "auditFlags": []
+    },
+    {
+      "id": "S. 18",
+      "code": "S. 18",
+      "name": "TANJONG UTARA",
+      "state": "PENANG",
+      "parentCode": "P. 36",
+      "parentName": "TANJONG",
+      "winner": "UDP",
+      "group": "UDP",
+      "winnerCandidate": "KHOO KAY POR",
+      "winnerParty": "UDP",
+      "majority": 221,
+      "turnout": 85.43,
+      "electorate": 10370,
+      "validVotes": 8639,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "CHOONG EWE LEONG",
+          "party": "MCA",
+          "votes": 2571,
+          "coalition": "ALLIANCE",
+          "sourcePartyLabel": "MCA"
+        },
+        {
+          "name": "LOH GUAN KHENG",
+          "party": "LPM",
+          "votes": 2656,
+          "sourcePartyLabel": "LPM"
+        },
+        {
+          "name": "KHOO KAY POR",
+          "party": "UDP",
+          "votes": 2877,
+          "sourcePartyLabel": "UDP"
+        },
+        {
+          "name": "TAN CHONG BEE",
+          "party": "PAP",
+          "votes": 535,
+          "sourcePartyLabel": "PAP"
+        }
+      ],
+      "year": 1964,
+      "auditFlags": []
+    },
+    {
+      "id": "S. 19",
+      "code": "S. 19",
+      "name": "TANJONG BARAT",
+      "state": "PENANG",
+      "parentCode": "P. 37",
+      "parentName": "DATO KRAMAT",
+      "winner": "UDP",
+      "group": "UDP",
+      "winnerCandidate": "TEH EWE LIM",
+      "winnerParty": "UDP",
+      "majority": 1140,
+      "turnout": 85.19,
+      "electorate": 9730,
+      "validVotes": 8132,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "CHEAH HOCK SENG",
+          "party": "MCA",
+          "votes": 2052,
+          "coalition": "ALLIANCE",
+          "sourcePartyLabel": "MCA"
+        },
+        {
+          "name": "C.Y. CHOY",
+          "party": "LPM",
+          "votes": 2470,
+          "sourcePartyLabel": "LPM"
+        },
+        {
+          "name": "TEH EWE LIM",
+          "party": "UDP",
+          "votes": 3610,
+          "sourcePartyLabel": "UDP"
+        }
+      ],
+      "year": 1964,
+      "auditFlags": []
+    },
+    {
+      "id": "S. 20",
+      "code": "S. 20",
+      "name": "SUNGEI PINANG",
+      "state": "PENANG",
+      "parentCode": "P. 37",
+      "parentName": "DATO KRAMAT",
+      "winner": "ALLIANCE - MIC",
+      "group": "ALLIANCE",
+      "winnerCandidate": "D. S. RAMANATHAN",
+      "winnerParty": "MIC",
+      "majority": 1116,
+      "turnout": 83.66,
+      "electorate": 10717,
+      "validVotes": 8741,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "D. S. RAMANATHAN",
+          "party": "MIC",
+          "votes": 4236,
+          "coalition": "ALLIANCE",
+          "sourcePartyLabel": "MIC"
+        },
+        {
+          "name": "OMAR BIN OTHMAN",
+          "party": "PRM",
+          "votes": 3120,
+          "sourcePartyLabel": "PRM"
+        },
+        {
+          "name": "LEE SINN BOON",
+          "party": "UDP",
+          "votes": 1385,
+          "sourcePartyLabel": "UDP"
+        }
+      ],
+      "year": 1964,
+      "auditFlags": []
+    },
+    {
+      "id": "S. 21",
+      "code": "S. 21",
+      "name": "TANJONG SELATAN",
+      "state": "PENANG",
+      "parentCode": "P. 37",
+      "parentName": "DATO KRAMAT",
+      "winner": "SF - LPM",
+      "group": "SF",
+      "winnerCandidate": "KHOR PENG SEAH",
+      "winnerParty": "LPM",
+      "majority": 1723,
+      "turnout": 86.67,
+      "electorate": 10880,
+      "validVotes": 9231,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "TEH POH HUA",
+          "party": "MCA",
+          "votes": 1376,
+          "coalition": "ALLIANCE",
+          "sourcePartyLabel": "MCA"
+        },
+        {
+          "name": "KHOR PENG SEAH",
+          "party": "LPM",
+          "votes": 4789,
+          "sourcePartyLabel": "LPM"
+        },
+        {
+          "name": "LOH LIAN KEE",
+          "party": "UDP",
+          "votes": 3066,
+          "sourcePartyLabel": "UDP"
+        }
+      ],
+      "year": 1964,
+      "auditFlags": []
+    },
+    {
+      "id": "S. 22",
+      "code": "S. 22",
+      "name": "MUDA",
+      "state": "PENANG",
+      "parentCode": "P. 38",
+      "parentName": "SEBERANG UTARA",
+      "winner": "ALLIANCE - UMNO",
+      "group": "ALLIANCE",
+      "winnerCandidate": "HAJI ISMAIL BIN CHE CHIK",
+      "winnerParty": "UMNO",
+      "majority": 4273,
+      "turnout": 85.28,
+      "electorate": 10419,
+      "validVotes": 8405,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "HAJI ISMAIL BIN CHE CHIK",
+          "party": "UMNO",
+          "votes": 5769,
+          "coalition": "ALLIANCE",
+          "sourcePartyLabel": "UMNO"
+        },
+        {
+          "name": "AYOB BIN MOHD. ALI",
+          "party": "PRM",
+          "votes": 687,
+          "sourcePartyLabel": "PRM"
+        },
+        {
+          "name": "SALMAH BINTI SHEIKH HUSSAIN",
+          "party": "PMIP",
+          "votes": 1496,
+          "sourcePartyLabel": "PMIP"
+        },
+        {
+          "name": "SALLEH BIN DARUS",
+          "party": "Independent",
+          "votes": 453,
+          "sourcePartyLabel": "INDEPENDENT"
+        }
+      ],
+      "year": 1964,
+      "auditFlags": []
+    },
+    {
+      "id": "S. 23",
+      "code": "S. 23",
+      "name": "KEPALA BATAS",
+      "state": "PENANG",
+      "parentCode": "P. 38",
+      "parentName": "SEBERANG UTARA",
+      "winner": "ALLIANCE - UMNO",
+      "group": "ALLIANCE",
+      "winnerCandidate": "HAJI AHMAD BIN HAJI ABDULLAH",
+      "winnerParty": "UMNO",
+      "majority": 2969,
+      "turnout": 85.63,
+      "electorate": 8588,
+      "validVotes": 7074,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "HAJI AHMAD BIN HAJI ABDULLAH",
+          "party": "UMNO",
+          "votes": 4531,
+          "coalition": "ALLIANCE",
+          "sourcePartyLabel": "UMNO"
+        },
+        {
+          "name": "OMAR BIN MOHD. YUSOFF",
+          "party": "PRM",
+          "votes": 457,
+          "sourcePartyLabel": "PRM"
+        },
+        {
+          "name": "HAJI YUSOF RAWA",
+          "party": "PMIP",
+          "votes": 1562,
+          "sourcePartyLabel": "PMIP"
+        },
+        {
+          "name": "KHAW BOON PIN",
+          "party": "UDP",
+          "votes": 524,
+          "sourcePartyLabel": "UDP"
+        }
+      ],
+      "year": 1964,
+      "auditFlags": []
+    },
+    {
+      "id": "S. 24",
+      "code": "S. 24",
+      "name": "TASEK GLUGOR",
+      "state": "PENANG",
+      "parentCode": "P. 38",
+      "parentName": "SEBERANG UTARA",
+      "winner": "ALLIANCE - UMNO",
+      "group": "ALLIANCE",
+      "winnerCandidate": "AHMAD BIN HAJI JAMIL",
+      "winnerParty": "UMNO",
+      "majority": 2954,
+      "turnout": 82.56,
+      "electorate": 9153,
+      "validVotes": 7084,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "AHMAD BIN HAJI JAMIL",
+          "party": "UMNO",
+          "votes": 4527,
+          "coalition": "ALLIANCE",
+          "sourcePartyLabel": "UMNO"
+        },
+        {
+          "name": "YUNUS BIN MOHAMAD",
+          "party": "PRM",
+          "votes": 1573,
+          "sourcePartyLabel": "PRM"
+        },
+        {
+          "name": "DICKSON WEE HOE HUAT",
+          "party": "UDP",
+          "votes": 984,
+          "sourcePartyLabel": "UDP"
+        }
+      ],
+      "year": 1964,
+      "auditFlags": []
+    }
+  ]
+}

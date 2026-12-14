@@ -1,0 +1,1963 @@
+{
+  "schemaVersion": 1,
+  "level": "state",
+  "state": "Johor",
+  "year": 2013,
+  "source": "Tindak Malaysia — HISTORICAL-ELECTION-RESULTS",
+  "sourceFile": "source/2013.csv",
+  "sourceUrl": null,
+  "rows": [
+    {
+      "id": "N.01",
+      "code": "N.01",
+      "name": "BULOH KASAP",
+      "state": "JOHOR",
+      "parentCode": "P.140",
+      "parentName": "SEGAMAT",
+      "winner": "BN - UMNO",
+      "group": "BN",
+      "winnerCandidate": "NORSHIDA BINTI IBRAHIM",
+      "winnerParty": "UMNO",
+      "majority": 3370,
+      "turnout": 85.51,
+      "electorate": 18779,
+      "validVotes": 15526,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "NORSHIDA BINTI IBRAHIM",
+          "party": "UMNO",
+          "votes": 9448,
+          "coalition": "BN",
+          "sourcePartyLabel": "UMNO"
+        },
+        {
+          "name": "FIRDAUS MASOD",
+          "party": "PAS",
+          "votes": 6078,
+          "sourcePartyLabel": "PAS"
+        }
+      ],
+      "year": 2013,
+      "auditFlags": []
+    },
+    {
+      "id": "N.02",
+      "code": "N.02",
+      "name": "JEMENTAH",
+      "state": "JOHOR",
+      "parentCode": "P.140",
+      "parentName": "SEGAMAT",
+      "winner": "PR - DAP",
+      "group": "PR",
+      "winnerCandidate": "TAN CHEN CHOON",
+      "winnerParty": "DAP",
+      "majority": 2196,
+      "turnout": 84.44,
+      "electorate": 28230,
+      "validVotes": 23366,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "DR LEE HONG TEE",
+          "party": "MCA",
+          "votes": 10585,
+          "coalition": "BN",
+          "sourcePartyLabel": "MCA"
+        },
+        {
+          "name": "TAN CHEN CHOON",
+          "party": "DAP",
+          "votes": 12781,
+          "sourcePartyLabel": "DAP"
+        }
+      ],
+      "year": 2013,
+      "auditFlags": []
+    },
+    {
+      "id": "N.03",
+      "code": "N.03",
+      "name": "PEMANIS",
+      "state": "JOHOR",
+      "parentCode": "P.141",
+      "parentName": "SEKIJANG",
+      "winner": "BN - GERAKAN",
+      "group": "BN",
+      "winnerCandidate": "LAU CHIN HOON",
+      "winnerParty": "GERAKAN",
+      "majority": 1329,
+      "turnout": 87.01,
+      "electorate": 22617,
+      "validVotes": 19281,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "LAU CHIN HOON",
+          "party": "GERAKAN",
+          "votes": 10305,
+          "coalition": "BN",
+          "sourcePartyLabel": "GERAKAN"
+        },
+        {
+          "name": "CIKGU MALA",
+          "party": "PAS",
+          "votes": 8976,
+          "sourcePartyLabel": "PAS"
+        }
+      ],
+      "year": 2013,
+      "auditFlags": []
+    },
+    {
+      "id": "N.04",
+      "code": "N.04",
+      "name": "KEMELAH",
+      "state": "JOHOR",
+      "parentCode": "P.141",
+      "parentName": "SEKIJANG",
+      "winner": "BN - UMNO",
+      "group": "BN",
+      "winnerCandidate": "DATUK HJ AYUB BIN RAHMAT",
+      "winnerParty": "UMNO",
+      "majority": 2260,
+      "turnout": 87.24,
+      "electorate": 20449,
+      "validVotes": 17574,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "DATUK HJ AYUB BIN RAHMAT",
+          "party": "UMNO",
+          "votes": 9917,
+          "coalition": "BN",
+          "sourcePartyLabel": "UMNO"
+        },
+        {
+          "name": "NATRAH ISMAIL",
+          "party": "PKR",
+          "votes": 7657,
+          "sourcePartyLabel": "PKR"
+        }
+      ],
+      "year": 2013,
+      "auditFlags": []
+    },
+    {
+      "id": "N.05",
+      "code": "N.05",
+      "name": "TENANG",
+      "state": "JOHOR",
+      "parentCode": "P.142",
+      "parentName": "LABIS",
+      "winner": "BN - UMNO",
+      "group": "BN",
+      "winnerCandidate": "MOHD AZAHAR BIN IBRAHIM",
+      "winnerParty": "UMNO",
+      "majority": 1586,
+      "turnout": 86.3,
+      "electorate": 16940,
+      "validVotes": 14256,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "MOHD AZAHAR BIN IBRAHIM",
+          "party": "UMNO",
+          "votes": 7921,
+          "coalition": "BN",
+          "sourcePartyLabel": "UMNO"
+        },
+        {
+          "name": "HJ MD ZIN BIN HJ JOHAR",
+          "party": "PAS",
+          "votes": 6335,
+          "sourcePartyLabel": "PAS"
+        }
+      ],
+      "year": 2013,
+      "auditFlags": []
+    },
+    {
+      "id": "N.06",
+      "code": "N.06",
+      "name": "BEKOK",
+      "state": "JOHOR",
+      "parentCode": "P.142",
+      "parentName": "LABIS",
+      "winner": "PR - DAP",
+      "group": "PR",
+      "winnerCandidate": "LIM ENG GUAN",
+      "winnerParty": "DAP",
+      "majority": 1401,
+      "turnout": 83.8,
+      "electorate": 20774,
+      "validVotes": 17085,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "TAN CHONG",
+          "party": "MCA",
+          "votes": 7842,
+          "coalition": "BN",
+          "sourcePartyLabel": "MCA"
+        },
+        {
+          "name": "LIM ENG GUAN",
+          "party": "DAP",
+          "votes": 9243,
+          "sourcePartyLabel": "DAP"
+        }
+      ],
+      "year": 2013,
+      "auditFlags": []
+    },
+    {
+      "id": "N.07",
+      "code": "N.07",
+      "name": "BUKIT SERAMPANG",
+      "state": "JOHOR",
+      "parentCode": "P.143",
+      "parentName": "PAGOH",
+      "winner": "BN - UMNO",
+      "group": "BN",
+      "winnerCandidate": "HJ. ISMAIL BIN MOHAMED",
+      "winnerParty": "UMNO",
+      "majority": 7845,
+      "turnout": 86.46,
+      "electorate": 21429,
+      "validVotes": 18109,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "HJ. ISMAIL BIN MOHAMED",
+          "party": "UMNO",
+          "votes": 12977,
+          "coalition": "BN",
+          "sourcePartyLabel": "UMNO"
+        },
+        {
+          "name": "CIKGU SAADON BIN ABDULLAH",
+          "party": "PKR",
+          "votes": 5132,
+          "sourcePartyLabel": "PKR"
+        }
+      ],
+      "year": 2013,
+      "auditFlags": []
+    },
+    {
+      "id": "N.08",
+      "code": "N.08",
+      "name": "JORAK",
+      "state": "JOHOR",
+      "parentCode": "P.143",
+      "parentName": "PAGOH",
+      "winner": "BN - UMNO",
+      "group": "BN",
+      "winnerCandidate": "DATUK DR SHAHRUDDIN BIN MD. SALLEH",
+      "winnerParty": "UMNO",
+      "majority": 3726,
+      "turnout": 87.08,
+      "electorate": 25364,
+      "validVotes": 21600,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "DATUK DR SHAHRUDDIN BIN MD. SALLEH",
+          "party": "UMNO",
+          "votes": 12663,
+          "coalition": "BN",
+          "sourcePartyLabel": "UMNO"
+        },
+        {
+          "name": "NOR HAYATI BTE BACHOK",
+          "party": "PAS",
+          "votes": 8937,
+          "sourcePartyLabel": "PAS"
+        }
+      ],
+      "year": 2013,
+      "auditFlags": []
+    },
+    {
+      "id": "N.09",
+      "code": "N.09",
+      "name": "GAMBIR",
+      "state": "JOHOR",
+      "parentCode": "P.144",
+      "parentName": "LEDANG",
+      "winner": "BN - MIC",
+      "group": "BN",
+      "winnerCandidate": "M ASOJAN",
+      "winnerParty": "MIC",
+      "majority": 310,
+      "turnout": 87.51,
+      "electorate": 21382,
+      "validVotes": 18198,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "M ASOJAN",
+          "party": "MIC",
+          "votes": 8705,
+          "coalition": "BN",
+          "sourcePartyLabel": "MIC"
+        },
+        {
+          "name": "DATO’ DR MAHFODZ BIN MOHAMED",
+          "party": "PAS",
+          "votes": 8395,
+          "sourcePartyLabel": "PAS"
+        },
+        {
+          "name": "MOHD ZAN BIN ABU",
+          "party": "Independent",
+          "votes": 837,
+          "sourcePartyLabel": "INDEPENDENT - TREE"
+        },
+        {
+          "name": "HJ. YUNUS",
+          "party": "Independent",
+          "votes": 261,
+          "sourcePartyLabel": "INDEPENDENT - KEY"
+        }
+      ],
+      "year": 2013,
+      "auditFlags": []
+    },
+    {
+      "id": "N.10",
+      "code": "N.10",
+      "name": "TANGKAK",
+      "state": "JOHOR",
+      "parentCode": "P.144",
+      "parentName": "LEDANG",
+      "winner": "PR - DAP",
+      "group": "PR",
+      "winnerCandidate": "EE CHIN LI",
+      "winnerParty": "DAP",
+      "majority": 1537,
+      "turnout": 87.12,
+      "electorate": 23394,
+      "validVotes": 19921,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "GOH TEE TEE",
+          "party": "MCA",
+          "votes": 9192,
+          "coalition": "BN",
+          "sourcePartyLabel": "MCA"
+        },
+        {
+          "name": "EE CHIN LI",
+          "party": "DAP",
+          "votes": 10729,
+          "sourcePartyLabel": "DAP"
+        }
+      ],
+      "year": 2013,
+      "auditFlags": []
+    },
+    {
+      "id": "N.11",
+      "code": "N.11",
+      "name": "SEROM",
+      "state": "JOHOR",
+      "parentCode": "P.144",
+      "parentName": "LEDANG",
+      "winner": "BN - UMNO",
+      "group": "BN",
+      "winnerCandidate": "HJ ABD RAZAK BIN MINHAT",
+      "winnerParty": "UMNO",
+      "majority": 2264,
+      "turnout": 86.76,
+      "electorate": 24540,
+      "validVotes": 20972,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "HJ ABD RAZAK BIN MINHAT",
+          "party": "UMNO",
+          "votes": 11618,
+          "coalition": "BN",
+          "sourcePartyLabel": "UMNO"
+        },
+        {
+          "name": "AZMI BIN AHMAD",
+          "party": "PAS",
+          "votes": 9354,
+          "sourcePartyLabel": "PAS"
+        }
+      ],
+      "year": 2013,
+      "auditFlags": []
+    },
+    {
+      "id": "N.12",
+      "code": "N.12",
+      "name": "BENTAYAN",
+      "state": "JOHOR",
+      "parentCode": "P.145",
+      "parentName": "BAKRI",
+      "winner": "PR - DAP",
+      "group": "PR",
+      "winnerCandidate": "CHUA WEE BENG",
+      "winnerParty": "DAP",
+      "majority": 6847,
+      "turnout": 84.83,
+      "electorate": 23438,
+      "validVotes": 19623,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "FONG SOH LAN",
+          "party": "MCA",
+          "votes": 6388,
+          "coalition": "BN",
+          "sourcePartyLabel": "MCA"
+        },
+        {
+          "name": "CHUA WEE BENG",
+          "party": "DAP",
+          "votes": 13235,
+          "sourcePartyLabel": "DAP"
+        }
+      ],
+      "year": 2013,
+      "auditFlags": []
+    },
+    {
+      "id": "N.13",
+      "code": "N.13",
+      "name": "SUNGAI ABONG",
+      "state": "JOHOR",
+      "parentCode": "P.145",
+      "parentName": "BAKRI",
+      "winner": "PR - PAS",
+      "group": "PR",
+      "winnerCandidate": "DR. SHEIKH IBRAHIM BIN SALLEH",
+      "winnerParty": "PAS",
+      "majority": 3813,
+      "turnout": 87.62,
+      "electorate": 28262,
+      "validVotes": 24355,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "DATUK DR. HJ. HARIS BIN HJ. SALLEH",
+          "party": "UMNO",
+          "votes": 10271,
+          "coalition": "BN",
+          "sourcePartyLabel": "UMNO"
+        },
+        {
+          "name": "DR. SHEIKH IBRAHIM BIN SALLEH",
+          "party": "PAS",
+          "votes": 14084,
+          "sourcePartyLabel": "PAS"
+        }
+      ],
+      "year": 2013,
+      "auditFlags": []
+    },
+    {
+      "id": "N.14",
+      "code": "N.14",
+      "name": "BUKIT NANING",
+      "state": "JOHOR",
+      "parentCode": "P.145",
+      "parentName": "BAKRI",
+      "winner": "BN - UMNO",
+      "group": "BN",
+      "winnerCandidate": "DATO’ HJ SAIPOLBAHARI BIN HJ SUIB",
+      "winnerParty": "UMNO",
+      "majority": 1455,
+      "turnout": 89.08,
+      "electorate": 15502,
+      "validVotes": 13436,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "DATO’ HJ SAIPOLBAHARI BIN HJ SUIB",
+          "party": "UMNO",
+          "votes": 7168,
+          "coalition": "BN",
+          "sourcePartyLabel": "UMNO"
+        },
+        {
+          "name": "ABDUL AZIZ BIN MUHAMMAD",
+          "party": "PKR",
+          "votes": 5713,
+          "sourcePartyLabel": "PKR"
+        },
+        {
+          "name": "MD GHAZALI BIN SALAMUN",
+          "party": "Independent",
+          "votes": 555,
+          "sourcePartyLabel": "INDEPENDENT - KEY"
+        }
+      ],
+      "year": 2013,
+      "auditFlags": []
+    },
+    {
+      "id": "N.15",
+      "code": "N.15",
+      "name": "MAHARANI",
+      "state": "JOHOR",
+      "parentCode": "P.146",
+      "parentName": "MUAR",
+      "winner": "PR - PAS",
+      "group": "PR",
+      "winnerCandidate": "DR. MOHAMMAD BIN TASLIM",
+      "winnerParty": "PAS",
+      "majority": 3136,
+      "turnout": 83.95,
+      "electorate": 27090,
+      "validVotes": 22326,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "DATO’ ZULKHAIRI AHMAD",
+          "party": "UMNO",
+          "votes": 9595,
+          "coalition": "BN",
+          "sourcePartyLabel": "UMNO"
+        },
+        {
+          "name": "DR. MOHAMMAD BIN TASLIM",
+          "party": "PAS",
+          "votes": 12731,
+          "sourcePartyLabel": "PAS"
+        }
+      ],
+      "year": 2013,
+      "auditFlags": []
+    },
+    {
+      "id": "N.16",
+      "code": "N.16",
+      "name": "SUNGAI BALANG",
+      "state": "JOHOR",
+      "parentCode": "P.146",
+      "parentName": "MUAR",
+      "winner": "BN - UMNO",
+      "group": "BN",
+      "winnerCandidate": "ZAITON BINTI ISMAIL",
+      "winnerParty": "UMNO",
+      "majority": 1635,
+      "turnout": 86.41,
+      "electorate": 21118,
+      "validVotes": 17797,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "ZAITON BINTI ISMAIL",
+          "party": "UMNO",
+          "votes": 9716,
+          "coalition": "BN",
+          "sourcePartyLabel": "UMNO"
+        },
+        {
+          "name": "MALIK BIN MOHAMED DIAH",
+          "party": "PAS",
+          "votes": 8081,
+          "sourcePartyLabel": "PAS"
+        }
+      ],
+      "year": 2013,
+      "auditFlags": []
+    },
+    {
+      "id": "N.17",
+      "code": "N.17",
+      "name": "SEMERAH",
+      "state": "JOHOR",
+      "parentCode": "P.147",
+      "parentName": "PARIT SULONG",
+      "winner": "BN - UMNO",
+      "group": "BN",
+      "winnerCandidate": "MOHD ISMAIL BIN ROSLAN",
+      "winnerParty": "UMNO",
+      "majority": 2649,
+      "turnout": 85.95,
+      "electorate": 31046,
+      "validVotes": 26159,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "MOHD ISMAIL BIN ROSLAN",
+          "party": "UMNO",
+          "votes": 14404,
+          "coalition": "BN",
+          "sourcePartyLabel": "UMNO"
+        },
+        {
+          "name": "MD YSAHRUDIN BIN KUSNI",
+          "party": "PKR",
+          "votes": 11755,
+          "sourcePartyLabel": "PKR"
+        }
+      ],
+      "year": 2013,
+      "auditFlags": []
+    },
+    {
+      "id": "N.18",
+      "code": "N.18",
+      "name": "SRI MEDAN",
+      "state": "JOHOR",
+      "parentCode": "P.147",
+      "parentName": "PARIT SULONG",
+      "winner": "BN - UMNO",
+      "group": "BN",
+      "winnerCandidate": "DATO’ ZULKURNAIN HJ KAMISAN",
+      "winnerParty": "UMNO",
+      "majority": 9430,
+      "turnout": 89.64,
+      "electorate": 25850,
+      "validVotes": 22638,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "DATO’ ZULKURNAIN HJ KAMISAN",
+          "party": "UMNO",
+          "votes": 16034,
+          "coalition": "BN",
+          "sourcePartyLabel": "UMNO"
+        },
+        {
+          "name": "USTAZ AHMAD ROSDI",
+          "party": "PAS",
+          "votes": 6604,
+          "sourcePartyLabel": "PAS"
+        }
+      ],
+      "year": 2013,
+      "auditFlags": []
+    },
+    {
+      "id": "N.19",
+      "code": "N.19",
+      "name": "YONG PENG",
+      "state": "JOHOR",
+      "parentCode": "P.148",
+      "parentName": "AYER HITAM",
+      "winner": "PR - DAP",
+      "group": "PR",
+      "winnerCandidate": "CHEW PECK CHOO",
+      "winnerParty": "DAP",
+      "majority": 2475,
+      "turnout": 87.1,
+      "electorate": 22484,
+      "validVotes": 19175,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "LIM KEE MOI",
+          "party": "MCA",
+          "votes": 8350,
+          "coalition": "BN",
+          "sourcePartyLabel": "MCA"
+        },
+        {
+          "name": "CHEW PECK CHOO",
+          "party": "DAP",
+          "votes": 10825,
+          "sourcePartyLabel": "DAP"
+        }
+      ],
+      "year": 2013,
+      "auditFlags": []
+    },
+    {
+      "id": "N.20",
+      "code": "N.20",
+      "name": "SEMARANG",
+      "state": "JOHOR",
+      "parentCode": "P.148",
+      "parentName": "AYER HITAM",
+      "winner": "BN - UMNO",
+      "group": "BN",
+      "winnerCandidate": "DATUK SAMSOLBARI",
+      "winnerParty": "UMNO",
+      "majority": 8075,
+      "turnout": 89.35,
+      "electorate": 20429,
+      "validVotes": 17887,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "DATUK SAMSOLBARI",
+          "party": "UMNO",
+          "votes": 12981,
+          "coalition": "BN",
+          "sourcePartyLabel": "UMNO"
+        },
+        {
+          "name": "HAJI ILYAS ABU BAKAR",
+          "party": "PAS",
+          "votes": 4906,
+          "sourcePartyLabel": "PAS"
+        }
+      ],
+      "year": 2013,
+      "auditFlags": []
+    },
+    {
+      "id": "N.21",
+      "code": "N.21",
+      "name": "PARIT YAANI",
+      "state": "JOHOR",
+      "parentCode": "P.149",
+      "parentName": "SRI GADING",
+      "winner": "PR - PAS",
+      "group": "PR",
+      "winnerCandidate": "CIKGU AMINOLHUDA",
+      "winnerParty": "PAS",
+      "majority": 1188,
+      "turnout": 88.51,
+      "electorate": 24609,
+      "validVotes": 21368,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "TEO YEW CHUAN",
+          "party": "MCA",
+          "votes": 10090,
+          "coalition": "BN",
+          "sourcePartyLabel": "MCA"
+        },
+        {
+          "name": "CIKGU AMINOLHUDA",
+          "party": "PAS",
+          "votes": 11278,
+          "sourcePartyLabel": "PAS"
+        }
+      ],
+      "year": 2013,
+      "auditFlags": []
+    },
+    {
+      "id": "N.22",
+      "code": "N.22",
+      "name": "PARIT RAJA",
+      "state": "JOHOR",
+      "parentCode": "P.149",
+      "parentName": "SRI GADING",
+      "winner": "BN - UMNO",
+      "group": "BN",
+      "winnerCandidate": "DATIN HJH AZIZAH ZAKARIA",
+      "winnerParty": "UMNO",
+      "majority": 3956,
+      "turnout": 89.66,
+      "electorate": 20207,
+      "validVotes": 17722,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "DATIN HJH AZIZAH ZAKARIA",
+          "party": "UMNO",
+          "votes": 10839,
+          "coalition": "BN",
+          "sourcePartyLabel": "UMNO"
+        },
+        {
+          "name": "NOOR KHALIM BIN SAKIB",
+          "party": "PAS",
+          "votes": 6883,
+          "sourcePartyLabel": "PAS"
+        }
+      ],
+      "year": 2013,
+      "auditFlags": []
+    },
+    {
+      "id": "N.23",
+      "code": "N.23",
+      "name": "PENGGARAM",
+      "state": "JOHOR",
+      "parentCode": "P.150",
+      "parentName": "BATU PAHAT",
+      "winner": "PR - DAP",
+      "group": "PR",
+      "winnerCandidate": "GAN PECK CHENG",
+      "winnerParty": "DAP",
+      "majority": 10051,
+      "turnout": 87.27,
+      "electorate": 45157,
+      "validVotes": 38503,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "DR KING BAN SIANG",
+          "party": "MCA",
+          "votes": 14226,
+          "coalition": "BN",
+          "sourcePartyLabel": "MCA"
+        },
+        {
+          "name": "GAN PECK CHENG",
+          "party": "DAP",
+          "votes": 24277,
+          "sourcePartyLabel": "DAP"
+        }
+      ],
+      "year": 2013,
+      "auditFlags": []
+    },
+    {
+      "id": "N.24",
+      "code": "N.24",
+      "name": "SENGGARANG",
+      "state": "JOHOR",
+      "parentCode": "P.150",
+      "parentName": "BATU PAHAT",
+      "winner": "BN - UMNO",
+      "group": "BN",
+      "winnerCandidate": "A. AZIZ BIN ISMAIL",
+      "winnerParty": "UMNO",
+      "majority": 1855,
+      "turnout": 88.04,
+      "electorate": 24048,
+      "validVotes": 20653,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "A. AZIZ BIN ISMAIL",
+          "party": "UMNO",
+          "votes": 11254,
+          "coalition": "BN",
+          "sourcePartyLabel": "UMNO"
+        },
+        {
+          "name": "DR MOHD RAMLI KARI",
+          "party": "PAS",
+          "votes": 9399,
+          "sourcePartyLabel": "PAS"
+        }
+      ],
+      "year": 2013,
+      "auditFlags": []
+    },
+    {
+      "id": "N.25",
+      "code": "N.25",
+      "name": "RENGIT",
+      "state": "JOHOR",
+      "parentCode": "P.150",
+      "parentName": "BATU PAHAT",
+      "winner": "BN - UMNO",
+      "group": "BN",
+      "winnerCandidate": "HAJI AYUB BIN HAJI JAMIL",
+      "winnerParty": "UMNO",
+      "majority": 5492,
+      "turnout": 87.18,
+      "electorate": 19067,
+      "validVotes": 16272,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "HAJI AYUB BIN HAJI JAMIL",
+          "party": "UMNO",
+          "votes": 10882,
+          "coalition": "BN",
+          "sourcePartyLabel": "UMNO"
+        },
+        {
+          "name": "IMAM AHMAD KAILANI B KOSNIN",
+          "party": "PAS",
+          "votes": 5390,
+          "sourcePartyLabel": "PAS"
+        }
+      ],
+      "year": 2013,
+      "auditFlags": []
+    },
+    {
+      "id": "N.26",
+      "code": "N.26",
+      "name": "MACHAP",
+      "state": "JOHOR",
+      "parentCode": "P.151",
+      "parentName": "SIMPANG RENGGAM",
+      "winner": "BN - UMNO",
+      "group": "BN",
+      "winnerCandidate": "HJ ABD TAIB BIN ABU BAKAR",
+      "winnerParty": "UMNO",
+      "majority": 3902,
+      "turnout": 88.19,
+      "electorate": 22221,
+      "validVotes": 19128,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "HJ ABD TAIB BIN ABU BAKAR",
+          "party": "UMNO",
+          "votes": 11515,
+          "coalition": "BN",
+          "sourcePartyLabel": "UMNO"
+        },
+        {
+          "name": "UST. KHALID",
+          "party": "PAS",
+          "votes": 7613,
+          "sourcePartyLabel": "PAS"
+        }
+      ],
+      "year": 2013,
+      "auditFlags": []
+    },
+    {
+      "id": "N.27",
+      "code": "N.27",
+      "name": "LAYANG-LAYANG",
+      "state": "JOHOR",
+      "parentCode": "P.151",
+      "parentName": "SIMPANG RENGGAM",
+      "winner": "BN - UMNO",
+      "group": "BN",
+      "winnerCandidate": "HAJI ABD MUTALIP BIN ABD RAHIM",
+      "winnerParty": "UMNO",
+      "majority": 2518,
+      "turnout": 84.58,
+      "electorate": 17922,
+      "validVotes": 14708,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "HAJI ABD MUTALIP BIN ABD RAHIM",
+          "party": "UMNO",
+          "votes": 8613,
+          "coalition": "BN",
+          "sourcePartyLabel": "UMNO"
+        },
+        {
+          "name": "MOHD ISHAK BIN SHIR MOHD",
+          "party": "PKR",
+          "votes": 6095,
+          "sourcePartyLabel": "PKR"
+        }
+      ],
+      "year": 2013,
+      "auditFlags": []
+    },
+    {
+      "id": "N.28",
+      "code": "N.28",
+      "name": "MENGKIBOL",
+      "state": "JOHOR",
+      "parentCode": "P.152",
+      "parentName": "KLUANG",
+      "winner": "PR - DAP",
+      "group": "PR",
+      "winnerCandidate": "TAN HONG PIN",
+      "winnerParty": "DAP",
+      "majority": 10001,
+      "turnout": 86.75,
+      "electorate": 42380,
+      "validVotes": 36156,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "CHYE KWEE YEOW",
+          "party": "MCA",
+          "votes": 13035,
+          "coalition": "BN",
+          "sourcePartyLabel": "MCA"
+        },
+        {
+          "name": "TAN HONG PIN",
+          "party": "DAP",
+          "votes": 23036,
+          "sourcePartyLabel": "DAP"
+        },
+        {
+          "name": "NG LAM HUA",
+          "party": "Independent",
+          "votes": 85,
+          "sourcePartyLabel": "INDEPENDENT - HIBISCUS"
+        }
+      ],
+      "year": 2013,
+      "auditFlags": []
+    },
+    {
+      "id": "N.29",
+      "code": "N.29",
+      "name": "MAHKOTA",
+      "state": "JOHOR",
+      "parentCode": "P.152",
+      "parentName": "KLUANG",
+      "winner": "BN - UMNO",
+      "group": "BN",
+      "winnerCandidate": "HAJI MD JAIS BIN HAJI SARDAY",
+      "winnerParty": "UMNO",
+      "majority": 1108,
+      "turnout": 86.8,
+      "electorate": 44352,
+      "validVotes": 37754,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "HAJI MD JAIS BIN HAJI SARDAY",
+          "party": "UMNO",
+          "votes": 19431,
+          "coalition": "BN",
+          "sourcePartyLabel": "UMNO"
+        },
+        {
+          "name": "KHAIRUL FAIZI BIN AHMAD KAMIL",
+          "party": "PAS",
+          "votes": 18323,
+          "sourcePartyLabel": "PAS"
+        }
+      ],
+      "year": 2013,
+      "auditFlags": []
+    },
+    {
+      "id": "N.30",
+      "code": "N.30",
+      "name": "PALOH",
+      "state": "JOHOR",
+      "parentCode": "P.153",
+      "parentName": "SEMBRONG",
+      "winner": "BN - MCA",
+      "group": "BN",
+      "winnerCandidate": "TEOH YAP KUN",
+      "winnerParty": "MCA",
+      "majority": 103,
+      "turnout": 84.39,
+      "electorate": 18222,
+      "validVotes": 14959,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "TEOH YAP KUN",
+          "party": "MCA",
+          "votes": 7531,
+          "coalition": "BN",
+          "sourcePartyLabel": "MCA"
+        },
+        {
+          "name": "SHANKER",
+          "party": "DAP",
+          "votes": 7428,
+          "sourcePartyLabel": "DAP"
+        }
+      ],
+      "year": 2013,
+      "auditFlags": []
+    },
+    {
+      "id": "N.31",
+      "code": "N.31",
+      "name": "KAHANG",
+      "state": "JOHOR",
+      "parentCode": "P.153",
+      "parentName": "SEMBRONG",
+      "winner": "BN - MIC",
+      "group": "BN",
+      "winnerCandidate": "R. VIDYANANTHAN",
+      "winnerParty": "MIC",
+      "majority": 7801,
+      "turnout": 87.87,
+      "electorate": 23366,
+      "validVotes": 20109,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "R. VIDYANANTHAN",
+          "party": "MIC",
+          "votes": 13955,
+          "coalition": "BN",
+          "sourcePartyLabel": "MIC"
+        },
+        {
+          "name": "HAMDAN BIN BASIRAN",
+          "party": "PKR",
+          "votes": 6154,
+          "sourcePartyLabel": "PKR"
+        }
+      ],
+      "year": 2013,
+      "auditFlags": []
+    },
+    {
+      "id": "N.32",
+      "code": "N.32",
+      "name": "ENDAU",
+      "state": "JOHOR",
+      "parentCode": "P.154",
+      "parentName": "MERSING",
+      "winner": "BN - UMNO",
+      "group": "BN",
+      "winnerCandidate": "LATIF BANDI",
+      "winnerParty": "UMNO",
+      "majority": 3110,
+      "turnout": 82.06,
+      "electorate": 19040,
+      "validVotes": 15256,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "LATIF BANDI",
+          "party": "UMNO",
+          "votes": 9183,
+          "coalition": "BN",
+          "sourcePartyLabel": "UMNO"
+        },
+        {
+          "name": "USTAZ AZAM",
+          "party": "PAS",
+          "votes": 6073,
+          "sourcePartyLabel": "PAS"
+        }
+      ],
+      "year": 2013,
+      "auditFlags": []
+    },
+    {
+      "id": "N.33",
+      "code": "N.33",
+      "name": "TENGGAROH",
+      "state": "JOHOR",
+      "parentCode": "P.154",
+      "parentName": "MERSING",
+      "winner": "BN - MIC",
+      "group": "BN",
+      "winnerCandidate": "RAVEN KRISHNASAMY",
+      "winnerParty": "MIC",
+      "majority": 13014,
+      "turnout": 85.51,
+      "electorate": 25457,
+      "validVotes": 21094,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "RAVEN KRISHNASAMY",
+          "party": "MIC",
+          "votes": 17054,
+          "coalition": "BN",
+          "sourcePartyLabel": "MIC"
+        },
+        {
+          "name": "CIKGU MURUGAN",
+          "party": "PKR",
+          "votes": 4040,
+          "sourcePartyLabel": "PKR"
+        }
+      ],
+      "year": 2013,
+      "auditFlags": []
+    },
+    {
+      "id": "N.34",
+      "code": "N.34",
+      "name": "PANTI",
+      "state": "JOHOR",
+      "parentCode": "P.155",
+      "parentName": "TENGGARA",
+      "winner": "BN - UMNO",
+      "group": "BN",
+      "winnerCandidate": "DATO’ BADERI BIN DASUKI",
+      "winnerParty": "UMNO",
+      "majority": 10270,
+      "turnout": 88.76,
+      "electorate": 17358,
+      "validVotes": 15036,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "DATO’ BADERI BIN DASUKI",
+          "party": "UMNO",
+          "votes": 12274,
+          "coalition": "BN",
+          "sourcePartyLabel": "UMNO"
+        },
+        {
+          "name": "HAJI ANNUAR SALLEH",
+          "party": "PKR",
+          "votes": 758,
+          "sourcePartyLabel": "PKR"
+        },
+        {
+          "name": "USTAZ AZLISHAM B. AZAHAR",
+          "party": "PAS",
+          "votes": 2004,
+          "sourcePartyLabel": "PAS"
+        }
+      ],
+      "year": 2013,
+      "auditFlags": []
+    },
+    {
+      "id": "N.35",
+      "code": "N.35",
+      "name": "PASIR RAJA",
+      "state": "JOHOR",
+      "parentCode": "P.155",
+      "parentName": "TENGGARA",
+      "winner": "BN - UMNO",
+      "group": "BN",
+      "winnerCandidate": "DATUK DR ADHAM BIN BABA",
+      "winnerParty": "UMNO",
+      "majority": 6666,
+      "turnout": 87.48,
+      "electorate": 22336,
+      "validVotes": 19174,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "DATUK DR ADHAM BIN BABA",
+          "party": "UMNO",
+          "votes": 12920,
+          "coalition": "BN",
+          "sourcePartyLabel": "UMNO"
+        },
+        {
+          "name": "LT KOL (B) HJ NAZARI HJ MOKHTAR",
+          "party": "PAS",
+          "votes": 6254,
+          "sourcePartyLabel": "PAS"
+        }
+      ],
+      "year": 2013,
+      "auditFlags": []
+    },
+    {
+      "id": "N.36",
+      "code": "N.36",
+      "name": "SEDILI",
+      "state": "JOHOR",
+      "parentCode": "P.156",
+      "parentName": "KOTA TINGGI",
+      "winner": "BN - UMNO",
+      "group": "BN",
+      "winnerCandidate": "RASMAN BIN ITHNAIN",
+      "winnerParty": "UMNO",
+      "majority": 18127,
+      "turnout": 89.57,
+      "electorate": 24716,
+      "validVotes": 21687,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "RASMAN BIN ITHNAIN",
+          "party": "UMNO",
+          "votes": 19907,
+          "coalition": "BN",
+          "sourcePartyLabel": "UMNO"
+        },
+        {
+          "name": "DATO PADUKA ABD KADIR BIN SAINUDIN",
+          "party": "PKR",
+          "votes": 1780,
+          "sourcePartyLabel": "PKR"
+        }
+      ],
+      "year": 2013,
+      "auditFlags": []
+    },
+    {
+      "id": "N.37",
+      "code": "N.37",
+      "name": "JOHOR LAMA",
+      "state": "JOHOR",
+      "parentCode": "P.156",
+      "parentName": "KOTA TINGGI",
+      "winner": "BN - UMNO",
+      "group": "BN",
+      "winnerCandidate": "ASIAH BINTI MD ARIFF",
+      "winnerParty": "UMNO",
+      "majority": 7022,
+      "turnout": 86.18,
+      "electorate": 17178,
+      "validVotes": 14516,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "ASIAH BINTI MD ARIFF",
+          "party": "UMNO",
+          "votes": 10769,
+          "coalition": "BN",
+          "sourcePartyLabel": "UMNO"
+        },
+        {
+          "name": "HJ. DIN",
+          "party": "PAS",
+          "votes": 3747,
+          "sourcePartyLabel": "PAS"
+        }
+      ],
+      "year": 2013,
+      "auditFlags": []
+    },
+    {
+      "id": "N.38",
+      "code": "N.38",
+      "name": "PENAWAR",
+      "state": "JOHOR",
+      "parentCode": "P.157",
+      "parentName": "PENGERANG",
+      "winner": "BN - UMNO",
+      "group": "BN",
+      "winnerCandidate": "HAMIMAH BINTI MANSOR",
+      "winnerParty": "UMNO",
+      "majority": 12818,
+      "turnout": 88.94,
+      "electorate": 19881,
+      "validVotes": 17384,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "HAMIMAH BINTI MANSOR",
+          "party": "UMNO",
+          "votes": 15101,
+          "coalition": "BN",
+          "sourcePartyLabel": "UMNO"
+        },
+        {
+          "name": "ANIS AFIDA BT MOHD AZLI",
+          "party": "PAS",
+          "votes": 2283,
+          "sourcePartyLabel": "PAS"
+        }
+      ],
+      "year": 2013,
+      "auditFlags": []
+    },
+    {
+      "id": "N.39",
+      "code": "N.39",
+      "name": "TANJONG SURAT",
+      "state": "JOHOR",
+      "parentCode": "P.157",
+      "parentName": "PENGERANG",
+      "winner": "BN - UMNO",
+      "group": "BN",
+      "winnerCandidate": "DATO’ SYED SIS BIN SYED A RAHMAN",
+      "winnerParty": "UMNO",
+      "majority": 9035,
+      "turnout": 84.91,
+      "electorate": 18118,
+      "validVotes": 14993,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "DATO’ SYED SIS BIN SYED A RAHMAN",
+          "party": "UMNO",
+          "votes": 12014,
+          "coalition": "BN",
+          "sourcePartyLabel": "UMNO"
+        },
+        {
+          "name": "KAPTEN HAJI HASNUL BIN AHMAD",
+          "party": "PKR",
+          "votes": 2979,
+          "sourcePartyLabel": "PKR"
+        }
+      ],
+      "year": 2013,
+      "auditFlags": []
+    },
+    {
+      "id": "N.40",
+      "code": "N.40",
+      "name": "TIRAM",
+      "state": "JOHOR",
+      "parentCode": "P.158",
+      "parentName": "TEBRAU",
+      "winner": "BN - UMNO",
+      "group": "BN",
+      "winnerCandidate": "DATUK MAULIZAN BIN BUJANG",
+      "winnerParty": "UMNO",
+      "majority": 7443,
+      "turnout": 87.58,
+      "electorate": 46658,
+      "validVotes": 39989,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "DATUK MAULIZAN BIN BUJANG",
+          "party": "UMNO",
+          "votes": 23716,
+          "coalition": "BN",
+          "sourcePartyLabel": "UMNO"
+        },
+        {
+          "name": "KUMUTHA A/P RAHMAN",
+          "party": "PAS",
+          "votes": 16273,
+          "sourcePartyLabel": "PAS"
+        }
+      ],
+      "year": 2013,
+      "auditFlags": []
+    },
+    {
+      "id": "N.41",
+      "code": "N.41",
+      "name": "PUTERI WANGSA",
+      "state": "JOHOR",
+      "parentCode": "P.158",
+      "parentName": "TEBRAU",
+      "winner": "PR - PAS",
+      "group": "PR",
+      "winnerCandidate": "USTAZ ABDULLAH HUSIN",
+      "winnerParty": "PAS",
+      "majority": 3469,
+      "turnout": 88.93,
+      "electorate": 43824,
+      "validVotes": 38218,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "M. SOORIAN",
+          "party": "MIC",
+          "votes": 16888,
+          "coalition": "BN",
+          "sourcePartyLabel": "MIC"
+        },
+        {
+          "name": "USTAZ ABDULLAH HUSIN",
+          "party": "PAS",
+          "votes": 20357,
+          "sourcePartyLabel": "PAS"
+        },
+        {
+          "name": "RAVINDARAN A/L DORAISAMY",
+          "party": "Independent",
+          "votes": 973,
+          "sourcePartyLabel": "INDEPENDENT - KEY"
+        }
+      ],
+      "year": 2013,
+      "auditFlags": []
+    },
+    {
+      "id": "N.42",
+      "code": "N.42",
+      "name": "JOHOR JAYA",
+      "state": "JOHOR",
+      "parentCode": "P.159",
+      "parentName": "PASIR GUDANG",
+      "winner": "PR - DAP",
+      "group": "PR",
+      "winnerCandidate": "LIOW CAI TUNG",
+      "winnerParty": "DAP",
+      "majority": 1460,
+      "turnout": 88.32,
+      "electorate": 51648,
+      "validVotes": 44475,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "TAN CHER PUK",
+          "party": "MCA",
+          "votes": 21419,
+          "coalition": "BN",
+          "sourcePartyLabel": "MCA"
+        },
+        {
+          "name": "LIOW CAI TUNG",
+          "party": "DAP",
+          "votes": 22879,
+          "sourcePartyLabel": "DAP"
+        },
+        {
+          "name": "ELWIN HONG",
+          "party": "Independent",
+          "votes": 177,
+          "sourcePartyLabel": "INDEPENDENT - MOTORCYCLE"
+        }
+      ],
+      "year": 2013,
+      "auditFlags": []
+    },
+    {
+      "id": "N.43",
+      "code": "N.43",
+      "name": "PERMAS",
+      "state": "JOHOR",
+      "parentCode": "P.159",
+      "parentName": "PASIR GUDANG",
+      "winner": "BN - UMNO",
+      "group": "BN",
+      "winnerCandidate": "MOHAMED KHALED BIN NORDIN",
+      "winnerParty": "UMNO",
+      "majority": 5752,
+      "turnout": 86.92,
+      "electorate": 49393,
+      "validVotes": 42152,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "MOHAMED KHALED BIN NORDIN",
+          "party": "UMNO",
+          "votes": 23952,
+          "coalition": "BN",
+          "sourcePartyLabel": "UMNO"
+        },
+        {
+          "name": "SYED OTHMAN BIN ABDULLAH (ARAB)",
+          "party": "PAS",
+          "votes": 18200,
+          "sourcePartyLabel": "PAS"
+        }
+      ],
+      "year": 2013,
+      "auditFlags": []
+    },
+    {
+      "id": "N.44",
+      "code": "N.44",
+      "name": "TANJONG PUTERI",
+      "state": "JOHOR",
+      "parentCode": "P.160",
+      "parentName": "JOHOR BAHRU",
+      "winner": "BN - UMNO",
+      "group": "BN",
+      "winnerCandidate": "ADAM BIN SUMIRU",
+      "winnerParty": "UMNO",
+      "majority": 9097,
+      "turnout": 83.53,
+      "electorate": 51442,
+      "validVotes": 42277,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "ADAM BIN SUMIRU",
+          "party": "UMNO",
+          "votes": 25687,
+          "coalition": "BN",
+          "sourcePartyLabel": "UMNO"
+        },
+        {
+          "name": "MOHD SALLEH BIN AHMAD",
+          "party": "PKR",
+          "votes": 16590,
+          "sourcePartyLabel": "PKR"
+        }
+      ],
+      "year": 2013,
+      "auditFlags": []
+    },
+    {
+      "id": "N.45",
+      "code": "N.45",
+      "name": "STULANG",
+      "state": "JOHOR",
+      "parentCode": "P.160",
+      "parentName": "JOHOR BAHRU",
+      "winner": "PR - DAP",
+      "group": "PR",
+      "winnerCandidate": "ANDREW CHEN KAH ENG",
+      "winnerParty": "DAP",
+      "majority": 3296,
+      "turnout": 82.44,
+      "electorate": 44879,
+      "validVotes": 36302,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "CHONG CHEE SIONG",
+          "party": "MCA",
+          "votes": 16503,
+          "coalition": "BN",
+          "sourcePartyLabel": "MCA"
+        },
+        {
+          "name": "ANDREW CHEN KAH ENG",
+          "party": "DAP",
+          "votes": 19799,
+          "sourcePartyLabel": "DAP"
+        }
+      ],
+      "year": 2013,
+      "auditFlags": []
+    },
+    {
+      "id": "N.46",
+      "code": "N.46",
+      "name": "PENGKALAN RINTING",
+      "state": "JOHOR",
+      "parentCode": "P.161",
+      "parentName": "PULAI",
+      "winner": "PR - DAP",
+      "group": "PR",
+      "winnerCandidate": "CHEO YEE HOW",
+      "winnerParty": "DAP",
+      "majority": 1970,
+      "turnout": 85.13,
+      "electorate": 61217,
+      "validVotes": 50958,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "CHANG MEI KEE",
+          "party": "MCA",
+          "votes": 24494,
+          "coalition": "BN",
+          "sourcePartyLabel": "MCA"
+        },
+        {
+          "name": "CHEO YEE HOW",
+          "party": "DAP",
+          "votes": 26464,
+          "sourcePartyLabel": "DAP"
+        }
+      ],
+      "year": 2013,
+      "auditFlags": []
+    },
+    {
+      "id": "N.47",
+      "code": "N.47",
+      "name": "KEMPAS",
+      "state": "JOHOR",
+      "parentCode": "P.161",
+      "parentName": "PULAI",
+      "winner": "BN - UMNO",
+      "group": "BN",
+      "winnerCandidate": "DATUK TENGKU PUTRA HARON A. JUMAT",
+      "winnerParty": "UMNO",
+      "majority": 3947,
+      "turnout": 86.09,
+      "electorate": 39273,
+      "validVotes": 33243,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "DATUK TENGKU PUTRA HARON A. JUMAT",
+          "party": "UMNO",
+          "votes": 18595,
+          "coalition": "BN",
+          "sourcePartyLabel": "UMNO"
+        },
+        {
+          "name": "SUHAIZAN BIN KAIAT",
+          "party": "PAS",
+          "votes": 14648,
+          "sourcePartyLabel": "PAS"
+        }
+      ],
+      "year": 2013,
+      "auditFlags": []
+    },
+    {
+      "id": "N.48",
+      "code": "N.48",
+      "name": "SKUDAI",
+      "state": "JOHOR",
+      "parentCode": "P.162",
+      "parentName": "GELANG PATAH",
+      "winner": "PR - DAP",
+      "group": "PR",
+      "winnerCandidate": "DR. BOO CHENG HAU",
+      "winnerParty": "DAP",
+      "majority": 18050,
+      "turnout": 88.34,
+      "electorate": 56543,
+      "validVotes": 49334,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "LIANG AH CHY",
+          "party": "MCA",
+          "votes": 15642,
+          "coalition": "BN",
+          "sourcePartyLabel": "MCA"
+        },
+        {
+          "name": "DR. BOO CHENG HAU",
+          "party": "DAP",
+          "votes": 33692,
+          "sourcePartyLabel": "DAP"
+        }
+      ],
+      "year": 2013,
+      "auditFlags": []
+    },
+    {
+      "id": "N.49",
+      "code": "N.49",
+      "name": "NUSA JAYA",
+      "state": "JOHOR",
+      "parentCode": "P.162",
+      "parentName": "GELANG PATAH",
+      "winner": "BN - UMNO",
+      "group": "BN",
+      "winnerCandidate": "DR. ZAINI BIN ABU BAKAR",
+      "winnerParty": "UMNO",
+      "majority": 2201,
+      "turnout": 89.91,
+      "electorate": 50183,
+      "validVotes": 44131,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "DR. ZAINI BIN ABU BAKAR",
+          "party": "UMNO",
+          "votes": 23166,
+          "coalition": "BN",
+          "sourcePartyLabel": "UMNO"
+        },
+        {
+          "name": "SALAHUDDIN BIN AYUB",
+          "party": "PAS",
+          "votes": 20965,
+          "sourcePartyLabel": "PAS"
+        }
+      ],
+      "year": 2013,
+      "auditFlags": []
+    },
+    {
+      "id": "N.50",
+      "code": "N.50",
+      "name": "BUKIT PERMAI",
+      "state": "JOHOR",
+      "parentCode": "P.163",
+      "parentName": "KULAI",
+      "winner": "BN - UMNO",
+      "group": "BN",
+      "winnerCandidate": "ALI MAZAT BIN SALLEH",
+      "winnerParty": "UMNO",
+      "majority": 3369,
+      "turnout": 90.08,
+      "electorate": 21619,
+      "validVotes": 19103,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "ALI MAZAT BIN SALLEH",
+          "party": "UMNO",
+          "votes": 11236,
+          "coalition": "BN",
+          "sourcePartyLabel": "UMNO"
+        },
+        {
+          "name": "MAZLAN BIN ALIMAN",
+          "party": "PAS",
+          "votes": 7867,
+          "sourcePartyLabel": "PAS"
+        }
+      ],
+      "year": 2013,
+      "auditFlags": []
+    },
+    {
+      "id": "N.51",
+      "code": "N.51",
+      "name": "BUKIT BATU",
+      "state": "JOHOR",
+      "parentCode": "P.163",
+      "parentName": "KULAI",
+      "winner": "PR - PKR",
+      "group": "PR",
+      "winnerCandidate": "JIMMY PUAH WEE TSE",
+      "winnerParty": "PKR",
+      "majority": 4015,
+      "turnout": 90.02,
+      "electorate": 22262,
+      "validVotes": 19514,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "CHEONG CHIN LIANG",
+          "party": "GERAKAN",
+          "votes": 7661,
+          "coalition": "BN",
+          "sourcePartyLabel": "GERAKAN"
+        },
+        {
+          "name": "JIMMY PUAH WEE TSE",
+          "party": "PKR",
+          "votes": 11676,
+          "sourcePartyLabel": "PKR"
+        },
+        {
+          "name": "SURENDIRAN",
+          "party": "Independent",
+          "votes": 177,
+          "sourcePartyLabel": "INDEPENDENT - BIRD"
+        }
+      ],
+      "year": 2013,
+      "auditFlags": []
+    },
+    {
+      "id": "N.52",
+      "code": "N.52",
+      "name": "SENAI",
+      "state": "JOHOR",
+      "parentCode": "P.163",
+      "parentName": "KULAI",
+      "winner": "PR - DAP",
+      "group": "PR",
+      "winnerCandidate": "WONG SHU QI",
+      "winnerParty": "DAP",
+      "majority": 11227,
+      "turnout": 88.51,
+      "electorate": 40110,
+      "validVotes": 34993,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "TANG NAI SOON",
+          "party": "MCA",
+          "votes": 11883,
+          "coalition": "BN",
+          "sourcePartyLabel": "MCA"
+        },
+        {
+          "name": "WONG SHU QI",
+          "party": "DAP",
+          "votes": 23110,
+          "sourcePartyLabel": "DAP"
+        }
+      ],
+      "year": 2013,
+      "auditFlags": []
+    },
+    {
+      "id": "N.53",
+      "code": "N.53",
+      "name": "BENUT",
+      "state": "JOHOR",
+      "parentCode": "P.164",
+      "parentName": "PONTIAN",
+      "winner": "BN - UMNO",
+      "group": "BN",
+      "winnerCandidate": "DATUK Ir HAJI HASNI BIN HJ MOHAMMAD",
+      "winnerParty": "UMNO",
+      "majority": 6572,
+      "turnout": 86.77,
+      "electorate": 21463,
+      "validVotes": 18144,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "DATUK Ir HAJI HASNI BIN HJ MOHAMMAD",
+          "party": "UMNO",
+          "votes": 12358,
+          "coalition": "BN",
+          "sourcePartyLabel": "UMNO"
+        },
+        {
+          "name": "RADEN SAROBO BIN PONOH",
+          "party": "PAS",
+          "votes": 5786,
+          "sourcePartyLabel": "PAS"
+        }
+      ],
+      "year": 2013,
+      "auditFlags": []
+    },
+    {
+      "id": "N.54",
+      "code": "N.54",
+      "name": "PULAI SEBATANG",
+      "state": "JOHOR",
+      "parentCode": "P.164",
+      "parentName": "PONTIAN",
+      "winner": "BN - MCA",
+      "group": "BN",
+      "winnerCandidate": "DATUK TEE SIEW KIONG",
+      "winnerParty": "MCA",
+      "majority": 3412,
+      "turnout": 85.93,
+      "electorate": 28170,
+      "validVotes": 23696,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "DATUK TEE SIEW KIONG",
+          "party": "MCA",
+          "votes": 13554,
+          "coalition": "BN",
+          "sourcePartyLabel": "MCA"
+        },
+        {
+          "name": "UNGKU MOHD NOOR BIN UNGKU MAHMOOD",
+          "party": "PAS",
+          "votes": 10142,
+          "sourcePartyLabel": "PAS"
+        }
+      ],
+      "year": 2013,
+      "auditFlags": []
+    },
+    {
+      "id": "N.55",
+      "code": "N.55",
+      "name": "PEKAN NENAS",
+      "state": "JOHOR",
+      "parentCode": "P.165",
+      "parentName": "TANJONG PIAI",
+      "winner": "PR - DAP",
+      "group": "PR",
+      "winnerCandidate": "EO TUNG SIONG",
+      "winnerParty": "DAP",
+      "majority": 2669,
+      "turnout": 88.48,
+      "electorate": 32486,
+      "validVotes": 28203,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "WONG YOU FONG",
+          "party": "MCA",
+          "votes": 12767,
+          "coalition": "BN",
+          "sourcePartyLabel": "MCA"
+        },
+        {
+          "name": "EO TUNG SIONG",
+          "party": "DAP",
+          "votes": 15436,
+          "sourcePartyLabel": "DAP"
+        }
+      ],
+      "year": 2013,
+      "auditFlags": []
+    },
+    {
+      "id": "N.56",
+      "code": "N.56",
+      "name": "KUKUP",
+      "state": "JOHOR",
+      "parentCode": "P.165",
+      "parentName": "TANJONG PIAI",
+      "winner": "BN - UMNO",
+      "group": "BN",
+      "winnerCandidate": "SUHAIMI BIN SALLEH",
+      "winnerParty": "UMNO",
+      "majority": 6946,
+      "turnout": 87.04,
+      "electorate": 19389,
+      "validVotes": 16418,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "SUHAIMI BIN SALLEH",
+          "party": "UMNO",
+          "votes": 11682,
+          "coalition": "BN",
+          "sourcePartyLabel": "UMNO"
+        },
+        {
+          "name": "HJ. GHAZALEY BIN AYIUB",
+          "party": "PAS",
+          "votes": 4736,
+          "sourcePartyLabel": "PAS"
+        }
+      ],
+      "year": 2013,
+      "auditFlags": []
+    }
+  ]
+}

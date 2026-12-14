@@ -1,0 +1,3851 @@
+{
+  "schemaVersion": 1,
+  "level": "federal",
+  "year": 1959,
+  "source": "Tindak Malaysia — HISTORICAL-ELECTION-RESULTS",
+  "sourceFile": "source/1959.csv",
+  "rows": [
+    {
+      "id": "P.1",
+      "code": "P.1",
+      "name": "BAGAN",
+      "state": "PENANG",
+      "parentCode": "P.1",
+      "parentName": "BAGAN",
+      "winner": "ALLIANCE - MCA",
+      "group": "ALLIANCE",
+      "winnerCandidate": "TAN CHENG BEE",
+      "winnerParty": "MCA",
+      "majority": 163,
+      "turnout": 68.58,
+      "electorate": 16698,
+      "validVotes": 11348,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "TAN CHENG BEE",
+          "party": "MCA",
+          "votes": 3945,
+          "coalition": "ALLIANCE",
+          "sourcePartyLabel": "MCA"
+        },
+        {
+          "name": "ABDULLAH BIN ABAS",
+          "party": "PMIP",
+          "votes": 1532,
+          "sourcePartyLabel": "PMIP"
+        },
+        {
+          "name": "PRITAM SINGH",
+          "party": "PPP",
+          "votes": 1792,
+          "sourcePartyLabel": "PPP"
+        },
+        {
+          "name": "B.H. OON",
+          "party": "Independent",
+          "votes": 3782,
+          "sourcePartyLabel": "INDEPENDENT"
+        },
+        {
+          "name": "WEE TIONG GHEE",
+          "party": "Independent",
+          "votes": 297,
+          "sourcePartyLabel": "INDEPENDENT"
+        }
+      ],
+      "year": 1959,
+      "auditFlags": []
+    },
+    {
+      "id": "P.2",
+      "code": "P.2",
+      "name": "SEBERANG UTARA",
+      "state": "PENANG",
+      "parentCode": "P.2",
+      "parentName": "SEBERANG UTARA",
+      "winner": "ALLIANCE - UMNO",
+      "group": "ALLIANCE",
+      "winnerCandidate": "HAJI AHMAD BIN SAID",
+      "winnerParty": "UMNO",
+      "majority": 8211,
+      "turnout": 76.31,
+      "electorate": 22978,
+      "validVotes": 17285,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "HAJI AHMAD BIN SAID",
+          "party": "UMNO",
+          "votes": 12748,
+          "coalition": "ALLIANCE",
+          "sourcePartyLabel": "UMNO"
+        },
+        {
+          "name": "HAJI YUSOF BIN HAJI ABDULLAH",
+          "party": "PMIP",
+          "votes": 4537,
+          "sourcePartyLabel": "PMIP"
+        }
+      ],
+      "year": 1959,
+      "auditFlags": []
+    },
+    {
+      "id": "P.3",
+      "code": "P.3",
+      "name": "SEBERANG TENGAH",
+      "state": "PENANG",
+      "parentCode": "P.3",
+      "parentName": "SEBERANG TENGAH",
+      "winner": "ALLIANCE - UMNO",
+      "group": "ALLIANCE",
+      "winnerCandidate": "IBRAHIM BIN ABDUL RAHMAN",
+      "winnerParty": "UMNO",
+      "majority": 1277,
+      "turnout": 76.28,
+      "electorate": 26773,
+      "validVotes": 20179,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "IBRAHIM BIN ABDUL RAHMAN",
+          "party": "UMNO",
+          "votes": 9187,
+          "coalition": "ALLIANCE",
+          "sourcePartyLabel": "UMNO"
+        },
+        {
+          "name": "KANG ENG WAH",
+          "party": "LPM",
+          "votes": 7910,
+          "sourcePartyLabel": "LPM"
+        },
+        {
+          "name": "HAJI HAMID BIN ISHAK",
+          "party": "PMIP",
+          "votes": 3082,
+          "sourcePartyLabel": "PMIP"
+        }
+      ],
+      "year": 1959,
+      "auditFlags": []
+    },
+    {
+      "id": "P.4",
+      "code": "P.4",
+      "name": "SEBERANG SELATAN",
+      "state": "PENANG",
+      "parentCode": "P.4",
+      "parentName": "SEBERANG SELATAN",
+      "winner": "SF - LPM",
+      "group": "SF",
+      "winnerCandidate": "V. VEERAPAN",
+      "winnerParty": "LPM",
+      "majority": 764,
+      "turnout": 79.08,
+      "electorate": 15920,
+      "validVotes": 12483,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "TAY HOOI SOO",
+          "party": "MCA",
+          "votes": 4313,
+          "coalition": "ALLIANCE",
+          "sourcePartyLabel": "MCA"
+        },
+        {
+          "name": "V. VEERAPAN",
+          "party": "LPM",
+          "votes": 5077,
+          "sourcePartyLabel": "LPM"
+        },
+        {
+          "name": "HAJI JAIS BIN SUDIN",
+          "party": "PMIP",
+          "votes": 3093,
+          "sourcePartyLabel": "PMIP"
+        }
+      ],
+      "year": 1959,
+      "auditFlags": []
+    },
+    {
+      "id": "P.5",
+      "code": "P.5",
+      "name": "TANJONG",
+      "state": "PENANG",
+      "parentCode": "P.5",
+      "parentName": "TANJONG",
+      "winner": "SF - LPM",
+      "group": "SF",
+      "winnerCandidate": "TAN PHOCK KIN",
+      "winnerParty": "LPM",
+      "majority": 4885,
+      "turnout": 71.65,
+      "electorate": 28086,
+      "validVotes": 19888,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "G.H. GOH",
+          "party": "MCA",
+          "votes": 6448,
+          "coalition": "ALLIANCE",
+          "sourcePartyLabel": "MCA"
+        },
+        {
+          "name": "TAN PHOCK KIN",
+          "party": "LPM",
+          "votes": 11333,
+          "sourcePartyLabel": "LPM"
+        },
+        {
+          "name": "KHOO YAT SEE",
+          "party": "PPP",
+          "votes": 2107,
+          "sourcePartyLabel": "PPP"
+        }
+      ],
+      "year": 1959,
+      "auditFlags": []
+    },
+    {
+      "id": "P.6",
+      "code": "P.6",
+      "name": "DATO KRAMAT",
+      "state": "PENANG",
+      "parentCode": "P.6",
+      "parentName": "DATO KRAMAT",
+      "winner": "SF - LPM",
+      "group": "SF",
+      "winnerCandidate": "LIM KEAN SIEW",
+      "winnerParty": "LPM",
+      "majority": 5426,
+      "turnout": 72.13,
+      "electorate": 22058,
+      "validVotes": 15808,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "LEE THEAN-CHU",
+          "party": "MCA",
+          "votes": 5048,
+          "coalition": "ALLIANCE",
+          "sourcePartyLabel": "MCA"
+        },
+        {
+          "name": "LIM KEAN SIEW",
+          "party": "LPM",
+          "votes": 10474,
+          "sourcePartyLabel": "LPM"
+        },
+        {
+          "name": "C.M. RAMLI",
+          "party": "Independent",
+          "votes": 286,
+          "sourcePartyLabel": "INDEPENDENT"
+        }
+      ],
+      "year": 1959,
+      "auditFlags": []
+    },
+    {
+      "id": "P.7",
+      "code": "P.7",
+      "name": "PENANG UTARA",
+      "state": "PENANG",
+      "parentCode": "P.7",
+      "parentName": "PENANG UTARA",
+      "winner": "ALLIANCE - MCA",
+      "group": "ALLIANCE",
+      "winnerCandidate": "GEH CHONG KEAT",
+      "winnerParty": "MCA",
+      "majority": 859,
+      "turnout": 69.05,
+      "electorate": 25537,
+      "validVotes": 17464,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "GEH CHONG KEAT",
+          "party": "MCA",
+          "votes": 8739,
+          "coalition": "ALLIANCE",
+          "sourcePartyLabel": "MCA"
+        },
+        {
+          "name": "LAU TEK HAI",
+          "party": "LPM",
+          "votes": 7880,
+          "sourcePartyLabel": "LPM"
+        },
+        {
+          "name": "SHAIK AHMAD BIN SHAIK MOHAMED",
+          "party": "Independent",
+          "votes": 845,
+          "sourcePartyLabel": "INDEPENDENT"
+        }
+      ],
+      "year": 1959,
+      "auditFlags": []
+    },
+    {
+      "id": "P.8",
+      "code": "P.8",
+      "name": "PENANG SELATAN",
+      "state": "PENANG",
+      "parentCode": "P.8",
+      "parentName": "PENANG SELATAN",
+      "winner": "ALLIANCE - UMNO",
+      "group": "ALLIANCE",
+      "winnerCandidate": "ISMAIL BIN IDRIS",
+      "winnerParty": "UMNO",
+      "majority": 258,
+      "turnout": 73.39,
+      "electorate": 30618,
+      "validVotes": 22328,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "ISMAIL BIN IDRIS",
+          "party": "UMNO",
+          "votes": 9821,
+          "coalition": "ALLIANCE",
+          "sourcePartyLabel": "UMNO"
+        },
+        {
+          "name": "D.S. RAMANATHAN",
+          "party": "LPM",
+          "votes": 9563,
+          "sourcePartyLabel": "LPM"
+        },
+        {
+          "name": "OMAR BIN LONG",
+          "party": "PMIP",
+          "votes": 2585,
+          "sourcePartyLabel": "PMIP"
+        },
+        {
+          "name": "CHE GU MANSOR BIN SUNUSI",
+          "party": "Independent",
+          "votes": 359,
+          "sourcePartyLabel": "INDEPENDENT"
+        }
+      ],
+      "year": 1959,
+      "auditFlags": []
+    },
+    {
+      "id": "P.9",
+      "code": "P.9",
+      "name": "BANDAR MALACCA",
+      "state": "MALACCA",
+      "parentCode": "P.9",
+      "parentName": "BANDAR MALACCA",
+      "winner": "M.P.",
+      "group": "M.P.",
+      "winnerCandidate": "TAN KEE GAK",
+      "winnerParty": "M.P.",
+      "majority": 1223,
+      "turnout": 80.39,
+      "electorate": 22337,
+      "validVotes": 17834,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "WONG KOON YOON",
+          "party": "MCA",
+          "votes": 8173,
+          "coalition": "ALLIANCE",
+          "sourcePartyLabel": "MCA"
+        },
+        {
+          "name": "TAN KEE GAK",
+          "party": "M.P.",
+          "votes": 9396,
+          "sourcePartyLabel": "M.P."
+        },
+        {
+          "name": "YEOH HO HUAT",
+          "party": "Independent",
+          "votes": 265,
+          "sourcePartyLabel": "INDEPENDENT"
+        }
+      ],
+      "year": 1959,
+      "auditFlags": []
+    },
+    {
+      "id": "P.10",
+      "code": "P.10",
+      "name": "MALACCA TENGAH",
+      "state": "MALACCA",
+      "parentCode": "P.10",
+      "parentName": "MALACCA TENGAH",
+      "winner": "ALLIANCE - MCA",
+      "group": "ALLIANCE",
+      "winnerCandidate": "TAN SIEW SIN",
+      "winnerParty": "MCA",
+      "majority": 8980,
+      "turnout": 78.64,
+      "electorate": 23495,
+      "validVotes": 18290,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "TAN SIEW SIN",
+          "party": "MCA",
+          "votes": 13635,
+          "coalition": "ALLIANCE",
+          "sourcePartyLabel": "MCA"
+        },
+        {
+          "name": "HAJI ABDUL MAJID BIN HAJI HUSSIN",
+          "party": "PMIP",
+          "votes": 4655,
+          "sourcePartyLabel": "PMIP"
+        }
+      ],
+      "year": 1959,
+      "auditFlags": []
+    },
+    {
+      "id": "P.11",
+      "code": "P.11",
+      "name": "MALACCA UTARA",
+      "state": "MALACCA",
+      "parentCode": "P.11",
+      "parentName": "MALACCA UTARA",
+      "winner": "ALLIANCE - UMNO",
+      "group": "ALLIANCE",
+      "winnerCandidate": "ABDUL GHANI BIN ISHAK",
+      "winnerParty": "UMNO",
+      "majority": 6617,
+      "turnout": 81.09,
+      "electorate": 22930,
+      "validVotes": 18411,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "ABDUL GHANI BIN ISHAK",
+          "party": "UMNO",
+          "votes": 11078,
+          "coalition": "ALLIANCE",
+          "sourcePartyLabel": "UMNO"
+        },
+        {
+          "name": "AB. KARIM BIN BAKAR",
+          "party": "PRM",
+          "votes": 2872,
+          "sourcePartyLabel": "PRM"
+        },
+        {
+          "name": "H. KARIM BIN H. DALIB",
+          "party": "PMIP",
+          "votes": 4461,
+          "sourcePartyLabel": "PMIP"
+        }
+      ],
+      "year": 1959,
+      "auditFlags": []
+    },
+    {
+      "id": "P.12",
+      "code": "P.12",
+      "name": "MALACCA SELATAN",
+      "state": "MALACCA",
+      "parentCode": "P.12",
+      "parentName": "MALACCA SELATAN",
+      "winner": "ALLIANCE - UMNO",
+      "group": "ALLIANCE",
+      "winnerCandidate": "HASSAN BIN MANSOR",
+      "winnerParty": "UMNO",
+      "majority": 5488,
+      "turnout": 81.35,
+      "electorate": 24975,
+      "validVotes": 20129,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "HASSAN BIN MANSOR",
+          "party": "UMNO",
+          "votes": 11300,
+          "coalition": "ALLIANCE",
+          "sourcePartyLabel": "UMNO"
+        },
+        {
+          "name": "CHUNG CHEN WEN",
+          "party": "LPM",
+          "votes": 5812,
+          "sourcePartyLabel": "LPM"
+        },
+        {
+          "name": "MUHAMMAD TAHA BIN KALLU",
+          "party": "PMIP",
+          "votes": 3017,
+          "sourcePartyLabel": "PMIP"
+        }
+      ],
+      "year": 1959,
+      "auditFlags": []
+    },
+    {
+      "id": "P.13",
+      "code": "P.13",
+      "name": "KRIAN LAUT",
+      "state": "PERAK",
+      "parentCode": "P.13",
+      "parentName": "KRIAN LAUT",
+      "winner": "ALLIANCE - UMNO",
+      "group": "ALLIANCE",
+      "winnerCandidate": "ABDUL RAOF BIN A. RAHMAN",
+      "winnerParty": "UMNO",
+      "majority": 497,
+      "turnout": 70.4,
+      "electorate": 22410,
+      "validVotes": 15651,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "ABDUL RAOF BIN A. RAHMAN",
+          "party": "UMNO",
+          "votes": 8074,
+          "coalition": "ALLIANCE",
+          "sourcePartyLabel": "UMNO"
+        },
+        {
+          "name": "HAJI AHMAD HUSSAIN",
+          "party": "PMIP",
+          "votes": 7577,
+          "sourcePartyLabel": "PMIP"
+        }
+      ],
+      "year": 1959,
+      "auditFlags": []
+    },
+    {
+      "id": "P.14",
+      "code": "P.14",
+      "name": "KRIAN DARAT",
+      "state": "PERAK",
+      "parentCode": "P.14",
+      "parentName": "KRIAN DARAT",
+      "winner": "ALLIANCE - UMNO",
+      "group": "ALLIANCE",
+      "winnerCandidate": "AHMAD BIN HAJI YUSOF",
+      "winnerParty": "UMNO",
+      "majority": 2256,
+      "turnout": 65.23,
+      "electorate": 21248,
+      "validVotes": 13652,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "AHMAD BIN HAJI YUSOF",
+          "party": "UMNO",
+          "votes": 7954,
+          "coalition": "ALLIANCE",
+          "sourcePartyLabel": "UMNO"
+        },
+        {
+          "name": "USTAZ ABDUL WAHAB BIN HAJI MOHD NOOR",
+          "party": "PMIP",
+          "votes": 5698,
+          "sourcePartyLabel": "PMIP"
+        }
+      ],
+      "year": 1959,
+      "auditFlags": []
+    },
+    {
+      "id": "P.15",
+      "code": "P.15",
+      "name": "BATANG PADANG",
+      "state": "PERAK",
+      "parentCode": "P.15",
+      "parentName": "BATANG PADANG",
+      "winner": "ALLIANCE - UMNO",
+      "group": "ALLIANCE",
+      "winnerCandidate": "ABDUL HAMID KHAN",
+      "winnerParty": "UMNO",
+      "majority": 2482,
+      "turnout": 69.46,
+      "electorate": 16667,
+      "validVotes": 11484,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "ABDUL HAMID KHAN",
+          "party": "UMNO",
+          "votes": 6231,
+          "coalition": "ALLIANCE",
+          "sourcePartyLabel": "UMNO"
+        },
+        {
+          "name": "HASHIM BIN MAHABOOB",
+          "party": "PMIP",
+          "votes": 1504,
+          "sourcePartyLabel": "PMIP"
+        },
+        {
+          "name": "JAYA RAMACHANDRAN S/O SUPPIAH",
+          "party": "PPP",
+          "votes": 3749,
+          "sourcePartyLabel": "PPP"
+        }
+      ],
+      "year": 1959,
+      "auditFlags": []
+    },
+    {
+      "id": "P.16",
+      "code": "P.16",
+      "name": "TANJONG MALIM",
+      "state": "PERAK",
+      "parentCode": "P.16",
+      "parentName": "TANJONG MALIM",
+      "winner": "ALLIANCE - MCA",
+      "group": "ALLIANCE",
+      "winnerCandidate": "LEE SECK FUN",
+      "winnerParty": "MCA",
+      "majority": 3261,
+      "turnout": 67.57,
+      "electorate": 19274,
+      "validVotes": 12815,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "LEE SECK FUN",
+          "party": "MCA",
+          "votes": 8038,
+          "coalition": "ALLIANCE",
+          "sourcePartyLabel": "MCA"
+        },
+        {
+          "name": "R. C. M. RAYAN",
+          "party": "PPP",
+          "votes": 4777,
+          "sourcePartyLabel": "PPP"
+        }
+      ],
+      "year": 1959,
+      "auditFlags": []
+    },
+    {
+      "id": "P.17",
+      "code": "P.17",
+      "name": "LARUT UTARA",
+      "state": "PERAK",
+      "parentCode": "P.17",
+      "parentName": "LARUT UTARA",
+      "winner": "ALLIANCE - UMNO",
+      "group": "ALLIANCE",
+      "winnerCandidate": "TAJUDIN BIN ALI",
+      "winnerParty": "UMNO",
+      "majority": 6426,
+      "turnout": 67.69,
+      "electorate": 24864,
+      "validVotes": 16660,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "TAJUDIN BIN ALI",
+          "party": "UMNO",
+          "votes": 11543,
+          "coalition": "ALLIANCE",
+          "sourcePartyLabel": "UMNO"
+        },
+        {
+          "name": "IBRAHIM BIN ALLA DITTA",
+          "party": "PMIP",
+          "votes": 5117,
+          "sourcePartyLabel": "PMIP"
+        }
+      ],
+      "year": 1959,
+      "auditFlags": []
+    },
+    {
+      "id": "P.18",
+      "code": "P.18",
+      "name": "LARUT SELATAN",
+      "state": "PERAK",
+      "parentCode": "P.18",
+      "parentName": "LARUT SELATAN",
+      "winner": "ALLIANCE - MCA",
+      "group": "ALLIANCE",
+      "winnerCandidate": "DR. LIM SWEE AUN",
+      "winnerParty": "MCA",
+      "majority": 4774,
+      "turnout": 63.99,
+      "electorate": 32633,
+      "validVotes": 20733,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "DR. LIM SWEE AUN",
+          "party": "MCA",
+          "votes": 11218,
+          "coalition": "ALLIANCE",
+          "sourcePartyLabel": "MCA"
+        },
+        {
+          "name": "HAJI MOHAMED YUNUS BIN HAJI MOHD. HASHIM",
+          "party": "PMIP",
+          "votes": 3071,
+          "sourcePartyLabel": "PMIP"
+        },
+        {
+          "name": "C.H. YIN",
+          "party": "PPP",
+          "votes": 6444,
+          "sourcePartyLabel": "PPP"
+        }
+      ],
+      "year": 1959,
+      "auditFlags": []
+    },
+    {
+      "id": "P.19",
+      "code": "P.19",
+      "name": "BRUAS",
+      "state": "PERAK",
+      "parentCode": "P.19",
+      "parentName": "BRUAS",
+      "winner": "INDEPENDENT",
+      "group": "INDEPENDENT",
+      "winnerCandidate": "YEOH TAT BENG",
+      "winnerParty": "Independent",
+      "majority": 752,
+      "turnout": 66.85,
+      "electorate": 24384,
+      "validVotes": 15387,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "MOHD NOOR BIN MOHAMED",
+          "party": "UMNO",
+          "votes": 5215,
+          "coalition": "ALLIANCE",
+          "sourcePartyLabel": "UMNO"
+        },
+        {
+          "name": "RAMAN K.",
+          "party": "PPP",
+          "votes": 4205,
+          "sourcePartyLabel": "PPP"
+        },
+        {
+          "name": "YEOH TAT BENG",
+          "party": "Independent",
+          "votes": 5967,
+          "sourcePartyLabel": "INDEPENDENT"
+        }
+      ],
+      "year": 1959,
+      "auditFlags": []
+    },
+    {
+      "id": "P.20",
+      "code": "P.20",
+      "name": "SITIAWAN",
+      "state": "PERAK",
+      "parentCode": "P.20",
+      "parentName": "SITIAWAN",
+      "winner": "ALLIANCE - MCA",
+      "group": "ALLIANCE",
+      "winnerCandidate": "YONG WOO MING",
+      "winnerParty": "MCA",
+      "majority": 363,
+      "turnout": 76.05,
+      "electorate": 20531,
+      "validVotes": 15458,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "YONG WOO MING",
+          "party": "MCA",
+          "votes": 6442,
+          "coalition": "ALLIANCE",
+          "sourcePartyLabel": "MCA"
+        },
+        {
+          "name": "HOR HUCK LUNG",
+          "party": "PPP",
+          "votes": 2937,
+          "sourcePartyLabel": "PPP"
+        },
+        {
+          "name": "TOO JOON HING",
+          "party": "Independent",
+          "votes": 6079,
+          "sourcePartyLabel": "INDEPENDENT"
+        }
+      ],
+      "year": 1959,
+      "auditFlags": []
+    },
+    {
+      "id": "P.21",
+      "code": "P.21",
+      "name": "ULU PERAK",
+      "state": "PERAK",
+      "parentCode": "P.21",
+      "parentName": "ULU PERAK",
+      "winner": "ALLIANCE - UMNO",
+      "group": "ALLIANCE",
+      "winnerCandidate": "MOHD. NOR BIN MOHD DAHAN",
+      "winnerParty": "UMNO",
+      "majority": 4089,
+      "turnout": 68.02,
+      "electorate": 21330,
+      "validVotes": 14326,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "MOHD. NOR BIN MOHD DAHAN",
+          "party": "UMNO",
+          "votes": 7869,
+          "coalition": "ALLIANCE",
+          "sourcePartyLabel": "UMNO"
+        },
+        {
+          "name": "HAJI ABDUL SAMAD BIN HAJI MOHAMMAD NOH",
+          "party": "PMIP",
+          "votes": 2677,
+          "sourcePartyLabel": "PMIP"
+        },
+        {
+          "name": "TAN KIM SENG",
+          "party": "Independent",
+          "votes": 3780,
+          "sourcePartyLabel": "INDEPENDENT"
+        }
+      ],
+      "year": 1959,
+      "auditFlags": []
+    },
+    {
+      "id": "P.22",
+      "code": "P.22",
+      "name": "KUALA KANGSAR",
+      "state": "PERAK",
+      "parentCode": "P.22",
+      "parentName": "KUALA KANGSAR",
+      "winner": "ALLIANCE - UMNO",
+      "group": "ALLIANCE",
+      "winnerCandidate": "HAJI ABDULLAH BIN HAJI ABDUL RAOF",
+      "winnerParty": "UMNO",
+      "majority": 2786,
+      "turnout": 71.31,
+      "electorate": 26466,
+      "validVotes": 18728,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "HAJI ABDULLAH BIN HAJI ABDUL RAOF",
+          "party": "UMNO",
+          "votes": 8367,
+          "coalition": "ALLIANCE",
+          "sourcePartyLabel": "UMNO"
+        },
+        {
+          "name": "OMAR BIN NORDIN",
+          "party": "PRM",
+          "votes": 4780,
+          "sourcePartyLabel": "PRM"
+        },
+        {
+          "name": "SYED NORDIN BIN HUSEIN",
+          "party": "PMIP",
+          "votes": 5581,
+          "sourcePartyLabel": "PMIP"
+        }
+      ],
+      "year": 1959,
+      "auditFlags": []
+    },
+    {
+      "id": "P.23",
+      "code": "P.23",
+      "name": "PARIT",
+      "state": "PERAK",
+      "parentCode": "P.23",
+      "parentName": "PARIT",
+      "winner": "ALLIANCE - UMNO",
+      "group": "ALLIANCE",
+      "winnerCandidate": "HUSSEIN BIN MOHAMED NOORDIN",
+      "winnerParty": "UMNO",
+      "majority": 2991,
+      "turnout": 79.64,
+      "electorate": 18945,
+      "validVotes": 15005,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "HUSSEIN BIN MOHAMED NOORDIN",
+          "party": "UMNO",
+          "votes": 8998,
+          "coalition": "ALLIANCE",
+          "sourcePartyLabel": "UMNO"
+        },
+        {
+          "name": "HAJI OSMAN BIN HAJI BODIN",
+          "party": "PMIP",
+          "votes": 6007,
+          "sourcePartyLabel": "PMIP"
+        }
+      ],
+      "year": 1959,
+      "auditFlags": []
+    },
+    {
+      "id": "P.24",
+      "code": "P.24",
+      "name": "HILIR PERAK",
+      "state": "PERAK",
+      "parentCode": "P.24",
+      "parentName": "HILIR PERAK",
+      "winner": "ALLIANCE - UMNO",
+      "group": "ALLIANCE",
+      "winnerCandidate": "MOHD. ABAS BIN AHMAD",
+      "winnerParty": "UMNO",
+      "majority": 545,
+      "turnout": 70.75,
+      "electorate": 12991,
+      "validVotes": 9091,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "MOHD. ABAS BIN AHMAD",
+          "party": "UMNO",
+          "votes": 4818,
+          "coalition": "ALLIANCE",
+          "sourcePartyLabel": "UMNO"
+        },
+        {
+          "name": "ABU BAKAR BIN ANJANG WAHID",
+          "party": "PMIP",
+          "votes": 4273,
+          "sourcePartyLabel": "PMIP"
+        }
+      ],
+      "year": 1959,
+      "auditFlags": []
+    },
+    {
+      "id": "P.25",
+      "code": "P.25",
+      "name": "BAGAN DATOH",
+      "state": "PERAK",
+      "parentCode": "P.25",
+      "parentName": "BAGAN DATOH",
+      "winner": "ALLIANCE - UMNO",
+      "group": "ALLIANCE",
+      "winnerCandidate": "YAHYA BIN HAJI AHMAD",
+      "winnerParty": "UMNO",
+      "majority": 3653,
+      "turnout": 71.28,
+      "electorate": 18545,
+      "validVotes": 13086,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "YAHYA BIN HAJI AHMAD",
+          "party": "UMNO",
+          "votes": 8078,
+          "coalition": "ALLIANCE",
+          "sourcePartyLabel": "UMNO"
+        },
+        {
+          "name": "HAJI AZUBIR BIN HAJI AHMAD",
+          "party": "PMIP",
+          "votes": 4425,
+          "sourcePartyLabel": "PMIP"
+        },
+        {
+          "name": "MOHAMED YUNUS BIN SIBI",
+          "party": "PPP",
+          "votes": 583,
+          "sourcePartyLabel": "PPP"
+        }
+      ],
+      "year": 1959,
+      "auditFlags": []
+    },
+    {
+      "id": "P.26",
+      "code": "P.26",
+      "name": "TELOK ANSON",
+      "state": "PERAK",
+      "parentCode": "P.26",
+      "parentName": "TELOK ANSON",
+      "winner": "ALLIANCE - MCA",
+      "group": "ALLIANCE",
+      "winnerCandidate": "WONG SAIK HONG",
+      "winnerParty": "MCA",
+      "majority": 4404,
+      "turnout": 71,
+      "electorate": 22762,
+      "validVotes": 15944,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "WONG SAIK HONG",
+          "party": "MCA",
+          "votes": 10174,
+          "coalition": "ALLIANCE",
+          "sourcePartyLabel": "MCA"
+        },
+        {
+          "name": "TAN POH AUN",
+          "party": "PPP",
+          "votes": 5770,
+          "sourcePartyLabel": "PPP"
+        }
+      ],
+      "year": 1959,
+      "auditFlags": []
+    },
+    {
+      "id": "P.27",
+      "code": "P.27",
+      "name": "IPOH",
+      "state": "PERAK",
+      "parentCode": "P.27",
+      "parentName": "IPOH",
+      "winner": "PPP",
+      "group": "PPP",
+      "winnerCandidate": "D. R. SEENIVASAGAM",
+      "winnerParty": "PPP",
+      "majority": 5711,
+      "turnout": 66.92,
+      "electorate": 30473,
+      "validVotes": 20225,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "DR. CHANG HOEY CHAN",
+          "party": "MCA",
+          "votes": 6531,
+          "coalition": "ALLIANCE",
+          "sourcePartyLabel": "MCA"
+        },
+        {
+          "name": "YOON FOO THONG",
+          "party": "LPM",
+          "votes": 1452,
+          "sourcePartyLabel": "LPM"
+        },
+        {
+          "name": "D. R. SEENIVASAGAM",
+          "party": "PPP",
+          "votes": 12242,
+          "sourcePartyLabel": "PPP"
+        }
+      ],
+      "year": 1959,
+      "auditFlags": []
+    },
+    {
+      "id": "P.28",
+      "code": "P.28",
+      "name": "MENGLEMBU",
+      "state": "PERAK",
+      "parentCode": "P.28",
+      "parentName": "MENGLEMBU",
+      "winner": "PPP",
+      "group": "PPP",
+      "winnerCandidate": "S. P. SEENIVASAGAM",
+      "winnerParty": "PPP",
+      "majority": 8046,
+      "turnout": 65.68,
+      "electorate": 33561,
+      "validVotes": 21913,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "WONG KOK WENG",
+          "party": "MCA",
+          "votes": 6292,
+          "coalition": "ALLIANCE",
+          "sourcePartyLabel": "MCA"
+        },
+        {
+          "name": "DAHAN BIN KHATIB",
+          "party": "PRM",
+          "votes": 1283,
+          "sourcePartyLabel": "PRM"
+        },
+        {
+          "name": "S. P. SEENIVASAGAM",
+          "party": "PPP",
+          "votes": 14338,
+          "sourcePartyLabel": "PPP"
+        }
+      ],
+      "year": 1959,
+      "auditFlags": []
+    },
+    {
+      "id": "P.29",
+      "code": "P.29",
+      "name": "SUNGEI SIPUT",
+      "state": "PERAK",
+      "parentCode": "P.29",
+      "parentName": "SUNGEI SIPUT",
+      "winner": "ALLIANCE - MIC",
+      "group": "ALLIANCE",
+      "winnerCandidate": "V.T. SAMBANTHAN",
+      "winnerParty": "MIC",
+      "majority": 2803,
+      "turnout": 70.31,
+      "electorate": 17174,
+      "validVotes": 11979,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "V.T. SAMBANTHAN",
+          "party": "MIC",
+          "votes": 7317,
+          "coalition": "ALLIANCE",
+          "sourcePartyLabel": "MIC"
+        },
+        {
+          "name": "K. ANNAMALAI",
+          "party": "PPP",
+          "votes": 4514,
+          "sourcePartyLabel": "PPP"
+        },
+        {
+          "name": "CHOY KOK KUAN",
+          "party": "Independent",
+          "votes": 148,
+          "sourcePartyLabel": "INDEPENDENT"
+        }
+      ],
+      "year": 1959,
+      "auditFlags": []
+    },
+    {
+      "id": "P.30",
+      "code": "P.30",
+      "name": "ULU KINTA",
+      "state": "PERAK",
+      "parentCode": "P.30",
+      "parentName": "ULU KINTA",
+      "winner": "PPP",
+      "group": "PPP",
+      "winnerCandidate": "CHAN SWEE HO",
+      "winnerParty": "PPP",
+      "majority": 2367,
+      "turnout": 73.4,
+      "electorate": 18147,
+      "validVotes": 12972,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "K. C. CHAN JR.",
+          "party": "MCA",
+          "votes": 4629,
+          "coalition": "ALLIANCE",
+          "sourcePartyLabel": "MCA"
+        },
+        {
+          "name": "YAU HOONG SEH",
+          "party": "PRM",
+          "votes": 1347,
+          "sourcePartyLabel": "PRM"
+        },
+        {
+          "name": "CHAN SWEE HO",
+          "party": "PPP",
+          "votes": 6996,
+          "sourcePartyLabel": "PPP"
+        }
+      ],
+      "year": 1959,
+      "auditFlags": []
+    },
+    {
+      "id": "P.31",
+      "code": "P.31",
+      "name": "BATU GAJAH",
+      "state": "PERAK",
+      "parentCode": "P.31",
+      "parentName": "BATU GAJAH",
+      "winner": "PPP",
+      "group": "PPP",
+      "winnerCandidate": "KHONG KOK YAT",
+      "winnerParty": "PPP",
+      "majority": 1939,
+      "turnout": 73.28,
+      "electorate": 21006,
+      "validVotes": 15267,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "YEOH KIAN TEIK",
+          "party": "MCA",
+          "votes": 6503,
+          "coalition": "ALLIANCE",
+          "sourcePartyLabel": "MCA"
+        },
+        {
+          "name": "KHONG KOK YAT",
+          "party": "PPP",
+          "votes": 8442,
+          "sourcePartyLabel": "PPP"
+        },
+        {
+          "name": "THEAN MOI TUCK",
+          "party": "Independent",
+          "votes": 322,
+          "sourcePartyLabel": "INDEPENDENT"
+        }
+      ],
+      "year": 1959,
+      "auditFlags": []
+    },
+    {
+      "id": "P.32",
+      "code": "P.32",
+      "name": "KAMPAR",
+      "state": "PERAK",
+      "parentCode": "P.32",
+      "parentName": "KAMPAR",
+      "winner": "ALLIANCE - MCA",
+      "group": "ALLIANCE",
+      "winnerCandidate": "LEONG KEE NYEAN",
+      "winnerParty": "MCA",
+      "majority": 1253,
+      "turnout": 76.18,
+      "electorate": 26558,
+      "validVotes": 20104,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "LEONG KEE NYEAN",
+          "party": "MCA",
+          "votes": 9765,
+          "coalition": "ALLIANCE",
+          "sourcePartyLabel": "MCA"
+        },
+        {
+          "name": "OTHMAN BIN MOHD AKIB",
+          "party": "PMIP",
+          "votes": 1827,
+          "sourcePartyLabel": "PMIP"
+        },
+        {
+          "name": "CHAN YOON OON",
+          "party": "PPP",
+          "votes": 8512,
+          "sourcePartyLabel": "PPP"
+        }
+      ],
+      "year": 1959,
+      "auditFlags": []
+    },
+    {
+      "id": "P.33",
+      "code": "P.33",
+      "name": "BATU",
+      "state": "SELANGOR",
+      "parentCode": "P.33",
+      "parentName": "BATU",
+      "winner": "SF - LPM",
+      "group": "SF",
+      "winnerCandidate": "NG ANN TECK",
+      "winnerParty": "LPM",
+      "majority": 2329,
+      "turnout": 73.53,
+      "electorate": 20819,
+      "validVotes": 15145,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "LIM HEE HONG",
+          "party": "MCA",
+          "votes": 6408,
+          "coalition": "ALLIANCE",
+          "sourcePartyLabel": "MCA"
+        },
+        {
+          "name": "NG ANN TECK",
+          "party": "LPM",
+          "votes": 8737,
+          "sourcePartyLabel": "LPM"
+        }
+      ],
+      "year": 1959,
+      "auditFlags": []
+    },
+    {
+      "id": "P.34",
+      "code": "P.34",
+      "name": "BUNGSAR",
+      "state": "SELANGOR",
+      "parentCode": "P.34",
+      "parentName": "BUNGSAR",
+      "winner": "SF - LPM",
+      "group": "SF",
+      "winnerCandidate": "V. DAVID",
+      "winnerParty": "LPM",
+      "majority": 2913,
+      "turnout": 68.01,
+      "electorate": 35549,
+      "validVotes": 23979,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "LAW JOO KOOI",
+          "party": "MCA",
+          "votes": 5036,
+          "coalition": "ALLIANCE",
+          "sourcePartyLabel": "MCA"
+        },
+        {
+          "name": "V. DAVID",
+          "party": "LPM",
+          "votes": 9734,
+          "sourcePartyLabel": "LPM"
+        },
+        {
+          "name": "ONG YEOW KAY",
+          "party": "PPP",
+          "votes": 2388,
+          "sourcePartyLabel": "PPP"
+        },
+        {
+          "name": "KOH POOI KEE",
+          "party": "Independent",
+          "votes": 6821,
+          "sourcePartyLabel": "INDEPENDENT"
+        }
+      ],
+      "year": 1959,
+      "auditFlags": []
+    },
+    {
+      "id": "P.35",
+      "code": "P.35",
+      "name": "BUKIT BINTANG",
+      "state": "SELANGOR",
+      "parentCode": "P.35",
+      "parentName": "BUKIT BINTANG",
+      "winner": "ALLIANCE - MCA",
+      "group": "ALLIANCE",
+      "winnerCandidate": "CHEAH THIAM SWEE",
+      "winnerParty": "MCA",
+      "majority": 700,
+      "turnout": 66.08,
+      "electorate": 24984,
+      "validVotes": 16431,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "CHEAH THIAM SWEE",
+          "party": "MCA",
+          "votes": 6134,
+          "coalition": "ALLIANCE",
+          "sourcePartyLabel": "MCA"
+        },
+        {
+          "name": "MOHAMED NAZAR BIN NONG",
+          "party": "PRM",
+          "votes": 4593,
+          "sourcePartyLabel": "PRM"
+        },
+        {
+          "name": "HENG CHENG SWEE",
+          "party": "Independent",
+          "votes": 5434,
+          "sourcePartyLabel": "INDEPENDENT"
+        },
+        {
+          "name": "ROBERT K.C. KOH",
+          "party": "Independent",
+          "votes": 270,
+          "sourcePartyLabel": "INDEPENDENT"
+        }
+      ],
+      "year": 1959,
+      "auditFlags": []
+    },
+    {
+      "id": "P.36",
+      "code": "P.36",
+      "name": "SETAPAK",
+      "state": "SELANGOR",
+      "parentCode": "P.36",
+      "parentName": "SETAPAK",
+      "winner": "SF - PRM",
+      "group": "SF",
+      "winnerCandidate": "AHMAD BOESTAMAM",
+      "winnerParty": "PRM",
+      "majority": 2096,
+      "turnout": 69.64,
+      "electorate": 22490,
+      "validVotes": 15559,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "CHE AISAH BINTE GHANI",
+          "party": "UMNO",
+          "votes": 4805,
+          "coalition": "ALLIANCE",
+          "sourcePartyLabel": "UMNO"
+        },
+        {
+          "name": "AHMAD BOESTAMAM",
+          "party": "PRM",
+          "votes": 6901,
+          "sourcePartyLabel": "PRM"
+        },
+        {
+          "name": "YAP KIM SWEE",
+          "party": "Independent",
+          "votes": 3853,
+          "sourcePartyLabel": "INDEPENDENT"
+        }
+      ],
+      "year": 1959,
+      "auditFlags": []
+    },
+    {
+      "id": "P.37",
+      "code": "P.37",
+      "name": "ULU SELANGOR",
+      "state": "SELANGOR",
+      "parentCode": "P.37",
+      "parentName": "ULU SELANGOR",
+      "winner": "ALLIANCE - MCA",
+      "group": "ALLIANCE",
+      "winnerCandidate": "ONG YOKE LIN",
+      "winnerParty": "MCA",
+      "majority": 1416,
+      "turnout": 82.67,
+      "electorate": 14274,
+      "validVotes": 11658,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "ONG YOKE LIN",
+          "party": "MCA",
+          "votes": 6537,
+          "coalition": "ALLIANCE",
+          "sourcePartyLabel": "MCA"
+        },
+        {
+          "name": "CHAI YOKE KIN",
+          "party": "Independent",
+          "votes": 5121,
+          "sourcePartyLabel": "INDEPENDENT"
+        }
+      ],
+      "year": 1959,
+      "auditFlags": []
+    },
+    {
+      "id": "P.38",
+      "code": "P.38",
+      "name": "RAWANG",
+      "state": "SELANGOR",
+      "parentCode": "P.38",
+      "parentName": "RAWANG",
+      "winner": "SF - LPM",
+      "group": "SF",
+      "winnerCandidate": "LIU YOONG PENG",
+      "winnerParty": "LPM",
+      "majority": 2489,
+      "turnout": 75.76,
+      "electorate": 14378,
+      "validVotes": 10775,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "ABD. KARIM BIN HAJI KASIM",
+          "party": "UMNO",
+          "votes": 3654,
+          "coalition": "ALLIANCE",
+          "sourcePartyLabel": "UMNO"
+        },
+        {
+          "name": "LIU YOONG PENG",
+          "party": "LPM",
+          "votes": 6143,
+          "sourcePartyLabel": "LPM"
+        },
+        {
+          "name": "BORHAN BIN ABDUL MAJID",
+          "party": "Independent",
+          "votes": 978,
+          "sourcePartyLabel": "INDEPENDENT"
+        }
+      ],
+      "year": 1959,
+      "auditFlags": []
+    },
+    {
+      "id": "P.39",
+      "code": "P.39",
+      "name": "SABAK BERNAM",
+      "state": "SELANGOR",
+      "parentCode": "P.39",
+      "parentName": "SABAK BERNAM",
+      "winner": "ALLIANCE - UMNO",
+      "group": "ALLIANCE",
+      "winnerCandidate": "SYED HASHIM BIN SYED AJAM",
+      "winnerParty": "UMNO",
+      "majority": 3781,
+      "turnout": 65.98,
+      "electorate": 18892,
+      "validVotes": 12225,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "SYED HASHIM BIN SYED AJAM",
+          "party": "UMNO",
+          "votes": 8003,
+          "coalition": "ALLIANCE",
+          "sourcePartyLabel": "UMNO"
+        },
+        {
+          "name": "HAJI ABDUL HAKIM BIN HAJI ABDULLAH",
+          "party": "PMIP",
+          "votes": 4222,
+          "sourcePartyLabel": "PMIP"
+        }
+      ],
+      "year": 1959,
+      "auditFlags": []
+    },
+    {
+      "id": "P.40",
+      "code": "P.40",
+      "name": "KUALA SELANGOR",
+      "state": "SELANGOR",
+      "parentCode": "P.40",
+      "parentName": "KUALA SELANGOR",
+      "winner": "ALLIANCE - UMNO",
+      "group": "ALLIANCE",
+      "winnerCandidate": "MOHAMED DAHARI BIN HAJI MOHAMED ALI",
+      "winnerParty": "UMNO",
+      "majority": 1981,
+      "turnout": 76.65,
+      "electorate": 19026,
+      "validVotes": 14421,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "MOHAMED DAHARI BIN HAJI MOHAMED ALI",
+          "party": "UMNO",
+          "votes": 6197,
+          "coalition": "ALLIANCE",
+          "sourcePartyLabel": "UMNO"
+        },
+        {
+          "name": "ABDULLAH BIN MAT JUNAN",
+          "party": "PMIP",
+          "votes": 4216,
+          "sourcePartyLabel": "PMIP"
+        },
+        {
+          "name": "N. MANICKAM",
+          "party": "M.P.",
+          "votes": 4008,
+          "sourcePartyLabel": "M.P."
+        }
+      ],
+      "year": 1959,
+      "auditFlags": []
+    },
+    {
+      "id": "P.41",
+      "code": "P.41",
+      "name": "LANGAT",
+      "state": "SELANGOR",
+      "parentCode": "P.41",
+      "parentName": "LANGAT",
+      "winner": "ALLIANCE - UMNO",
+      "group": "ALLIANCE",
+      "winnerCandidate": "HAJI ZAKARIA BIN HAJI MOHD. TAIB",
+      "winnerParty": "UMNO",
+      "majority": 1792,
+      "turnout": 77.08,
+      "electorate": 15890,
+      "validVotes": 12082,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "HAJI ZAKARIA BIN HAJI MOHD. TAIB",
+          "party": "UMNO",
+          "votes": 6937,
+          "coalition": "ALLIANCE",
+          "sourcePartyLabel": "UMNO"
+        },
+        {
+          "name": "KOH PAK NGEE @ CHIK CHIOW",
+          "party": "PRM",
+          "votes": 5145,
+          "sourcePartyLabel": "PRM"
+        }
+      ],
+      "year": 1959,
+      "auditFlags": []
+    },
+    {
+      "id": "P.42",
+      "code": "P.42",
+      "name": "SEPANG",
+      "state": "SELANGOR",
+      "parentCode": "P.42",
+      "parentName": "SEPANG",
+      "winner": "ALLIANCE - MCA",
+      "group": "ALLIANCE",
+      "winnerCandidate": "LEE SIOK YEW",
+      "winnerParty": "MCA",
+      "majority": 1537,
+      "turnout": 80.87,
+      "electorate": 13345,
+      "validVotes": 10672,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "LEE SIOK YEW",
+          "party": "MCA",
+          "votes": 4992,
+          "coalition": "ALLIANCE",
+          "sourcePartyLabel": "MCA"
+        },
+        {
+          "name": "LIM TUAN SIONG",
+          "party": "LPM",
+          "votes": 3455,
+          "sourcePartyLabel": "LPM"
+        },
+        {
+          "name": "K.V. NADARAJAH",
+          "party": "PPP",
+          "votes": 2225,
+          "sourcePartyLabel": "PPP"
+        }
+      ],
+      "year": 1959,
+      "auditFlags": []
+    },
+    {
+      "id": "P.43",
+      "code": "P.43",
+      "name": "KLANG",
+      "state": "SELANGOR",
+      "parentCode": "P.43",
+      "parentName": "KLANG",
+      "winner": "ALLIANCE - MIC",
+      "group": "ALLIANCE",
+      "winnerCandidate": "V. MANICKAVASAGAM",
+      "winnerParty": "MIC",
+      "majority": 2141,
+      "turnout": 75.52,
+      "electorate": 19670,
+      "validVotes": 14647,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "V. MANICKAVASAGAM",
+          "party": "MIC",
+          "votes": 8394,
+          "coalition": "ALLIANCE",
+          "sourcePartyLabel": "MIC"
+        },
+        {
+          "name": "S.S NAYAGAM",
+          "party": "LPM",
+          "votes": 6253,
+          "sourcePartyLabel": "LPM"
+        }
+      ],
+      "year": 1959,
+      "auditFlags": []
+    },
+    {
+      "id": "P.44",
+      "code": "P.44",
+      "name": "KUALA LANGAT",
+      "state": "SELANGOR",
+      "parentCode": "P.44",
+      "parentName": "KUALA LANGAT",
+      "winner": "ALLIANCE - UMNO",
+      "group": "ALLIANCE",
+      "winnerCandidate": "ABDUL AZIZ BIN ISHAK",
+      "winnerParty": "UMNO",
+      "majority": 5193,
+      "turnout": 81.66,
+      "electorate": 17169,
+      "validVotes": 13791,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "ABDUL AZIZ BIN ISHAK",
+          "party": "UMNO",
+          "votes": 9492,
+          "coalition": "ALLIANCE",
+          "sourcePartyLabel": "UMNO"
+        },
+        {
+          "name": "SYED IBRAHIM BIN SYED SALIM",
+          "party": "PMIP",
+          "votes": 4299,
+          "sourcePartyLabel": "PMIP"
+        }
+      ],
+      "year": 1959,
+      "auditFlags": []
+    },
+    {
+      "id": "P.45",
+      "code": "P.45",
+      "name": "KAPAR",
+      "state": "SELANGOR",
+      "parentCode": "P.45",
+      "parentName": "KAPAR",
+      "winner": "ALLIANCE - UMNO",
+      "group": "ALLIANCE",
+      "winnerCandidate": "HAMZAH BIN ALANG",
+      "winnerParty": "UMNO",
+      "majority": 2127,
+      "turnout": 76.78,
+      "electorate": 15152,
+      "validVotes": 11497,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "HAMZAH BIN ALANG",
+          "party": "UMNO",
+          "votes": 5335,
+          "coalition": "ALLIANCE",
+          "sourcePartyLabel": "UMNO"
+        },
+        {
+          "name": "IBRAHIM BIN HAJI NORDIN",
+          "party": "PMIP",
+          "votes": 2954,
+          "sourcePartyLabel": "PMIP"
+        },
+        {
+          "name": "RAMAN MADHAVAN",
+          "party": "PPP",
+          "votes": 3208,
+          "sourcePartyLabel": "PPP"
+        }
+      ],
+      "year": 1959,
+      "auditFlags": []
+    },
+    {
+      "id": "P.46",
+      "code": "P.46",
+      "name": "DAMANSARA",
+      "state": "SELANGOR",
+      "parentCode": "P.46",
+      "parentName": "DAMANSARA",
+      "winner": "SF - PRM",
+      "group": "SF",
+      "winnerCandidate": "KAHER KARAM SINGH",
+      "winnerParty": "PRM",
+      "majority": 3373,
+      "turnout": 75.4,
+      "electorate": 19722,
+      "validVotes": 14679,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "LEE ENG TEH",
+          "party": "MCA",
+          "votes": 5653,
+          "coalition": "ALLIANCE",
+          "sourcePartyLabel": "MCA"
+        },
+        {
+          "name": "KAHER KARAM SINGH",
+          "party": "PRM",
+          "votes": 9026,
+          "sourcePartyLabel": "PRM"
+        }
+      ],
+      "year": 1959,
+      "auditFlags": []
+    },
+    {
+      "id": "P.47",
+      "code": "P.47",
+      "name": "JELEBU-JEMPOL",
+      "state": "NEGRI SEMBILAN",
+      "parentCode": "P.47",
+      "parentName": "JELEBU-JEMPOL",
+      "winner": "ALLIANCE - UMNO",
+      "group": "ALLIANCE",
+      "winnerCandidate": "MOHAMED UJANG",
+      "winnerParty": "UMNO",
+      "majority": 7295,
+      "turnout": 73.74,
+      "electorate": 20910,
+      "validVotes": 15235,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "MOHAMED UJANG",
+          "party": "UMNO",
+          "votes": 11265,
+          "coalition": "ALLIANCE",
+          "sourcePartyLabel": "UMNO"
+        },
+        {
+          "name": "AHMAD BIN HAJI YAACOB",
+          "party": "PMIP",
+          "votes": 3970,
+          "sourcePartyLabel": "PMIP"
+        }
+      ],
+      "year": 1959,
+      "auditFlags": []
+    },
+    {
+      "id": "P.48",
+      "code": "P.48",
+      "name": "KUALA PILAH",
+      "state": "NEGRI SEMBILAN",
+      "parentCode": "P.48",
+      "parentName": "KUALA PILAH",
+      "winner": "ALLIANCE - UMNO",
+      "group": "ALLIANCE",
+      "winnerCandidate": "BAHAMAN BIN SAMSUDIN",
+      "winnerParty": "UMNO",
+      "majority": 5566,
+      "turnout": 76.26,
+      "electorate": 22673,
+      "validVotes": 17058,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "BAHAMAN BIN SAMSUDIN",
+          "party": "UMNO",
+          "votes": 11312,
+          "coalition": "ALLIANCE",
+          "sourcePartyLabel": "UMNO"
+        },
+        {
+          "name": "ISMAIL BIN CHIK",
+          "party": "PMIP",
+          "votes": 5746,
+          "sourcePartyLabel": "PMIP"
+        }
+      ],
+      "year": 1959,
+      "auditFlags": []
+    },
+    {
+      "id": "P.49",
+      "code": "P.49",
+      "name": "PORT DICKSON",
+      "state": "NEGRI SEMBILAN",
+      "parentCode": "P.49",
+      "parentName": "PORT DICKSON",
+      "winner": "ALLIANCE - MIC",
+      "group": "ALLIANCE",
+      "winnerCandidate": "MAHIMA SINGH",
+      "winnerParty": "MIC",
+      "majority": null,
+      "turnout": null,
+      "electorate": 15763,
+      "validVotes": null,
+      "uncontested": true,
+      "candidates": [
+        {
+          "name": "MAHIMA SINGH",
+          "party": "MIC",
+          "votes": null,
+          "coalition": "ALLIANCE",
+          "sourcePartyLabel": "MIC"
+        }
+      ],
+      "year": 1959,
+      "auditFlags": []
+    },
+    {
+      "id": "P.50",
+      "code": "P.50",
+      "name": "REMBAU - TAMPIN",
+      "state": "NEGRI SEMBILAN",
+      "parentCode": "P.50",
+      "parentName": "REMBAU - TAMPIN",
+      "winner": "ALLIANCE - UMNO",
+      "group": "ALLIANCE",
+      "winnerCandidate": "HAJI REDZA BIN HAJI MOHD. SAID",
+      "winnerParty": "UMNO",
+      "majority": 5218,
+      "turnout": 76.05,
+      "electorate": 18571,
+      "validVotes": 13956,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "HAJI REDZA BIN HAJI MOHD. SAID",
+          "party": "UMNO",
+          "votes": 9587,
+          "coalition": "ALLIANCE",
+          "sourcePartyLabel": "UMNO"
+        },
+        {
+          "name": "BABA BIN LUDEK",
+          "party": "NEGARA",
+          "votes": 4369,
+          "sourcePartyLabel": "NEGARA"
+        }
+      ],
+      "year": 1959,
+      "auditFlags": []
+    },
+    {
+      "id": "P.51",
+      "code": "P.51",
+      "name": "SEREMBAN BARAT",
+      "state": "NEGRI SEMBILAN",
+      "parentCode": "P.51",
+      "parentName": "SEREMBAN BARAT",
+      "winner": "INDEPENDENT",
+      "group": "INDEPENDENT",
+      "winnerCandidate": "QUEK KAI DONG",
+      "winnerParty": "Independent",
+      "majority": 803,
+      "turnout": 83.26,
+      "electorate": 14741,
+      "validVotes": 12203,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "P.A.R.S. DAWOOD",
+          "party": "MIC",
+          "votes": 3409,
+          "coalition": "ALLIANCE",
+          "sourcePartyLabel": "MIC"
+        },
+        {
+          "name": "S. SATHAPPAN",
+          "party": "LPM",
+          "votes": 3949,
+          "sourcePartyLabel": "LPM"
+        },
+        {
+          "name": "QUEK KAI DONG",
+          "party": "Independent",
+          "votes": 4752,
+          "sourcePartyLabel": "INDEPENDENT"
+        },
+        {
+          "name": "C. RAJADURAI",
+          "party": "Independent",
+          "votes": 93,
+          "sourcePartyLabel": "INDEPENDENT"
+        }
+      ],
+      "year": 1959,
+      "auditFlags": []
+    },
+    {
+      "id": "P.52",
+      "code": "P.52",
+      "name": "SEREMBAN TIMOR",
+      "state": "NEGRI SEMBILAN",
+      "parentCode": "P.52",
+      "parentName": "SEREMBAN TIMOR",
+      "winner": "INDEPENDENT",
+      "group": "INDEPENDENT",
+      "winnerCandidate": "CHIN SEE YIN",
+      "winnerParty": "Independent",
+      "majority": 1777,
+      "turnout": 76.55,
+      "electorate": 18678,
+      "validVotes": 14195,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "THAM TAT MING",
+          "party": "MCA",
+          "votes": 2061,
+          "coalition": "ALLIANCE",
+          "sourcePartyLabel": "MCA"
+        },
+        {
+          "name": "ROBERT SINGAM",
+          "party": "LPM",
+          "votes": 3985,
+          "sourcePartyLabel": "LPM"
+        },
+        {
+          "name": "MD. NOR BIN A.B. HAMID",
+          "party": "PMIP",
+          "votes": 2387,
+          "sourcePartyLabel": "PMIP"
+        },
+        {
+          "name": "CHIN SEE YIN",
+          "party": "Independent",
+          "votes": 5762,
+          "sourcePartyLabel": "INDEPENDENT"
+        }
+      ],
+      "year": 1959,
+      "auditFlags": []
+    },
+    {
+      "id": "P.53",
+      "code": "P.53",
+      "name": "LIPIS",
+      "state": "PAHANG",
+      "parentCode": "P.53",
+      "parentName": "LIPIS",
+      "winner": "ALLIANCE - UMNO",
+      "group": "ALLIANCE",
+      "winnerCandidate": "MOHD. SULONG BIN MOHD. ALI",
+      "winnerParty": "UMNO",
+      "majority": 7876,
+      "turnout": 72.61,
+      "electorate": 21634,
+      "validVotes": 15512,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "MOHD. SULONG BIN MOHD. ALI",
+          "party": "UMNO",
+          "votes": 11694,
+          "coalition": "ALLIANCE",
+          "sourcePartyLabel": "UMNO"
+        },
+        {
+          "name": "ABDUL HAMID BIN ABDULLAH",
+          "party": "PMIP",
+          "votes": 3818,
+          "sourcePartyLabel": "PMIP"
+        }
+      ],
+      "year": 1959,
+      "auditFlags": []
+    },
+    {
+      "id": "P.54",
+      "code": "P.54",
+      "name": "RAUB",
+      "state": "PAHANG",
+      "parentCode": "P.54",
+      "parentName": "RAUB",
+      "winner": "ALLIANCE - UMNO",
+      "group": "ALLIANCE",
+      "winnerCandidate": "HUSSEIN BIN HASSAN",
+      "winnerParty": "UMNO",
+      "majority": 1634,
+      "turnout": 69.1,
+      "electorate": 17359,
+      "validVotes": 11894,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "HUSSEIN BIN HASSAN",
+          "party": "UMNO",
+          "votes": 6764,
+          "coalition": "ALLIANCE",
+          "sourcePartyLabel": "UMNO"
+        },
+        {
+          "name": "ABU BAKAR BIN MOHAMED RESAT",
+          "party": "PRM",
+          "votes": 5130,
+          "sourcePartyLabel": "PRM"
+        }
+      ],
+      "year": 1959,
+      "auditFlags": []
+    },
+    {
+      "id": "P.55",
+      "code": "P.55",
+      "name": "BENTONG",
+      "state": "PAHANG",
+      "parentCode": "P.55",
+      "parentName": "BENTONG",
+      "winner": "ALLIANCE - MCA",
+      "group": "ALLIANCE",
+      "winnerCandidate": "CHAN SIANG SUN",
+      "winnerParty": "MCA",
+      "majority": 3502,
+      "turnout": 78.19,
+      "electorate": 17829,
+      "validVotes": 13784,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "CHAN SIANG SUN",
+          "party": "MCA",
+          "votes": 8643,
+          "coalition": "ALLIANCE",
+          "sourcePartyLabel": "MCA"
+        },
+        {
+          "name": "LIM ONG HANG",
+          "party": "LPM",
+          "votes": 5141,
+          "sourcePartyLabel": "LPM"
+        }
+      ],
+      "year": 1959,
+      "auditFlags": []
+    },
+    {
+      "id": "P.56",
+      "code": "P.56",
+      "name": "TEMERLOH",
+      "state": "PAHANG",
+      "parentCode": "P.56",
+      "parentName": "TEMERLOH",
+      "winner": "ALLIANCE - UMNO",
+      "group": "ALLIANCE",
+      "winnerCandidate": "MOHD. YUSOF BIN MAHMUD",
+      "winnerParty": "UMNO",
+      "majority": 1353,
+      "turnout": 71.47,
+      "electorate": 20718,
+      "validVotes": 14683,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "MOHD. YUSOF BIN MAHMUD",
+          "party": "UMNO",
+          "votes": 8018,
+          "coalition": "ALLIANCE",
+          "sourcePartyLabel": "UMNO"
+        },
+        {
+          "name": "ISHAK BIN HAJI MOHAMAD",
+          "party": "LPM",
+          "votes": 6665,
+          "sourcePartyLabel": "LPM"
+        }
+      ],
+      "year": 1959,
+      "auditFlags": []
+    },
+    {
+      "id": "P.57",
+      "code": "P.57",
+      "name": "KUANTAN",
+      "state": "PAHANG",
+      "parentCode": "P.57",
+      "parentName": "KUANTAN",
+      "winner": "ALLIANCE - UMNO",
+      "group": "ALLIANCE",
+      "winnerCandidate": "ABDUL RAHMAN BIN HAJI TALIB",
+      "winnerParty": "UMNO",
+      "majority": 6098,
+      "turnout": 70.81,
+      "electorate": 16552,
+      "validVotes": 11614,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "ABDUL RAHMAN BIN HAJI TALIB",
+          "party": "UMNO",
+          "votes": 8856,
+          "coalition": "ALLIANCE",
+          "sourcePartyLabel": "UMNO"
+        },
+        {
+          "name": "HAJI HAMZAH BIN DAHAMAN",
+          "party": "PMIP",
+          "votes": 2758,
+          "sourcePartyLabel": "PMIP"
+        }
+      ],
+      "year": 1959,
+      "auditFlags": []
+    },
+    {
+      "id": "P.58",
+      "code": "P.58",
+      "name": "PEKAN",
+      "state": "PAHANG",
+      "parentCode": "P.58",
+      "parentName": "PEKAN",
+      "winner": "ALLIANCE - UMNO",
+      "group": "ALLIANCE",
+      "winnerCandidate": "DATO ABDUL RAZAK BIN HUSSAIN",
+      "winnerParty": "UMNO",
+      "majority": 6218,
+      "turnout": 74.52,
+      "electorate": 15443,
+      "validVotes": 11404,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "DATO ABDUL RAZAK BIN HUSSAIN",
+          "party": "UMNO",
+          "votes": 8811,
+          "coalition": "ALLIANCE",
+          "sourcePartyLabel": "UMNO"
+        },
+        {
+          "name": "MOHAMED ARIF BIN ABAS",
+          "party": "PMIP",
+          "votes": 2593,
+          "sourcePartyLabel": "PMIP"
+        }
+      ],
+      "year": 1959,
+      "auditFlags": []
+    },
+    {
+      "id": "P.59",
+      "code": "P.59",
+      "name": "JOHORE TIMOR",
+      "state": "JOHORE",
+      "parentCode": "P.59",
+      "parentName": "JOHORE TIMOR",
+      "winner": "ALLIANCE - UMNO",
+      "group": "ALLIANCE",
+      "winnerCandidate": "DR. ISMAIL BIN DATO ABDUL RAHMAN",
+      "winnerParty": "UMNO",
+      "majority": 5233,
+      "turnout": 74.75,
+      "electorate": 12196,
+      "validVotes": 8941,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "DR. ISMAIL BIN DATO ABDUL RAHMAN",
+          "party": "UMNO",
+          "votes": 7087,
+          "coalition": "ALLIANCE",
+          "sourcePartyLabel": "UMNO"
+        },
+        {
+          "name": "ISMAIL BIN HAJI MOHD. ARIFF",
+          "party": "Independent",
+          "votes": 1854,
+          "sourcePartyLabel": "INDEPENDENT"
+        }
+      ],
+      "year": 1959,
+      "auditFlags": []
+    },
+    {
+      "id": "P.60",
+      "code": "P.60",
+      "name": "JOHORE TENGGARA",
+      "state": "JOHORE",
+      "parentCode": "P.60",
+      "parentName": "JOHORE TENGGARA",
+      "winner": "ALLIANCE - UMNO",
+      "group": "ALLIANCE",
+      "winnerCandidate": "SAYAD JA'AFAR BIN HASAN ALBAR",
+      "winnerParty": "UMNO",
+      "majority": null,
+      "turnout": null,
+      "electorate": 10986,
+      "validVotes": null,
+      "uncontested": true,
+      "candidates": [
+        {
+          "name": "SAYAD JA'AFAR BIN HASAN ALBAR",
+          "party": "UMNO",
+          "votes": null,
+          "coalition": "ALLIANCE",
+          "sourcePartyLabel": "UMNO"
+        }
+      ],
+      "year": 1959,
+      "auditFlags": []
+    },
+    {
+      "id": "P.61",
+      "code": "P.61",
+      "name": "JOHORE BAHRU TIMOR",
+      "state": "JOHORE",
+      "parentCode": "P.61",
+      "parentName": "JOHORE BAHRU TIMOR",
+      "winner": "ALLIANCE - UMNO",
+      "group": "ALLIANCE",
+      "winnerCandidate": "HAJI MOHD. NOAH BIN OMAR",
+      "winnerParty": "UMNO",
+      "majority": 3535,
+      "turnout": 76.13,
+      "electorate": 15918,
+      "validVotes": 12007,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "HAJI MOHD. NOAH BIN OMAR",
+          "party": "UMNO",
+          "votes": 7771,
+          "coalition": "ALLIANCE",
+          "sourcePartyLabel": "UMNO"
+        },
+        {
+          "name": "CHU CHOON YONG",
+          "party": "LPM",
+          "votes": 4236,
+          "sourcePartyLabel": "LPM"
+        }
+      ],
+      "year": 1959,
+      "auditFlags": []
+    },
+    {
+      "id": "P.62",
+      "code": "P.62",
+      "name": "JOHORE BAHRU BARAT",
+      "state": "JOHORE",
+      "parentCode": "P.62",
+      "parentName": "JOHORE BAHRU BARAT",
+      "winner": "ALLIANCE - UMNO",
+      "group": "ALLIANCE",
+      "winnerCandidate": "AHMAD BIN MOHAMED SHAH",
+      "winnerParty": "UMNO",
+      "majority": 2781,
+      "turnout": 75.07,
+      "electorate": 15899,
+      "validVotes": 11783,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "AHMAD BIN MOHAMED SHAH",
+          "party": "UMNO",
+          "votes": 7282,
+          "coalition": "ALLIANCE",
+          "sourcePartyLabel": "UMNO"
+        },
+        {
+          "name": "ZAHID BIN ABD. KARIM",
+          "party": "PRM",
+          "votes": 4501,
+          "sourcePartyLabel": "PRM"
+        }
+      ],
+      "year": 1959,
+      "auditFlags": []
+    },
+    {
+      "id": "P.63",
+      "code": "P.63",
+      "name": "PONTIAN SELATAN",
+      "state": "JOHORE",
+      "parentCode": "P.63",
+      "parentName": "PONTIAN SELATAN",
+      "winner": "ALLIANCE - UMNO",
+      "group": "ALLIANCE",
+      "winnerCandidate": "CHE HAJAH ZAIN BINTE SULAIMAN",
+      "winnerParty": "UMNO",
+      "majority": 3821,
+      "turnout": 81.82,
+      "electorate": 18753,
+      "validVotes": 15117,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "CHE HAJAH ZAIN BINTE SULAIMAN",
+          "party": "UMNO",
+          "votes": 9469,
+          "coalition": "ALLIANCE",
+          "sourcePartyLabel": "UMNO"
+        },
+        {
+          "name": "LEE AH LENG",
+          "party": "LPM",
+          "votes": 5648,
+          "sourcePartyLabel": "LPM"
+        }
+      ],
+      "year": 1959,
+      "auditFlags": []
+    },
+    {
+      "id": "P.64",
+      "code": "P.64",
+      "name": "PONTIAN UTARA",
+      "state": "JOHORE",
+      "parentCode": "P.64",
+      "parentName": "PONTIAN UTARA",
+      "winner": "ALLIANCE - UMNO",
+      "group": "ALLIANCE",
+      "winnerCandidate": "SARDON BIN HAJI ZUBIR",
+      "winnerParty": "UMNO",
+      "majority": 7860,
+      "turnout": 78.96,
+      "electorate": 22341,
+      "validVotes": 17407,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "SARDON BIN HAJI ZUBIR",
+          "party": "UMNO",
+          "votes": 11850,
+          "coalition": "ALLIANCE",
+          "sourcePartyLabel": "UMNO"
+        },
+        {
+          "name": "JAMIL BIN SULEIMAN",
+          "party": "PMIP",
+          "votes": 1567,
+          "sourcePartyLabel": "PMIP"
+        },
+        {
+          "name": "GARIEB BIN RAOUF",
+          "party": "NEGARA",
+          "votes": 3990,
+          "sourcePartyLabel": "NEGARA"
+        }
+      ],
+      "year": 1959,
+      "auditFlags": []
+    },
+    {
+      "id": "P.65",
+      "code": "P.65",
+      "name": "KLUANG SELATAN",
+      "state": "JOHORE",
+      "parentCode": "P.65",
+      "parentName": "KLUANG SELATAN",
+      "winner": "ALLIANCE - MCA",
+      "group": "ALLIANCE",
+      "winnerCandidate": "CHAN CHONG WEN",
+      "winnerParty": "MCA",
+      "majority": 4214,
+      "turnout": 79.64,
+      "electorate": 16880,
+      "validVotes": 13294,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "CHAN CHONG WEN",
+          "party": "MCA",
+          "votes": 8754,
+          "coalition": "ALLIANCE",
+          "sourcePartyLabel": "MCA"
+        },
+        {
+          "name": "TAN KAI HEE",
+          "party": "LPM",
+          "votes": 4540,
+          "sourcePartyLabel": "LPM"
+        }
+      ],
+      "year": 1959,
+      "auditFlags": []
+    },
+    {
+      "id": "P.66",
+      "code": "P.66",
+      "name": "KLUANG UTARA",
+      "state": "JOHORE",
+      "parentCode": "P.66",
+      "parentName": "KLUANG UTARA",
+      "winner": "ALLIANCE - MCA",
+      "group": "ALLIANCE",
+      "winnerCandidate": "LEE SAN CHOON",
+      "winnerParty": "MCA",
+      "majority": 1455,
+      "turnout": 77.99,
+      "electorate": 13583,
+      "validVotes": 10515,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "LEE SAN CHOON",
+          "party": "MCA",
+          "votes": 5985,
+          "coalition": "ALLIANCE",
+          "sourcePartyLabel": "MCA"
+        },
+        {
+          "name": "WEE LEE FONG",
+          "party": "LPM",
+          "votes": 4530,
+          "sourcePartyLabel": "LPM"
+        }
+      ],
+      "year": 1959,
+      "auditFlags": []
+    },
+    {
+      "id": "P.67",
+      "code": "P.67",
+      "name": "BATU PAHAT",
+      "state": "JOHORE",
+      "parentCode": "P.67",
+      "parentName": "BATU PAHAT",
+      "winner": "ALLIANCE - MCA",
+      "group": "ALLIANCE",
+      "winnerCandidate": "KANG KOCK SENG",
+      "winnerParty": "MCA",
+      "majority": 6303,
+      "turnout": 72.11,
+      "electorate": 21090,
+      "validVotes": 15099,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "KANG KOCK SENG",
+          "party": "MCA",
+          "votes": 10261,
+          "coalition": "ALLIANCE",
+          "sourcePartyLabel": "MCA"
+        },
+        {
+          "name": "KOH KIM BOON",
+          "party": "Independent",
+          "votes": 3958,
+          "sourcePartyLabel": "INDEPENDENT"
+        },
+        {
+          "name": "HAJI ABDULLAH BIN HAJI OTHMAN",
+          "party": "Independent",
+          "votes": 880,
+          "sourcePartyLabel": "INDEPENDENT"
+        }
+      ],
+      "year": 1959,
+      "auditFlags": []
+    },
+    {
+      "id": "P.68",
+      "code": "P.68",
+      "name": "BATU PAHAT DALAM",
+      "state": "JOHORE",
+      "parentCode": "P.68",
+      "parentName": "BATU PAHAT DALAM",
+      "winner": "ALLIANCE - UMNO",
+      "group": "ALLIANCE",
+      "winnerCandidate": "SYED ESA BIN ALWEE",
+      "winnerParty": "UMNO",
+      "majority": 5257,
+      "turnout": 76.71,
+      "electorate": 22842,
+      "validVotes": 17394,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "SYED ESA BIN ALWEE",
+          "party": "UMNO",
+          "votes": 9495,
+          "coalition": "ALLIANCE",
+          "sourcePartyLabel": "UMNO"
+        },
+        {
+          "name": "HAJI DAUD BIN H. A. HAMID",
+          "party": "NEGARA",
+          "votes": 3661,
+          "sourcePartyLabel": "NEGARA"
+        },
+        {
+          "name": "TAN SUAN KOK",
+          "party": "Independent",
+          "votes": 4238,
+          "sourcePartyLabel": "INDEPENDENT"
+        }
+      ],
+      "year": 1959,
+      "auditFlags": []
+    },
+    {
+      "id": "P.69",
+      "code": "P.69",
+      "name": "MUAR SELATAN",
+      "state": "JOHORE",
+      "parentCode": "P.69",
+      "parentName": "MUAR SELATAN",
+      "winner": "ALLIANCE - UMNO",
+      "group": "ALLIANCE",
+      "winnerCandidate": "SULAIMAN BIN DATO ABDUL RAHMAN",
+      "winnerParty": "UMNO",
+      "majority": 12287,
+      "turnout": 76.38,
+      "electorate": 25706,
+      "validVotes": 19372,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "SULAIMAN BIN DATO ABDUL RAHMAN",
+          "party": "UMNO",
+          "votes": 14795,
+          "coalition": "ALLIANCE",
+          "sourcePartyLabel": "UMNO"
+        },
+        {
+          "name": "HAJI MD. TAHIR BIN DAING MENGANTI",
+          "party": "PMIP",
+          "votes": 2508,
+          "sourcePartyLabel": "PMIP"
+        },
+        {
+          "name": "RAJA HASHIM BIN HAJI MAHMOOD",
+          "party": "NEGARA",
+          "votes": 2069,
+          "sourcePartyLabel": "NEGARA"
+        }
+      ],
+      "year": 1959,
+      "auditFlags": []
+    },
+    {
+      "id": "P.70",
+      "code": "P.70",
+      "name": "MUAR PANTAI",
+      "state": "JOHORE",
+      "parentCode": "P.70",
+      "parentName": "MUAR PANTAI",
+      "winner": "ALLIANCE - MCA",
+      "group": "ALLIANCE",
+      "winnerCandidate": "SEAH TENG NGIAB",
+      "winnerParty": "MCA",
+      "majority": 5266,
+      "turnout": 74.33,
+      "electorate": 22884,
+      "validVotes": 16884,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "SEAH TENG NGIAB",
+          "party": "MCA",
+          "votes": 8997,
+          "coalition": "ALLIANCE",
+          "sourcePartyLabel": "MCA"
+        },
+        {
+          "name": "CHUA ANG TECK",
+          "party": "LPM",
+          "votes": 1994,
+          "sourcePartyLabel": "LPM"
+        },
+        {
+          "name": "TAN KWEE WAH",
+          "party": "PPP",
+          "votes": 2162,
+          "sourcePartyLabel": "PPP"
+        },
+        {
+          "name": "MOHAMAD NOR BIN HAMID",
+          "party": "NEGARA",
+          "votes": 3731,
+          "sourcePartyLabel": "NEGARA"
+        }
+      ],
+      "year": 1959,
+      "auditFlags": []
+    },
+    {
+      "id": "P.71",
+      "code": "P.71",
+      "name": "MUAR UTARA",
+      "state": "JOHORE",
+      "parentCode": "P.71",
+      "parentName": "MUAR UTARA",
+      "winner": "ALLIANCE - UMNO",
+      "group": "ALLIANCE",
+      "winnerCandidate": "AHMAD BIN ARSHAD",
+      "winnerParty": "UMNO",
+      "majority": 10211,
+      "turnout": 72.34,
+      "electorate": 21510,
+      "validVotes": 15277,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "AHMAD BIN ARSHAD",
+          "party": "UMNO",
+          "votes": 12744,
+          "coalition": "ALLIANCE",
+          "sourcePartyLabel": "UMNO"
+        },
+        {
+          "name": "NASIR BIN ABDULLAH",
+          "party": "NEGARA",
+          "votes": 2533,
+          "sourcePartyLabel": "NEGARA"
+        }
+      ],
+      "year": 1959,
+      "auditFlags": []
+    },
+    {
+      "id": "P.72",
+      "code": "P.72",
+      "name": "MUAR DALAM",
+      "state": "JOHORE",
+      "parentCode": "P.72",
+      "parentName": "MUAR DALAM",
+      "winner": "ALLIANCE - UMNO",
+      "group": "ALLIANCE",
+      "winnerCandidate": "AZIZ BIN ISHAK",
+      "winnerParty": "UMNO",
+      "majority": 7382,
+      "turnout": 77.37,
+      "electorate": 20050,
+      "validVotes": 15276,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "AZIZ BIN ISHAK",
+          "party": "UMNO",
+          "votes": 11329,
+          "coalition": "ALLIANCE",
+          "sourcePartyLabel": "UMNO"
+        },
+        {
+          "name": "AHMAD BIN ABU",
+          "party": "NEGARA",
+          "votes": 3947,
+          "sourcePartyLabel": "NEGARA"
+        }
+      ],
+      "year": 1959,
+      "auditFlags": []
+    },
+    {
+      "id": "P.73",
+      "code": "P.73",
+      "name": "SEGAMAT UTARA",
+      "state": "JOHORE",
+      "parentCode": "P.73",
+      "parentName": "SEGAMAT UTARA",
+      "winner": "ALLIANCE - UMNO",
+      "group": "ALLIANCE",
+      "winnerCandidate": "HAJI ABDULLAH BIN HAJI MOHD. SALLEH",
+      "winnerParty": "UMNO",
+      "majority": 1624,
+      "turnout": 83.4,
+      "electorate": 15044,
+      "validVotes": 12437,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "HAJI ABDULLAH BIN HAJI MOHD. SALLEH",
+          "party": "UMNO",
+          "votes": 6572,
+          "coalition": "ALLIANCE",
+          "sourcePartyLabel": "UMNO"
+        },
+        {
+          "name": "SYED MOHAMMAD BIN ABDULLAH AL KHERD",
+          "party": "PMIP",
+          "votes": 917,
+          "sourcePartyLabel": "PMIP"
+        },
+        {
+          "name": "LIM MENG SEE",
+          "party": "Independent",
+          "votes": 4948,
+          "sourcePartyLabel": "INDEPENDENT"
+        }
+      ],
+      "year": 1959,
+      "auditFlags": []
+    },
+    {
+      "id": "P.74",
+      "code": "P.74",
+      "name": "SEGAMAT SELATAN",
+      "state": "JOHORE",
+      "parentCode": "P.74",
+      "parentName": "SEGAMAT SELATAN",
+      "winner": "ALLIANCE - MCA",
+      "group": "ALLIANCE",
+      "winnerCandidate": "TEOH CHZE CHONG",
+      "winnerParty": "MCA",
+      "majority": 2966,
+      "turnout": 82.59,
+      "electorate": 15548,
+      "validVotes": 12690,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "TEOH CHZE CHONG",
+          "party": "MCA",
+          "votes": 7828,
+          "coalition": "ALLIANCE",
+          "sourcePartyLabel": "MCA"
+        },
+        {
+          "name": "LIM CHIN KHEAN",
+          "party": "LPM",
+          "votes": 4862,
+          "sourcePartyLabel": "LPM"
+        }
+      ],
+      "year": 1959,
+      "auditFlags": []
+    },
+    {
+      "id": "P.75",
+      "code": "P.75",
+      "name": "ALOR STAR",
+      "state": "KEDAH",
+      "parentCode": "P.75",
+      "parentName": "ALOR STAR",
+      "winner": "ALLIANCE - MCA",
+      "group": "ALLIANCE",
+      "winnerCandidate": "LIM JOO KONG",
+      "winnerParty": "MCA",
+      "majority": 6518,
+      "turnout": 68.03,
+      "electorate": 25540,
+      "validVotes": 17231,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "LIM JOO KONG",
+          "party": "MCA",
+          "votes": 10730,
+          "coalition": "ALLIANCE",
+          "sourcePartyLabel": "MCA"
+        },
+        {
+          "name": "TEOH AH TOW",
+          "party": "LPM",
+          "votes": 2289,
+          "sourcePartyLabel": "LPM"
+        },
+        {
+          "name": "ABDUL MALIK BIN ABDUL RAHMAN",
+          "party": "PMIP",
+          "votes": 4212,
+          "sourcePartyLabel": "PMIP"
+        }
+      ],
+      "year": 1959,
+      "auditFlags": []
+    },
+    {
+      "id": "P.76",
+      "code": "P.76",
+      "name": "KUALA KEDAH",
+      "state": "KEDAH",
+      "parentCode": "P.76",
+      "parentName": "KUALA KEDAH",
+      "winner": "ALLIANCE - UMNO",
+      "group": "ALLIANCE",
+      "winnerCandidate": "TENGKU ABDUL RAHMAN",
+      "winnerParty": "UMNO",
+      "majority": 7490,
+      "turnout": 72.53,
+      "electorate": 25946,
+      "validVotes": 18574,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "TENGKU ABDUL RAHMAN",
+          "party": "UMNO",
+          "votes": 13032,
+          "coalition": "ALLIANCE",
+          "sourcePartyLabel": "UMNO"
+        },
+        {
+          "name": "HAJI HASSAN BIN ABDUL RAHMAN",
+          "party": "PMIP",
+          "votes": 5542,
+          "sourcePartyLabel": "PMIP"
+        }
+      ],
+      "year": 1959,
+      "auditFlags": []
+    },
+    {
+      "id": "P.77",
+      "code": "P.77",
+      "name": "KOTA STAR UTARA",
+      "state": "KEDAH",
+      "parentCode": "P.77",
+      "parentName": "KOTA STAR UTARA",
+      "winner": "ALLIANCE - UMNO",
+      "group": "ALLIANCE",
+      "winnerCandidate": "HAJI ABDUL KHALID",
+      "winnerParty": "UMNO",
+      "majority": 2663,
+      "turnout": 76.86,
+      "electorate": 20053,
+      "validVotes": 15221,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "HAJI ABDUL KHALID",
+          "party": "UMNO",
+          "votes": 8942,
+          "coalition": "ALLIANCE",
+          "sourcePartyLabel": "UMNO"
+        },
+        {
+          "name": "ABU BAKAR BIN OMAR",
+          "party": "PMIP",
+          "votes": 6279,
+          "sourcePartyLabel": "PMIP"
+        }
+      ],
+      "year": 1959,
+      "auditFlags": []
+    },
+    {
+      "id": "P.78",
+      "code": "P.78",
+      "name": "KOTA STAR SELATAN",
+      "state": "KEDAH",
+      "parentCode": "P.78",
+      "parentName": "KOTA STAR SELATAN",
+      "winner": "ALLIANCE - UMNO",
+      "group": "ALLIANCE",
+      "winnerCandidate": "WAN SULAIMAN BIN WAN TAM",
+      "winnerParty": "UMNO",
+      "majority": 545,
+      "turnout": 77.74,
+      "electorate": 21069,
+      "validVotes": 16193,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "WAN SULAIMAN BIN WAN TAM",
+          "party": "UMNO",
+          "votes": 8369,
+          "coalition": "ALLIANCE",
+          "sourcePartyLabel": "UMNO"
+        },
+        {
+          "name": "LEBAI OTHMAN BIN HAJI YUNUS",
+          "party": "PMIP",
+          "votes": 7824,
+          "sourcePartyLabel": "PMIP"
+        }
+      ],
+      "year": 1959,
+      "auditFlags": []
+    },
+    {
+      "id": "P.79",
+      "code": "P.79",
+      "name": "KUBANG PASU BARAT",
+      "state": "KEDAH",
+      "parentCode": "P.79",
+      "parentName": "KUBANG PASU BARAT",
+      "winner": "ALLIANCE - UMNO",
+      "group": "ALLIANCE",
+      "winnerCandidate": "HAJI AZAHARI BIN HAJI IBRAHIM",
+      "winnerParty": "UMNO",
+      "majority": 2758,
+      "turnout": 73.66,
+      "electorate": 19303,
+      "validVotes": 14018,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "HAJI AZAHARI BIN HAJI IBRAHIM",
+          "party": "UMNO",
+          "votes": 8388,
+          "coalition": "ALLIANCE",
+          "sourcePartyLabel": "UMNO"
+        },
+        {
+          "name": "HAJI ABDULLAH BIN ABBAS",
+          "party": "PMIP",
+          "votes": 5630,
+          "sourcePartyLabel": "PMIP"
+        }
+      ],
+      "year": 1959,
+      "auditFlags": []
+    },
+    {
+      "id": "P.80",
+      "code": "P.80",
+      "name": "JITRA-PADANG TERAP",
+      "state": "KEDAH",
+      "parentCode": "P.80",
+      "parentName": "JITRA-PADANG TERAP",
+      "winner": "ALLIANCE - UMNO",
+      "group": "ALLIANCE",
+      "winnerCandidate": "FATIMAH BINTI HAJI HASHIM",
+      "winnerParty": "UMNO",
+      "majority": 5125,
+      "turnout": 75.52,
+      "electorate": 22576,
+      "validVotes": 16837,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "FATIMAH BINTI HAJI HASHIM",
+          "party": "UMNO",
+          "votes": 10981,
+          "coalition": "ALLIANCE",
+          "sourcePartyLabel": "UMNO"
+        },
+        {
+          "name": "HAJI HUSIN BIN HAJI SALLEH",
+          "party": "PMIP",
+          "votes": 5856,
+          "sourcePartyLabel": "PMIP"
+        }
+      ],
+      "year": 1959,
+      "auditFlags": []
+    },
+    {
+      "id": "P.81",
+      "code": "P.81",
+      "name": "JERAI",
+      "state": "KEDAH",
+      "parentCode": "P.81",
+      "parentName": "JERAI",
+      "winner": "ALLIANCE - UMNO",
+      "group": "ALLIANCE",
+      "winnerCandidate": "MD. ISMAIL BIN YUSOF",
+      "winnerParty": "UMNO",
+      "majority": 4947,
+      "turnout": 72.03,
+      "electorate": 24820,
+      "validVotes": 17753,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "MD. ISMAIL BIN YUSOF",
+          "party": "UMNO",
+          "votes": 11350,
+          "coalition": "ALLIANCE",
+          "sourcePartyLabel": "UMNO"
+        },
+        {
+          "name": "HAJI MAHMOOD BIN HAJI ABDULLAH",
+          "party": "PMIP",
+          "votes": 6403,
+          "sourcePartyLabel": "PMIP"
+        }
+      ],
+      "year": 1959,
+      "auditFlags": []
+    },
+    {
+      "id": "P.82",
+      "code": "P.82",
+      "name": "KEDAH TENGAH",
+      "state": "KEDAH",
+      "parentCode": "P.82",
+      "parentName": "KEDAH TENGAH",
+      "winner": "ALLIANCE - UMNO",
+      "group": "ALLIANCE",
+      "winnerCandidate": "MOHAMED KHIR JOHARI",
+      "winnerParty": "UMNO",
+      "majority": 6836,
+      "turnout": 75.4,
+      "electorate": 22762,
+      "validVotes": 16940,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "MOHAMED KHIR JOHARI",
+          "party": "UMNO",
+          "votes": 11271,
+          "coalition": "ALLIANCE",
+          "sourcePartyLabel": "UMNO"
+        },
+        {
+          "name": "MOHAMED SHARIF BIN BABUL",
+          "party": "PRM",
+          "votes": 1234,
+          "sourcePartyLabel": "PRM"
+        },
+        {
+          "name": "HAJI MANSUR BIN HAJI ISHAK",
+          "party": "PMIP",
+          "votes": 4435,
+          "sourcePartyLabel": "PMIP"
+        }
+      ],
+      "year": 1959,
+      "auditFlags": []
+    },
+    {
+      "id": "P.83",
+      "code": "P.83",
+      "name": "SUNGEI PATANI",
+      "state": "KEDAH",
+      "parentCode": "P.83",
+      "parentName": "SUNGEI PATANI",
+      "winner": "ALLIANCE - UMNO",
+      "group": "ALLIANCE",
+      "winnerCandidate": "ABDUL SAMAD BIN OSMAN",
+      "winnerParty": "UMNO",
+      "majority": 3513,
+      "turnout": 75.03,
+      "electorate": 20031,
+      "validVotes": 14859,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "ABDUL SAMAD BIN OSMAN",
+          "party": "UMNO",
+          "votes": 9186,
+          "coalition": "ALLIANCE",
+          "sourcePartyLabel": "UMNO"
+        },
+        {
+          "name": "MANSOR TOBENG",
+          "party": "PRM",
+          "votes": 5673,
+          "sourcePartyLabel": "PRM"
+        }
+      ],
+      "year": 1959,
+      "auditFlags": []
+    },
+    {
+      "id": "P.84",
+      "code": "P.84",
+      "name": "BALING",
+      "state": "KEDAH",
+      "parentCode": "P.84",
+      "parentName": "BALING",
+      "winner": "ALLIANCE - UMNO",
+      "group": "ALLIANCE",
+      "winnerCandidate": "HARUN BIN ABDULLAH",
+      "winnerParty": "UMNO",
+      "majority": 8597,
+      "turnout": 75.41,
+      "electorate": 23043,
+      "validVotes": 17244,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "HARUN BIN ABDULLAH",
+          "party": "UMNO",
+          "votes": 12118,
+          "coalition": "ALLIANCE",
+          "sourcePartyLabel": "UMNO"
+        },
+        {
+          "name": "SYED JAN ALJEFFRI",
+          "party": "PMIP",
+          "votes": 3521,
+          "sourcePartyLabel": "PMIP"
+        },
+        {
+          "name": "WAN BASOR ALI BIN WAN SALIM",
+          "party": "Independent",
+          "votes": 1605,
+          "sourcePartyLabel": "INDEPENDENT"
+        }
+      ],
+      "year": 1959,
+      "auditFlags": []
+    },
+    {
+      "id": "P.85",
+      "code": "P.85",
+      "name": "KULIM UTARA",
+      "state": "KEDAH",
+      "parentCode": "P.85",
+      "parentName": "KULIM UTARA",
+      "winner": "ALLIANCE - UMNO",
+      "group": "ALLIANCE",
+      "winnerCandidate": "HANAFIE BIN MOHD. YUNUS",
+      "winnerParty": "UMNO",
+      "majority": 9748,
+      "turnout": 76.74,
+      "electorate": 19708,
+      "validVotes": 14814,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "HANAFIE BIN MOHD. YUNUS",
+          "party": "UMNO",
+          "votes": 12281,
+          "coalition": "ALLIANCE",
+          "sourcePartyLabel": "UMNO"
+        },
+        {
+          "name": "KHATIB SHORBAINI BIN HAJI HASSAN",
+          "party": "PMIP",
+          "votes": 2533,
+          "sourcePartyLabel": "PMIP"
+        }
+      ],
+      "year": 1959,
+      "auditFlags": []
+    },
+    {
+      "id": "P.86",
+      "code": "P.86",
+      "name": "KULIM-BANDAR BAHRU",
+      "state": "KEDAH",
+      "parentCode": "P.86",
+      "parentName": "KULIM-BANDAR BAHRU",
+      "winner": "ALLIANCE - MCA",
+      "group": "ALLIANCE",
+      "winnerCandidate": "TAN TYE CHER",
+      "winnerParty": "MCA",
+      "majority": 6371,
+      "turnout": 71.38,
+      "electorate": 23264,
+      "validVotes": 16263,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "TAN TYE CHER",
+          "party": "MCA",
+          "votes": 11317,
+          "coalition": "ALLIANCE",
+          "sourcePartyLabel": "MCA"
+        },
+        {
+          "name": "CHOONG AH FONG",
+          "party": "LPM",
+          "votes": 4946,
+          "sourcePartyLabel": "LPM"
+        }
+      ],
+      "year": 1959,
+      "auditFlags": []
+    },
+    {
+      "id": "P.87",
+      "code": "P.87",
+      "name": "ULU KELANTAN",
+      "state": "KELANTAN",
+      "parentCode": "P.87",
+      "parentName": "ULU KELANTAN",
+      "winner": "ALLIANCE - UMNO",
+      "group": "ALLIANCE",
+      "winnerCandidate": "TENGKU INDRA PETRA",
+      "winnerParty": "UMNO",
+      "majority": 464,
+      "turnout": 76.32,
+      "electorate": 22839,
+      "validVotes": 17368,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "TENGKU INDRA PETRA",
+          "party": "UMNO",
+          "votes": 8770,
+          "coalition": "ALLIANCE",
+          "sourcePartyLabel": "UMNO"
+        },
+        {
+          "name": "AMALUDDIN BIN DARUS",
+          "party": "PMIP",
+          "votes": 8306,
+          "sourcePartyLabel": "PMIP"
+        },
+        {
+          "name": "HAJI MD. YATIM BIN HAJI SHAMSUDDIN",
+          "party": "NEGARA",
+          "votes": 292,
+          "sourcePartyLabel": "NEGARA"
+        }
+      ],
+      "year": 1959,
+      "auditFlags": []
+    },
+    {
+      "id": "P.88",
+      "code": "P.88",
+      "name": "TANAH MERAH",
+      "state": "KELANTAN",
+      "parentCode": "P.88",
+      "parentName": "TANAH MERAH",
+      "winner": "PMIP",
+      "group": "PMIP",
+      "winnerCandidate": "USTAZ OTHMAN BIN ABDULLAH",
+      "winnerParty": "PMIP",
+      "majority": 5978,
+      "turnout": 76.2,
+      "electorate": 25793,
+      "validVotes": 19526,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "USTAZ AZHARI BIN ABDUL RAHMAN",
+          "party": "UMNO",
+          "votes": 6774,
+          "coalition": "ALLIANCE",
+          "sourcePartyLabel": "UMNO"
+        },
+        {
+          "name": "USTAZ OTHMAN BIN ABDULLAH",
+          "party": "PMIP",
+          "votes": 12752,
+          "sourcePartyLabel": "PMIP"
+        }
+      ],
+      "year": 1959,
+      "auditFlags": []
+    },
+    {
+      "id": "P.89",
+      "code": "P.89",
+      "name": "PASIR PUTEH",
+      "state": "KELANTAN",
+      "parentCode": "P.89",
+      "parentName": "PASIR PUTEH",
+      "winner": "PMIP",
+      "group": "PMIP",
+      "winnerCandidate": "USTAZ MD. ASRI",
+      "winnerParty": "PMIP",
+      "majority": 5654,
+      "turnout": 72.29,
+      "electorate": 26326,
+      "validVotes": 18914,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "MD. IDIRS",
+          "party": "UMNO",
+          "votes": 6630,
+          "coalition": "ALLIANCE",
+          "sourcePartyLabel": "UMNO"
+        },
+        {
+          "name": "USTAZ MD. ASRI",
+          "party": "PMIP",
+          "votes": 12284,
+          "sourcePartyLabel": "PMIP"
+        }
+      ],
+      "year": 1959,
+      "auditFlags": []
+    },
+    {
+      "id": "P.90",
+      "code": "P.90",
+      "name": "BACHOK",
+      "state": "KELANTAN",
+      "parentCode": "P.90",
+      "parentName": "BACHOK",
+      "winner": "PMIP",
+      "group": "PMIP",
+      "winnerCandidate": "ZULKIFLEE BIN MUHAMMAD",
+      "winnerParty": "PMIP",
+      "majority": 10119,
+      "turnout": 70.41,
+      "electorate": 25382,
+      "validVotes": 17641,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "NIK MIN ALI",
+          "party": "UMNO",
+          "votes": 3761,
+          "coalition": "ALLIANCE",
+          "sourcePartyLabel": "UMNO"
+        },
+        {
+          "name": "ZULKIFLEE BIN MUHAMMAD",
+          "party": "PMIP",
+          "votes": 13880,
+          "sourcePartyLabel": "PMIP"
+        }
+      ],
+      "year": 1959,
+      "auditFlags": []
+    },
+    {
+      "id": "P.91",
+      "code": "P.91",
+      "name": "PASIR MAS HILIR",
+      "state": "KELANTAN",
+      "parentCode": "P.91",
+      "parentName": "PASIR MAS HILIR",
+      "winner": "PMIP",
+      "group": "PMIP",
+      "winnerCandidate": "NIK MAN BIN NIK MOHAMED",
+      "winnerParty": "PMIP",
+      "majority": 9292,
+      "turnout": 71.38,
+      "electorate": 21891,
+      "validVotes": 15552,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "CHE OMAR HAJI ALI",
+          "party": "UMNO",
+          "votes": 3130,
+          "coalition": "ALLIANCE",
+          "sourcePartyLabel": "UMNO"
+        },
+        {
+          "name": "NIK MAN BIN NIK MOHAMED",
+          "party": "PMIP",
+          "votes": 12422,
+          "sourcePartyLabel": "PMIP"
+        }
+      ],
+      "year": 1959,
+      "auditFlags": []
+    },
+    {
+      "id": "P.92",
+      "code": "P.92",
+      "name": "PASIR MAS HULU",
+      "state": "KELANTAN",
+      "parentCode": "P.92",
+      "parentName": "PASIR MAS HULU",
+      "winner": "PMIP",
+      "group": "PMIP",
+      "winnerCandidate": "DATO RAJA HANIFAH",
+      "winnerParty": "PMIP",
+      "majority": 5959,
+      "turnout": 72.03,
+      "electorate": 18364,
+      "validVotes": 13077,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "YAACOB BIN AWANG",
+          "party": "UMNO",
+          "votes": 3559,
+          "coalition": "ALLIANCE",
+          "sourcePartyLabel": "UMNO"
+        },
+        {
+          "name": "DATO RAJA HANIFAH",
+          "party": "PMIP",
+          "votes": 9518,
+          "sourcePartyLabel": "PMIP"
+        }
+      ],
+      "year": 1959,
+      "auditFlags": []
+    },
+    {
+      "id": "P.93",
+      "code": "P.93",
+      "name": "TUMPAT",
+      "state": "KELANTAN",
+      "parentCode": "P.93",
+      "parentName": "TUMPAT",
+      "winner": "PMIP",
+      "group": "PMIP",
+      "winnerCandidate": "HAJI CHE HASSAN",
+      "winnerParty": "PMIP",
+      "majority": 3869,
+      "turnout": 68.67,
+      "electorate": 24383,
+      "validVotes": 16629,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "MAHMOOD BIN ZAKARIAH JUHAN",
+          "party": "UMNO",
+          "votes": 6380,
+          "coalition": "ALLIANCE",
+          "sourcePartyLabel": "UMNO"
+        },
+        {
+          "name": "HAJI CHE HASSAN",
+          "party": "PMIP",
+          "votes": 10249,
+          "sourcePartyLabel": "PMIP"
+        }
+      ],
+      "year": 1959,
+      "auditFlags": []
+    },
+    {
+      "id": "P.94",
+      "code": "P.94",
+      "name": "KELANTAN HILIR",
+      "state": "KELANTAN",
+      "parentCode": "P.94",
+      "parentName": "KELANTAN HILIR",
+      "winner": "PMIP",
+      "group": "PMIP",
+      "winnerCandidate": "WAN MUSTAPHA",
+      "winnerParty": "PMIP",
+      "majority": 8111,
+      "turnout": 70.41,
+      "electorate": 23975,
+      "validVotes": 16765,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "HASSAN BIN HAJI YA'ACOB",
+          "party": "UMNO",
+          "votes": 4327,
+          "coalition": "ALLIANCE",
+          "sourcePartyLabel": "UMNO"
+        },
+        {
+          "name": "WAN MUSTAPHA",
+          "party": "PMIP",
+          "votes": 12438,
+          "sourcePartyLabel": "PMIP"
+        }
+      ],
+      "year": 1959,
+      "auditFlags": []
+    },
+    {
+      "id": "P.95",
+      "code": "P.95",
+      "name": "KOTA BHARU HILIR",
+      "state": "KELANTAN",
+      "parentCode": "P.95",
+      "parentName": "KOTA BHARU HILIR",
+      "winner": "PMIP",
+      "group": "PMIP",
+      "winnerCandidate": "HAJI AHMAD",
+      "winnerParty": "PMIP",
+      "majority": 3161,
+      "turnout": 65.61,
+      "electorate": 24178,
+      "validVotes": 15765,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "NIK ISMAIL BIN NIK HUSSIN",
+          "party": "UMNO",
+          "votes": 6302,
+          "coalition": "ALLIANCE",
+          "sourcePartyLabel": "UMNO"
+        },
+        {
+          "name": "HAJI AHMAD",
+          "party": "PMIP",
+          "votes": 9463,
+          "sourcePartyLabel": "PMIP"
+        }
+      ],
+      "year": 1959,
+      "auditFlags": []
+    },
+    {
+      "id": "P.96",
+      "code": "P.96",
+      "name": "KOTA BHARU HULU",
+      "state": "KELANTAN",
+      "parentCode": "P.96",
+      "parentName": "KOTA BHARU HULU",
+      "winner": "PMIP",
+      "group": "PMIP",
+      "winnerCandidate": "HAJI HUSSIN RAHIMI",
+      "winnerParty": "PMIP",
+      "majority": 11026,
+      "turnout": 68.86,
+      "electorate": 27421,
+      "validVotes": 18524,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "ISMAIL IBRAHIM",
+          "party": "UMNO",
+          "votes": 3749,
+          "coalition": "ALLIANCE",
+          "sourcePartyLabel": "UMNO"
+        },
+        {
+          "name": "HAJI HUSSIN RAHIMI",
+          "party": "PMIP",
+          "votes": 14775,
+          "sourcePartyLabel": "PMIP"
+        }
+      ],
+      "year": 1959,
+      "auditFlags": []
+    },
+    {
+      "id": "P.97",
+      "code": "P.97",
+      "name": "BESUT",
+      "state": "TRENGGANU",
+      "parentCode": "P.97",
+      "parentName": "BESUT",
+      "winner": "PMIP",
+      "group": "PMIP",
+      "winnerCandidate": "DR. BURHANUDDIN BIN MD. NOOR",
+      "winnerParty": "PMIP",
+      "majority": 5772,
+      "turnout": 67.33,
+      "electorate": 21399,
+      "validVotes": 14204,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "HUSIN BIN HAJI ABDULLAH",
+          "party": "UMNO",
+          "votes": 4216,
+          "coalition": "ALLIANCE",
+          "sourcePartyLabel": "UMNO"
+        },
+        {
+          "name": "DR. BURHANUDDIN BIN MD. NOOR",
+          "party": "PMIP",
+          "votes": 9988,
+          "sourcePartyLabel": "PMIP"
+        }
+      ],
+      "year": 1959,
+      "auditFlags": []
+    },
+    {
+      "id": "P.98",
+      "code": "P.98",
+      "name": "KUALA TRENGGANU UTARA",
+      "state": "TRENGGANU",
+      "parentCode": "P.98",
+      "parentName": "KUALA TRENGGANU UTARA",
+      "winner": "PMIP",
+      "group": "PMIP",
+      "winnerCandidate": "HASSAN ADLI BIN HAJI ARSHAD",
+      "winnerParty": "PMIP",
+      "majority": 727,
+      "turnout": 73.08,
+      "electorate": 19994,
+      "validVotes": 14337,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "WAN ABDUL KADIR BIN ISMAIL",
+          "party": "UMNO",
+          "votes": 6535,
+          "coalition": "ALLIANCE",
+          "sourcePartyLabel": "UMNO"
+        },
+        {
+          "name": "HASSAN ADLI BIN HAJI ARSHAD",
+          "party": "PMIP",
+          "votes": 7262,
+          "sourcePartyLabel": "PMIP"
+        },
+        {
+          "name": "IBRAHIM BIN ABDUL KADIR",
+          "party": "Independent",
+          "votes": 540,
+          "sourcePartyLabel": "INDEPENDENT"
+        }
+      ],
+      "year": 1959,
+      "auditFlags": []
+    },
+    {
+      "id": "P.99",
+      "code": "P.99",
+      "name": "KUALA TRENGGANU SELATAN",
+      "state": "TRENGGANU",
+      "parentCode": "P.99",
+      "parentName": "KUALA TRENGGANU SELATAN",
+      "winner": "NEGARA",
+      "group": "NEGARA",
+      "winnerCandidate": "DATO ONN BIN JAAFAR",
+      "winnerParty": "NEGARA",
+      "majority": 2612,
+      "turnout": 70.09,
+      "electorate": 19247,
+      "validVotes": 13360,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "ENGKU MUHSEIN BIN ABDUL KADIR",
+          "party": "UMNO",
+          "votes": 5374,
+          "coalition": "ALLIANCE",
+          "sourcePartyLabel": "UMNO"
+        },
+        {
+          "name": "DATO ONN BIN JAAFAR",
+          "party": "NEGARA",
+          "votes": 7986,
+          "sourcePartyLabel": "NEGARA"
+        }
+      ],
+      "year": 1959,
+      "auditFlags": []
+    },
+    {
+      "id": "P.100",
+      "code": "P.100",
+      "name": "TRENGGANU TENGAH",
+      "state": "TRENGGANU",
+      "parentCode": "P.100",
+      "parentName": "TRENGGANU TENGAH",
+      "winner": "PMIP",
+      "group": "PMIP",
+      "winnerCandidate": "HARUN BIN PILUS",
+      "winnerParty": "PMIP",
+      "majority": 3671,
+      "turnout": 70.91,
+      "electorate": 20765,
+      "validVotes": 14536,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "ISMAIL BIN HAJI KASSIM",
+          "party": "UMNO",
+          "votes": 4954,
+          "coalition": "ALLIANCE",
+          "sourcePartyLabel": "UMNO"
+        },
+        {
+          "name": "HARUN BIN PILUS",
+          "party": "PMIP",
+          "votes": 8625,
+          "sourcePartyLabel": "PMIP"
+        },
+        {
+          "name": "SETIA BIN ABU BAKAR",
+          "party": "Independent",
+          "votes": 758,
+          "sourcePartyLabel": "INDEPENDENT"
+        },
+        {
+          "name": "UNGKU SYED MOHSEIN BIN ZABIDIN",
+          "party": "Independent",
+          "votes": 199,
+          "sourcePartyLabel": "INDEPENDENT"
+        }
+      ],
+      "year": 1959,
+      "auditFlags": []
+    },
+    {
+      "id": "P.101",
+      "code": "P.101",
+      "name": "DUNGUN",
+      "state": "TRENGGANU",
+      "parentCode": "P.101",
+      "parentName": "DUNGUN",
+      "winner": "PMIP",
+      "group": "PMIP",
+      "winnerCandidate": "KHADIJAH SIDEK BINTI MD. SIDEK",
+      "winnerParty": "PMIP",
+      "majority": 2091,
+      "turnout": 70.45,
+      "electorate": 15759,
+      "validVotes": 11002,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "MD. ADIB BIN OMAR",
+          "party": "UMNO",
+          "votes": 4158,
+          "coalition": "ALLIANCE",
+          "sourcePartyLabel": "UMNO"
+        },
+        {
+          "name": "WAN SALLEH BIN ABDUL KADIR",
+          "party": "PRM",
+          "votes": 595,
+          "sourcePartyLabel": "PRM"
+        },
+        {
+          "name": "KHADIJAH SIDEK BINTI MD. SIDEK",
+          "party": "PMIP",
+          "votes": 6249,
+          "sourcePartyLabel": "PMIP"
+        }
+      ],
+      "year": 1959,
+      "auditFlags": []
+    },
+    {
+      "id": "P.102",
+      "code": "P.102",
+      "name": "KEMAMAN",
+      "state": "TRENGGANU",
+      "parentCode": "P.102",
+      "parentName": "KEMAMAN",
+      "winner": "ALLIANCE - UMNO",
+      "group": "ALLIANCE",
+      "winnerCandidate": "WAN YAHYA BIN HAJI WAN MOHAMED",
+      "winnerParty": "UMNO",
+      "majority": null,
+      "turnout": null,
+      "electorate": 17734,
+      "validVotes": null,
+      "uncontested": true,
+      "candidates": [
+        {
+          "name": "WAN YAHYA BIN HAJI WAN MOHAMED",
+          "party": "UMNO",
+          "votes": null,
+          "coalition": "ALLIANCE",
+          "sourcePartyLabel": "UMNO"
+        }
+      ],
+      "year": 1959,
+      "auditFlags": []
+    },
+    {
+      "id": "P.103",
+      "code": "P.103",
+      "name": "PERLIS UTARA",
+      "state": "PERLIS",
+      "parentCode": "P.103",
+      "parentName": "PERLIS UTARA",
+      "winner": "ALLIANCE - UMNO",
+      "group": "ALLIANCE",
+      "winnerCandidate": "OTHMAN BIN ABDULLAH",
+      "winnerParty": "UMNO",
+      "majority": 3851,
+      "turnout": 79.5,
+      "electorate": 19560,
+      "validVotes": 15425,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "OTHMAN BIN ABDULLAH",
+          "party": "UMNO",
+          "votes": 9638,
+          "coalition": "ALLIANCE",
+          "sourcePartyLabel": "UMNO"
+        },
+        {
+          "name": "ABU BAKAR BIN HAMZAH",
+          "party": "PMIP",
+          "votes": 5787,
+          "sourcePartyLabel": "PMIP"
+        }
+      ],
+      "year": 1959,
+      "auditFlags": []
+    },
+    {
+      "id": "P.104",
+      "code": "P.104",
+      "name": "PERLIS SELATAN",
+      "state": "PERLIS",
+      "parentCode": "P.104",
+      "parentName": "PERLIS SELATAN",
+      "winner": "ALLIANCE - UMNO",
+      "group": "ALLIANCE",
+      "winnerCandidate": "HAJI MOKHTAR BIN HAJI ISMAIL",
+      "winnerParty": "UMNO",
+      "majority": 1852,
+      "turnout": 75.95,
+      "electorate": 18795,
+      "validVotes": 14178,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "HAJI MOKHTAR BIN HAJI ISMAIL",
+          "party": "UMNO",
+          "votes": 8015,
+          "coalition": "ALLIANCE",
+          "sourcePartyLabel": "UMNO"
+        },
+        {
+          "name": "ABDUL RAHMAN BIN OSMAN",
+          "party": "PMIP",
+          "votes": 6163,
+          "sourcePartyLabel": "PMIP"
+        }
+      ],
+      "year": 1959,
+      "auditFlags": []
+    }
+  ]
+}

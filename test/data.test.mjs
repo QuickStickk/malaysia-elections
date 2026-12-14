@@ -1,0 +1,121 @@
+import test from "node:test";
+import assert from "node:assert/strict";
+import { pickVintage, boundaryPlan, joinSeats, compareElections, applicableSuccessors, applySuccessors } from "../js/data.js";
+import { featureCollection } from "../js/topojson.js";
+
+const poly = (x) => ({ type: "Polygon", coordinates: [[[x, 0], [x + 1, 0], [x + 1, 1], [x, 1], [x, 0]]] });
+const feat = (props, x = 0) => ({ type: "Feature", properties: props, geometry: poly(x) });
+const layer = (region, features, proxy = false, vintage = 2018) => ({ region, features, proxy, vintage });
+
+test("boundary vintage: newest at or before the election; older-than-all becomes a proxy", () => {
+  assert.deepEqual(pickVintage([1958, 1974, 2018], 1999), { year: 1974, proxy: false });
+  assert.deepEqual(pickVintage([1958, 1974], 1955), { year: 1958, proxy: true });
+  assert.equal(pickVintage([], 2000), null);
+});
+
+test("boundary plan: federal uses a layer per region present, Singapore gets none", () => {
+  const meta = {
+    catalogue: { kinds: { parliament: { peninsular: { label: "Peninsular", years: [2003, 2018] }, sabah: { label: "Sabah", years: [2003, 2019] } },
+      dun: { sarawak: { label: "Sarawak", years: [2015] } } } },
+    assets: { assets: { "peninsular_2018_parlimen.topojson": { file: "p.json" }, "sabah_2003_parlimen.topojson": { file: "s.json" } } },
+  };
+  const rows = [{ state: "SELANGOR" }, { state: "SABAH" }];
+  const plan = boundaryPlan({ level: "federal", rows, year: 2018 }, meta);
+  assert.deepEqual(plan.map((p) => [p.region, p.vintage, p.url]), [["peninsular", 2018, "data/boundaries/assets/p.json"], ["sabah", 2003, "data/boundaries/assets/s.json"]]);
+  assert.deepEqual(boundaryPlan({ level: "state", rows: [], stateName: "Singapore", year: 1963 }, meta), []);
+  const missing = boundaryPlan({ level: "state", rows: [], stateName: "Sarawak", year: 2021 }, meta);
+  assert.equal(missing[0].url, null);
+});
+
+test("federal join: by code within the same region only", () => {
+  const rows = [{ code: "P. 001", name: "A", state: "PERLIS" }, { code: "P. 001", name: "B", state: "SABAH" }];
+  const layers = [
+    layer("peninsular", [feat({ code_parlimen: "P.001", parlimen: "A" })]),
+    layer("sabah", [feat({ code_parlimen: "P.001", parlimen: "B" })], false, 2019),
+  ];
+  const { shapes, matched } = joinSeats({ level: "federal", year: 2022, rows, layers });
+  assert.equal(matched, 2);
+  assert.equal(shapes[0].row.name, "A");
+  assert.equal(shapes[1].row.name, "B");
+});
+
+test("federal join: duplicate codes in the results never match", () => {
+  const rows = [{ code: "P. 001", name: "A", state: "PERLIS" }, { code: "P.001", name: "A2", state: "PERLIS" }];
+  const { matched } = joinSeats({ level: "federal", year: 2022, rows, layers: [layer("peninsular", [feat({ code_parlimen: "P.001" })])] });
+  assert.equal(matched, 0);
+});
+
+test("1955 name fallback needs a unique exact name on both sides", () => {
+  const rows = [{ code: "NO. 1", name: "KUALA KANGSAR", state: "PERAK" }, { code: "NO. 2", name: "TWIN", state: "PERAK" }, { code: "NO. 3", name: "TWIN", state: "PERAK" }];
+  const layers = [layer("peninsular", [feat({ code_parlimen: "P.001", parlimen: "Kuala Kangsar" }), feat({ code_parlimen: "P.002", parlimen: "Twin" })], false, 1954)];
+  const { shapes, matched, byName } = joinSeats({ level: "federal", year: 1955, rows, layers });
+  assert.equal(matched, 1);
+  assert.equal(byName, 1);
+  assert.equal(shapes[0].method, "name");
+  assert.equal(shapes[1].row, null);
+});
+
+test("name fallback is off for years without a documented reason", () => {
+  const rows = [{ code: "NO. 1", name: "KUALA KANGSAR", state: "PERAK" }];
+  const layers = [layer("peninsular", [feat({ code_parlimen: "P.001", parlimen: "Kuala Kangsar" })])];
+  assert.equal(joinSeats({ level: "federal", year: 1959, rows, layers }).matched, 0);
+});
+
+test("proxy layers are never coloured", () => {
+  const rows = [{ code: "N.01", name: "X", state: "Perak" }];
+  const layers = [layer("peninsular", [feat({ code_dun: "N.01", dun: "X", state: "PERAK" })], true, 1958)];
+  const out = joinSeats({ level: "state", year: 1955, stateName: "Perak", rows, layers });
+  assert.equal(out.matched, 0);
+  assert.equal(out.proxy, true);
+});
+
+test("state join keeps only the chosen state's polygons", () => {
+  const rows = [{ code: "N.01", name: "X", state: "Perak" }];
+  const layers = [layer("peninsular", [feat({ code_dun: "N.01", dun: "X", state: "PERAK" }), feat({ code_dun: "N.01", dun: "Y", state: "KEDAH" }, 2)])];
+  const { shapes, matched } = joinSeats({ level: "state", year: 2018, stateName: "Perak", rows, layers });
+  assert.equal(shapes.length, 1);
+  assert.equal(matched, 1);
+});
+
+test("compare: seat deltas, changed seats by unique name, successor relabelling", () => {
+  const now = [{ name: "A", group: "GPS", winnerParty: "PBB" }, { name: "B", group: "PH", winnerParty: "DAP" }, { name: "C", group: "GPS", winnerParty: "PBB" }];
+  const before = [{ name: "A", group: "BN", winnerParty: "PBB" }, { name: "B", group: "BN", winnerParty: "SUPP" }, { name: "C", group: "BN", winnerParty: "PBB" }];
+  const raw = compareElections("state", now, before);
+  assert.deepEqual(raw.changed.map((c) => c.row.name), ["B"]);   // A and C: same party under a renamed coalition
+  const succ = applicableSuccessors([{ from: "BN", to: "GPS", since: 2018, scope: { level: "state", state: "Sarawak" }, reason: "x" }],
+    { level: "state", stateName: "Sarawak", olderYear: 2016, newerYear: 2021 });
+  assert.equal(succ.length, 1);
+  const mapped = compareElections("state", now, applySuccessors(before, succ));
+  assert.deepEqual(mapped.changed.map((c) => [c.row.name, c.from, c.to]), [["B", "SUPP", "DAP"]]);
+  assert.deepEqual(mapped.delta.get("GPS"), { now: 2, before: 3, diff: -1 });
+  // scope and dates are respected
+  assert.equal(applicableSuccessors([{ from: "BN", to: "GPS", since: 2018, scope: { level: "state", state: "Sarawak" } }], { level: "state", stateName: "Sabah", olderYear: 2016, newerYear: 2021 }).length, 0);
+  assert.equal(applicableSuccessors([{ from: "BN", to: "GPS", since: 2018, scope: { level: "any" } }], { level: "state", stateName: "X", olderYear: 2018, newerYear: 2021 }).length, 0);
+});
+
+test("direct candidates fall back to the coalition, and a real party switch counts", () => {
+  const now = [{ name: "A", group: "GPS", winnerParty: "PBB" }, { name: "B", group: "PH", winnerParty: "DAP" }, { name: "C", group: "GPS", winnerParty: "PBB" }];
+  const before = [{ name: "A", group: "BN", winnerParty: "Direct (no party)" }, { name: "B", group: "PH", winnerParty: "Direct (no party)" }, { name: "C", group: "BN", winnerParty: "PKR" }];
+  const out = compareElections("state", now, before);
+  // A: direct vs PBB and coalition differs -> counts; B: direct vs DAP but same coalition -> does not; C: real switch
+  assert.deepEqual(out.changed.map((c) => c.row.name).sort(), ["A", "C"]);
+});
+
+test("same seat name twice in one election is never compared", () => {
+  const now = [{ name: "A", group: "X" }, { name: "A", group: "X" }];
+  const before = [{ name: "A", group: "Y" }];
+  assert.equal(compareElections("state", now, before).comparable, 0);
+});
+
+test("TopoJSON: delta-encoded arcs, reversed arcs and transforms decode correctly", () => {
+  const topo = {
+    type: "Topology", transform: { scale: [0.5, 0.5], translate: [100, 1] },
+    arcs: [[[0, 0], [2, 0], [0, 2]], [[2, 2], [-2, 0], [0, -2]]],
+    objects: { o: { type: "GeometryCollection", geometries: [{ type: "Polygon", arcs: [[0, 1]], properties: { code_dun: "N.01" } }] } },
+  };
+  const fc = featureCollection(topo);
+  assert.deepEqual(fc.features[0].properties, { code_dun: "N.01" });
+  assert.deepEqual(fc.features[0].geometry.coordinates[0], [[100, 1], [101, 1], [101, 2], [100, 2], [100, 1]]);
+  assert.throws(() => featureCollection({ type: "Nope" }), /Topology/);
+  assert.throws(() => featureCollection({ ...topo, objects: { o: { type: "Polygon", arcs: [[9]] } } }), /out of range/);
+});

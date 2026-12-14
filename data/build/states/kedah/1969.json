@@ -1,0 +1,851 @@
+{
+  "schemaVersion": 1,
+  "level": "state",
+  "state": "Kedah",
+  "year": 1969,
+  "source": "Tindak Malaysia — HISTORICAL-ELECTION-RESULTS",
+  "sourceFile": "source/1969.csv",
+  "sourceUrl": null,
+  "rows": [
+    {
+      "id": "S. 1",
+      "code": "S. 1",
+      "name": "JITRA",
+      "state": "KEDAH",
+      "parentCode": "P. 3",
+      "parentName": "JITRA - PADANG TERAP",
+      "winner": "ALLIANCE - UMNO",
+      "group": "ALLIANCE",
+      "winnerCandidate": "OSMAN @ MD. DAUD BIN AROFF",
+      "winnerParty": "UMNO",
+      "majority": 2434,
+      "turnout": 77.55,
+      "electorate": 17690,
+      "validVotes": 12820,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "OSMAN @ MD. DAUD BIN AROFF",
+          "party": "UMNO",
+          "votes": 7627,
+          "coalition": "ALLIANCE",
+          "sourcePartyLabel": "UMNO"
+        },
+        {
+          "name": "AYOB BIN HAJI JASIN",
+          "party": "PMIP",
+          "votes": 5193,
+          "sourcePartyLabel": "PMIP"
+        }
+      ],
+      "year": 1969,
+      "auditFlags": []
+    },
+    {
+      "id": "S. 2",
+      "code": "S. 2",
+      "name": "PADANG TERAP",
+      "state": "KEDAH",
+      "parentCode": "P. 3",
+      "parentName": "JITRA - PADANG TERAP",
+      "winner": "ALLIANCE - UMNO",
+      "group": "ALLIANCE",
+      "winnerCandidate": "SYED AHMAD BIN SYED AHMAD SHAHABUDIN",
+      "winnerParty": "UMNO",
+      "majority": 952,
+      "turnout": 78.8,
+      "electorate": 18007,
+      "validVotes": 13164,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "SYED AHMAD BIN SYED AHMAD SHAHABUDIN",
+          "party": "UMNO",
+          "votes": 7058,
+          "coalition": "ALLIANCE",
+          "sourcePartyLabel": "UMNO"
+        },
+        {
+          "name": "AHMAD BIN YUSOF",
+          "party": "PMIP",
+          "votes": 6106,
+          "sourcePartyLabel": "PMIP"
+        }
+      ],
+      "year": 1969,
+      "auditFlags": []
+    },
+    {
+      "id": "S. 3",
+      "code": "S. 3",
+      "name": "JERLUN KODIANG",
+      "state": "KEDAH",
+      "parentCode": "P. 4",
+      "parentName": "KUBANG PASU BARAT",
+      "winner": "ALLIANCE - UMNO",
+      "group": "ALLIANCE",
+      "winnerCandidate": "SYED NAHAR BIN TUN SYED SHEH SHAHABUDIN",
+      "winnerParty": "UMNO",
+      "majority": 311,
+      "turnout": 76.02,
+      "electorate": 13814,
+      "validVotes": 10051,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "SYED NAHAR BIN TUN SYED SHEH SHAHABUDIN",
+          "party": "UMNO",
+          "votes": 5181,
+          "coalition": "ALLIANCE",
+          "sourcePartyLabel": "UMNO"
+        },
+        {
+          "name": "HAJI SHAARI BIN HAJI HAMZAH",
+          "party": "PMIP",
+          "votes": 4870,
+          "sourcePartyLabel": "PMIP"
+        }
+      ],
+      "year": 1969,
+      "auditFlags": []
+    },
+    {
+      "id": "S. 4",
+      "code": "S. 4",
+      "name": "TUNJANG",
+      "state": "KEDAH",
+      "parentCode": "P. 4",
+      "parentName": "KUBANG PASU BARAT",
+      "winner": "PMIP",
+      "group": "PMIP",
+      "winnerCandidate": "ISMAIL BIN HANAFI",
+      "winnerParty": "PMIP",
+      "majority": 496,
+      "turnout": 75.41,
+      "electorate": 13461,
+      "validVotes": 9544,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "HAJI TAJUDIN BIN H. A. RAHMAN",
+          "party": "UMNO",
+          "votes": 4524,
+          "coalition": "ALLIANCE",
+          "sourcePartyLabel": "UMNO"
+        },
+        {
+          "name": "ISMAIL BIN HANAFI",
+          "party": "PMIP",
+          "votes": 5020,
+          "sourcePartyLabel": "PMIP"
+        }
+      ],
+      "year": 1969,
+      "auditFlags": []
+    },
+    {
+      "id": "S. 5",
+      "code": "S. 5",
+      "name": "LANGGAR - LIMBONG",
+      "state": "KEDAH",
+      "parentCode": "P. 5",
+      "parentName": "KOTA STAR UTARA",
+      "winner": "PMIP",
+      "group": "PMIP",
+      "winnerCandidate": "ABU BAKAR BIN UMAR",
+      "winnerParty": "PMIP",
+      "majority": 1542,
+      "turnout": 80.16,
+      "electorate": 14330,
+      "validVotes": 10962,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "HAJI OMAR BIN HAJI AHMAD",
+          "party": "UMNO",
+          "votes": 4710,
+          "coalition": "ALLIANCE",
+          "sourcePartyLabel": "UMNO"
+        },
+        {
+          "name": "ABU BAKAR BIN UMAR",
+          "party": "PMIP",
+          "votes": 6252,
+          "sourcePartyLabel": "PMIP"
+        }
+      ],
+      "year": 1969,
+      "auditFlags": []
+    },
+    {
+      "id": "S. 6",
+      "code": "S. 6",
+      "name": "POKOK SENA",
+      "state": "KEDAH",
+      "parentCode": "P. 5",
+      "parentName": "KOTA STAR UTARA",
+      "winner": "PMIP",
+      "group": "PMIP",
+      "winnerCandidate": "HAJI AHMAD BIN L. SENAWI",
+      "winnerParty": "PMIP",
+      "majority": 345,
+      "turnout": 78.06,
+      "electorate": 15316,
+      "validVotes": 10955,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "HAMIDAH BINTI OMAR",
+          "party": "UMNO",
+          "votes": 5305,
+          "coalition": "ALLIANCE",
+          "sourcePartyLabel": "UMNO"
+        },
+        {
+          "name": "HAJI AHMAD BIN L. SENAWI",
+          "party": "PMIP",
+          "votes": 5650,
+          "sourcePartyLabel": "PMIP"
+        }
+      ],
+      "year": 1969,
+      "auditFlags": []
+    },
+    {
+      "id": "S. 7",
+      "code": "S. 7",
+      "name": "ALOR STAR PEKAN",
+      "state": "KEDAH",
+      "parentCode": "P. 6",
+      "parentName": "ALOR STAR",
+      "winner": "GERAKAN",
+      "group": "GERAKAN",
+      "winnerCandidate": "GEH TENG KHENG",
+      "winnerParty": "GERAKAN",
+      "majority": 2073,
+      "turnout": 65.76,
+      "electorate": 17591,
+      "validVotes": 11215,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "TAN HAI LOON",
+          "party": "MCA",
+          "votes": 3760,
+          "coalition": "ALLIANCE",
+          "sourcePartyLabel": "MCA"
+        },
+        {
+          "name": "HARON BIN OMAR",
+          "party": "PMIP",
+          "votes": 1622,
+          "sourcePartyLabel": "PMIP"
+        },
+        {
+          "name": "GEH TENG KHENG",
+          "party": "GERAKAN",
+          "votes": 5833,
+          "sourcePartyLabel": "GERAKAN"
+        }
+      ],
+      "year": 1969,
+      "auditFlags": []
+    },
+    {
+      "id": "S. 8",
+      "code": "S. 8",
+      "name": "ALOR STAR LUAR",
+      "state": "KEDAH",
+      "parentCode": "P. 6",
+      "parentName": "ALOR STAR",
+      "winner": "PMIP",
+      "group": "PMIP",
+      "winnerCandidate": "OTHMAN BIN HAJI HUSAIN",
+      "winnerParty": "PMIP",
+      "majority": 502,
+      "turnout": 65.81,
+      "electorate": 21040,
+      "validVotes": 13321,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "NAIR KARUNAKARAN, K.",
+          "party": "MIC",
+          "votes": 5043,
+          "coalition": "ALLIANCE",
+          "sourcePartyLabel": "MIC"
+        },
+        {
+          "name": "OTHMAN BIN HAJI HUSAIN",
+          "party": "PMIP",
+          "votes": 5545,
+          "sourcePartyLabel": "PMIP"
+        },
+        {
+          "name": "TUNKU NONG BIN TUNKU MOHAMED JEWA",
+          "party": "GERAKAN",
+          "votes": 2733,
+          "sourcePartyLabel": "GERAKAN"
+        }
+      ],
+      "year": 1969,
+      "auditFlags": []
+    },
+    {
+      "id": "S. 9",
+      "code": "S. 9",
+      "name": "LANGKAWI",
+      "state": "KEDAH",
+      "parentCode": "P. 7",
+      "parentName": "KUALA KEDAH",
+      "winner": "ALLIANCE - UMNO",
+      "group": "ALLIANCE",
+      "winnerCandidate": "AHMAD BIN HAJI HUSAIN",
+      "winnerParty": "UMNO",
+      "majority": 3479,
+      "turnout": 79.77,
+      "electorate": 19437,
+      "validVotes": 14453,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "AHMAD BIN HAJI HUSAIN",
+          "party": "UMNO",
+          "votes": 8966,
+          "coalition": "ALLIANCE",
+          "sourcePartyLabel": "UMNO"
+        },
+        {
+          "name": "WAN SAID BIN WAN SA'AD",
+          "party": "PMIP",
+          "votes": 5487,
+          "sourcePartyLabel": "PMIP"
+        }
+      ],
+      "year": 1969,
+      "auditFlags": []
+    },
+    {
+      "id": "S. 10",
+      "code": "S. 10",
+      "name": "KOTA STAR BARAT",
+      "state": "KEDAH",
+      "parentCode": "P. 7",
+      "parentName": "KUALA KEDAH",
+      "winner": "PMIP",
+      "group": "PMIP",
+      "winnerCandidate": "ISAMUDIN BIN AHMAD",
+      "winnerParty": "PMIP",
+      "majority": 933,
+      "turnout": 73.85,
+      "electorate": 17437,
+      "validVotes": 12007,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "OOI ENG HONG",
+          "party": "MCA",
+          "votes": 5537,
+          "coalition": "ALLIANCE",
+          "sourcePartyLabel": "MCA"
+        },
+        {
+          "name": "ISAMUDIN BIN AHMAD",
+          "party": "PMIP",
+          "votes": 6470,
+          "sourcePartyLabel": "PMIP"
+        }
+      ],
+      "year": 1969,
+      "auditFlags": []
+    },
+    {
+      "id": "S. 11",
+      "code": "S. 11",
+      "name": "KANGKONG BUKIT RAYA",
+      "state": "KEDAH",
+      "parentCode": "P. 8",
+      "parentName": "KOTA STAR SELATAN",
+      "winner": "PMIP",
+      "group": "PMIP",
+      "winnerCandidate": "ISMAIL @ SHAFIEE BIN KASSIM",
+      "winnerParty": "PMIP",
+      "majority": 1058,
+      "turnout": 80.28,
+      "electorate": 14837,
+      "validVotes": 11348,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "ABDULLAH BIN HAJI ISMAIL",
+          "party": "UMNO",
+          "votes": 5145,
+          "coalition": "ALLIANCE",
+          "sourcePartyLabel": "UMNO"
+        },
+        {
+          "name": "ISMAIL @ SHAFIEE BIN KASSIM",
+          "party": "PMIP",
+          "votes": 6203,
+          "sourcePartyLabel": "PMIP"
+        }
+      ],
+      "year": 1969,
+      "auditFlags": []
+    },
+    {
+      "id": "S. 12",
+      "code": "S. 12",
+      "name": "PADANG",
+      "state": "KEDAH",
+      "parentCode": "P. 8",
+      "parentName": "KOTA STAR SELATAN",
+      "winner": "ALLIANCE - UMNO",
+      "group": "ALLIANCE",
+      "winnerCandidate": "ABDUL MANAF BIN ABDULLAH",
+      "winnerParty": "UMNO",
+      "majority": 718,
+      "turnout": 80.28,
+      "electorate": 17158,
+      "validVotes": 13412,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "ABDUL MANAF BIN ABDULLAH",
+          "party": "UMNO",
+          "votes": 7065,
+          "coalition": "ALLIANCE",
+          "sourcePartyLabel": "UMNO"
+        },
+        {
+          "name": "SOFFIAN BIN HAJI A. AZIZ",
+          "party": "PMIP",
+          "votes": 6347,
+          "sourcePartyLabel": "PMIP"
+        }
+      ],
+      "year": 1969,
+      "auditFlags": []
+    },
+    {
+      "id": "S. 13",
+      "code": "S. 13",
+      "name": "SIK - GURUN",
+      "state": "KEDAH",
+      "parentCode": "P. 9",
+      "parentName": "KEDAH TENGAH",
+      "winner": "PMIP",
+      "group": "PMIP",
+      "winnerCandidate": "HARUM BIN JUSOH",
+      "winnerParty": "PMIP",
+      "majority": 327,
+      "turnout": 70.65,
+      "electorate": 20961,
+      "validVotes": 13795,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "SHARIMAH BINTI MAHMUD",
+          "party": "UMNO",
+          "votes": 6734,
+          "coalition": "ALLIANCE",
+          "sourcePartyLabel": "UMNO"
+        },
+        {
+          "name": "HARUM BIN JUSOH",
+          "party": "PMIP",
+          "votes": 7061,
+          "sourcePartyLabel": "PMIP"
+        }
+      ],
+      "year": 1969,
+      "auditFlags": []
+    },
+    {
+      "id": "S. 14",
+      "code": "S. 14",
+      "name": "KOTA",
+      "state": "KEDAH",
+      "parentCode": "P. 9",
+      "parentName": "KEDAH TENGAH",
+      "winner": "ALLIANCE - UMNO",
+      "group": "ALLIANCE",
+      "winnerCandidate": "MANSUR BIN AKIL",
+      "winnerParty": "UMNO",
+      "majority": 2282,
+      "turnout": 82.41,
+      "electorate": 14341,
+      "validVotes": 10852,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "MANSUR BIN AKIL",
+          "party": "UMNO",
+          "votes": 6567,
+          "coalition": "ALLIANCE",
+          "sourcePartyLabel": "UMNO"
+        },
+        {
+          "name": "A. RAHMAN BIN IBRAHIM",
+          "party": "PMIP",
+          "votes": 4285,
+          "sourcePartyLabel": "PMIP"
+        }
+      ],
+      "year": 1969,
+      "auditFlags": []
+    },
+    {
+      "id": "S. 15",
+      "code": "S. 15",
+      "name": "SALA",
+      "state": "KEDAH",
+      "parentCode": "P. 10",
+      "parentName": "JERAI",
+      "winner": "PMIP",
+      "group": "PMIP",
+      "winnerCandidate": "MOHD. SHAARI BIN HAJI ABD. SHUKOR",
+      "winnerParty": "PMIP",
+      "majority": 807,
+      "turnout": 76.32,
+      "electorate": 16978,
+      "validVotes": 12403,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "HAJI IBRAHIM BIN AHMAD",
+          "party": "UMNO",
+          "votes": 5798,
+          "coalition": "ALLIANCE",
+          "sourcePartyLabel": "UMNO"
+        },
+        {
+          "name": "MOHD. SHAARI BIN HAJI ABD. SHUKOR",
+          "party": "PMIP",
+          "votes": 6605,
+          "sourcePartyLabel": "PMIP"
+        }
+      ],
+      "year": 1969,
+      "auditFlags": []
+    },
+    {
+      "id": "S. 16",
+      "code": "S. 16",
+      "name": "YEN-MERBOK",
+      "state": "KEDAH",
+      "parentCode": "P. 10",
+      "parentName": "JERAI",
+      "winner": "ALLIANCE - UMNO",
+      "group": "ALLIANCE",
+      "winnerCandidate": "LEBAI ISMAIL BIN ABDUL WAHAB",
+      "winnerParty": "UMNO",
+      "majority": 3247,
+      "turnout": 76.53,
+      "electorate": 14851,
+      "validVotes": 10669,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "LEBAI ISMAIL BIN ABDUL WAHAB",
+          "party": "UMNO",
+          "votes": 6958,
+          "coalition": "ALLIANCE",
+          "sourcePartyLabel": "UMNO"
+        },
+        {
+          "name": "BUDIMAN BIN GADING",
+          "party": "PMIP",
+          "votes": 3711,
+          "sourcePartyLabel": "PMIP"
+        }
+      ],
+      "year": 1969,
+      "auditFlags": []
+    },
+    {
+      "id": "S. 17",
+      "code": "S. 17",
+      "name": "BALING TIMOR",
+      "state": "KEDAH",
+      "parentCode": "P. 11",
+      "parentName": "BALING",
+      "winner": "ALLIANCE - UMNO",
+      "group": "ALLIANCE",
+      "winnerCandidate": "HARUN BIN ABDULLAH",
+      "winnerParty": "UMNO",
+      "majority": 4200,
+      "turnout": 79.22,
+      "electorate": 18245,
+      "validVotes": 13342,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "HARUN BIN ABDULLAH",
+          "party": "UMNO",
+          "votes": 8771,
+          "coalition": "ALLIANCE",
+          "sourcePartyLabel": "UMNO"
+        },
+        {
+          "name": "HASSAN BIN YAAKOB",
+          "party": "PMIP",
+          "votes": 4571,
+          "sourcePartyLabel": "PMIP"
+        }
+      ],
+      "year": 1969,
+      "auditFlags": []
+    },
+    {
+      "id": "S. 18",
+      "code": "S. 18",
+      "name": "BALING BARAT",
+      "state": "KEDAH",
+      "parentCode": "P. 11",
+      "parentName": "BALING",
+      "winner": "ALLIANCE - UMNO",
+      "group": "ALLIANCE",
+      "winnerCandidate": "OTHMAN @ ISMAIL BIN MAT HASSAN @ HASSAN",
+      "winnerParty": "UMNO",
+      "majority": 1400,
+      "turnout": 75.32,
+      "electorate": 17965,
+      "validVotes": 12686,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "OTHMAN @ ISMAIL BIN MAT HASSAN @ HASSAN",
+          "party": "UMNO",
+          "votes": 7043,
+          "coalition": "ALLIANCE",
+          "sourcePartyLabel": "UMNO"
+        },
+        {
+          "name": "HAJI ABDULLAH BIN HAJI MAT ZAIN",
+          "party": "PMIP",
+          "votes": 5643,
+          "sourcePartyLabel": "PMIP"
+        }
+      ],
+      "year": 1969,
+      "auditFlags": []
+    },
+    {
+      "id": "S. 19",
+      "code": "S. 19",
+      "name": "PEKAN SUNGEI PATANI",
+      "state": "KEDAH",
+      "parentCode": "P. 12",
+      "parentName": "SUNGEI PATANI",
+      "winner": "GERAKAN",
+      "group": "GERAKAN",
+      "winnerCandidate": "ONG BOON SEON",
+      "winnerParty": "GERAKAN",
+      "majority": 971,
+      "turnout": 68.65,
+      "electorate": 15565,
+      "validVotes": 10312,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "CHIN CHIN CHENG",
+          "party": "MCA",
+          "votes": 3998,
+          "coalition": "ALLIANCE",
+          "sourcePartyLabel": "MCA"
+        },
+        {
+          "name": "MD. DAUD BIN ABDULLAH",
+          "party": "PMIP",
+          "votes": 1345,
+          "sourcePartyLabel": "PMIP"
+        },
+        {
+          "name": "ONG BOON SEON",
+          "party": "GERAKAN",
+          "votes": 4969,
+          "sourcePartyLabel": "GERAKAN"
+        }
+      ],
+      "year": 1969,
+      "auditFlags": []
+    },
+    {
+      "id": "S. 20",
+      "code": "S. 20",
+      "name": "SUNGEI PATANI LUAR",
+      "state": "KEDAH",
+      "parentCode": "P. 12",
+      "parentName": "SUNGEI PATANI",
+      "winner": "ALLIANCE - UMNO",
+      "group": "ALLIANCE",
+      "winnerCandidate": "HAJI SALLEH BIN HAJI ISHAK",
+      "winnerParty": "UMNO",
+      "majority": 1482,
+      "turnout": 78.89,
+      "electorate": 13030,
+      "validVotes": 9802,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "HAJI SALLEH BIN HAJI ISHAK",
+          "party": "UMNO",
+          "votes": 4730,
+          "coalition": "ALLIANCE",
+          "sourcePartyLabel": "UMNO"
+        },
+        {
+          "name": "YAACOB @ SALLEH BIN ABDULLAH",
+          "party": "PMIP",
+          "votes": 3248,
+          "sourcePartyLabel": "PMIP"
+        },
+        {
+          "name": "JANSZ WILLIAM",
+          "party": "GERAKAN",
+          "votes": 1824,
+          "sourcePartyLabel": "GERAKAN"
+        }
+      ],
+      "year": 1969,
+      "auditFlags": []
+    },
+    {
+      "id": "S. 21",
+      "code": "S. 21",
+      "name": "SIDAM",
+      "state": "KEDAH",
+      "parentCode": "P. 13",
+      "parentName": "KULIM UTARA",
+      "winner": "ALLIANCE - UMNO",
+      "group": "ALLIANCE",
+      "winnerCandidate": "HANAFI BIN MOHD. YUNUS",
+      "winnerParty": "UMNO",
+      "majority": 1526,
+      "turnout": 78.36,
+      "electorate": 11666,
+      "validVotes": 7882,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "HANAFI BIN MOHD. YUNUS",
+          "party": "UMNO",
+          "votes": 4704,
+          "coalition": "ALLIANCE",
+          "sourcePartyLabel": "UMNO"
+        },
+        {
+          "name": "MD. ZAHARI BIN SBAARI",
+          "party": "PMIP",
+          "votes": 3178,
+          "sourcePartyLabel": "PMIP"
+        }
+      ],
+      "year": 1969,
+      "auditFlags": []
+    },
+    {
+      "id": "S. 22",
+      "code": "S. 22",
+      "name": "LUNAS",
+      "state": "KEDAH",
+      "parentCode": "P. 13",
+      "parentName": "KULIM UTARA",
+      "winner": "ALLIANCE - MCA",
+      "group": "ALLIANCE",
+      "winnerCandidate": "SOON CHENG LEONG",
+      "winnerParty": "MCA",
+      "majority": 3254,
+      "turnout": 71.28,
+      "electorate": 14173,
+      "validVotes": 9140,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "SOON CHENG LEONG",
+          "party": "MCA",
+          "votes": 6197,
+          "coalition": "ALLIANCE",
+          "sourcePartyLabel": "MCA"
+        },
+        {
+          "name": "HAJI ISHAK BIN HAJI TAIB",
+          "party": "PMIP",
+          "votes": 2943,
+          "sourcePartyLabel": "PMIP"
+        }
+      ],
+      "year": 1969,
+      "auditFlags": []
+    },
+    {
+      "id": "S. 23",
+      "code": "S. 23",
+      "name": "KULIM",
+      "state": "KEDAH",
+      "parentCode": "P. 14",
+      "parentName": "KULIM - BANDAR BAHRU",
+      "winner": "ALLIANCE - MCA",
+      "group": "ALLIANCE",
+      "winnerCandidate": "LEONG MAN KAI",
+      "winnerParty": "MCA",
+      "majority": 5479,
+      "turnout": 68.63,
+      "electorate": 16494,
+      "validVotes": 10301,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "LEONG MAN KAI",
+          "party": "MCA",
+          "votes": 7890,
+          "coalition": "ALLIANCE",
+          "sourcePartyLabel": "MCA"
+        },
+        {
+          "name": "KHATIB SHORBAINI BIN HAJI HASSAN",
+          "party": "PMIP",
+          "votes": 2411,
+          "sourcePartyLabel": "PMIP"
+        }
+      ],
+      "year": 1969,
+      "auditFlags": []
+    },
+    {
+      "id": "S. 24",
+      "code": "S. 24",
+      "name": "BANDAR BAHRU",
+      "state": "KEDAH",
+      "parentCode": "P. 14",
+      "parentName": "KULIM - BANDAR BAHRU",
+      "winner": "ALLIANCE - UMNO",
+      "group": "ALLIANCE",
+      "winnerCandidate": "HAJI ZAINUDDIN BIN HAJI DIN",
+      "winnerParty": "UMNO",
+      "majority": 2977,
+      "turnout": 79.21,
+      "electorate": 13780,
+      "validVotes": 10029,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "HAJI ZAINUDDIN BIN HAJI DIN",
+          "party": "UMNO",
+          "votes": 6503,
+          "coalition": "ALLIANCE",
+          "sourcePartyLabel": "UMNO"
+        },
+        {
+          "name": "MD. REJAB BIN AWANG KECHIK",
+          "party": "PMIP",
+          "votes": 3526,
+          "sourcePartyLabel": "PMIP"
+        }
+      ],
+      "year": 1969,
+      "auditFlags": []
+    }
+  ]
+}

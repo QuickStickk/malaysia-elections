@@ -1,0 +1,1622 @@
+{
+  "schemaVersion": 1,
+  "level": "state",
+  "state": "Kelantan",
+  "year": 2023,
+  "source": "Tindak Malaysia — HISTORICAL-ELECTION-RESULTS",
+  "sourceFile": "source/2023.csv",
+  "sourceUrl": null,
+  "rows": [
+    {
+      "id": "N.01",
+      "code": "N.01",
+      "name": "PENGKALAN KUBOR",
+      "state": "KELANTAN",
+      "parentCode": "P.019",
+      "parentName": "TUMPAT",
+      "winner": "PN - PAS",
+      "group": "PN",
+      "winnerCandidate": "USTAZ LAN",
+      "winnerParty": "PAS",
+      "majority": 6040,
+      "turnout": 61.01,
+      "electorate": 36492,
+      "validVotes": 22046,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "DATUK ZULKIFLI TOK KRAWAT",
+          "party": "UMNO",
+          "votes": 8003,
+          "coalition": "BN",
+          "sourcePartyLabel": "UMNO"
+        },
+        {
+          "name": "USTAZ LAN",
+          "party": "PAS",
+          "votes": 14043,
+          "coalition": "PN",
+          "sourcePartyLabel": "PAS"
+        }
+      ],
+      "year": 2023,
+      "auditFlags": []
+    },
+    {
+      "id": "N.02",
+      "code": "N.02",
+      "name": "KELABORAN",
+      "state": "KELANTAN",
+      "parentCode": "P.019",
+      "parentName": "TUMPAT",
+      "winner": "PN - PAS",
+      "group": "PN",
+      "winnerCandidate": "CIKGU NAN",
+      "winnerParty": "PAS",
+      "majority": 9372,
+      "turnout": 59.31,
+      "electorate": 38198,
+      "validVotes": 22408,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "ROSDI RAZALI (RR24)",
+          "party": "UMNO",
+          "votes": 6518,
+          "coalition": "BN",
+          "sourcePartyLabel": "UMNO"
+        },
+        {
+          "name": "CIKGU NAN",
+          "party": "PAS",
+          "votes": 15890,
+          "coalition": "PN",
+          "sourcePartyLabel": "PAS"
+        }
+      ],
+      "year": 2023,
+      "auditFlags": []
+    },
+    {
+      "id": "N.03",
+      "code": "N.03",
+      "name": "PASIR PEKAN",
+      "state": "KELANTAN",
+      "parentCode": "P.019",
+      "parentName": "TUMPAT",
+      "winner": "PN - PAS",
+      "group": "PN",
+      "winnerCandidate": "DATO' USTAZ MAD",
+      "winnerParty": "PAS",
+      "majority": 12811,
+      "turnout": 63.88,
+      "electorate": 39119,
+      "validVotes": 24755,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "ZAMAKH SARI HJ. HIM",
+          "party": "PKR",
+          "votes": 5972,
+          "coalition": "PH",
+          "sourcePartyLabel": "PKR"
+        },
+        {
+          "name": "DATO' USTAZ MAD",
+          "party": "PAS",
+          "votes": 18783,
+          "coalition": "PN",
+          "sourcePartyLabel": "PAS"
+        }
+      ],
+      "year": 2023,
+      "auditFlags": []
+    },
+    {
+      "id": "N.04",
+      "code": "N.04",
+      "name": "WAKAF BHARU",
+      "state": "KELANTAN",
+      "parentCode": "P.019",
+      "parentName": "TUMPAT",
+      "winner": "PN - PAS",
+      "group": "PN",
+      "winnerCandidate": "HJ MOHD RUSLI",
+      "winnerParty": "PAS",
+      "majority": 8127,
+      "turnout": 63.53,
+      "electorate": 36439,
+      "validVotes": 22917,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "ABE NAN",
+          "party": "UMNO",
+          "votes": 7395,
+          "coalition": "BN",
+          "sourcePartyLabel": "UMNO"
+        },
+        {
+          "name": "HJ MOHD RUSLI",
+          "party": "PAS",
+          "votes": 15522,
+          "coalition": "PN",
+          "sourcePartyLabel": "PAS"
+        }
+      ],
+      "year": 2023,
+      "auditFlags": []
+    },
+    {
+      "id": "N.05",
+      "code": "N.05",
+      "name": "KIJANG",
+      "state": "KELANTAN",
+      "parentCode": "P.020",
+      "parentName": "PENGKALAN CHEPA",
+      "winner": "PN - PAS",
+      "group": "PN",
+      "winnerCandidate": "DR. IZANI",
+      "winnerParty": "PAS",
+      "majority": 9908,
+      "turnout": 63.68,
+      "electorate": 30405,
+      "validVotes": 19196,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "HARIS HUSSIN",
+          "party": "UMNO",
+          "votes": 4644,
+          "coalition": "BN",
+          "sourcePartyLabel": "UMNO"
+        },
+        {
+          "name": "DR. IZANI",
+          "party": "PAS",
+          "votes": 14552,
+          "coalition": "PN",
+          "sourcePartyLabel": "PAS"
+        }
+      ],
+      "year": 2023,
+      "auditFlags": []
+    },
+    {
+      "id": "N.06",
+      "code": "N.06",
+      "name": "CHEMPAKA",
+      "state": "KELANTAN",
+      "parentCode": "P.020",
+      "parentName": "PENGKALAN CHEPA",
+      "winner": "PN - PAS",
+      "group": "PN",
+      "winnerCandidate": "NIK BAHRUM",
+      "winnerParty": "PAS",
+      "majority": 11224,
+      "turnout": 65.5,
+      "electorate": 34641,
+      "validVotes": 22466,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "NIK NORMI",
+          "party": "UMNO",
+          "votes": 5504,
+          "coalition": "BN",
+          "sourcePartyLabel": "UMNO"
+        },
+        {
+          "name": "NIK BAHRUM",
+          "party": "PAS",
+          "votes": 16728,
+          "coalition": "PN",
+          "sourcePartyLabel": "PAS"
+        },
+        {
+          "name": "TOK GAWA HJ. HIM / ABE LI TOK GAWA",
+          "party": "Independent",
+          "votes": 234,
+          "sourcePartyLabel": "INDEPENDENT - PEN"
+        }
+      ],
+      "year": 2023,
+      "auditFlags": []
+    },
+    {
+      "id": "N.07",
+      "code": "N.07",
+      "name": "PANCHOR",
+      "state": "KELANTAN",
+      "parentCode": "P.020",
+      "parentName": "PENGKALAN CHEPA",
+      "winner": "PN - PAS",
+      "group": "PN",
+      "winnerCandidate": "DATO' NIK AMAR",
+      "winnerParty": "PAS",
+      "majority": 10686,
+      "turnout": 63.46,
+      "electorate": 42768,
+      "validVotes": 26714,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "SYED MOHD ALIDUSTUR BIN SYED MOHD ZAIN",
+          "party": "PKR",
+          "votes": 8014,
+          "coalition": "PH",
+          "sourcePartyLabel": "PKR"
+        },
+        {
+          "name": "DATO' NIK AMAR",
+          "party": "PAS",
+          "votes": 18700,
+          "coalition": "PN",
+          "sourcePartyLabel": "PAS"
+        }
+      ],
+      "year": 2023,
+      "auditFlags": []
+    },
+    {
+      "id": "N.08",
+      "code": "N.08",
+      "name": "TANJONG MAS",
+      "state": "KELANTAN",
+      "parentCode": "P.021",
+      "parentName": "KOTA BHARU",
+      "winner": "PN - PAS",
+      "group": "PN",
+      "winnerCandidate": "KAK ANI",
+      "winnerParty": "PAS",
+      "majority": 8593,
+      "turnout": 58.52,
+      "electorate": 45579,
+      "validVotes": 26465,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "ZINDA KHALIL",
+          "party": "PKR",
+          "votes": 8936,
+          "coalition": "PH",
+          "sourcePartyLabel": "PKR"
+        },
+        {
+          "name": "KAK ANI",
+          "party": "PAS",
+          "votes": 17529,
+          "coalition": "PN",
+          "sourcePartyLabel": "PAS"
+        }
+      ],
+      "year": 2023,
+      "auditFlags": []
+    },
+    {
+      "id": "N.09",
+      "code": "N.09",
+      "name": "KOTA LAMA",
+      "state": "KELANTAN",
+      "parentCode": "P.021",
+      "parentName": "KOTA BHARU",
+      "winner": "PH - AMANAH",
+      "group": "PH",
+      "winnerCandidate": "DR HAFIDZAH",
+      "winnerParty": "AMANAH",
+      "majority": 202,
+      "turnout": 59.35,
+      "electorate": 33043,
+      "validVotes": 19391,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "DR HAFIDZAH",
+          "party": "AMANAH",
+          "votes": 9691,
+          "coalition": "PH",
+          "sourcePartyLabel": "AMANAH"
+        },
+        {
+          "name": "DATO' ZAMRI",
+          "party": "PAS",
+          "votes": 9489,
+          "coalition": "PN",
+          "sourcePartyLabel": "PAS"
+        },
+        {
+          "name": "ANDY TAN @ AWANG",
+          "party": "PRM",
+          "votes": 126,
+          "sourcePartyLabel": "PRM"
+        },
+        {
+          "name": "IZAT BUKHARY",
+          "party": "Independent",
+          "votes": 85,
+          "sourcePartyLabel": "INDEPENDENT - PEN"
+        }
+      ],
+      "year": 2023,
+      "auditFlags": []
+    },
+    {
+      "id": "N.10",
+      "code": "N.10",
+      "name": "BUNUT PAYONG",
+      "state": "KELANTAN",
+      "parentCode": "P.021",
+      "parentName": "KOTA BHARU",
+      "winner": "PN - PAS",
+      "group": "PN",
+      "winnerCandidate": "SHAARI",
+      "winnerParty": "PAS",
+      "majority": 5610,
+      "turnout": 60.62,
+      "electorate": 36844,
+      "validVotes": 22164,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "DATUK MOHAMED HASNAN BIN CHE HUSSIN",
+          "party": "UMNO",
+          "votes": 8277,
+          "coalition": "BN",
+          "sourcePartyLabel": "UMNO"
+        },
+        {
+          "name": "SHAARI",
+          "party": "PAS",
+          "votes": 13887,
+          "coalition": "PN",
+          "sourcePartyLabel": "PAS"
+        }
+      ],
+      "year": 2023,
+      "auditFlags": []
+    },
+    {
+      "id": "N.11",
+      "code": "N.11",
+      "name": "TENDONG",
+      "state": "KELANTAN",
+      "parentCode": "P.022",
+      "parentName": "PASIR MAS",
+      "winner": "PN - PAS",
+      "group": "PN",
+      "winnerCandidate": "ROZI MUHAMAD",
+      "winnerParty": "PAS",
+      "majority": 5846,
+      "turnout": 63.51,
+      "electorate": 31768,
+      "validVotes": 19960,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "ABE HARIRI",
+          "party": "UMNO",
+          "votes": 6514,
+          "coalition": "BN",
+          "sourcePartyLabel": "UMNO"
+        },
+        {
+          "name": "ROZI MUHAMAD",
+          "party": "PAS",
+          "votes": 12360,
+          "coalition": "PN",
+          "sourcePartyLabel": "PAS"
+        },
+        {
+          "name": "TOK NAN",
+          "party": "Independent",
+          "votes": 1086,
+          "sourcePartyLabel": "INDEPENDENT - TREE"
+        }
+      ],
+      "year": 2023,
+      "auditFlags": []
+    },
+    {
+      "id": "N.12",
+      "code": "N.12",
+      "name": "PENGKALAN PASIR",
+      "state": "KELANTAN",
+      "parentCode": "P.022",
+      "parentName": "PASIR MAS",
+      "winner": "PN - PAS",
+      "group": "PN",
+      "winnerCandidate": "HAJI NASRIFF DAUD YATIMEE",
+      "winnerParty": "PAS",
+      "majority": 7661,
+      "turnout": 56.66,
+      "electorate": 33007,
+      "validVotes": 18493,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "HJ RUSHDAN",
+          "party": "AMANAH",
+          "votes": 5416,
+          "coalition": "PH",
+          "sourcePartyLabel": "AMANAH"
+        },
+        {
+          "name": "HAJI NASRIFF DAUD YATIMEE",
+          "party": "PAS",
+          "votes": 13077,
+          "coalition": "PN",
+          "sourcePartyLabel": "PAS"
+        }
+      ],
+      "year": 2023,
+      "auditFlags": []
+    },
+    {
+      "id": "N.13",
+      "code": "N.13",
+      "name": "MERANTI",
+      "state": "KELANTAN",
+      "parentCode": "P.022",
+      "parentName": "PASIR MAS",
+      "winner": "PN - PAS",
+      "group": "PN",
+      "winnerCandidate": "DATO' US. HJ. NASSURUDDIN",
+      "winnerParty": "PAS",
+      "majority": 9154,
+      "turnout": 58.47,
+      "electorate": 29980,
+      "validVotes": 17366,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "TOK GAWA ZAHRI",
+          "party": "UMNO",
+          "votes": 4106,
+          "coalition": "BN",
+          "sourcePartyLabel": "UMNO"
+        },
+        {
+          "name": "DATO' US. HJ. NASSURUDDIN",
+          "party": "PAS",
+          "votes": 13260,
+          "coalition": "PN",
+          "sourcePartyLabel": "PAS"
+        }
+      ],
+      "year": 2023,
+      "auditFlags": []
+    },
+    {
+      "id": "N.14",
+      "code": "N.14",
+      "name": "CHETOK",
+      "state": "KELANTAN",
+      "parentCode": "P.023",
+      "parentName": "RANTAU PANJANG",
+      "winner": "PN - PAS",
+      "group": "PN",
+      "winnerCandidate": "HAJI ZURAIDIN ABDULLAH",
+      "winnerParty": "PAS",
+      "majority": 7999,
+      "turnout": 56.96,
+      "electorate": 29111,
+      "validVotes": 16405,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "EZZAT HANUZI",
+          "party": "PKR",
+          "votes": 4203,
+          "coalition": "PH",
+          "sourcePartyLabel": "PKR"
+        },
+        {
+          "name": "HAJI ZURAIDIN ABDULLAH",
+          "party": "PAS",
+          "votes": 12202,
+          "coalition": "PN",
+          "sourcePartyLabel": "PAS"
+        }
+      ],
+      "year": 2023,
+      "auditFlags": []
+    },
+    {
+      "id": "N.15",
+      "code": "N.15",
+      "name": "GUAL PERIOK",
+      "state": "KELANTAN",
+      "parentCode": "P.023",
+      "parentName": "RANTAU PANJANG",
+      "winner": "PN - PAS",
+      "group": "PN",
+      "winnerCandidate": "KAMARUZAMAN",
+      "winnerParty": "PAS",
+      "majority": 5109,
+      "turnout": 50.5,
+      "electorate": 36081,
+      "validVotes": 18005,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "ABE WA",
+          "party": "UMNO",
+          "votes": 6448,
+          "coalition": "BN",
+          "sourcePartyLabel": "UMNO"
+        },
+        {
+          "name": "KAMARUZAMAN",
+          "party": "PAS",
+          "votes": 11557,
+          "coalition": "PN",
+          "sourcePartyLabel": "PAS"
+        }
+      ],
+      "year": 2023,
+      "auditFlags": []
+    },
+    {
+      "id": "N.16",
+      "code": "N.16",
+      "name": "APAM PUTRA",
+      "state": "KELANTAN",
+      "parentCode": "P.023",
+      "parentName": "RANTAU PANJANG",
+      "winner": "PN - PAS",
+      "group": "PN",
+      "winnerCandidate": "ABE ZAM",
+      "winnerParty": "PAS",
+      "majority": 3859,
+      "turnout": 60.76,
+      "electorate": 28834,
+      "validVotes": 17353,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "DATUK AKBAR",
+          "party": "UMNO",
+          "votes": 6747,
+          "coalition": "BN",
+          "sourcePartyLabel": "UMNO"
+        },
+        {
+          "name": "ABE ZAM",
+          "party": "PAS",
+          "votes": 10606,
+          "coalition": "PN",
+          "sourcePartyLabel": "PAS"
+        }
+      ],
+      "year": 2023,
+      "auditFlags": []
+    },
+    {
+      "id": "N.17",
+      "code": "N.17",
+      "name": "SALOR",
+      "state": "KELANTAN",
+      "parentCode": "P.024",
+      "parentName": "KUBANG KERIAN",
+      "winner": "PN - PAS",
+      "group": "PN",
+      "winnerCandidate": "ABE JOE",
+      "winnerParty": "PAS",
+      "majority": 9460,
+      "turnout": 62.12,
+      "electorate": 36294,
+      "validVotes": 22326,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "ADIK MAD",
+          "party": "UMNO",
+          "votes": 6433,
+          "coalition": "BN",
+          "sourcePartyLabel": "UMNO"
+        },
+        {
+          "name": "ABE JOE",
+          "party": "PAS",
+          "votes": 15893,
+          "coalition": "PN",
+          "sourcePartyLabel": "PAS"
+        }
+      ],
+      "year": 2023,
+      "auditFlags": []
+    },
+    {
+      "id": "N.18",
+      "code": "N.18",
+      "name": "PASIR TUMBOH",
+      "state": "KELANTAN",
+      "parentCode": "P.024",
+      "parentName": "KUBANG KERIAN",
+      "winner": "PN - PAS",
+      "group": "PN",
+      "winnerCandidate": "USTAZ ABD RAHMAN",
+      "winnerParty": "PAS",
+      "majority": 12374,
+      "turnout": 62.65,
+      "electorate": 37498,
+      "validVotes": 23254,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "AINA SAYUTY",
+          "party": "PKR",
+          "votes": 5440,
+          "coalition": "PH",
+          "sourcePartyLabel": "PKR"
+        },
+        {
+          "name": "USTAZ ABD RAHMAN",
+          "party": "PAS",
+          "votes": 17814,
+          "coalition": "PN",
+          "sourcePartyLabel": "PAS"
+        }
+      ],
+      "year": 2023,
+      "auditFlags": []
+    },
+    {
+      "id": "N.19",
+      "code": "N.19",
+      "name": "DEMIT",
+      "state": "KELANTAN",
+      "parentCode": "P.024",
+      "parentName": "KUBANG KERIAN",
+      "winner": "PN - PAS",
+      "group": "PN",
+      "winnerCandidate": "USTAZ ASRI",
+      "winnerParty": "PAS",
+      "majority": 12585,
+      "turnout": 61.63,
+      "electorate": 40561,
+      "validVotes": 24781,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "TOK WEIL",
+          "party": "AMANAH",
+          "votes": 6098,
+          "coalition": "PH",
+          "sourcePartyLabel": "AMANAH"
+        },
+        {
+          "name": "USTAZ ASRI",
+          "party": "PAS",
+          "votes": 18683,
+          "coalition": "PN",
+          "sourcePartyLabel": "PAS"
+        }
+      ],
+      "year": 2023,
+      "auditFlags": []
+    },
+    {
+      "id": "N.20",
+      "code": "N.20",
+      "name": "TAWANG",
+      "state": "KELANTAN",
+      "parentCode": "P.025",
+      "parentName": "BACHOK",
+      "winner": "PN - PAS",
+      "group": "PN",
+      "winnerCandidate": "USTAZ HARUN",
+      "winnerParty": "PAS",
+      "majority": 15982,
+      "turnout": 63.59,
+      "electorate": 43441,
+      "validVotes": 27348,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "CHE MAT",
+          "party": "AMANAH",
+          "votes": 5683,
+          "coalition": "PH",
+          "sourcePartyLabel": "AMANAH"
+        },
+        {
+          "name": "USTAZ HARUN",
+          "party": "PAS",
+          "votes": 21665,
+          "coalition": "PN",
+          "sourcePartyLabel": "PAS"
+        }
+      ],
+      "year": 2023,
+      "auditFlags": []
+    },
+    {
+      "id": "N.21",
+      "code": "N.21",
+      "name": "PANTAI IRAMA",
+      "state": "KELANTAN",
+      "parentCode": "P.025",
+      "parentName": "BACHOK",
+      "winner": "PN - PAS",
+      "group": "PN",
+      "winnerCandidate": "HAJI MIE",
+      "winnerParty": "PAS",
+      "majority": 10449,
+      "turnout": 62.56,
+      "electorate": 40512,
+      "validVotes": 25109,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "KAK YAH",
+          "party": "UMNO",
+          "votes": 7330,
+          "coalition": "BN",
+          "sourcePartyLabel": "UMNO"
+        },
+        {
+          "name": "HAJI MIE",
+          "party": "PAS",
+          "votes": 17779,
+          "coalition": "PN",
+          "sourcePartyLabel": "PAS"
+        }
+      ],
+      "year": 2023,
+      "auditFlags": []
+    },
+    {
+      "id": "N.22",
+      "code": "N.22",
+      "name": "JELAWAT",
+      "state": "KELANTAN",
+      "parentCode": "P.025",
+      "parentName": "BACHOK",
+      "winner": "PN - PAS",
+      "group": "PN",
+      "winnerCandidate": "LOYAR ZAMERI",
+      "winnerParty": "PAS",
+      "majority": 9608,
+      "turnout": 61.67,
+      "electorate": 40012,
+      "validVotes": 24439,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "DATO' YUSRI",
+          "party": "UMNO",
+          "votes": 7277,
+          "coalition": "BN",
+          "sourcePartyLabel": "UMNO"
+        },
+        {
+          "name": "LOYAR ZAMERI",
+          "party": "PAS",
+          "votes": 16885,
+          "coalition": "PN",
+          "sourcePartyLabel": "PAS"
+        },
+        {
+          "name": "BABA ZUL",
+          "party": "Independent",
+          "votes": 277,
+          "sourcePartyLabel": "INDEPENDENT - BOOK"
+        }
+      ],
+      "year": 2023,
+      "auditFlags": []
+    },
+    {
+      "id": "N.23",
+      "code": "N.23",
+      "name": "MELOR",
+      "state": "KELANTAN",
+      "parentCode": "P.026",
+      "parentName": "KETEREH",
+      "winner": "PN - PAS",
+      "group": "PN",
+      "winnerCandidate": "WAN ROHIMI",
+      "winnerParty": "PAS",
+      "majority": 7283,
+      "turnout": 64.28,
+      "electorate": 28387,
+      "validVotes": 18093,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "CIKGU HJ. AZMI",
+          "party": "UMNO",
+          "votes": 5405,
+          "coalition": "BN",
+          "sourcePartyLabel": "UMNO"
+        },
+        {
+          "name": "WAN ROHIMI",
+          "party": "PAS",
+          "votes": 12688,
+          "coalition": "PN",
+          "sourcePartyLabel": "PAS"
+        }
+      ],
+      "year": 2023,
+      "auditFlags": []
+    },
+    {
+      "id": "N.24",
+      "code": "N.24",
+      "name": "KADOK",
+      "state": "KELANTAN",
+      "parentCode": "P.026",
+      "parentName": "KETEREH",
+      "winner": "PN - PAS",
+      "group": "PN",
+      "winnerCandidate": "DATO' AZAMI",
+      "winnerParty": "PAS",
+      "majority": 7135,
+      "turnout": 63.63,
+      "electorate": 21833,
+      "validVotes": 13749,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "IR AZIZAN RAZAK",
+          "party": "AMANAH",
+          "votes": 3307,
+          "coalition": "PH",
+          "sourcePartyLabel": "AMANAH"
+        },
+        {
+          "name": "DATO' AZAMI",
+          "party": "PAS",
+          "votes": 10442,
+          "coalition": "PN",
+          "sourcePartyLabel": "PAS"
+        }
+      ],
+      "year": 2023,
+      "auditFlags": []
+    },
+    {
+      "id": "N.25",
+      "code": "N.25",
+      "name": "KOK LANAS",
+      "state": "KELANTAN",
+      "parentCode": "P.026",
+      "parentName": "KETEREH",
+      "winner": "PN - PPBM",
+      "group": "PN",
+      "winnerCandidate": "DATO' FARID",
+      "winnerParty": "PPBM",
+      "majority": 8219,
+      "turnout": 65.64,
+      "electorate": 35679,
+      "validVotes": 22737,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "AHMAD DERAMAN (ABE MAT JELIRA)",
+          "party": "UMNO",
+          "votes": 7259,
+          "coalition": "BN",
+          "sourcePartyLabel": "UMNO"
+        },
+        {
+          "name": "DATO' FARID",
+          "party": "PPBM",
+          "votes": 15478,
+          "coalition": "PN",
+          "sourcePartyLabel": "PPBM"
+        }
+      ],
+      "year": 2023,
+      "auditFlags": []
+    },
+    {
+      "id": "N.26",
+      "code": "N.26",
+      "name": "BUKIT PANAU",
+      "state": "KELANTAN",
+      "parentCode": "P.027",
+      "parentName": "TANAH MERAH",
+      "winner": "PN - PAS",
+      "group": "PN",
+      "winnerCandidate": "DATO' ABDUL FATTAH",
+      "winnerParty": "PAS",
+      "majority": 16628,
+      "turnout": 57.29,
+      "electorate": 50237,
+      "validVotes": 28536,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "DATO' DR. SAMSUL ADABI",
+          "party": "AMANAH",
+          "votes": 5954,
+          "coalition": "PH",
+          "sourcePartyLabel": "AMANAH"
+        },
+        {
+          "name": "DATO' ABDUL FATTAH",
+          "party": "PAS",
+          "votes": 22582,
+          "coalition": "PN",
+          "sourcePartyLabel": "PAS"
+        }
+      ],
+      "year": 2023,
+      "auditFlags": []
+    },
+    {
+      "id": "N.27",
+      "code": "N.27",
+      "name": "GUAL IPOH",
+      "state": "KELANTAN",
+      "parentCode": "P.027",
+      "parentName": "TANAH MERAH",
+      "winner": "PN - PPBM",
+      "group": "PN",
+      "winnerCandidate": "BAHARI",
+      "winnerParty": "PPBM",
+      "majority": 5952,
+      "turnout": 57.63,
+      "electorate": 25718,
+      "validVotes": 14688,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "ZUHAIRI (JERI)",
+          "party": "UMNO",
+          "votes": 4368,
+          "coalition": "BN",
+          "sourcePartyLabel": "UMNO"
+        },
+        {
+          "name": "BAHARI",
+          "party": "PPBM",
+          "votes": 10320,
+          "coalition": "PN",
+          "sourcePartyLabel": "PPBM"
+        }
+      ],
+      "year": 2023,
+      "auditFlags": []
+    },
+    {
+      "id": "N.28",
+      "code": "N.28",
+      "name": "KEMAHANG",
+      "state": "KELANTAN",
+      "parentCode": "P.027",
+      "parentName": "TANAH MERAH",
+      "winner": "PN - PAS",
+      "group": "PN",
+      "winnerCandidate": "DATO' MEJAR(B) NIZAM",
+      "winnerParty": "PAS",
+      "majority": 7311,
+      "turnout": 58.2,
+      "electorate": 23258,
+      "validVotes": 13439,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "MAZLI (ABE JEK)",
+          "party": "UMNO",
+          "votes": 3064,
+          "coalition": "BN",
+          "sourcePartyLabel": "UMNO"
+        },
+        {
+          "name": "DATO' MEJAR(B) NIZAM",
+          "party": "PAS",
+          "votes": 10375,
+          "coalition": "PN",
+          "sourcePartyLabel": "PAS"
+        }
+      ],
+      "year": 2023,
+      "auditFlags": []
+    },
+    {
+      "id": "N.29",
+      "code": "N.29",
+      "name": "SELISING",
+      "state": "KELANTAN",
+      "parentCode": "P.028",
+      "parentName": "PASIR PUTEH",
+      "winner": "PN - PAS",
+      "group": "PN",
+      "winnerCandidate": "UST TUAN SARIPUDIN",
+      "winnerParty": "PAS",
+      "majority": 6903,
+      "turnout": 63.44,
+      "electorate": 28725,
+      "validVotes": 18059,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "DATO' CIKGU HASHIM",
+          "party": "UMNO",
+          "votes": 5578,
+          "coalition": "BN",
+          "sourcePartyLabel": "UMNO"
+        },
+        {
+          "name": "UST TUAN SARIPUDIN",
+          "party": "PAS",
+          "votes": 12481,
+          "coalition": "PN",
+          "sourcePartyLabel": "PAS"
+        }
+      ],
+      "year": 2023,
+      "auditFlags": []
+    },
+    {
+      "id": "N.30",
+      "code": "N.30",
+      "name": "LIMBONGAN",
+      "state": "KELANTAN",
+      "parentCode": "P.028",
+      "parentName": "PASIR PUTEH",
+      "winner": "PN - PAS",
+      "group": "PN",
+      "winnerCandidate": "USTAZAH ASILAH",
+      "winnerParty": "PAS",
+      "majority": 9580,
+      "turnout": 59.26,
+      "electorate": 35393,
+      "validVotes": 20786,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "CIKGU DIN",
+          "party": "PKR",
+          "votes": 5603,
+          "coalition": "PH",
+          "sourcePartyLabel": "PKR"
+        },
+        {
+          "name": "USTAZAH ASILAH",
+          "party": "PAS",
+          "votes": 15183,
+          "coalition": "PN",
+          "sourcePartyLabel": "PAS"
+        }
+      ],
+      "year": 2023,
+      "auditFlags": []
+    },
+    {
+      "id": "N.31",
+      "code": "N.31",
+      "name": "SEMERAK",
+      "state": "KELANTAN",
+      "parentCode": "P.028",
+      "parentName": "PASIR PUTEH",
+      "winner": "PN - PAS",
+      "group": "PN",
+      "winnerCandidate": "NORSHAM CIKGU ABANG",
+      "winnerParty": "PAS",
+      "majority": 5828,
+      "turnout": 64.86,
+      "electorate": 26781,
+      "validVotes": 17234,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "SHELA CIKGU ALI GOLOK",
+          "party": "UMNO",
+          "votes": 5703,
+          "coalition": "BN",
+          "sourcePartyLabel": "UMNO"
+        },
+        {
+          "name": "NORSHAM CIKGU ABANG",
+          "party": "PAS",
+          "votes": 11531,
+          "coalition": "PN",
+          "sourcePartyLabel": "PAS"
+        }
+      ],
+      "year": 2023,
+      "auditFlags": []
+    },
+    {
+      "id": "N.32",
+      "code": "N.32",
+      "name": "GAAL",
+      "state": "KELANTAN",
+      "parentCode": "P.028",
+      "parentName": "PASIR PUTEH",
+      "winner": "PN - PAS",
+      "group": "PN",
+      "winnerCandidate": "USTAZ RODZI",
+      "winnerParty": "PAS",
+      "majority": 6477,
+      "turnout": 63.64,
+      "electorate": 22671,
+      "validVotes": 14299,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "ALIF",
+          "party": "UMNO",
+          "votes": 3911,
+          "coalition": "BN",
+          "sourcePartyLabel": "UMNO"
+        },
+        {
+          "name": "USTAZ RODZI",
+          "party": "PAS",
+          "votes": 10388,
+          "coalition": "PN",
+          "sourcePartyLabel": "PAS"
+        }
+      ],
+      "year": 2023,
+      "auditFlags": []
+    },
+    {
+      "id": "N.33",
+      "code": "N.33",
+      "name": "PULAI CHONDONG",
+      "state": "KELANTAN",
+      "parentCode": "P.029",
+      "parentName": "MACHANG",
+      "winner": "PN - PAS",
+      "group": "PN",
+      "winnerCandidate": "USTAZ AZHAR",
+      "winnerParty": "PAS",
+      "majority": 6037,
+      "turnout": 61.61,
+      "electorate": 28169,
+      "validVotes": 17235,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "FAKHRAN",
+          "party": "UMNO",
+          "votes": 5599,
+          "coalition": "BN",
+          "sourcePartyLabel": "UMNO"
+        },
+        {
+          "name": "USTAZ AZHAR",
+          "party": "PAS",
+          "votes": 11636,
+          "coalition": "PN",
+          "sourcePartyLabel": "PAS"
+        }
+      ],
+      "year": 2023,
+      "auditFlags": []
+    },
+    {
+      "id": "N.34",
+      "code": "N.34",
+      "name": "TEMANGAN",
+      "state": "KELANTAN",
+      "parentCode": "P.029",
+      "parentName": "MACHANG",
+      "winner": "PN - PAS",
+      "group": "PN",
+      "winnerCandidate": "DATO' DR. FADZLI HASSAN",
+      "winnerParty": "PAS",
+      "majority": 7479,
+      "turnout": 60.6,
+      "electorate": 26012,
+      "validVotes": 15625,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "CIKGU KADIR",
+          "party": "AMANAH",
+          "votes": 3967,
+          "coalition": "PH",
+          "sourcePartyLabel": "AMANAH"
+        },
+        {
+          "name": "DATO' DR. FADZLI HASSAN",
+          "party": "PAS",
+          "votes": 11446,
+          "coalition": "PN",
+          "sourcePartyLabel": "PAS"
+        },
+        {
+          "name": "PAK TUA FAUZI",
+          "party": "Independent",
+          "votes": 212,
+          "sourcePartyLabel": "INDEPENDENT - TREE"
+        }
+      ],
+      "year": 2023,
+      "auditFlags": []
+    },
+    {
+      "id": "N.35",
+      "code": "N.35",
+      "name": "KEMUNING",
+      "state": "KELANTAN",
+      "parentCode": "P.029",
+      "parentName": "MACHANG",
+      "winner": "PN - PAS",
+      "group": "PN",
+      "winnerCandidate": "LAWYER ZAKHRAN",
+      "winnerParty": "PAS",
+      "majority": 5687,
+      "turnout": 59.55,
+      "electorate": 35015,
+      "validVotes": 20649,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "ABE FAKARUDIN",
+          "party": "UMNO",
+          "votes": 7481,
+          "coalition": "BN",
+          "sourcePartyLabel": "UMNO"
+        },
+        {
+          "name": "LAWYER ZAKHRAN",
+          "party": "PAS",
+          "votes": 13168,
+          "coalition": "PN",
+          "sourcePartyLabel": "PAS"
+        }
+      ],
+      "year": 2023,
+      "auditFlags": []
+    },
+    {
+      "id": "N.36",
+      "code": "N.36",
+      "name": "BUKIT BUNGA",
+      "state": "KELANTAN",
+      "parentCode": "P.030",
+      "parentName": "JELI",
+      "winner": "PN - PPBM",
+      "group": "PN",
+      "winnerCandidate": "ALMIDI",
+      "winnerParty": "PPBM",
+      "majority": 4152,
+      "turnout": 60.21,
+      "electorate": 21722,
+      "validVotes": 12928,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "DATO' ADHAN",
+          "party": "UMNO",
+          "votes": 4388,
+          "coalition": "BN",
+          "sourcePartyLabel": "UMNO"
+        },
+        {
+          "name": "ALMIDI",
+          "party": "PPBM",
+          "votes": 8540,
+          "coalition": "PN",
+          "sourcePartyLabel": "PPBM"
+        }
+      ],
+      "year": 2023,
+      "auditFlags": []
+    },
+    {
+      "id": "N.37",
+      "code": "N.37",
+      "name": "AIR LANAS",
+      "state": "KELANTAN",
+      "parentCode": "P.030",
+      "parentName": "JELI",
+      "winner": "PN - PPBM",
+      "group": "PN",
+      "winnerCandidate": "DATUK KAMARUDIN",
+      "winnerParty": "PPBM",
+      "majority": 5009,
+      "turnout": 63.24,
+      "electorate": 22468,
+      "validVotes": 14061,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "NH NASRUL HADI",
+          "party": "UMNO",
+          "votes": 4526,
+          "coalition": "BN",
+          "sourcePartyLabel": "UMNO"
+        },
+        {
+          "name": "DATUK KAMARUDIN",
+          "party": "PPBM",
+          "votes": 9535,
+          "coalition": "PN",
+          "sourcePartyLabel": "PPBM"
+        }
+      ],
+      "year": 2023,
+      "auditFlags": []
+    },
+    {
+      "id": "N.38",
+      "code": "N.38",
+      "name": "KUALA BALAH",
+      "state": "KELANTAN",
+      "parentCode": "P.030",
+      "parentName": "JELI",
+      "winner": "PN - PAS",
+      "group": "PN",
+      "winnerCandidate": "DATO' HADI",
+      "winnerParty": "PAS",
+      "majority": 2601,
+      "turnout": 62.84,
+      "electorate": 15704,
+      "validVotes": 9771,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "YAMIN ANUAR",
+          "party": "UMNO",
+          "votes": 3585,
+          "coalition": "BN",
+          "sourcePartyLabel": "UMNO"
+        },
+        {
+          "name": "DATO' HADI",
+          "party": "PAS",
+          "votes": 6186,
+          "coalition": "PN",
+          "sourcePartyLabel": "PAS"
+        }
+      ],
+      "year": 2023,
+      "auditFlags": []
+    },
+    {
+      "id": "N.39",
+      "code": "N.39",
+      "name": "MENGKEBANG",
+      "state": "KELANTAN",
+      "parentCode": "P.031",
+      "parentName": "KUALA KRAI",
+      "winner": "PN - PAS",
+      "group": "PN",
+      "winnerCandidate": "HAJI ZUBIR",
+      "winnerParty": "PAS",
+      "majority": 9127,
+      "turnout": 60.07,
+      "electorate": 26843,
+      "validVotes": 15935,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "ABE YIE",
+          "party": "PKR",
+          "votes": 3404,
+          "coalition": "PH",
+          "sourcePartyLabel": "PKR"
+        },
+        {
+          "name": "HAJI ZUBIR",
+          "party": "PAS",
+          "votes": 12531,
+          "coalition": "PN",
+          "sourcePartyLabel": "PAS"
+        }
+      ],
+      "year": 2023,
+      "auditFlags": []
+    },
+    {
+      "id": "N.40",
+      "code": "N.40",
+      "name": "GUCHIL",
+      "state": "KELANTAN",
+      "parentCode": "P.031",
+      "parentName": "KUALA KRAI",
+      "winner": "PN - PAS",
+      "group": "PN",
+      "winnerCandidate": "LAWYER MIE",
+      "winnerParty": "PAS",
+      "majority": 6294,
+      "turnout": 55.71,
+      "electorate": 27785,
+      "validVotes": 15358,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "DR ZUBER",
+          "party": "UMNO",
+          "votes": 4532,
+          "coalition": "BN",
+          "sourcePartyLabel": "UMNO"
+        },
+        {
+          "name": "LAWYER MIE",
+          "party": "PAS",
+          "votes": 10826,
+          "coalition": "PN",
+          "sourcePartyLabel": "PAS"
+        }
+      ],
+      "year": 2023,
+      "auditFlags": []
+    },
+    {
+      "id": "N.41",
+      "code": "N.41",
+      "name": "MANEK URAI",
+      "state": "KELANTAN",
+      "parentCode": "P.031",
+      "parentName": "KUALA KRAI",
+      "winner": "PN - PAS",
+      "group": "PN",
+      "winnerCandidate": "ABE UJI",
+      "winnerParty": "PAS",
+      "majority": 7490,
+      "turnout": 59.02,
+      "electorate": 22611,
+      "validVotes": 13220,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "CHE NIE",
+          "party": "UMNO",
+          "votes": 2865,
+          "coalition": "BN",
+          "sourcePartyLabel": "UMNO"
+        },
+        {
+          "name": "ABE UJI",
+          "party": "PAS",
+          "votes": 10355,
+          "coalition": "PN",
+          "sourcePartyLabel": "PAS"
+        }
+      ],
+      "year": 2023,
+      "auditFlags": []
+    },
+    {
+      "id": "N.42",
+      "code": "N.42",
+      "name": "DABONG",
+      "state": "KELANTAN",
+      "parentCode": "P.031",
+      "parentName": "KUALA KRAI",
+      "winner": "PN - PAS",
+      "group": "PN",
+      "winnerCandidate": "TOK IME KU ZAKI",
+      "winnerParty": "PAS",
+      "majority": 2446,
+      "turnout": 60.59,
+      "electorate": 15255,
+      "validVotes": 9098,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "ABE FIRDAUS",
+          "party": "UMNO",
+          "votes": 3326,
+          "coalition": "BN",
+          "sourcePartyLabel": "UMNO"
+        },
+        {
+          "name": "TOK IME KU ZAKI",
+          "party": "PAS",
+          "votes": 5772,
+          "coalition": "PN",
+          "sourcePartyLabel": "PAS"
+        }
+      ],
+      "year": 2023,
+      "auditFlags": []
+    },
+    {
+      "id": "N.43",
+      "code": "N.43",
+      "name": "NENGGIRI",
+      "state": "KELANTAN",
+      "parentCode": "P.032",
+      "parentName": "GUA MUSANG",
+      "winner": "PN - PPBM",
+      "group": "PN",
+      "winnerCandidate": "MOHD AZIZI ABU NAIM",
+      "winnerParty": "PPBM",
+      "majority": 810,
+      "turnout": 61.09,
+      "electorate": 20219,
+      "validVotes": 12224,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "AB AZIZ BIN YUSOFF",
+          "party": "UMNO",
+          "votes": 5707,
+          "coalition": "BN",
+          "sourcePartyLabel": "UMNO"
+        },
+        {
+          "name": "MOHD AZIZI ABU NAIM",
+          "party": "PPBM",
+          "votes": 6517,
+          "coalition": "PN",
+          "sourcePartyLabel": "PPBM"
+        }
+      ],
+      "year": 2023,
+      "auditFlags": []
+    },
+    {
+      "id": "N.44",
+      "code": "N.44",
+      "name": "PALOH",
+      "state": "KELANTAN",
+      "parentCode": "P.032",
+      "parentName": "GUA MUSANG",
+      "winner": "PN - PPBM",
+      "group": "PN",
+      "winnerCandidate": "DATO SHAARI",
+      "winnerParty": "PPBM",
+      "majority": 2205,
+      "turnout": 60.08,
+      "electorate": 21162,
+      "validVotes": 12609,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "AMRAN ARIFIN",
+          "party": "UMNO",
+          "votes": 5202,
+          "coalition": "BN",
+          "sourcePartyLabel": "UMNO"
+        },
+        {
+          "name": "DATO SHAARI",
+          "party": "PPBM",
+          "votes": 7407,
+          "coalition": "PN",
+          "sourcePartyLabel": "PPBM"
+        }
+      ],
+      "year": 2023,
+      "auditFlags": []
+    },
+    {
+      "id": "N.45",
+      "code": "N.45",
+      "name": "GALAS",
+      "state": "KELANTAN",
+      "parentCode": "P.032",
+      "parentName": "GUA MUSANG",
+      "winner": "BN - UMNO",
+      "group": "BN",
+      "winnerCandidate": "ABE DIN",
+      "winnerParty": "UMNO",
+      "majority": 3337,
+      "turnout": 61.79,
+      "electorate": 29638,
+      "validVotes": 18147,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "ABE DIN",
+          "party": "UMNO",
+          "votes": 10742,
+          "coalition": "BN",
+          "sourcePartyLabel": "UMNO"
+        },
+        {
+          "name": "USTAZ JI",
+          "party": "PAS",
+          "votes": 7405,
+          "coalition": "PN",
+          "sourcePartyLabel": "PAS"
+        }
+      ],
+      "year": 2023,
+      "auditFlags": []
+    }
+  ]
+}

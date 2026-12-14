@@ -1,0 +1,481 @@
+{
+  "schemaVersion": 1,
+  "level": "state",
+  "state": "Pulau Pinang",
+  "year": 1955,
+  "source": "Tindak Malaysia — HISTORICAL-ELECTION-RESULTS",
+  "sourceFile": "source/1955-pulau-penang.csv",
+  "sourceUrl": null,
+  "rows": [
+    {
+      "id": "Seat 1",
+      "code": "Seat 1",
+      "name": "TANJONG EAST",
+      "state": "PENANG",
+      "parentCode": "",
+      "parentName": "",
+      "winner": "ALLIANCE - MCA",
+      "group": "ALLIANCE",
+      "winnerCandidate": "WONG LOH HUN @ LU PAGODA HARN",
+      "winnerParty": "MCA",
+      "majority": 2975,
+      "turnout": 60.77,
+      "electorate": 10536,
+      "validVotes": 6257,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "WONG LOH HUN @ LU PAGODA HARN",
+          "party": "MCA",
+          "votes": 4616,
+          "coalition": "ALLIANCE",
+          "sourcePartyLabel": "MCA"
+        },
+        {
+          "name": "M.A. ABDUL WAHAB S/O ABDUL RAHIM",
+          "party": "NEGARA",
+          "votes": 1641,
+          "sourcePartyLabel": "NEGARA"
+        }
+      ],
+      "year": 1955,
+      "auditFlags": []
+    },
+    {
+      "id": "Seat 2",
+      "code": "Seat 2",
+      "name": "TANJONG WEST",
+      "state": "PENANG",
+      "parentCode": "",
+      "parentName": "",
+      "winner": "ALLIANCE - UMNO",
+      "group": "ALLIANCE",
+      "winnerCandidate": "ABDUL REHMAN MOHAMED ABU BAKAR",
+      "winnerParty": "UMNO",
+      "majority": 1947,
+      "turnout": 50.96,
+      "electorate": 6897,
+      "validVotes": 3415,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "ABDUL REHMAN MOHAMED ABU BAKAR",
+          "party": "UMNO",
+          "votes": 2681,
+          "coalition": "ALLIANCE",
+          "sourcePartyLabel": "UMNO"
+        },
+        {
+          "name": "M.S.A. ZACHARIAH",
+          "party": "NEGARA",
+          "votes": 734,
+          "sourcePartyLabel": "NEGARA"
+        }
+      ],
+      "year": 1955,
+      "auditFlags": []
+    },
+    {
+      "id": "Seat 3",
+      "code": "Seat 3",
+      "name": "KELAWEI",
+      "state": "PENANG",
+      "parentCode": "",
+      "parentName": "",
+      "winner": "ALLIANCE - MCA",
+      "group": "ALLIANCE",
+      "winnerCandidate": "LIM CHONG EU",
+      "winnerParty": "MCA",
+      "majority": 900,
+      "turnout": 68.72,
+      "electorate": 3274,
+      "validVotes": 2170,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "LIM CHONG EU",
+          "party": "MCA",
+          "votes": 1535,
+          "coalition": "ALLIANCE",
+          "sourcePartyLabel": "MCA"
+        },
+        {
+          "name": "(MADAM) OEI SIOE NIO",
+          "party": "Independent",
+          "votes": 635,
+          "sourcePartyLabel": "INDEPENDENT - BRIDGE"
+        }
+      ],
+      "year": 1955,
+      "auditFlags": []
+    },
+    {
+      "id": "Seat 4",
+      "code": "Seat 4",
+      "name": "JELUTONG",
+      "state": "PENANG",
+      "parentCode": "",
+      "parentName": "",
+      "winner": "ALLIANCE - MIC",
+      "group": "ALLIANCE",
+      "winnerCandidate": "N.K. MENON",
+      "winnerParty": "MIC",
+      "majority": 4310,
+      "turnout": 60.8,
+      "electorate": 9837,
+      "validVotes": 5838,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "N.K. MENON",
+          "party": "MIC",
+          "votes": 5074,
+          "coalition": "ALLIANCE",
+          "sourcePartyLabel": "MIC"
+        },
+        {
+          "name": "MOHAMED SHARIFF BIN WALI MOHAMED",
+          "party": "NEGARA",
+          "votes": 764,
+          "sourcePartyLabel": "NEGARA"
+        }
+      ],
+      "year": 1955,
+      "auditFlags": []
+    },
+    {
+      "id": "Seat 5",
+      "code": "Seat 5",
+      "name": "WEST COAST",
+      "state": "PENANG",
+      "parentCode": "",
+      "parentName": "",
+      "winner": "ALLIANCE - UMNO",
+      "group": "ALLIANCE",
+      "winnerCandidate": "NYAK HASHIM BIN NYAK PUTEH",
+      "winnerParty": "UMNO",
+      "majority": 2553,
+      "turnout": 84.31,
+      "electorate": 7451,
+      "validVotes": 6103,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "NYAK HASHIM BIN NYAK PUTEH",
+          "party": "UMNO",
+          "votes": 4328,
+          "coalition": "ALLIANCE",
+          "sourcePartyLabel": "UMNO"
+        },
+        {
+          "name": "MOO CHEUNG FATT",
+          "party": "Independent",
+          "votes": 1775,
+          "sourcePartyLabel": "INDEPENDENT - TIFFIN CARRIER"
+        }
+      ],
+      "year": 1955,
+      "auditFlags": []
+    },
+    {
+      "id": "Seat 6",
+      "code": "Seat 6",
+      "name": "PROVINCE NORTH",
+      "state": "PENANG",
+      "parentCode": "",
+      "parentName": "",
+      "winner": "ALLIANCE - UMNO",
+      "group": "ALLIANCE",
+      "winnerCandidate": "HASHIM BIN AWANG",
+      "winnerParty": "UMNO",
+      "majority": 15294,
+      "turnout": 87.97,
+      "electorate": 19176,
+      "validVotes": 16488,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "HASHIM BIN AWANG",
+          "party": "UMNO",
+          "votes": 15891,
+          "coalition": "ALLIANCE",
+          "sourcePartyLabel": "UMNO"
+        },
+        {
+          "name": "IBRAHIM BIN DARUS @ BOAY KOK ENG",
+          "party": "PWL",
+          "votes": 597,
+          "sourcePartyLabel": "PWL"
+        }
+      ],
+      "year": 1955,
+      "auditFlags": []
+    },
+    {
+      "id": "Seat 7",
+      "code": "Seat 7",
+      "name": "PROVINCE SOUTH",
+      "state": "PENANG",
+      "parentCode": "",
+      "parentName": "",
+      "winner": "ALLIANCE - UMNO",
+      "group": "ALLIANCE",
+      "winnerCandidate": "HAJI SULAIMAN BIN HAJI AHMAD",
+      "winnerParty": "UMNO",
+      "majority": 1255,
+      "turnout": 87.48,
+      "electorate": 4562,
+      "validVotes": 3788,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "HAJI SULAIMAN BIN HAJI AHMAD",
+          "party": "UMNO",
+          "votes": 2076,
+          "coalition": "ALLIANCE",
+          "sourcePartyLabel": "UMNO"
+        },
+        {
+          "name": "MOHAMED BIN HAJI ARSHAD",
+          "party": "PWL",
+          "votes": 214,
+          "sourcePartyLabel": "PWL"
+        },
+        {
+          "name": "LIM TEIK HOE",
+          "party": "PL",
+          "votes": 821,
+          "sourcePartyLabel": "PL"
+        },
+        {
+          "name": "DORAISAMY S/O NARAYANASAMY",
+          "party": "Independent",
+          "votes": 677,
+          "sourcePartyLabel": "INDEPENDENT - SWING"
+        }
+      ],
+      "year": 1955,
+      "auditFlags": []
+    },
+    {
+      "id": "Seat 8",
+      "code": "Seat 8",
+      "name": "BUKIT MERTAJAM",
+      "state": "PENANG",
+      "parentCode": "",
+      "parentName": "",
+      "winner": "ALLIANCE - MCA",
+      "group": "ALLIANCE",
+      "winnerCandidate": "WONG POW NEE",
+      "winnerParty": "MCA",
+      "majority": 4108,
+      "turnout": 79.28,
+      "electorate": 7693,
+      "validVotes": 6011,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "WONG POW NEE",
+          "party": "MCA",
+          "votes": 4966,
+          "coalition": "ALLIANCE",
+          "sourcePartyLabel": "MCA"
+        },
+        {
+          "name": "NG CHYE GAIK (JOSEPH)",
+          "party": "PWL",
+          "votes": 187,
+          "sourcePartyLabel": "PWL"
+        },
+        {
+          "name": "MUTHUPALANIYAPPA YEGAPAN",
+          "party": "Independent",
+          "votes": 858,
+          "sourcePartyLabel": "INDEPENDENT - BICYCLE"
+        }
+      ],
+      "year": 1955,
+      "auditFlags": []
+    },
+    {
+      "id": "Seat 9",
+      "code": "Seat 9",
+      "name": "BUTTERWORTH",
+      "state": "PENANG",
+      "parentCode": "",
+      "parentName": "",
+      "winner": "ALLIANCE - MCA",
+      "group": "ALLIANCE",
+      "winnerCandidate": "WEE TIONG GHEE",
+      "winnerParty": "MCA",
+      "majority": 1680,
+      "turnout": 67.99,
+      "electorate": 8088,
+      "validVotes": 5304,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "WEE TIONG GHEE",
+          "party": "MCA",
+          "votes": 3492,
+          "coalition": "ALLIANCE",
+          "sourcePartyLabel": "MCA"
+        },
+        {
+          "name": "G.Y. OON",
+          "party": "PWL",
+          "votes": 1812,
+          "sourcePartyLabel": "PWL"
+        }
+      ],
+      "year": 1955,
+      "auditFlags": []
+    },
+    {
+      "id": "Seat 10",
+      "code": "Seat 10",
+      "name": "BATU KAWAN",
+      "state": "PENANG",
+      "parentCode": "",
+      "parentName": "",
+      "winner": "ALLIANCE - MIC",
+      "group": "ALLIANCE",
+      "winnerCandidate": "MARTIN LUTHER SAMUEL",
+      "winnerParty": "MIC",
+      "majority": 2226,
+      "turnout": 83.13,
+      "electorate": 4403,
+      "validVotes": 3404,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "MARTIN LUTHER SAMUEL",
+          "party": "MIC",
+          "votes": 2815,
+          "coalition": "ALLIANCE",
+          "sourcePartyLabel": "MIC"
+        },
+        {
+          "name": "WILLIAMS DAVID",
+          "party": "PWL",
+          "votes": 589,
+          "sourcePartyLabel": "PWL"
+        }
+      ],
+      "year": 1955,
+      "auditFlags": []
+    },
+    {
+      "id": "Seat 11",
+      "code": "Seat 11",
+      "name": "NORTH COAST",
+      "state": "PENANG",
+      "parentCode": "",
+      "parentName": "",
+      "winner": "ALLIANCE - MCA",
+      "group": "ALLIANCE",
+      "winnerCandidate": "CHEAH SENG KHIM",
+      "winnerParty": "MCA",
+      "majority": null,
+      "turnout": null,
+      "electorate": null,
+      "validVotes": null,
+      "uncontested": true,
+      "candidates": [
+        {
+          "name": "CHEAH SENG KHIM",
+          "party": "MCA",
+          "votes": null,
+          "coalition": "ALLIANCE",
+          "sourcePartyLabel": "MCA"
+        }
+      ],
+      "year": 1955,
+      "auditFlags": []
+    },
+    {
+      "id": "Seat 12",
+      "code": "Seat 12",
+      "name": "EAST COAST",
+      "state": "PENANG",
+      "parentCode": "",
+      "parentName": "",
+      "winner": "ALLIANCE - UMNO",
+      "group": "ALLIANCE",
+      "winnerCandidate": "AZIZ IBRAHIM",
+      "winnerParty": "UMNO",
+      "majority": null,
+      "turnout": null,
+      "electorate": null,
+      "validVotes": null,
+      "uncontested": true,
+      "candidates": [
+        {
+          "name": "AZIZ IBRAHIM",
+          "party": "UMNO",
+          "votes": null,
+          "coalition": "ALLIANCE",
+          "sourcePartyLabel": "UMNO"
+        }
+      ],
+      "year": 1955,
+      "auditFlags": []
+    },
+    {
+      "id": "Seat 13",
+      "code": "Seat 13",
+      "name": "SOUTH COAST",
+      "state": "PENANG",
+      "parentCode": "",
+      "parentName": "",
+      "winner": "ALLIANCE - UMNO",
+      "group": "ALLIANCE",
+      "winnerCandidate": "HUSSAIN BIN SULTAN MYDIN",
+      "winnerParty": "UMNO",
+      "majority": null,
+      "turnout": null,
+      "electorate": null,
+      "validVotes": null,
+      "uncontested": true,
+      "candidates": [
+        {
+          "name": "HUSSAIN BIN SULTAN MYDIN",
+          "party": "UMNO",
+          "votes": null,
+          "coalition": "ALLIANCE",
+          "sourcePartyLabel": "UMNO"
+        }
+      ],
+      "year": 1955,
+      "auditFlags": []
+    },
+    {
+      "id": "Seat 14",
+      "code": "Seat 14",
+      "name": "PROVINCE CENTRAL",
+      "state": "PENANG",
+      "parentCode": "",
+      "parentName": "",
+      "winner": "ALLIANCE - UMNO",
+      "group": "ALLIANCE",
+      "winnerCandidate": "MOHAMED NOOR BIN HAMZAH",
+      "winnerParty": "UMNO",
+      "majority": null,
+      "turnout": null,
+      "electorate": null,
+      "validVotes": null,
+      "uncontested": true,
+      "candidates": [
+        {
+          "name": "MOHAMED NOOR BIN HAMZAH",
+          "party": "UMNO",
+          "votes": null,
+          "coalition": "ALLIANCE",
+          "sourcePartyLabel": "UMNO"
+        }
+      ],
+      "year": 1955,
+      "auditFlags": []
+    }
+  ]
+}

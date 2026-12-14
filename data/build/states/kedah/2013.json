@@ -1,0 +1,1391 @@
+{
+  "schemaVersion": 1,
+  "level": "state",
+  "state": "Kedah",
+  "year": 2013,
+  "source": "Tindak Malaysia — HISTORICAL-ELECTION-RESULTS",
+  "sourceFile": "source/2013.csv",
+  "sourceUrl": null,
+  "rows": [
+    {
+      "id": "N.01",
+      "code": "N.01",
+      "name": "AYER HANGAT",
+      "state": "KEDAH",
+      "parentCode": "P.004",
+      "parentName": "LANGKAWI",
+      "winner": "BN - UMNO",
+      "group": "BN",
+      "winnerCandidate": "MOHD RAWI BIN ABD HAMID",
+      "winnerParty": "UMNO",
+      "majority": 5311,
+      "turnout": 86.68,
+      "electorate": 20130,
+      "validVotes": 17021,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "MOHD RAWI BIN ABD HAMID",
+          "party": "UMNO",
+          "votes": 11166,
+          "coalition": "BN",
+          "sourcePartyLabel": "UMNO"
+        },
+        {
+          "name": "ZUBIR BIN AHMAD",
+          "party": "PAS",
+          "votes": 5855,
+          "sourcePartyLabel": "PAS"
+        }
+      ],
+      "year": 2013,
+      "auditFlags": []
+    },
+    {
+      "id": "N.02",
+      "code": "N.02",
+      "name": "KUAH",
+      "state": "KEDAH",
+      "parentCode": "P.004",
+      "parentName": "LANGKAWI",
+      "winner": "BN - UMNO",
+      "group": "BN",
+      "winnerCandidate": "NOR SAIDI BIN NANYAN",
+      "winnerParty": "UMNO",
+      "majority": 6371,
+      "turnout": 84.15,
+      "electorate": 17406,
+      "validVotes": 14272,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "NOR SAIDI BIN NANYAN",
+          "party": "UMNO",
+          "votes": 10263,
+          "coalition": "BN",
+          "sourcePartyLabel": "UMNO"
+        },
+        {
+          "name": "DATO' HJ. AHMAD BIN KASIM",
+          "party": "PKR",
+          "votes": 3892,
+          "sourcePartyLabel": "PKR"
+        },
+        {
+          "name": "ZAFLEE BIN PAKWANTEH",
+          "party": "Independent",
+          "votes": 117,
+          "sourcePartyLabel": "INDEPENDENT - MOTORCYCLE"
+        }
+      ],
+      "year": 2013,
+      "auditFlags": []
+    },
+    {
+      "id": "N.03",
+      "code": "N.03",
+      "name": "KOTA SIPUTEH",
+      "state": "KEDAH",
+      "parentCode": "P.005",
+      "parentName": "JERLUN",
+      "winner": "BN - UMNO",
+      "group": "BN",
+      "winnerCandidate": "DATO' ABU HASAN BIN SARIF",
+      "winnerParty": "UMNO",
+      "majority": 2238,
+      "turnout": 86.34,
+      "electorate": 22816,
+      "validVotes": 19316,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "DATO' ABU HASAN BIN SARIF",
+          "party": "UMNO",
+          "votes": 10777,
+          "coalition": "BN",
+          "sourcePartyLabel": "UMNO"
+        },
+        {
+          "name": "ISMAIL BIN W. TEH @ JAZIZ",
+          "party": "PAS",
+          "votes": 8539,
+          "sourcePartyLabel": "PAS"
+        }
+      ],
+      "year": 2013,
+      "auditFlags": []
+    },
+    {
+      "id": "N.04",
+      "code": "N.04",
+      "name": "AYER HITAM",
+      "state": "KEDAH",
+      "parentCode": "P.005",
+      "parentName": "JERLUN",
+      "winner": "BN - UMNO",
+      "group": "BN",
+      "winnerCandidate": "DATO' PADUKA HJ MUKHRIZ TUN MAHATHIR",
+      "winnerParty": "UMNO",
+      "majority": 2446,
+      "turnout": 88.61,
+      "electorate": 29567,
+      "validVotes": 25720,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "DATO' PADUKA HJ MUKHRIZ TUN MAHATHIR",
+          "party": "UMNO",
+          "votes": 14083,
+          "coalition": "BN",
+          "sourcePartyLabel": "UMNO"
+        },
+        {
+          "name": "USTAZ ABD. GHANI BIN AHMAD",
+          "party": "PAS",
+          "votes": 11637,
+          "sourcePartyLabel": "PAS"
+        }
+      ],
+      "year": 2013,
+      "auditFlags": []
+    },
+    {
+      "id": "N.05",
+      "code": "N.05",
+      "name": "BUKIT KAYU HITAM",
+      "state": "KEDAH",
+      "parentCode": "P.006",
+      "parentName": "KUBANG PASU",
+      "winner": "BN - UMNO",
+      "group": "BN",
+      "winnerCandidate": "AHMAD ZAINI BIN JAPAR",
+      "winnerParty": "UMNO",
+      "majority": 7873,
+      "turnout": 87.55,
+      "electorate": 29228,
+      "validVotes": 25035,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "AHMAD ZAINI BIN JAPAR",
+          "party": "UMNO",
+          "votes": 16454,
+          "coalition": "BN",
+          "sourcePartyLabel": "UMNO"
+        },
+        {
+          "name": "HAJI NASRUL OMAR",
+          "party": "PKR",
+          "votes": 8581,
+          "sourcePartyLabel": "PKR"
+        }
+      ],
+      "year": 2013,
+      "auditFlags": []
+    },
+    {
+      "id": "N.06",
+      "code": "N.06",
+      "name": "JITRA",
+      "state": "KEDAH",
+      "parentCode": "P.006",
+      "parentName": "KUBANG PASU",
+      "winner": "BN - UMNO",
+      "group": "BN",
+      "winnerCandidate": "AMINUDDIN BIN OMAR",
+      "winnerParty": "UMNO",
+      "majority": 3056,
+      "turnout": 87.3,
+      "electorate": 36322,
+      "validVotes": 31132,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "AMINUDDIN BIN OMAR",
+          "party": "UMNO",
+          "votes": 17094,
+          "coalition": "BN",
+          "sourcePartyLabel": "UMNO"
+        },
+        {
+          "name": "DR. ROHANI BINTI ABD MUTTALIB",
+          "party": "PAS",
+          "votes": 14038,
+          "sourcePartyLabel": "PAS"
+        }
+      ],
+      "year": 2013,
+      "auditFlags": []
+    },
+    {
+      "id": "N.07",
+      "code": "N.07",
+      "name": "KUALA NERANG",
+      "state": "KEDAH",
+      "parentCode": "P.007",
+      "parentName": "PADANG TERAP",
+      "winner": "BN - UMNO",
+      "group": "BN",
+      "winnerCandidate": "BADROL HISHAM BIN HASHIM",
+      "winnerParty": "UMNO",
+      "majority": 1997,
+      "turnout": 89.57,
+      "electorate": 21651,
+      "validVotes": 18964,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "BADROL HISHAM BIN HASHIM",
+          "party": "UMNO",
+          "votes": 10363,
+          "coalition": "BN",
+          "sourcePartyLabel": "UMNO"
+        },
+        {
+          "name": "SYED IBRAHIM BIN SYED OMAR",
+          "party": "PAS",
+          "votes": 8366,
+          "sourcePartyLabel": "PAS"
+        },
+        {
+          "name": "AHMAD BIN MAD. DAUD",
+          "party": "Independent",
+          "votes": 235,
+          "sourcePartyLabel": "INDEPENDENT - FISH"
+        }
+      ],
+      "year": 2013,
+      "auditFlags": []
+    },
+    {
+      "id": "N.08",
+      "code": "N.08",
+      "name": "PEDU",
+      "state": "KEDAH",
+      "parentCode": "P.007",
+      "parentName": "PADANG TERAP",
+      "winner": "BN - UMNO",
+      "group": "BN",
+      "winnerCandidate": "KAMA NORIAH BINTI IBRAHIM",
+      "winnerParty": "UMNO",
+      "majority": 2960,
+      "turnout": 91.15,
+      "electorate": 20309,
+      "validVotes": 18084,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "KAMA NORIAH BINTI IBRAHIM",
+          "party": "UMNO",
+          "votes": 10522,
+          "coalition": "BN",
+          "sourcePartyLabel": "UMNO"
+        },
+        {
+          "name": "Ir. ZAMRI YUSUF",
+          "party": "PKR",
+          "votes": 7562,
+          "sourcePartyLabel": "PKR"
+        }
+      ],
+      "year": 2013,
+      "auditFlags": []
+    },
+    {
+      "id": "N.09",
+      "code": "N.09",
+      "name": "BUKIT LADA",
+      "state": "KEDAH",
+      "parentCode": "P.008",
+      "parentName": "POKOK SENA",
+      "winner": "BN - UMNO",
+      "group": "BN",
+      "winnerCandidate": "DATO AHMAD LEBAI SUDIN",
+      "winnerParty": "UMNO",
+      "majority": 1324,
+      "turnout": 88.87,
+      "electorate": 27593,
+      "validVotes": 24004,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "DATO AHMAD LEBAI SUDIN",
+          "party": "UMNO",
+          "votes": 12664,
+          "coalition": "BN",
+          "sourcePartyLabel": "UMNO"
+        },
+        {
+          "name": "USTAZ IZZAT SHAUKI",
+          "party": "PAS",
+          "votes": 11340,
+          "sourcePartyLabel": "PAS"
+        }
+      ],
+      "year": 2013,
+      "auditFlags": []
+    },
+    {
+      "id": "N.10",
+      "code": "N.10",
+      "name": "BUKIT PINANG",
+      "state": "KEDAH",
+      "parentCode": "P.008",
+      "parentName": "POKOK SENA",
+      "winner": "PR - PAS",
+      "group": "PR",
+      "winnerCandidate": "WAN ROMANI",
+      "winnerParty": "PAS",
+      "majority": 1672,
+      "turnout": 86.89,
+      "electorate": 26426,
+      "validVotes": 22632,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "MOHD MUKHTAR BIN NOOR (CIKGU TAT)",
+          "party": "UMNO",
+          "votes": 10480,
+          "coalition": "BN",
+          "sourcePartyLabel": "UMNO"
+        },
+        {
+          "name": "WAN ROMANI",
+          "party": "PAS",
+          "votes": 12152,
+          "sourcePartyLabel": "PAS"
+        }
+      ],
+      "year": 2013,
+      "auditFlags": []
+    },
+    {
+      "id": "N.11",
+      "code": "N.11",
+      "name": "DERGA",
+      "state": "KEDAH",
+      "parentCode": "P.008",
+      "parentName": "POKOK SENA",
+      "winner": "PR - DAP",
+      "group": "PR",
+      "winnerCandidate": "TAN KOK YEW",
+      "winnerParty": "DAP",
+      "majority": 1156,
+      "turnout": 82.57,
+      "electorate": 26695,
+      "validVotes": 21621,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "DR. CHEAH SOON HAI",
+          "party": "GERAKAN",
+          "votes": 9202,
+          "coalition": "BN",
+          "sourcePartyLabel": "GERAKAN"
+        },
+        {
+          "name": "TAN KOK YEW",
+          "party": "DAP",
+          "votes": 10358,
+          "sourcePartyLabel": "DAP"
+        },
+        {
+          "name": "USTAZ HAJI ABDUL FISOL BIN MOHD ISA",
+          "party": "BERJASA",
+          "votes": 2061,
+          "sourcePartyLabel": "BERJASA"
+        }
+      ],
+      "year": 2013,
+      "auditFlags": []
+    },
+    {
+      "id": "N.12",
+      "code": "N.12",
+      "name": "BAKAR BATA",
+      "state": "KEDAH",
+      "parentCode": "P.009",
+      "parentName": "ALOR STAR",
+      "winner": "BN - UMNO",
+      "group": "BN",
+      "winnerCandidate": "DATO' PADUKA AHMAD BASHAH MD HANIPAH",
+      "winnerParty": "UMNO",
+      "majority": 895,
+      "turnout": 84.31,
+      "electorate": 28186,
+      "validVotes": 23295,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "DATO' PADUKA AHMAD BASHAH MD HANIPAH",
+          "party": "UMNO",
+          "votes": 11999,
+          "coalition": "BN",
+          "sourcePartyLabel": "UMNO"
+        },
+        {
+          "name": "EEKMAL AHMAD",
+          "party": "PKR",
+          "votes": 11104,
+          "sourcePartyLabel": "PKR"
+        },
+        {
+          "name": "JAWAHAR RAJA BIN HJ ABDUL WAHID",
+          "party": "BERSAMA",
+          "votes": 192,
+          "sourcePartyLabel": "BERSAMA"
+        }
+      ],
+      "year": 2013,
+      "auditFlags": []
+    },
+    {
+      "id": "N.13",
+      "code": "N.13",
+      "name": "KOTA DARUL AMAN",
+      "state": "KEDAH",
+      "parentCode": "P.009",
+      "parentName": "ALOR STAR",
+      "winner": "PR - DAP",
+      "group": "PR",
+      "winnerCandidate": "KB TEOH",
+      "winnerParty": "DAP",
+      "majority": 2626,
+      "turnout": 80.47,
+      "electorate": 15466,
+      "validVotes": 12214,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "LOH GIM HOOI",
+          "party": "MCA",
+          "votes": 4761,
+          "coalition": "BN",
+          "sourcePartyLabel": "MCA"
+        },
+        {
+          "name": "KB TEOH",
+          "party": "DAP",
+          "votes": 7387,
+          "sourcePartyLabel": "DAP"
+        },
+        {
+          "name": "LIEW KARD SEONG",
+          "party": "Independent",
+          "votes": 39,
+          "sourcePartyLabel": "INDEPENDENT - TELEPHONE"
+        },
+        {
+          "name": "A.J. GOPALA",
+          "party": "Independent",
+          "votes": 27,
+          "sourcePartyLabel": "INDEPENDENT - ELEPHANT"
+        }
+      ],
+      "year": 2013,
+      "auditFlags": []
+    },
+    {
+      "id": "N.14",
+      "code": "N.14",
+      "name": "ALOR MENGKUDU",
+      "state": "KEDAH",
+      "parentCode": "P.009",
+      "parentName": "ALOR STAR",
+      "winner": "PR - PAS",
+      "group": "PR",
+      "winnerCandidate": "AHMAD BIN YAHAYA",
+      "winnerParty": "PAS",
+      "majority": 1865,
+      "turnout": 85.61,
+      "electorate": 25357,
+      "validVotes": 21366,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "SHARIFAH MAZNAH BT. SYED KASSIM BARAKBAH",
+          "party": "UMNO",
+          "votes": 9588,
+          "coalition": "BN",
+          "sourcePartyLabel": "UMNO"
+        },
+        {
+          "name": "AHMAD BIN YAHAYA",
+          "party": "PAS",
+          "votes": 11453,
+          "sourcePartyLabel": "PAS"
+        },
+        {
+          "name": "UST. FADZIL BIN HANAFI. JP",
+          "party": "Independent",
+          "votes": 325,
+          "sourcePartyLabel": "INDEPENDENT - HIBISCUS"
+        }
+      ],
+      "year": 2013,
+      "auditFlags": []
+    },
+    {
+      "id": "N.15",
+      "code": "N.15",
+      "name": "ANAK BUKIT",
+      "state": "KEDAH",
+      "parentCode": "P.010",
+      "parentName": "KUALA KEDAH",
+      "winner": "PR - PAS",
+      "group": "PR",
+      "winnerCandidate": "DATO' IR. HAJI AMIRUDDIN BIN HAMZAH",
+      "winnerParty": "PAS",
+      "majority": 2806,
+      "turnout": 87.25,
+      "electorate": 28981,
+      "validVotes": 24923,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "HASHIM BIN JAHAYA",
+          "party": "UMNO",
+          "votes": 11016,
+          "coalition": "BN",
+          "sourcePartyLabel": "UMNO"
+        },
+        {
+          "name": "DATO' IR. HAJI AMIRUDDIN BIN HAMZAH",
+          "party": "PAS",
+          "votes": 13822,
+          "sourcePartyLabel": "PAS"
+        },
+        {
+          "name": "ABD SAMAT BIN CHE NOH",
+          "party": "Independent",
+          "votes": 85,
+          "sourcePartyLabel": "INDEPENDENT - KEY"
+        }
+      ],
+      "year": 2013,
+      "auditFlags": []
+    },
+    {
+      "id": "N.16",
+      "code": "N.16",
+      "name": "KUBANG ROTAN",
+      "state": "KEDAH",
+      "parentCode": "P.010",
+      "parentName": "KUALA KEDAH",
+      "winner": "PR - PAS",
+      "group": "PR",
+      "winnerCandidate": "MOHD NASIR BIN MUSTAFA",
+      "winnerParty": "PAS",
+      "majority": 1044,
+      "turnout": 85.07,
+      "electorate": 34559,
+      "validVotes": 28982,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "DATO' LATT SHARIMAN BIN ABDULLAH",
+          "party": "UMNO",
+          "votes": 13969,
+          "coalition": "BN",
+          "sourcePartyLabel": "UMNO"
+        },
+        {
+          "name": "MOHD NASIR BIN MUSTAFA",
+          "party": "PAS",
+          "votes": 15013,
+          "sourcePartyLabel": "PAS"
+        }
+      ],
+      "year": 2013,
+      "auditFlags": []
+    },
+    {
+      "id": "N.17",
+      "code": "N.17",
+      "name": "PENGKALAN KUNDOR",
+      "state": "KEDAH",
+      "parentCode": "P.010",
+      "parentName": "KUALA KEDAH",
+      "winner": "PR - PAS",
+      "group": "PR",
+      "winnerCandidate": "DATO' IR. HAJI PHAHROLRAZI BIN MOHD ZAWAWI",
+      "winnerParty": "PAS",
+      "majority": 3884,
+      "turnout": 86.72,
+      "electorate": 31788,
+      "validVotes": 27168,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "NOOR HASITA BINTI MAT ISA",
+          "party": "UMNO",
+          "votes": 11642,
+          "coalition": "BN",
+          "sourcePartyLabel": "UMNO"
+        },
+        {
+          "name": "DATO' IR. HAJI PHAHROLRAZI BIN MOHD ZAWAWI",
+          "party": "PAS",
+          "votes": 15526,
+          "sourcePartyLabel": "PAS"
+        }
+      ],
+      "year": 2013,
+      "auditFlags": []
+    },
+    {
+      "id": "N.18",
+      "code": "N.18",
+      "name": "TOKAI",
+      "state": "KEDAH",
+      "parentCode": "P.011",
+      "parentName": "PENDANG",
+      "winner": "PR - PAS",
+      "group": "PR",
+      "winnerCandidate": "DATO' TAULAN RASUL",
+      "winnerParty": "PAS",
+      "majority": 5833,
+      "turnout": 88.82,
+      "electorate": 34623,
+      "validVotes": 30313,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "NAJMUDDIN BIN DARUS",
+          "party": "UMNO",
+          "votes": 12172,
+          "coalition": "BN",
+          "sourcePartyLabel": "UMNO"
+        },
+        {
+          "name": "DATO' TAULAN RASUL",
+          "party": "PAS",
+          "votes": 18005,
+          "sourcePartyLabel": "PAS"
+        },
+        {
+          "name": "ABU BAKAR BIN ABDULLAH",
+          "party": "Independent",
+          "votes": 136,
+          "sourcePartyLabel": "INDEPENDENT - HIBISCUS"
+        }
+      ],
+      "year": 2013,
+      "auditFlags": []
+    },
+    {
+      "id": "N.19",
+      "code": "N.19",
+      "name": "SUNGAI TIANG",
+      "state": "KEDAH",
+      "parentCode": "P.011",
+      "parentName": "PENDANG",
+      "winner": "BN - UMNO",
+      "group": "BN",
+      "winnerCandidate": "SURAYA BINTI YAACOB",
+      "winnerParty": "UMNO",
+      "majority": 6994,
+      "turnout": 89.62,
+      "electorate": 35512,
+      "validVotes": 31195,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "SURAYA BINTI YAACOB",
+          "party": "UMNO",
+          "votes": 18929,
+          "coalition": "BN",
+          "sourcePartyLabel": "UMNO"
+        },
+        {
+          "name": "FADZIL BAHARUM",
+          "party": "PAS",
+          "votes": 11935,
+          "sourcePartyLabel": "PAS"
+        },
+        {
+          "name": "CHAREAN A/L ISEN",
+          "party": "KITA",
+          "votes": 139,
+          "sourcePartyLabel": "KITA"
+        },
+        {
+          "name": "ROSLI BIN OMAR",
+          "party": "Independent",
+          "votes": 192,
+          "sourcePartyLabel": "INDEPENDENT - BIRD"
+        }
+      ],
+      "year": 2013,
+      "auditFlags": []
+    },
+    {
+      "id": "N.20",
+      "code": "N.20",
+      "name": "SUNGAI LIMAU",
+      "state": "KEDAH",
+      "parentCode": "P.012",
+      "parentName": "JERAI",
+      "winner": "PR - PAS",
+      "group": "PR",
+      "winnerCandidate": "DATO' SERI DIRAJA USTAZ HJ AZIZAN BIN ABDUL RAZAK",
+      "winnerParty": "PAS",
+      "majority": 2774,
+      "turnout": 89.44,
+      "electorate": 27287,
+      "validVotes": 23998,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "AR MOHD FAZILLAH BIN MOHD ALI",
+          "party": "UMNO",
+          "votes": 10520,
+          "coalition": "BN",
+          "sourcePartyLabel": "UMNO"
+        },
+        {
+          "name": "DATO' SERI DIRAJA USTAZ HJ AZIZAN BIN ABDUL RAZAK",
+          "party": "PAS",
+          "votes": 13294,
+          "sourcePartyLabel": "PAS"
+        },
+        {
+          "name": "CIKGU SOBRI AHMAD",
+          "party": "Independent",
+          "votes": 100,
+          "sourcePartyLabel": "INDEPENDENT - RING"
+        },
+        {
+          "name": "ABDULLAH BIN HASHIM",
+          "party": "Independent",
+          "votes": 84,
+          "sourcePartyLabel": "INDEPENDENT - HIBISCUS"
+        }
+      ],
+      "year": 2013,
+      "auditFlags": []
+    },
+    {
+      "id": "N.21",
+      "code": "N.21",
+      "name": "GUAR CHEMPEDAK",
+      "state": "KEDAH",
+      "parentCode": "P.012",
+      "parentName": "JERAI",
+      "winner": "BN - UMNO",
+      "group": "BN",
+      "winnerCandidate": "DATO' DR. KU ABD. RAHMAN BIN KU ISMAIL",
+      "winnerParty": "UMNO",
+      "majority": 2298,
+      "turnout": 86.76,
+      "electorate": 21086,
+      "validVotes": 18018,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "DATO' DR. KU ABD. RAHMAN BIN KU ISMAIL",
+          "party": "UMNO",
+          "votes": 10158,
+          "coalition": "BN",
+          "sourcePartyLabel": "UMNO"
+        },
+        {
+          "name": "MUSODDAK BIN HJ AHMAD",
+          "party": "PAS",
+          "votes": 7860,
+          "sourcePartyLabel": "PAS"
+        }
+      ],
+      "year": 2013,
+      "auditFlags": []
+    },
+    {
+      "id": "N.22",
+      "code": "N.22",
+      "name": "GURUN",
+      "state": "KEDAH",
+      "parentCode": "P.012",
+      "parentName": "JERAI",
+      "winner": "BN - MCA",
+      "group": "BN",
+      "winnerCandidate": "DOKTOR LEONG YONG KONG",
+      "winnerParty": "MCA",
+      "majority": 1296,
+      "turnout": 84.79,
+      "electorate": 26037,
+      "validVotes": 21526,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "DOKTOR LEONG YONG KONG",
+          "party": "MCA",
+          "votes": 11411,
+          "coalition": "BN",
+          "sourcePartyLabel": "MCA"
+        },
+        {
+          "name": "SALMA ISMAIL",
+          "party": "PKR",
+          "votes": 10115,
+          "sourcePartyLabel": "PKR"
+        }
+      ],
+      "year": 2013,
+      "auditFlags": []
+    },
+    {
+      "id": "N.23",
+      "code": "N.23",
+      "name": "BELANTEK",
+      "state": "KEDAH",
+      "parentCode": "P.013",
+      "parentName": "SIK",
+      "winner": "BN - UMNO",
+      "group": "BN",
+      "winnerCandidate": "DATUK MOHD TAJUDIN ABDULLAH",
+      "winnerParty": "UMNO",
+      "majority": 842,
+      "turnout": 90.14,
+      "electorate": 21200,
+      "validVotes": 18802,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "DATUK MOHD TAJUDIN ABDULLAH",
+          "party": "UMNO",
+          "votes": 9822,
+          "coalition": "BN",
+          "sourcePartyLabel": "UMNO"
+        },
+        {
+          "name": "USTAZ BAKILANI",
+          "party": "PAS",
+          "votes": 8980,
+          "sourcePartyLabel": "PAS"
+        }
+      ],
+      "year": 2013,
+      "auditFlags": []
+    },
+    {
+      "id": "N.24",
+      "code": "N.24",
+      "name": "JENERI",
+      "state": "KEDAH",
+      "parentCode": "P.013",
+      "parentName": "SIK",
+      "winner": "BN - UMNO",
+      "group": "BN",
+      "winnerCandidate": "MAHADZIR BIN ABDUL HAMID",
+      "winnerParty": "UMNO",
+      "majority": 2060,
+      "turnout": 89.77,
+      "electorate": 25586,
+      "validVotes": 22576,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "MAHADZIR BIN ABDUL HAMID",
+          "party": "UMNO",
+          "votes": 12318,
+          "coalition": "BN",
+          "sourcePartyLabel": "UMNO"
+        },
+        {
+          "name": "USTAZ TARMIZI SULAIMAN",
+          "party": "PAS",
+          "votes": 10258,
+          "sourcePartyLabel": "PAS"
+        }
+      ],
+      "year": 2013,
+      "auditFlags": []
+    },
+    {
+      "id": "N.25",
+      "code": "N.25",
+      "name": "BUKIT SELAMBAU",
+      "state": "KEDAH",
+      "parentCode": "P.014",
+      "parentName": "MERBOK",
+      "winner": "PR - PKR",
+      "group": "PR",
+      "winnerCandidate": "DR. R KRISHNAMOORTHY",
+      "winnerParty": "PKR",
+      "majority": 530,
+      "turnout": 85.61,
+      "electorate": 49087,
+      "validVotes": 41059,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "M. L. MARAN",
+          "party": "MIC",
+          "votes": 19561,
+          "coalition": "BN",
+          "sourcePartyLabel": "MIC"
+        },
+        {
+          "name": "DR. R KRISHNAMOORTHY",
+          "party": "PKR",
+          "votes": 20091,
+          "sourcePartyLabel": "PKR"
+        },
+        {
+          "name": "KAMAL NASSER",
+          "party": "KITA",
+          "votes": 388,
+          "sourcePartyLabel": "KITA"
+        },
+        {
+          "name": "SYED OMAR BIN SYED MAHAMUD",
+          "party": "Independent",
+          "votes": 936,
+          "sourcePartyLabel": "INDEPENDENT - HIBISCUS"
+        },
+        {
+          "name": "THIVAGARAN A/L SUPRAMANY",
+          "party": "Independent",
+          "votes": 83,
+          "sourcePartyLabel": "INDEPENDENT - KEY"
+        }
+      ],
+      "year": 2013,
+      "auditFlags": []
+    },
+    {
+      "id": "N.26",
+      "code": "N.26",
+      "name": "TANJONG DAWAI",
+      "state": "KEDAH",
+      "parentCode": "P.014",
+      "parentName": "MERBOK",
+      "winner": "BN - UMNO",
+      "group": "BN",
+      "winnerCandidate": "DATO' HAJI TAJUL URUS BIN MAT ZAIN",
+      "winnerParty": "UMNO",
+      "majority": 3780,
+      "turnout": 88.26,
+      "electorate": 36821,
+      "validVotes": 31856,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "DATO' HAJI TAJUL URUS BIN MAT ZAIN",
+          "party": "UMNO",
+          "votes": 17818,
+          "coalition": "BN",
+          "sourcePartyLabel": "UMNO"
+        },
+        {
+          "name": "USTAZ AHMAD FAKHRUDDIN BIN FAKHRURAZI",
+          "party": "PAS",
+          "votes": 14038,
+          "sourcePartyLabel": "PAS"
+        }
+      ],
+      "year": 2013,
+      "auditFlags": []
+    },
+    {
+      "id": "N.27",
+      "code": "N.27",
+      "name": "PANTAI MERDEKA",
+      "state": "KEDAH",
+      "parentCode": "P.015",
+      "parentName": "SUNGAI PETANI",
+      "winner": "BN - UMNO",
+      "group": "BN",
+      "winnerCandidate": "HAJI ALI YAHAYA",
+      "winnerParty": "UMNO",
+      "majority": 1707,
+      "turnout": 89.43,
+      "electorate": 33282,
+      "validVotes": 29395,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "HAJI ALI YAHAYA",
+          "party": "UMNO",
+          "votes": 15393,
+          "coalition": "BN",
+          "sourcePartyLabel": "UMNO"
+        },
+        {
+          "name": "HJ. ABDULLAH BIN JUSOH",
+          "party": "PAS",
+          "votes": 13686,
+          "sourcePartyLabel": "PAS"
+        },
+        {
+          "name": "MOHD YUSUF BIN LAZIM",
+          "party": "Independent",
+          "votes": 316,
+          "sourcePartyLabel": "INDEPENDENT - HIBISCUS"
+        }
+      ],
+      "year": 2013,
+      "auditFlags": []
+    },
+    {
+      "id": "N.28",
+      "code": "N.28",
+      "name": "BAKAR ARANG",
+      "state": "KEDAH",
+      "parentCode": "P.015",
+      "parentName": "SUNGAI PETANI",
+      "winner": "PR - PKR",
+      "group": "PR",
+      "winnerCandidate": "SIMON OOI",
+      "winnerParty": "PKR",
+      "majority": 6534,
+      "turnout": 85.25,
+      "electorate": 34743,
+      "validVotes": 29184,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "DR LEE YEAN WANG",
+          "party": "MCA",
+          "votes": 11223,
+          "coalition": "BN",
+          "sourcePartyLabel": "MCA"
+        },
+        {
+          "name": "SIMON OOI",
+          "party": "PKR",
+          "votes": 17757,
+          "sourcePartyLabel": "PKR"
+        },
+        {
+          "name": "ONG KAH SOON",
+          "party": "Independent",
+          "votes": 204,
+          "sourcePartyLabel": "INDEPENDENT - MOTORCYCLE"
+        }
+      ],
+      "year": 2013,
+      "auditFlags": []
+    },
+    {
+      "id": "N.29",
+      "code": "N.29",
+      "name": "SIDAM",
+      "state": "KEDAH",
+      "parentCode": "P.015",
+      "parentName": "SUNGAI PETANI",
+      "winner": "PR - PKR",
+      "group": "PR",
+      "winnerCandidate": "DR ROBERT LING",
+      "winnerParty": "PKR",
+      "majority": 5964,
+      "turnout": 86.05,
+      "electorate": 25151,
+      "validVotes": 21268,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "BEE SIEONG HENG",
+          "party": "GERAKAN",
+          "votes": 7225,
+          "coalition": "BN",
+          "sourcePartyLabel": "GERAKAN"
+        },
+        {
+          "name": "DR ROBERT LING",
+          "party": "PKR",
+          "votes": 13189,
+          "sourcePartyLabel": "PKR"
+        },
+        {
+          "name": "VINCENT CV UH",
+          "party": "KITA",
+          "votes": 42,
+          "sourcePartyLabel": "KITA"
+        },
+        {
+          "name": "TAN HOCK HUAT",
+          "party": "Independent",
+          "votes": 197,
+          "sourcePartyLabel": "INDEPENDENT - BIRD"
+        },
+        {
+          "name": "OOI BENG KOOI",
+          "party": "Independent",
+          "votes": 268,
+          "sourcePartyLabel": "INDEPENDENT - ELEPHANT"
+        },
+        {
+          "name": "ZAMIL BIN IBRAHIM",
+          "party": "Independent",
+          "votes": 347,
+          "sourcePartyLabel": "INDEPENDENT - HIBISCUS"
+        }
+      ],
+      "year": 2013,
+      "auditFlags": []
+    },
+    {
+      "id": "N.30",
+      "code": "N.30",
+      "name": "BAYU",
+      "state": "KEDAH",
+      "parentCode": "P.016",
+      "parentName": "BALING",
+      "winner": "BN - UMNO",
+      "group": "BN",
+      "winnerCandidate": "DATUK AZMI CHE HUSAIN",
+      "winnerParty": "UMNO",
+      "majority": 4132,
+      "turnout": 89.24,
+      "electorate": 34570,
+      "validVotes": 30348,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "DATUK AZMI CHE HUSAIN",
+          "party": "UMNO",
+          "votes": 17240,
+          "coalition": "BN",
+          "sourcePartyLabel": "UMNO"
+        },
+        {
+          "name": "USTAZ MAHMUD YAAKOB",
+          "party": "PAS",
+          "votes": 13108,
+          "sourcePartyLabel": "PAS"
+        }
+      ],
+      "year": 2013,
+      "auditFlags": []
+    },
+    {
+      "id": "N.31",
+      "code": "N.31",
+      "name": "KUPANG",
+      "state": "KEDAH",
+      "parentCode": "P.016",
+      "parentName": "BALING",
+      "winner": "BN - UMNO",
+      "group": "BN",
+      "winnerCandidate": "HARUN BIN ABDUL AZIZ",
+      "winnerParty": "UMNO",
+      "majority": 1924,
+      "turnout": 89.61,
+      "electorate": 30511,
+      "validVotes": 26930,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "HARUN BIN ABDUL AZIZ",
+          "party": "UMNO",
+          "votes": 14427,
+          "coalition": "BN",
+          "sourcePartyLabel": "UMNO"
+        },
+        {
+          "name": "CIKGU JOHARI BIN ABDULLAH",
+          "party": "PAS",
+          "votes": 12503,
+          "sourcePartyLabel": "PAS"
+        }
+      ],
+      "year": 2013,
+      "auditFlags": []
+    },
+    {
+      "id": "N.32",
+      "code": "N.32",
+      "name": "KUALA KETIL",
+      "state": "KEDAH",
+      "parentCode": "P.016",
+      "parentName": "BALING",
+      "winner": "PR - PAS",
+      "group": "PR",
+      "winnerCandidate": "CIKGU MD. ZUKI BIN YUSOF",
+      "winnerParty": "PAS",
+      "majority": 1154,
+      "turnout": 88.71,
+      "electorate": 28087,
+      "validVotes": 24489,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "MOHD KHAIRUL AZHAR BIN ABDULLAH",
+          "party": "UMNO",
+          "votes": 11615,
+          "coalition": "BN",
+          "sourcePartyLabel": "UMNO"
+        },
+        {
+          "name": "CIKGU MD. ZUKI BIN YUSOF",
+          "party": "PAS",
+          "votes": 12769,
+          "sourcePartyLabel": "PAS"
+        },
+        {
+          "name": "DATUK DR. KRIS",
+          "party": "KITA",
+          "votes": 105,
+          "sourcePartyLabel": "KITA"
+        }
+      ],
+      "year": 2013,
+      "auditFlags": []
+    },
+    {
+      "id": "N.33",
+      "code": "N.33",
+      "name": "MERBAU PULAS",
+      "state": "KEDAH",
+      "parentCode": "P.017",
+      "parentName": "PADANG SERAI",
+      "winner": "PR - PAS",
+      "group": "PR",
+      "winnerCandidate": "USTAZAH SITI ASHAH",
+      "winnerParty": "PAS",
+      "majority": 633,
+      "turnout": 87.36,
+      "electorate": 33597,
+      "validVotes": 28777,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "MARLIA BINTI ABD LATIFF",
+          "party": "UMNO",
+          "votes": 14072,
+          "coalition": "BN",
+          "sourcePartyLabel": "UMNO"
+        },
+        {
+          "name": "USTAZAH SITI ASHAH",
+          "party": "PAS",
+          "votes": 14705,
+          "sourcePartyLabel": "PAS"
+        }
+      ],
+      "year": 2013,
+      "auditFlags": []
+    },
+    {
+      "id": "N.34",
+      "code": "N.34",
+      "name": "LUNAS",
+      "state": "KEDAH",
+      "parentCode": "P.017",
+      "parentName": "PADANG SERAI",
+      "winner": "PR - PKR",
+      "group": "PR",
+      "winnerCandidate": "CIKGU AZMAN",
+      "winnerParty": "PKR",
+      "majority": 9084,
+      "turnout": 87,
+      "electorate": 40498,
+      "validVotes": 34733,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "S. ANANTHAN",
+          "party": "MIC",
+          "votes": 12586,
+          "coalition": "BN",
+          "sourcePartyLabel": "MIC"
+        },
+        {
+          "name": "CIKGU AZMAN",
+          "party": "PKR",
+          "votes": 21670,
+          "sourcePartyLabel": "PKR"
+        },
+        {
+          "name": "PREBA",
+          "party": "KITA",
+          "votes": 71,
+          "sourcePartyLabel": "KITA"
+        },
+        {
+          "name": "R. VASANTHI",
+          "party": "Independent",
+          "votes": 406,
+          "sourcePartyLabel": "INDEPENDENT - HIBISCUS"
+        }
+      ],
+      "year": 2013,
+      "auditFlags": []
+    },
+    {
+      "id": "N.35",
+      "code": "N.35",
+      "name": "KULIM",
+      "state": "KEDAH",
+      "parentCode": "P.018",
+      "parentName": "KULIM-BANDAR BAHARU",
+      "winner": "BN - MCA",
+      "group": "BN",
+      "winnerCandidate": "CHUA THIONG GEE",
+      "winnerParty": "MCA",
+      "majority": 643,
+      "turnout": 86.13,
+      "electorate": 34404,
+      "validVotes": 29023,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "CHUA THIONG GEE",
+          "party": "MCA",
+          "votes": 14384,
+          "coalition": "BN",
+          "sourcePartyLabel": "MCA"
+        },
+        {
+          "name": "CHU MAW NIAN",
+          "party": "PKR",
+          "votes": 13741,
+          "sourcePartyLabel": "PKR"
+        },
+        {
+          "name": "MOHD JUNIP BIN HUZAYIN",
+          "party": "BERJASA",
+          "votes": 898,
+          "sourcePartyLabel": "BERJASA"
+        }
+      ],
+      "year": 2013,
+      "auditFlags": []
+    },
+    {
+      "id": "N.36",
+      "code": "N.36",
+      "name": "BANDAR BAHARU",
+      "state": "KEDAH",
+      "parentCode": "P.018",
+      "parentName": "KULIM-BANDAR BAHARU",
+      "winner": "BN - UMNO",
+      "group": "BN",
+      "winnerCandidate": "NORSABRINA MOHD NOOR",
+      "winnerParty": "UMNO",
+      "majority": 2069,
+      "turnout": 87.28,
+      "electorate": 26506,
+      "validVotes": 22653,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "NORSABRINA MOHD NOOR",
+          "party": "UMNO",
+          "votes": 12361,
+          "coalition": "BN",
+          "sourcePartyLabel": "UMNO"
+        },
+        {
+          "name": "MOHD KHARI BIN MOHD SALLEH",
+          "party": "PAS",
+          "votes": 10292,
+          "sourcePartyLabel": "PAS"
+        }
+      ],
+      "year": 2013,
+      "auditFlags": []
+    }
+  ]
+}

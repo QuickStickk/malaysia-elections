@@ -1,0 +1,110 @@
+{
+  "generatedFrom": "Python build pipeline (scripts/build_data.py), compiled from preserved federal source CSVs",
+  "sourceRepository": "https://github.com/TindakMalaysia/HISTORICAL-ELECTION-RESULTS",
+  "validationStatus": "Build-time parsing and arithmetic consistency checks; warning-level discrepancies are reported in data/build/validation-report.json. Not an independent audit against SPR gazetted results.",
+  "elections": [
+    {
+      "year": 1955,
+      "kind": "Federal Legislative Council",
+      "sourceSeatRows": 52,
+      "candidateEntries": 129,
+      "note": "Malaya; pre-independence Federal Legislative Council contest."
+    },
+    {
+      "year": 1959,
+      "kind": "General Election",
+      "sourceSeatRows": 104,
+      "candidateEntries": 259
+    },
+    {
+      "year": 1964,
+      "kind": "General Election",
+      "sourceSeatRows": 104,
+      "candidateEntries": 279,
+      "note": "Federal polling took place in the states participating in the 1964 general election; do not assume this row count means the total number of parliamentary seats in Malaysia."
+    },
+    {
+      "year": 1969,
+      "kind": "General Election",
+      "sourceSeatRows": 144,
+      "candidateEntries": 340
+    },
+    {
+      "year": 1974,
+      "kind": "General Election",
+      "sourceSeatRows": 154,
+      "candidateEntries": 329
+    },
+    {
+      "year": 1978,
+      "kind": "General Election",
+      "sourceSeatRows": 154,
+      "candidateEntries": 387
+    },
+    {
+      "year": 1982,
+      "kind": "General Election",
+      "sourceSeatRows": 154,
+      "candidateEntries": 379
+    },
+    {
+      "year": 1986,
+      "kind": "General Election",
+      "sourceSeatRows": 177,
+      "candidateEntries": 431
+    },
+    {
+      "year": 1990,
+      "kind": "General Election",
+      "sourceSeatRows": 180,
+      "candidateEntries": 410
+    },
+    {
+      "year": 1995,
+      "kind": "General Election",
+      "sourceSeatRows": 192,
+      "candidateEntries": 428
+    },
+    {
+      "year": 1999,
+      "kind": "General Election",
+      "sourceSeatRows": 193,
+      "candidateEntries": 429
+    },
+    {
+      "year": 2004,
+      "kind": "General Election",
+      "sourceSeatRows": 219,
+      "candidateEntries": 446
+    },
+    {
+      "year": 2008,
+      "kind": "General Election",
+      "sourceSeatRows": 222,
+      "candidateEntries": 479
+    },
+    {
+      "year": 2013,
+      "kind": "General Election",
+      "sourceSeatRows": 222,
+      "candidateEntries": 579
+    },
+    {
+      "year": 2018,
+      "kind": "General Election",
+      "sourceSeatRows": 222,
+      "candidateEntries": 687
+    },
+    {
+      "year": 2022,
+      "kind": "General Election",
+      "sourceSeatRows": 222,
+      "candidateEntries": 945
+    }
+  ],
+  "totals": {
+    "sourceSeatRows": 2715,
+    "candidateEntries": 6936
+  },
+  "caveat": "These counts describe imported source records as parsed by this repository. Seat counts vary by election and by when voting was held; they are not a substitute for an election coverage statement."
+}

@@ -1,0 +1,1927 @@
+{
+  "schemaVersion": 1,
+  "level": "federal",
+  "year": 1955,
+  "source": "Tindak Malaysia — HISTORICAL-ELECTION-RESULTS",
+  "sourceFile": "source/1955.csv",
+  "rows": [
+    {
+      "id": "NO. 1",
+      "code": "NO. 1",
+      "name": "WELLESLEY NORTH",
+      "state": "PENANG (SETTLEMENT OF)",
+      "parentCode": "",
+      "parentName": "",
+      "winner": "ALLIANCE - UMNO",
+      "group": "ALLIANCE",
+      "winnerCandidate": "HASHIM BIN AWANG",
+      "winnerParty": "UMNO",
+      "majority": null,
+      "turnout": null,
+      "electorate": 28190,
+      "validVotes": null,
+      "uncontested": true,
+      "candidates": [
+        {
+          "name": "HASHIM BIN AWANG",
+          "party": "UMNO",
+          "votes": null,
+          "coalition": "ALLIANCE",
+          "sourcePartyLabel": "UMNO"
+        }
+      ],
+      "year": 1955,
+      "auditFlags": []
+    },
+    {
+      "id": "NO. 2",
+      "code": "NO. 2",
+      "name": "WELLESLEY SOUTH",
+      "state": "PENANG (SETTLEMENT OF)",
+      "parentCode": "",
+      "parentName": "",
+      "winner": "ALLIANCE - MCA",
+      "group": "ALLIANCE",
+      "winnerCandidate": "TAY HOOI SOO",
+      "winnerParty": "MCA",
+      "majority": 12174,
+      "turnout": 80.02,
+      "electorate": 24320,
+      "validVotes": 19220,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "TAY HOOI SOO",
+          "party": "MCA",
+          "votes": 15697,
+          "coalition": "ALLIANCE",
+          "sourcePartyLabel": "MCA"
+        },
+        {
+          "name": "HAJI ZABIDI BIN HAJI ALI",
+          "party": "PMIP",
+          "votes": 3523,
+          "sourcePartyLabel": "PMIP"
+        }
+      ],
+      "year": 1955,
+      "auditFlags": []
+    },
+    {
+      "id": "NO. 3",
+      "code": "NO. 3",
+      "name": "GEORGE TOWN",
+      "state": "PENANG (SETTLEMENT OF)",
+      "parentCode": "",
+      "parentName": "",
+      "winner": "ALLIANCE - MCA",
+      "group": "ALLIANCE",
+      "winnerCandidate": "CHEE SWEE EE",
+      "winnerParty": "MCA",
+      "majority": 4603,
+      "turnout": 52.65,
+      "electorate": 19935,
+      "validVotes": 10332,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "CHEE SWEE EE",
+          "party": "MCA",
+          "votes": 7253,
+          "coalition": "ALLIANCE",
+          "sourcePartyLabel": "MCA"
+        },
+        {
+          "name": "OOI THIAM SIEW",
+          "party": "LPM",
+          "votes": 2650,
+          "sourcePartyLabel": "LPM"
+        },
+        {
+          "name": "CHEAH PHEE AIK",
+          "party": "Independent",
+          "votes": 429,
+          "sourcePartyLabel": "INDEPENDENT"
+        }
+      ],
+      "year": 1955,
+      "auditFlags": []
+    },
+    {
+      "id": "NO. 4",
+      "code": "NO. 4",
+      "name": "PENANG ISLAND",
+      "state": "PENANG (SETTLEMENT OF)",
+      "parentCode": "",
+      "parentName": "",
+      "winner": "ALLIANCE - UMNO",
+      "group": "ALLIANCE",
+      "winnerCandidate": "ZAINUL ABIDN BIN SULTAN MYDIN",
+      "winnerParty": "UMNO",
+      "majority": 11940,
+      "turnout": 66.48,
+      "electorate": 27281,
+      "validVotes": 17790,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "ZAINUL ABIDN BIN SULTAN MYDIN",
+          "party": "UMNO",
+          "votes": 14865,
+          "coalition": "ALLIANCE",
+          "sourcePartyLabel": "UMNO"
+        },
+        {
+          "name": "MD. ISA BIN SULAIMAN",
+          "party": "Independent",
+          "votes": 2925,
+          "sourcePartyLabel": "INDEPENDENT"
+        }
+      ],
+      "year": 1955,
+      "auditFlags": []
+    },
+    {
+      "id": "NO. 5",
+      "code": "NO. 5",
+      "name": "MALACCA CENTRAL",
+      "state": "MALACCA (SETTLEMENT OF)",
+      "parentCode": "",
+      "parentName": "",
+      "winner": "ALLIANCE - MCA",
+      "group": "ALLIANCE",
+      "winnerCandidate": "TAN SIEW SIN",
+      "winnerParty": "MCA",
+      "majority": 13910,
+      "turnout": 81.25,
+      "electorate": 25511,
+      "validVotes": 20298,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "TAN SIEW SIN",
+          "party": "MCA",
+          "votes": 17104,
+          "coalition": "ALLIANCE",
+          "sourcePartyLabel": "MCA"
+        },
+        {
+          "name": "ABDUL KARIM BIN BAKAR",
+          "party": "Independent",
+          "votes": 3194,
+          "sourcePartyLabel": "INDEPENDENT"
+        }
+      ],
+      "year": 1955,
+      "auditFlags": []
+    },
+    {
+      "id": "NO. 6",
+      "code": "NO. 6",
+      "name": "MALACCA LUAR",
+      "state": "MALACCA (SETTLEMENT OF)",
+      "parentCode": "",
+      "parentName": "",
+      "winner": "ALLIANCE - UMNO",
+      "group": "ALLIANCE",
+      "winnerCandidate": "ABDUL GHAFFAR BIN BABA",
+      "winnerParty": "UMNO",
+      "majority": 23969,
+      "turnout": 88.17,
+      "electorate": 34204,
+      "validVotes": 29611,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "ABDUL GHAFFAR BIN BABA",
+          "party": "UMNO",
+          "votes": 26790,
+          "coalition": "ALLIANCE",
+          "sourcePartyLabel": "UMNO"
+        },
+        {
+          "name": "JAAFAR BIN MOHD. TAN",
+          "party": "NEGARA",
+          "votes": 2821,
+          "sourcePartyLabel": "NEGARA"
+        }
+      ],
+      "year": 1955,
+      "auditFlags": []
+    },
+    {
+      "id": "NO. 7",
+      "code": "NO. 7",
+      "name": "KRIAN",
+      "state": "PERAK",
+      "parentCode": "",
+      "parentName": "",
+      "winner": "PMIP",
+      "group": "PMIP",
+      "winnerCandidate": "HAJI AHMAD BIN HAJI HUSSAIN",
+      "winnerParty": "PMIP",
+      "majority": 450,
+      "turnout": 78.22,
+      "electorate": 27239,
+      "validVotes": 20235,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "HAJI SULAIMAN BIN HAJI AHMAD",
+          "party": "UMNO",
+          "votes": 8235,
+          "coalition": "ALLIANCE",
+          "sourcePartyLabel": "UMNO"
+        },
+        {
+          "name": "HAJI AHMAD BIN HAJI HUSSAIN",
+          "party": "PMIP",
+          "votes": 8685,
+          "sourcePartyLabel": "PMIP"
+        },
+        {
+          "name": "MOHAMED JAN BIN NGAH MOHAMED",
+          "party": "NAP",
+          "votes": 3315,
+          "sourcePartyLabel": "NAP"
+        }
+      ],
+      "year": 1955,
+      "auditFlags": []
+    },
+    {
+      "id": "NO. 8",
+      "code": "NO. 8",
+      "name": "BATANG PADANG",
+      "state": "PERAK",
+      "parentCode": "",
+      "parentName": "",
+      "winner": "ALLIANCE - UMNO",
+      "group": "ALLIANCE",
+      "winnerCandidate": "ABDUL HAMID KHAN BIN HAJI SAKHAWAT ALI KHAN",
+      "winnerParty": "UMNO",
+      "majority": 7952,
+      "turnout": 83.1,
+      "electorate": 13677,
+      "validVotes": 11154,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "ABDUL HAMID KHAN BIN HAJI SAKHAWAT ALI KHAN",
+          "party": "UMNO",
+          "votes": 9170,
+          "coalition": "ALLIANCE",
+          "sourcePartyLabel": "UMNO"
+        },
+        {
+          "name": "MOHAMED SHAMSHUDDIN BIN HAJI HAMZAH",
+          "party": "NAP",
+          "votes": 1218,
+          "sourcePartyLabel": "NAP"
+        },
+        {
+          "name": "ABDUL MAJID BIN ARIFFIN",
+          "party": "PML",
+          "votes": 766,
+          "sourcePartyLabel": "PML"
+        }
+      ],
+      "year": 1955,
+      "auditFlags": []
+    },
+    {
+      "id": "NO. 9",
+      "code": "NO. 9",
+      "name": "LARUT AND MATANG",
+      "state": "PERAK",
+      "parentCode": "",
+      "parentName": "",
+      "winner": "ALLIANCE - MCA",
+      "group": "ALLIANCE",
+      "winnerCandidate": "DR. CHEAH KAY CHUAN",
+      "winnerParty": "MCA",
+      "majority": 10954,
+      "turnout": 81.73,
+      "electorate": 30454,
+      "validVotes": 24058,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "DR. CHEAH KAY CHUAN",
+          "party": "MCA",
+          "votes": 15407,
+          "coalition": "ALLIANCE",
+          "sourcePartyLabel": "MCA"
+        },
+        {
+          "name": "DR. PURAN SINGH",
+          "party": "LPM",
+          "votes": 761,
+          "sourcePartyLabel": "LPM"
+        },
+        {
+          "name": "WAN ZARAZILLAH BIN WAN HAJI ISMAIL",
+          "party": "NAP",
+          "votes": 3437,
+          "sourcePartyLabel": "NAP"
+        },
+        {
+          "name": "ABU BAKAR BIN SAID",
+          "party": "PML",
+          "votes": 4453,
+          "sourcePartyLabel": "PML"
+        }
+      ],
+      "year": 1955,
+      "auditFlags": []
+    },
+    {
+      "id": "NO. 10",
+      "code": "NO. 10",
+      "name": "DINDINGS",
+      "state": "PERAK",
+      "parentCode": "",
+      "parentName": "",
+      "winner": "ALLIANCE - UMNO",
+      "group": "ALLIANCE",
+      "winnerCandidate": "HAJI MIOR ARIFF BIN MIOR ALWI",
+      "winnerParty": "UMNO",
+      "majority": 8882,
+      "turnout": 82.75,
+      "electorate": 16512,
+      "validVotes": 13337,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "HAJI MIOR ARIFF BIN MIOR ALWI",
+          "party": "UMNO",
+          "votes": 10511,
+          "coalition": "ALLIANCE",
+          "sourcePartyLabel": "UMNO"
+        },
+        {
+          "name": "ABDUL WAHAB BIN HAJI MD. NOOR",
+          "party": "PMIP",
+          "votes": 1197,
+          "sourcePartyLabel": "PMIP"
+        },
+        {
+          "name": "MOHD. YUNUS BIN MAHMOOD",
+          "party": "NAP",
+          "votes": 1629,
+          "sourcePartyLabel": "NAP"
+        }
+      ],
+      "year": 1955,
+      "auditFlags": []
+    },
+    {
+      "id": "NO. 11",
+      "code": "NO. 11",
+      "name": "SUNGEI PERAK ULU",
+      "state": "PERAK",
+      "parentCode": "",
+      "parentName": "",
+      "winner": "ALLIANCE - UMNO",
+      "group": "ALLIANCE",
+      "winnerCandidate": "MOHAMED GHAZALI BIN JAWI",
+      "winnerParty": "UMNO",
+      "majority": 12186,
+      "turnout": 84.82,
+      "electorate": 28206,
+      "validVotes": 23475,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "MOHAMED GHAZALI BIN JAWI",
+          "party": "UMNO",
+          "votes": 16781,
+          "coalition": "ALLIANCE",
+          "sourcePartyLabel": "UMNO"
+        },
+        {
+          "name": "SYED NORDIN WAFA",
+          "party": "NAP",
+          "votes": 2099,
+          "sourcePartyLabel": "NAP"
+        },
+        {
+          "name": "MAT JUDIN BIN HAJI AHMAD",
+          "party": "Independent",
+          "votes": 4595,
+          "sourcePartyLabel": "INDEPENDENT"
+        }
+      ],
+      "year": 1955,
+      "auditFlags": []
+    },
+    {
+      "id": "NO. 12",
+      "code": "NO. 12",
+      "name": "SUNGEI PERAK HILIR",
+      "state": "PERAK",
+      "parentCode": "",
+      "parentName": "",
+      "winner": "ALLIANCE - UMNO",
+      "group": "ALLIANCE",
+      "winnerCandidate": "ABDUL AZIZ BIN HAJI MAT JABAR",
+      "winnerParty": "UMNO",
+      "majority": 12689,
+      "turnout": 89.2,
+      "electorate": 25677,
+      "validVotes": 22541,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "ABDUL AZIZ BIN HAJI MAT JABAR",
+          "party": "UMNO",
+          "votes": 17483,
+          "coalition": "ALLIANCE",
+          "sourcePartyLabel": "UMNO"
+        },
+        {
+          "name": "MEOR AHMAD BIN MEOR YUSUF",
+          "party": "NAP",
+          "votes": 4794,
+          "sourcePartyLabel": "NAP"
+        },
+        {
+          "name": "MOHD. DAHAM BIN KHATIB",
+          "party": "Independent",
+          "votes": 264,
+          "sourcePartyLabel": "INDEPENDENT"
+        }
+      ],
+      "year": 1955,
+      "auditFlags": []
+    },
+    {
+      "id": "NO. 13",
+      "code": "NO. 13",
+      "name": "TELOK ANSON",
+      "state": "PERAK",
+      "parentCode": "",
+      "parentName": "",
+      "winner": "ALLIANCE - UMNO",
+      "group": "ALLIANCE",
+      "winnerCandidate": "BAHAMAN BIN SAMSUDIN",
+      "winnerParty": "UMNO",
+      "majority": 6702,
+      "turnout": 82.07,
+      "electorate": 18131,
+      "validVotes": 14326,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "BAHAMAN BIN SAMSUDIN",
+          "party": "UMNO",
+          "votes": 10514,
+          "coalition": "ALLIANCE",
+          "sourcePartyLabel": "UMNO"
+        },
+        {
+          "name": "HAJI HASSAN ADLI BIN HAJI ARSHAD",
+          "party": "PMIP",
+          "votes": 3812,
+          "sourcePartyLabel": "PMIP"
+        }
+      ],
+      "year": 1955,
+      "auditFlags": []
+    },
+    {
+      "id": "NO. 14",
+      "code": "NO. 14",
+      "name": "IPOH AND MENGLEMBU",
+      "state": "PERAK",
+      "parentCode": "",
+      "parentName": "",
+      "winner": "ALLIANCE - MCA",
+      "group": "ALLIANCE",
+      "winnerCandidate": "LEONG YEW KOH",
+      "winnerParty": "MCA",
+      "majority": 6438,
+      "turnout": 82.79,
+      "electorate": 12948,
+      "validVotes": 9651,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "LEONG YEW KOH",
+          "party": "MCA",
+          "votes": 7421,
+          "coalition": "ALLIANCE",
+          "sourcePartyLabel": "MCA"
+        },
+        {
+          "name": "LOH AH KEE",
+          "party": "NAP",
+          "votes": 983,
+          "sourcePartyLabel": "NAP"
+        },
+        {
+          "name": "D.R. SEENIVASAGAM",
+          "party": "PPP",
+          "votes": 808,
+          "sourcePartyLabel": "PPP"
+        },
+        {
+          "name": "W.E. BALASINGAM",
+          "party": "Independent",
+          "votes": 439,
+          "sourcePartyLabel": "INDEPENDENT"
+        }
+      ],
+      "year": 1955,
+      "auditFlags": []
+    },
+    {
+      "id": "NO. 15",
+      "code": "NO. 15",
+      "name": "KINTA UTARA",
+      "state": "PERAK",
+      "parentCode": "",
+      "parentName": "",
+      "winner": "ALLIANCE - MIC",
+      "group": "ALLIANCE",
+      "winnerCandidate": "V.T. SAMBANTHAM",
+      "winnerParty": "MIC",
+      "majority": 6068,
+      "turnout": 85.85,
+      "electorate": 12304,
+      "validVotes": 10303,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "V.T. SAMBANTHAM",
+          "party": "MIC",
+          "votes": 7900,
+          "coalition": "ALLIANCE",
+          "sourcePartyLabel": "MIC"
+        },
+        {
+          "name": "K.R.R. CHOUDHARY",
+          "party": "LPM",
+          "votes": 357,
+          "sourcePartyLabel": "LPM"
+        },
+        {
+          "name": "CHIK MOHAMED YUSUF BIN SHEIK ABDUL RAHMAN",
+          "party": "NAP",
+          "votes": 1832,
+          "sourcePartyLabel": "NAP"
+        },
+        {
+          "name": "MOHAMED RAMLY BIN ABDULLAH",
+          "party": "PML",
+          "votes": 214,
+          "sourcePartyLabel": "PML"
+        }
+      ],
+      "year": 1955,
+      "auditFlags": []
+    },
+    {
+      "id": "NO. 16",
+      "code": "NO. 16",
+      "name": "KINTA SELATAN",
+      "state": "PERAK",
+      "parentCode": "",
+      "parentName": "",
+      "winner": "ALLIANCE - MCA",
+      "group": "ALLIANCE",
+      "winnerCandidate": "TOO JOON HING",
+      "winnerParty": "MCA",
+      "majority": 9922,
+      "turnout": 87.31,
+      "electorate": 16216,
+      "validVotes": 13974,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "TOO JOON HING",
+          "party": "MCA",
+          "votes": 11611,
+          "coalition": "ALLIANCE",
+          "sourcePartyLabel": "MCA"
+        },
+        {
+          "name": "MOHD. BAKI BIN HAJI DAUD",
+          "party": "NAP",
+          "votes": 1689,
+          "sourcePartyLabel": "NAP"
+        },
+        {
+          "name": "ZAHARIE BIN HASSAN",
+          "party": "PPP",
+          "votes": 273,
+          "sourcePartyLabel": "PPP"
+        },
+        {
+          "name": "MOHAMED IDRIS BIN HAKIM",
+          "party": "Independent",
+          "votes": 401,
+          "sourcePartyLabel": "INDEPENDENT"
+        }
+      ],
+      "year": 1955,
+      "auditFlags": []
+    },
+    {
+      "id": "NO. 17",
+      "code": "NO. 17",
+      "name": "KUALA LUMPUR BARAT",
+      "state": "SELANGOR",
+      "parentCode": "",
+      "parentName": "",
+      "winner": "ALLIANCE - MCA",
+      "group": "ALLIANCE",
+      "winnerCandidate": "ONG YOKE LIN",
+      "winnerParty": "MCA",
+      "majority": 3296,
+      "turnout": 80.13,
+      "electorate": 8862,
+      "validVotes": 7056,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "ONG YOKE LIN",
+          "party": "MCA",
+          "votes": 4667,
+          "coalition": "ALLIANCE",
+          "sourcePartyLabel": "MCA"
+        },
+        {
+          "name": "TAN TUAN BOON",
+          "party": "LPM",
+          "votes": 1018,
+          "sourcePartyLabel": "LPM"
+        },
+        {
+          "name": "ABDULLAH BIN IBRAHIM",
+          "party": "NEGARA",
+          "votes": 1371,
+          "sourcePartyLabel": "NEGARA"
+        }
+      ],
+      "year": 1955,
+      "auditFlags": []
+    },
+    {
+      "id": "NO. 18",
+      "code": "NO. 18",
+      "name": "KUALA LUMPUR TIMOR",
+      "state": "SELANGOR",
+      "parentCode": "",
+      "parentName": "",
+      "winner": "ALLIANCE - MCA",
+      "group": "ALLIANCE",
+      "winnerCandidate": "CHEAH EWE KEAT",
+      "winnerParty": "MCA",
+      "majority": 4359,
+      "turnout": 78.78,
+      "electorate": 13184,
+      "validVotes": 10224,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "CHEAH EWE KEAT",
+          "party": "MCA",
+          "votes": 6790,
+          "coalition": "ALLIANCE",
+          "sourcePartyLabel": "MCA"
+        },
+        {
+          "name": "MOHD. SALLEH BIN HAKIM",
+          "party": "NEGARA",
+          "votes": 2431,
+          "sourcePartyLabel": "NEGARA"
+        },
+        {
+          "name": "ABDUL WAHAB BIN ABDUL MAJID",
+          "party": "Independent",
+          "votes": 1003,
+          "sourcePartyLabel": "INDEPENDENT"
+        }
+      ],
+      "year": 1955,
+      "auditFlags": []
+    },
+    {
+      "id": "NO. 19",
+      "code": "NO. 19",
+      "name": "ULU SELANGOR",
+      "state": "SELANGOR",
+      "parentCode": "",
+      "parentName": "",
+      "winner": "ALLIANCE - UMNO",
+      "group": "ALLIANCE",
+      "winnerCandidate": "HALIMAHTHON BINTI ABDUL MAJID",
+      "winnerParty": "UMNO",
+      "majority": 4270,
+      "turnout": 85.78,
+      "electorate": 7835,
+      "validVotes": 6590,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "HALIMAHTHON BINTI ABDUL MAJID",
+          "party": "UMNO",
+          "votes": 5430,
+          "coalition": "ALLIANCE",
+          "sourcePartyLabel": "UMNO"
+        },
+        {
+          "name": "AB. RAHMAN BIN HAJI MAULANA",
+          "party": "NEGARA",
+          "votes": 1160,
+          "sourcePartyLabel": "NEGARA"
+        }
+      ],
+      "year": 1955,
+      "auditFlags": []
+    },
+    {
+      "id": "NO. 20",
+      "code": "NO. 20",
+      "name": "KUALA SELANGOR",
+      "state": "SELANGOR",
+      "parentCode": "",
+      "parentName": "",
+      "winner": "ALLIANCE - UMNO",
+      "group": "ALLIANCE",
+      "winnerCandidate": "RAJA RASTAN SHAHROME BIN RAJA SAID TAUPHY",
+      "winnerParty": "UMNO",
+      "majority": 7079,
+      "turnout": 83.21,
+      "electorate": 21410,
+      "validVotes": 17391,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "RAJA RASTAN SHAHROME BIN RAJA SAID TAUPHY",
+          "party": "UMNO",
+          "votes": 11857,
+          "coalition": "ALLIANCE",
+          "sourcePartyLabel": "UMNO"
+        },
+        {
+          "name": "OTHMAN BIN ABDULLAH",
+          "party": "PMIP",
+          "votes": 4778,
+          "sourcePartyLabel": "PMIP"
+        },
+        {
+          "name": "MD. AMBIA BIN SANUSI",
+          "party": "NEGARA",
+          "votes": 756,
+          "sourcePartyLabel": "NEGARA"
+        }
+      ],
+      "year": 1955,
+      "auditFlags": []
+    },
+    {
+      "id": "NO. 21",
+      "code": "NO. 21",
+      "name": "LANGAT",
+      "state": "SELANGOR",
+      "parentCode": "",
+      "parentName": "",
+      "winner": "ALLIANCE - UMNO",
+      "group": "ALLIANCE",
+      "winnerCandidate": "ABU BAKAR BIN BAGINDA",
+      "winnerParty": "UMNO",
+      "majority": 4922,
+      "turnout": 87.42,
+      "electorate": 10834,
+      "validVotes": 9216,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "ABU BAKAR BIN BAGINDA",
+          "party": "UMNO",
+          "votes": 7069,
+          "coalition": "ALLIANCE",
+          "sourcePartyLabel": "UMNO"
+        },
+        {
+          "name": "MOHD. NAZIR BIN HJ. ABDUL JALIL",
+          "party": "NEGARA",
+          "votes": 2147,
+          "sourcePartyLabel": "NEGARA"
+        }
+      ],
+      "year": 1955,
+      "auditFlags": []
+    },
+    {
+      "id": "NO. 22",
+      "code": "NO. 22",
+      "name": "SELANGOR BARAT",
+      "state": "SELANGOR",
+      "parentCode": "",
+      "parentName": "",
+      "winner": "ALLIANCE - UMNO",
+      "group": "ALLIANCE",
+      "winnerCandidate": "ABDUL AZIZ BIN ISHAK",
+      "winnerParty": "UMNO",
+      "majority": 5621,
+      "turnout": 86.97,
+      "electorate": 13847,
+      "validVotes": 11805,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "ABDUL AZIZ BIN ISHAK",
+          "party": "UMNO",
+          "votes": 8713,
+          "coalition": "ALLIANCE",
+          "sourcePartyLabel": "UMNO"
+        },
+        {
+          "name": "MOHAMED RASHID BIN AHMAD",
+          "party": "NEGARA",
+          "votes": 3092,
+          "sourcePartyLabel": "NEGARA"
+        }
+      ],
+      "year": 1955,
+      "auditFlags": []
+    },
+    {
+      "id": "NO. 23",
+      "code": "NO. 23",
+      "name": "SELANGOR TENGAH",
+      "state": "SELANGOR",
+      "parentCode": "",
+      "parentName": "",
+      "winner": "ALLIANCE - MCA",
+      "group": "ALLIANCE",
+      "winnerCandidate": "LEE ENG TEH",
+      "winnerParty": "MCA",
+      "majority": 3941,
+      "turnout": 88.47,
+      "electorate": 9465,
+      "validVotes": 8202,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "LEE ENG TEH",
+          "party": "MCA",
+          "votes": 5652,
+          "coalition": "ALLIANCE",
+          "sourcePartyLabel": "MCA"
+        },
+        {
+          "name": "ZULKIFLI MOHAMED",
+          "party": "PMIP",
+          "votes": 1711,
+          "sourcePartyLabel": "PMIP"
+        },
+        {
+          "name": "ATAN CHIK BIN LENGKENG",
+          "party": "NEGARA",
+          "votes": 839,
+          "sourcePartyLabel": "NEGARA"
+        }
+      ],
+      "year": 1955,
+      "auditFlags": []
+    },
+    {
+      "id": "NO. 24",
+      "code": "NO. 24",
+      "name": "NEGRI SEMBILAN UTARA",
+      "state": "NEGERI SEMBILAN",
+      "parentCode": "",
+      "parentName": "",
+      "winner": "ALLIANCE - UMNO",
+      "group": "ALLIANCE",
+      "winnerCandidate": "MOHD. IDRIS BIN MAT SIL",
+      "winnerParty": "UMNO",
+      "majority": 19583,
+      "turnout": 89.31,
+      "electorate": 26502,
+      "validVotes": 23233,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "MOHD. IDRIS BIN MAT SIL",
+          "party": "UMNO",
+          "votes": 21155,
+          "coalition": "ALLIANCE",
+          "sourcePartyLabel": "UMNO"
+        },
+        {
+          "name": "DATO UJANG BIN MENUANG",
+          "party": "NEGARA",
+          "votes": 1572,
+          "sourcePartyLabel": "NEGARA"
+        },
+        {
+          "name": "NOORDIN BIN HAJI ABDUL SAMAD",
+          "party": "Independent",
+          "votes": 506,
+          "sourcePartyLabel": "INDEPENDENT"
+        }
+      ],
+      "year": 1955,
+      "auditFlags": []
+    },
+    {
+      "id": "NO. 25",
+      "code": "NO. 25",
+      "name": "NEGRI SEMBILAN SELATAN",
+      "state": "NEGERI SEMBILAN",
+      "parentCode": "",
+      "parentName": "",
+      "winner": "ALLIANCE - UMNO",
+      "group": "ALLIANCE",
+      "winnerCandidate": "ABDUL JALIL BIN HAJI AMINUDIN",
+      "winnerParty": "UMNO",
+      "majority": 8509,
+      "turnout": 85.87,
+      "electorate": 18651,
+      "validVotes": 15689,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "ABDUL JALIL BIN HAJI AMINUDIN",
+          "party": "UMNO",
+          "votes": 12099,
+          "coalition": "ALLIANCE",
+          "sourcePartyLabel": "UMNO"
+        },
+        {
+          "name": "BABA BIN LUDEK",
+          "party": "NEGARA",
+          "votes": 3590,
+          "sourcePartyLabel": "NEGARA"
+        }
+      ],
+      "year": 1955,
+      "auditFlags": []
+    },
+    {
+      "id": "NO. 26",
+      "code": "NO. 26",
+      "name": "SEREMBAN",
+      "state": "NEGERI SEMBILAN",
+      "parentCode": "",
+      "parentName": "",
+      "winner": "ALLIANCE - MCA",
+      "group": "ALLIANCE",
+      "winnerCandidate": "LEE KEE SIONG",
+      "winnerParty": "MCA",
+      "majority": 6096,
+      "turnout": 83.6,
+      "electorate": 12979,
+      "validVotes": 10708,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "LEE KEE SIONG",
+          "party": "MCA",
+          "votes": 8402,
+          "coalition": "ALLIANCE",
+          "sourcePartyLabel": "MCA"
+        },
+        {
+          "name": "B.H. TAN",
+          "party": "NEGARA",
+          "votes": 2306,
+          "sourcePartyLabel": "NEGARA"
+        }
+      ],
+      "year": 1955,
+      "auditFlags": []
+    },
+    {
+      "id": "NO. 27",
+      "code": "NO. 27",
+      "name": "ULU PAHANG",
+      "state": "PAHANG",
+      "parentCode": "",
+      "parentName": "",
+      "winner": "ALLIANCE - UMNO",
+      "group": "ALLIANCE",
+      "winnerCandidate": "MOHAMED SULONG BIN MOHAMED ALI",
+      "winnerParty": "UMNO",
+      "majority": 14165,
+      "turnout": 80.82,
+      "electorate": 22812,
+      "validVotes": 17985,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "MOHAMED SULONG BIN MOHAMED ALI",
+          "party": "UMNO",
+          "votes": 16075,
+          "coalition": "ALLIANCE",
+          "sourcePartyLabel": "UMNO"
+        },
+        {
+          "name": "ABDUL MAJID BIN MA'AJAB",
+          "party": "Independent",
+          "votes": 1910,
+          "sourcePartyLabel": "INDEPENDENT"
+        }
+      ],
+      "year": 1955,
+      "auditFlags": []
+    },
+    {
+      "id": "NO. 28",
+      "code": "NO. 28",
+      "name": "SEMANTAN",
+      "state": "PAHANG",
+      "parentCode": "",
+      "parentName": "",
+      "winner": "ALLIANCE - UMNO",
+      "group": "ALLIANCE",
+      "winnerCandidate": "DATO ABDUL RAZAK BIN HUSSAIN",
+      "winnerParty": "UMNO",
+      "majority": 12095,
+      "turnout": 82.49,
+      "electorate": 19849,
+      "validVotes": 16093,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "DATO ABDUL RAZAK BIN HUSSAIN",
+          "party": "UMNO",
+          "votes": 14094,
+          "coalition": "ALLIANCE",
+          "sourcePartyLabel": "UMNO"
+        },
+        {
+          "name": "MOHAMED YASSIN BIN MOHD. SALLEH",
+          "party": "PMIP",
+          "votes": 1999,
+          "sourcePartyLabel": "PMIP"
+        }
+      ],
+      "year": 1955,
+      "auditFlags": []
+    },
+    {
+      "id": "NO. 29",
+      "code": "NO. 29",
+      "name": "PAHANG TIMOR",
+      "state": "PAHANG",
+      "parentCode": "",
+      "parentName": "",
+      "winner": "ALLIANCE - UMNO",
+      "group": "ALLIANCE",
+      "winnerCandidate": "ABDUL RAHMAN BIN HAJI TALIB",
+      "winnerParty": "UMNO",
+      "majority": 15429,
+      "turnout": 83.15,
+      "electorate": 22291,
+      "validVotes": 18097,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "ABDUL RAHMAN BIN HAJI TALIB",
+          "party": "UMNO",
+          "votes": 16763,
+          "coalition": "ALLIANCE",
+          "sourcePartyLabel": "UMNO"
+        },
+        {
+          "name": "SHEIK KADIR BIN SHEIK OMAR",
+          "party": "Independent",
+          "votes": 1334,
+          "sourcePartyLabel": "INDEPENDENT"
+        }
+      ],
+      "year": 1955,
+      "auditFlags": []
+    },
+    {
+      "id": "NO. 30",
+      "code": "NO. 30",
+      "name": "JOHORE TIMOR",
+      "state": "JOHORE",
+      "parentCode": "",
+      "parentName": "",
+      "winner": "ALLIANCE - UMNO",
+      "group": "ALLIANCE",
+      "winnerCandidate": "DR. ISMAIL BIN DATO ABDUL RAHMAN",
+      "winnerParty": "UMNO",
+      "majority": 10450,
+      "turnout": 82.86,
+      "electorate": 14155,
+      "validVotes": 11403,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "DR. ISMAIL BIN DATO ABDUL RAHMAN",
+          "party": "UMNO",
+          "votes": 10800,
+          "coalition": "ALLIANCE",
+          "sourcePartyLabel": "UMNO"
+        },
+        {
+          "name": "JAAFAR BIN HAJI ALI",
+          "party": "NEGARA",
+          "votes": 350,
+          "sourcePartyLabel": "NEGARA"
+        },
+        {
+          "name": "HAJI ABDULLAH BIN HAJI TAIB",
+          "party": "Independent",
+          "votes": 253,
+          "sourcePartyLabel": "INDEPENDENT"
+        }
+      ],
+      "year": 1955,
+      "auditFlags": []
+    },
+    {
+      "id": "NO. 31",
+      "code": "NO. 31",
+      "name": "JOHORE BAHRU",
+      "state": "JOHORE",
+      "parentCode": "",
+      "parentName": "",
+      "winner": "ALLIANCE - UMNO",
+      "group": "ALLIANCE",
+      "winnerCandidate": "SULEIMAN BIN DATO ADUL RAHMAN",
+      "winnerParty": "UMNO",
+      "majority": 5943,
+      "turnout": 77.62,
+      "electorate": 15042,
+      "validVotes": 11547,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "SULEIMAN BIN DATO ADUL RAHMAN",
+          "party": "UMNO",
+          "votes": 8745,
+          "coalition": "ALLIANCE",
+          "sourcePartyLabel": "UMNO"
+        },
+        {
+          "name": "DATO ONN BIN JAAFAR",
+          "party": "NEGARA",
+          "votes": 2802,
+          "sourcePartyLabel": "NEGARA"
+        }
+      ],
+      "year": 1955,
+      "auditFlags": []
+    },
+    {
+      "id": "NO. 32",
+      "code": "NO. 32",
+      "name": "JOHORE SELATAN",
+      "state": "JOHORE",
+      "parentCode": "",
+      "parentName": "",
+      "winner": "ALLIANCE - MCA",
+      "group": "ALLIANCE",
+      "winnerCandidate": "DR. L.H. TAN",
+      "winnerParty": "MCA",
+      "majority": 19263,
+      "turnout": 83.78,
+      "electorate": 29090,
+      "validVotes": 23899,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "DR. L.H. TAN",
+          "party": "MCA",
+          "votes": 21581,
+          "coalition": "ALLIANCE",
+          "sourcePartyLabel": "MCA"
+        },
+        {
+          "name": "KASSIM BIN AWANG CHIK",
+          "party": "NEGARA",
+          "votes": 2318,
+          "sourcePartyLabel": "NEGARA"
+        }
+      ],
+      "year": 1955,
+      "auditFlags": []
+    },
+    {
+      "id": "NO. 33",
+      "code": "NO. 33",
+      "name": "JOHORE TENGAH",
+      "state": "JOHORE",
+      "parentCode": "",
+      "parentName": "",
+      "winner": "ALLIANCE - MCA",
+      "group": "ALLIANCE",
+      "winnerCandidate": "TEO CHZE CHONG",
+      "winnerParty": "MCA",
+      "majority": 6032,
+      "turnout": 71.73,
+      "electorate": 11737,
+      "validVotes": 8168,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "TEO CHZE CHONG",
+          "party": "MCA",
+          "votes": 7100,
+          "coalition": "ALLIANCE",
+          "sourcePartyLabel": "MCA"
+        },
+        {
+          "name": "HAJI AWANG BIN HAJI ABDUL MALEK",
+          "party": "NEGARA",
+          "votes": 1068,
+          "sourcePartyLabel": "NEGARA"
+        }
+      ],
+      "year": 1955,
+      "auditFlags": []
+    },
+    {
+      "id": "NO. 34",
+      "code": "NO. 34",
+      "name": "BATU PAHAT",
+      "state": "JOHORE",
+      "parentCode": "",
+      "parentName": "",
+      "winner": "ALLIANCE - MIC",
+      "group": "ALLIANCE",
+      "winnerCandidate": "S. CHELVASINGAM MACINTYRE",
+      "winnerParty": "MIC",
+      "majority": 16251,
+      "turnout": 80.44,
+      "electorate": 27323,
+      "validVotes": 21685,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "S. CHELVASINGAM MACINTYRE",
+          "party": "MIC",
+          "votes": 18968,
+          "coalition": "ALLIANCE",
+          "sourcePartyLabel": "MIC"
+        },
+        {
+          "name": "DATO HAJI SYED ABDUL KADIR BIN MOHAMED",
+          "party": "NEGARA",
+          "votes": 2717,
+          "sourcePartyLabel": "NEGARA"
+        }
+      ],
+      "year": 1955,
+      "auditFlags": []
+    },
+    {
+      "id": "NO. 35",
+      "code": "NO. 35",
+      "name": "MUAR SELATAN",
+      "state": "JOHORE",
+      "parentCode": "",
+      "parentName": "",
+      "winner": "ALLIANCE - MCA",
+      "group": "ALLIANCE",
+      "winnerCandidate": "TAN SUAN KOK",
+      "winnerParty": "MCA",
+      "majority": 19472,
+      "turnout": 81.91,
+      "electorate": 34321,
+      "validVotes": 27688,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "TAN SUAN KOK",
+          "party": "MCA",
+          "votes": 23580,
+          "coalition": "ALLIANCE",
+          "sourcePartyLabel": "MCA"
+        },
+        {
+          "name": "DATO' MAHMUD BIN MD. SHAH",
+          "party": "NEGARA",
+          "votes": 4108,
+          "sourcePartyLabel": "NEGARA"
+        }
+      ],
+      "year": 1955,
+      "auditFlags": []
+    },
+    {
+      "id": "NO. 36",
+      "code": "NO. 36",
+      "name": "MUAR UTARA",
+      "state": "JOHORE",
+      "parentCode": "",
+      "parentName": "",
+      "winner": "ALLIANCE - UMNO",
+      "group": "ALLIANCE",
+      "winnerCandidate": "HAJI HASSAN BIN HAJI YUNOS",
+      "winnerParty": "UMNO",
+      "majority": 16179,
+      "turnout": 82.09,
+      "electorate": 29272,
+      "validVotes": 23425,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "HAJI HASSAN BIN HAJI YUNOS",
+          "party": "UMNO",
+          "votes": 19802,
+          "coalition": "ALLIANCE",
+          "sourcePartyLabel": "UMNO"
+        },
+        {
+          "name": "HAJI MOHAMED NOR BIN A. HAMID",
+          "party": "NEGARA",
+          "votes": 3623,
+          "sourcePartyLabel": "NEGARA"
+        }
+      ],
+      "year": 1955,
+      "auditFlags": []
+    },
+    {
+      "id": "NO. 37",
+      "code": "NO. 37",
+      "name": "SEGAMAT",
+      "state": "JOHORE",
+      "parentCode": "",
+      "parentName": "",
+      "winner": "ALLIANCE - UMNO",
+      "group": "ALLIANCE",
+      "winnerCandidate": "SARDON BIN JUBIR",
+      "winnerParty": "UMNO",
+      "majority": 8625,
+      "turnout": 79.62,
+      "electorate": 17482,
+      "validVotes": 13519,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "SARDON BIN JUBIR",
+          "party": "UMNO",
+          "votes": 11072,
+          "coalition": "ALLIANCE",
+          "sourcePartyLabel": "UMNO"
+        },
+        {
+          "name": "RAZALI BIN ABDUL MANAP",
+          "party": "NEGARA",
+          "votes": 2447,
+          "sourcePartyLabel": "NEGARA"
+        }
+      ],
+      "year": 1955,
+      "auditFlags": []
+    },
+    {
+      "id": "NO. 38",
+      "code": "NO. 38",
+      "name": "ALOR STAR",
+      "state": "KEDAH",
+      "parentCode": "",
+      "parentName": "",
+      "winner": "ALLIANCE - MCA",
+      "group": "ALLIANCE",
+      "winnerCandidate": "LEE THEAN HIN",
+      "winnerParty": "MCA",
+      "majority": 26113,
+      "turnout": 85.54,
+      "electorate": 35261,
+      "validVotes": 29681,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "LEE THEAN HIN",
+          "party": "MCA",
+          "votes": 27897,
+          "coalition": "ALLIANCE",
+          "sourcePartyLabel": "MCA"
+        },
+        {
+          "name": "HAJI SALIM BIN HAJI MOHD. REJAB",
+          "party": "NEGARA",
+          "votes": 1784,
+          "sourcePartyLabel": "NEGARA"
+        }
+      ],
+      "year": 1955,
+      "auditFlags": []
+    },
+    {
+      "id": "NO. 39",
+      "code": "NO. 39",
+      "name": "KOTA STAR",
+      "state": "KEDAH",
+      "parentCode": "",
+      "parentName": "",
+      "winner": "ALLIANCE - UMNO",
+      "group": "ALLIANCE",
+      "winnerCandidate": "TUNKU KASSIM IBNI ALMARHUM SULTAN ABDUL HAMID",
+      "winnerParty": "UMNO",
+      "majority": 25189,
+      "turnout": 88.56,
+      "electorate": 34043,
+      "validVotes": 29525,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "TUNKU KASSIM IBNI ALMARHUM SULTAN ABDUL HAMID",
+          "party": "UMNO",
+          "votes": 27357,
+          "coalition": "ALLIANCE",
+          "sourcePartyLabel": "UMNO"
+        },
+        {
+          "name": "HAJI REJAB BIN HAJI DARUS",
+          "party": "NEGARA",
+          "votes": 2168,
+          "sourcePartyLabel": "NEGARA"
+        }
+      ],
+      "year": 1955,
+      "auditFlags": []
+    },
+    {
+      "id": "NO. 40",
+      "code": "NO. 40",
+      "name": "KEDAH UTARA",
+      "state": "KEDAH",
+      "parentCode": "",
+      "parentName": "",
+      "winner": "ALLIANCE - UMNO",
+      "group": "ALLIANCE",
+      "winnerCandidate": "SYED AHMAD BIN SYED MAHMUD SHAHABUDIN",
+      "winnerParty": "UMNO",
+      "majority": 23966,
+      "turnout": 85.8,
+      "electorate": 33966,
+      "validVotes": 28431,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "SYED AHMAD BIN SYED MAHMUD SHAHABUDIN",
+          "party": "UMNO",
+          "votes": 25544,
+          "coalition": "ALLIANCE",
+          "sourcePartyLabel": "UMNO"
+        },
+        {
+          "name": "HAJI LAIDIN BIN HAJI ABDUL MANAN",
+          "party": "NEGARA",
+          "votes": 1309,
+          "sourcePartyLabel": "NEGARA"
+        },
+        {
+          "name": "HAJI ABDULLAH BIN HAJI ABBAS",
+          "party": "Independent",
+          "votes": 1578,
+          "sourcePartyLabel": "INDEPENDENT"
+        }
+      ],
+      "year": 1955,
+      "auditFlags": []
+    },
+    {
+      "id": "NO. 41",
+      "code": "NO. 41",
+      "name": "KEDAH TENGAH",
+      "state": "KEDAH",
+      "parentCode": "",
+      "parentName": "",
+      "winner": "ALLIANCE - UMNO",
+      "group": "ALLIANCE",
+      "winnerCandidate": "MD. KHIR BIN JOHARI",
+      "winnerParty": "UMNO",
+      "majority": 29646,
+      "turnout": 88.9,
+      "electorate": 37176,
+      "validVotes": 32508,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "MD. KHIR BIN JOHARI",
+          "party": "UMNO",
+          "votes": 31077,
+          "coalition": "ALLIANCE",
+          "sourcePartyLabel": "UMNO"
+        },
+        {
+          "name": "PUTEH BIN NAPA",
+          "party": "NEGARA",
+          "votes": 1431,
+          "sourcePartyLabel": "NEGARA"
+        }
+      ],
+      "year": 1955,
+      "auditFlags": []
+    },
+    {
+      "id": "NO. 42",
+      "code": "NO. 42",
+      "name": "SUNGEI MUDA",
+      "state": "KEDAH",
+      "parentCode": "",
+      "parentName": "",
+      "winner": "ALLIANCE - UMNO",
+      "group": "ALLIANCE",
+      "winnerCandidate": "TUNKU ABDUL RAHMAN",
+      "winnerParty": "UMNO",
+      "majority": 20987,
+      "turnout": 87.23,
+      "electorate": 27426,
+      "validVotes": 23465,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "TUNKU ABDUL RAHMAN",
+          "party": "UMNO",
+          "votes": 22226,
+          "coalition": "ALLIANCE",
+          "sourcePartyLabel": "UMNO"
+        },
+        {
+          "name": "SYED JAN ALJEFFRI",
+          "party": "Independent",
+          "votes": 1239,
+          "sourcePartyLabel": "INDEPENDENT"
+        }
+      ],
+      "year": 1955,
+      "auditFlags": []
+    },
+    {
+      "id": "NO. 43",
+      "code": "NO. 43",
+      "name": "KEDAH SELATAN",
+      "state": "KEDAH",
+      "parentCode": "",
+      "parentName": "",
+      "winner": "ALLIANCE - MCA",
+      "group": "ALLIANCE",
+      "winnerCandidate": "LIM TENG KWANG",
+      "winnerParty": "MCA",
+      "majority": 19487,
+      "turnout": 88.73,
+      "electorate": 25917,
+      "validVotes": 22613,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "LIM TENG KWANG",
+          "party": "MCA",
+          "votes": 21050,
+          "coalition": "ALLIANCE",
+          "sourcePartyLabel": "MCA"
+        },
+        {
+          "name": "M. SALEH BIN HAJI SHAFIE",
+          "party": "PMIP",
+          "votes": 1563,
+          "sourcePartyLabel": "PMIP"
+        }
+      ],
+      "year": 1955,
+      "auditFlags": []
+    },
+    {
+      "id": "NO. 44",
+      "code": "NO. 44",
+      "name": "KELANTAN SELATAN",
+      "state": "KELANTAN",
+      "parentCode": "",
+      "parentName": "",
+      "winner": "ALLIANCE - UMNO",
+      "group": "ALLIANCE",
+      "winnerCandidate": "ABDUL KHALID BIN AWANG OSMAN",
+      "winnerParty": "UMNO",
+      "majority": 14571,
+      "turnout": 86.11,
+      "electorate": 39084,
+      "validVotes": 32521,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "ABDUL KHALID BIN AWANG OSMAN",
+          "party": "UMNO",
+          "votes": 21746,
+          "coalition": "ALLIANCE",
+          "sourcePartyLabel": "UMNO"
+        },
+        {
+          "name": "HAJI MOHAMED NOOR BIN HAJI YUSOFF",
+          "party": "PMIP",
+          "votes": 3600,
+          "sourcePartyLabel": "PMIP"
+        },
+        {
+          "name": "DATO' NIK AHMED KAMIL BIN MAHMOOD",
+          "party": "NEGARA",
+          "votes": 7175,
+          "sourcePartyLabel": "NEGARA"
+        }
+      ],
+      "year": 1955,
+      "auditFlags": []
+    },
+    {
+      "id": "NO. 45",
+      "code": "NO. 45",
+      "name": "KELANTAN TIMOR",
+      "state": "KELANTAN",
+      "parentCode": "",
+      "parentName": "",
+      "winner": "ALLIANCE - UMNO",
+      "group": "ALLIANCE",
+      "winnerCandidate": "NIK HASSAN BIN HAJI YAHYA",
+      "winnerParty": "UMNO",
+      "majority": 26935,
+      "turnout": 84.72,
+      "electorate": 46221,
+      "validVotes": 38148,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "NIK HASSAN BIN HAJI YAHYA",
+          "party": "UMNO",
+          "votes": 30954,
+          "coalition": "ALLIANCE",
+          "sourcePartyLabel": "UMNO"
+        },
+        {
+          "name": "MOHD. ASRI BIN HAJI MUDA",
+          "party": "PMIP",
+          "votes": 2292,
+          "sourcePartyLabel": "PMIP"
+        },
+        {
+          "name": "DATO' NIK AHMED BIN HAJI NIK MAHMOOD",
+          "party": "NEGARA",
+          "votes": 4019,
+          "sourcePartyLabel": "NEGARA"
+        },
+        {
+          "name": "MOHAMED BIN IBRAHIM",
+          "party": "Independent",
+          "votes": 883,
+          "sourcePartyLabel": "INDEPENDENT"
+        }
+      ],
+      "year": 1955,
+      "auditFlags": []
+    },
+    {
+      "id": "NO. 46",
+      "code": "NO. 46",
+      "name": "PASIR MAS",
+      "state": "KELANTAN",
+      "parentCode": "",
+      "parentName": "",
+      "winner": "ALLIANCE - UMNO",
+      "group": "ALLIANCE",
+      "winnerCandidate": "TENGKU AHMAD BIN TENGKU ABDUL GHAFFAR",
+      "winnerParty": "UMNO",
+      "majority": 13456,
+      "turnout": 84.67,
+      "electorate": 34779,
+      "validVotes": 28470,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "TENGKU AHMAD BIN TENGKU ABDUL GHAFFAR",
+          "party": "UMNO",
+          "votes": 20963,
+          "coalition": "ALLIANCE",
+          "sourcePartyLabel": "UMNO"
+        },
+        {
+          "name": "HAJI MOKHTAR BIN HAJI AHMED",
+          "party": "PMIP",
+          "votes": 7507,
+          "sourcePartyLabel": "PMIP"
+        }
+      ],
+      "year": 1955,
+      "auditFlags": []
+    },
+    {
+      "id": "NO. 47",
+      "code": "NO. 47",
+      "name": "KELANTAN UTARA",
+      "state": "KELANTAN",
+      "parentCode": "",
+      "parentName": "",
+      "winner": "ALLIANCE - UMNO",
+      "group": "ALLIANCE",
+      "winnerCandidate": "TENGKU INDRA PETRA BIN  SULTAN IBRAHIM",
+      "winnerParty": "UMNO",
+      "majority": 22133,
+      "turnout": 84.83,
+      "electorate": 42510,
+      "validVotes": 34723,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "TENGKU INDRA PETRA BIN  SULTAN IBRAHIM",
+          "party": "UMNO",
+          "votes": 28428,
+          "coalition": "ALLIANCE",
+          "sourcePartyLabel": "UMNO"
+        },
+        {
+          "name": "DATO' NIK HUSSEIN BIN NIK ZAINAL",
+          "party": "NEGARA",
+          "votes": 6295,
+          "sourcePartyLabel": "NEGARA"
+        }
+      ],
+      "year": 1955,
+      "auditFlags": []
+    },
+    {
+      "id": "NO. 48",
+      "code": "NO. 48",
+      "name": "KELANTAN TENGAH",
+      "state": "KELANTAN",
+      "parentCode": "",
+      "parentName": "",
+      "winner": "ALLIANCE - UMNO",
+      "group": "ALLIANCE",
+      "winnerCandidate": "ABDUL HAMID BIN MAHMUD",
+      "winnerParty": "UMNO",
+      "majority": 25452,
+      "turnout": 79.42,
+      "electorate": 43149,
+      "validVotes": 33267,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "ABDUL HAMID BIN MAHMUD",
+          "party": "UMNO",
+          "votes": 28422,
+          "coalition": "ALLIANCE",
+          "sourcePartyLabel": "UMNO"
+        },
+        {
+          "name": "TENGKU ANNUAR ZAINAL BIN TENGKU ZAINAL ABIDIN",
+          "party": "NEGARA",
+          "votes": 2970,
+          "sourcePartyLabel": "NEGARA"
+        },
+        {
+          "name": "DATO NIK MOHAMED BIN ABDUL RAHMAN",
+          "party": "Independent",
+          "votes": 1154,
+          "sourcePartyLabel": "INDEPENDENT"
+        },
+        {
+          "name": "IDRIS BIN HAJI MOHAMED",
+          "party": "Independent",
+          "votes": 721,
+          "sourcePartyLabel": "INDEPENDENT"
+        }
+      ],
+      "year": 1955,
+      "auditFlags": []
+    },
+    {
+      "id": "NO. 49",
+      "code": "NO. 49",
+      "name": "TRENGGANU UTARA",
+      "state": "TRENGGANU",
+      "parentCode": "",
+      "parentName": "",
+      "winner": "ALLIANCE - UMNO",
+      "group": "ALLIANCE",
+      "winnerCandidate": "IBRAHIM FIKRI BIN MOHAMED",
+      "winnerParty": "UMNO",
+      "majority": 19175,
+      "turnout": 80.56,
+      "electorate": 32482,
+      "validVotes": 24907,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "IBRAHIM FIKRI BIN MOHAMED",
+          "party": "UMNO",
+          "votes": 22041,
+          "coalition": "ALLIANCE",
+          "sourcePartyLabel": "UMNO"
+        },
+        {
+          "name": "MOHD. SALLEH BIN AHMAD",
+          "party": "NEGARA",
+          "votes": 2866,
+          "sourcePartyLabel": "NEGARA"
+        }
+      ],
+      "year": 1955,
+      "auditFlags": []
+    },
+    {
+      "id": "NO. 50",
+      "code": "NO. 50",
+      "name": "TRENGGANU TENGAH",
+      "state": "TRENGGANU",
+      "parentCode": "",
+      "parentName": "",
+      "winner": "ALLIANCE - UMNO",
+      "group": "ALLIANCE",
+      "winnerCandidate": "ENGKU MUHSEIN BIN ABDUL KADIR",
+      "winnerParty": "UMNO",
+      "majority": 14292,
+      "turnout": 73.7,
+      "electorate": 33719,
+      "validVotes": 23784,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "ENGKU MUHSEIN BIN ABDUL KADIR",
+          "party": "UMNO",
+          "votes": 19038,
+          "coalition": "ALLIANCE",
+          "sourcePartyLabel": "UMNO"
+        },
+        {
+          "name": "SULAIMAN BIN ALI",
+          "party": "NEGARA",
+          "votes": 4746,
+          "sourcePartyLabel": "NEGARA"
+        }
+      ],
+      "year": 1955,
+      "auditFlags": []
+    },
+    {
+      "id": "NO. 51",
+      "code": "NO. 51",
+      "name": "TRENGGANU SELATAN",
+      "state": "TRENGGANU",
+      "parentCode": "",
+      "parentName": "",
+      "winner": "ALLIANCE - UMNO",
+      "group": "ALLIANCE",
+      "winnerCandidate": "WAN YAHYA BIN HAJI WAN MOHD.",
+      "winnerParty": "UMNO",
+      "majority": 13717,
+      "turnout": 82.51,
+      "electorate": 23831,
+      "validVotes": 18973,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "WAN YAHYA BIN HAJI WAN MOHD.",
+          "party": "UMNO",
+          "votes": 16345,
+          "coalition": "ALLIANCE",
+          "sourcePartyLabel": "UMNO"
+        },
+        {
+          "name": "IBRAHIM BIN MATNOH",
+          "party": "NEGARA",
+          "votes": 2628,
+          "sourcePartyLabel": "NEGARA"
+        }
+      ],
+      "year": 1955,
+      "auditFlags": []
+    },
+    {
+      "id": "NO. 52",
+      "code": "NO. 52",
+      "name": "PERLIS",
+      "state": "PERLIS",
+      "parentCode": "",
+      "parentName": "",
+      "winner": "ALLIANCE - UMNO",
+      "group": "ALLIANCE",
+      "winnerCandidate": "SHEIKH AHMAD BIN MOHD. HASHIM",
+      "winnerParty": "UMNO",
+      "majority": 8955,
+      "turnout": 87.84,
+      "electorate": 30936,
+      "validVotes": 26583,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "SHEIKH AHMAD BIN MOHD. HASHIM",
+          "party": "UMNO",
+          "votes": 17769,
+          "coalition": "ALLIANCE",
+          "sourcePartyLabel": "UMNO"
+        },
+        {
+          "name": "MATT BIN HAJI KASSIM",
+          "party": "Independent",
+          "votes": 8814,
+          "sourcePartyLabel": "INDEPENDENT"
+        }
+      ],
+      "year": 1955,
+      "auditFlags": []
+    }
+  ]
+}

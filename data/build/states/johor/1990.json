@@ -1,0 +1,1241 @@
+{
+  "schemaVersion": 1,
+  "level": "state",
+  "state": "Johor",
+  "year": 1990,
+  "source": "Tindak Malaysia — HISTORICAL-ELECTION-RESULTS",
+  "sourceFile": "source/1990.csv",
+  "sourceUrl": null,
+  "rows": [
+    {
+      "id": "N. 1",
+      "code": "N. 1",
+      "name": "SEPINANG",
+      "state": "JOHOR",
+      "parentCode": "P. 115",
+      "parentName": "SEGAMAT",
+      "winner": "BN - UMNO",
+      "group": "BN",
+      "winnerCandidate": "OTHMAN BIN JAIS",
+      "winnerParty": "UMNO",
+      "majority": 5384,
+      "turnout": 75.09,
+      "electorate": 26972,
+      "validVotes": 19428,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "OTHMAN BIN JAIS",
+          "party": "UMNO",
+          "votes": 12406,
+          "coalition": "BN",
+          "sourcePartyLabel": "UMNO"
+        },
+        {
+          "name": "HJ. ZULKERNAIN BIN MOHD HUSSIN",
+          "party": "S46",
+          "votes": 7022,
+          "sourcePartyLabel": "S46"
+        }
+      ],
+      "year": 1990,
+      "auditFlags": []
+    },
+    {
+      "id": "N. 2",
+      "code": "N. 2",
+      "name": "JEMENTAH",
+      "state": "JOHOR",
+      "parentCode": "P. 115",
+      "parentName": "SEGAMAT",
+      "winner": "GR - DAP",
+      "group": "GR",
+      "winnerCandidate": "WONG PENG SHENG",
+      "winnerParty": "DAP",
+      "majority": 402,
+      "turnout": 72.58,
+      "electorate": 25656,
+      "validVotes": 18102,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "GAN LIAN KENG",
+          "party": "MCA",
+          "votes": 8850,
+          "coalition": "BN",
+          "sourcePartyLabel": "MCA"
+        },
+        {
+          "name": "WONG PENG SHENG",
+          "party": "DAP",
+          "votes": 9252,
+          "sourcePartyLabel": "DAP"
+        }
+      ],
+      "year": 1990,
+      "auditFlags": []
+    },
+    {
+      "id": "N. 3",
+      "code": "N. 3",
+      "name": "TANGKAK",
+      "state": "JOHOR",
+      "parentCode": "P. 116",
+      "parentName": "LEDANG",
+      "winner": "BN - MCA",
+      "group": "BN",
+      "winnerCandidate": "YAP CHIK DONG",
+      "winnerParty": "MCA",
+      "majority": 3834,
+      "turnout": 73.38,
+      "electorate": 24561,
+      "validVotes": 17132,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "YAP CHIK DONG",
+          "party": "MCA",
+          "votes": 10483,
+          "coalition": "BN",
+          "sourcePartyLabel": "MCA"
+        },
+        {
+          "name": "TAN TECK JOON",
+          "party": "DAP",
+          "votes": 6649,
+          "sourcePartyLabel": "DAP"
+        }
+      ],
+      "year": 1990,
+      "auditFlags": []
+    },
+    {
+      "id": "N. 4",
+      "code": "N. 4",
+      "name": "SEROM",
+      "state": "JOHOR",
+      "parentCode": "P. 116",
+      "parentName": "LEDANG",
+      "winner": "BN - UMNO",
+      "group": "BN",
+      "winnerCandidate": "HASHIM BIN ISMAIL",
+      "winnerParty": "UMNO",
+      "majority": 3815,
+      "turnout": 73.11,
+      "electorate": 26813,
+      "validVotes": 18563,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "HASHIM BIN ISMAIL",
+          "party": "UMNO",
+          "votes": 11189,
+          "coalition": "BN",
+          "sourcePartyLabel": "UMNO"
+        },
+        {
+          "name": "HAJI MOHAMED NOR BIN MOHD RASIF",
+          "party": "S46",
+          "votes": 7374,
+          "sourcePartyLabel": "S46"
+        }
+      ],
+      "year": 1990,
+      "auditFlags": []
+    },
+    {
+      "id": "N. 5",
+      "code": "N. 5",
+      "name": "BUKIT SERAMPANG",
+      "state": "JOHOR",
+      "parentCode": "P. 117",
+      "parentName": "PAGOH",
+      "winner": "BN - UMNO",
+      "group": "BN",
+      "winnerCandidate": "TAN SRI HJ MUHYIDDIN B HJ MOHD YASSIN",
+      "winnerParty": "UMNO",
+      "majority": 7020,
+      "turnout": 76.35,
+      "electorate": 15609,
+      "validVotes": 11500,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "TAN SRI HJ MUHYIDDIN B HJ MOHD YASSIN",
+          "party": "UMNO",
+          "votes": 9260,
+          "coalition": "BN",
+          "sourcePartyLabel": "UMNO"
+        },
+        {
+          "name": "HAJI OMAR LAMBAK",
+          "party": "S46",
+          "votes": 2240,
+          "sourcePartyLabel": "S46"
+        }
+      ],
+      "year": 1990,
+      "auditFlags": []
+    },
+    {
+      "id": "N. 6",
+      "code": "N. 6",
+      "name": "JORAK",
+      "state": "JOHOR",
+      "parentCode": "P. 117",
+      "parentName": "PAGOH",
+      "winner": "BN - UMNO",
+      "group": "BN",
+      "winnerCandidate": "SABARIAH BT AHMAD",
+      "winnerParty": "UMNO",
+      "majority": 3647,
+      "turnout": 73.41,
+      "electorate": 19427,
+      "validVotes": 13499,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "SABARIAH BT AHMAD",
+          "party": "UMNO",
+          "votes": 8573,
+          "coalition": "BN",
+          "sourcePartyLabel": "UMNO"
+        },
+        {
+          "name": "ABDULLAH HAJI JAWATI",
+          "party": "S46",
+          "votes": 4926,
+          "sourcePartyLabel": "S46"
+        }
+      ],
+      "year": 1990,
+      "auditFlags": []
+    },
+    {
+      "id": "N. 7",
+      "code": "N. 7",
+      "name": "TENANG",
+      "state": "JOHOR",
+      "parentCode": "P. 118",
+      "parentName": "LABIS",
+      "winner": "BN - UMNO",
+      "group": "BN",
+      "winnerCandidate": "BAHARI BIN HARON",
+      "winnerParty": "UMNO",
+      "majority": 4854,
+      "turnout": 78.6,
+      "electorate": 20240,
+      "validVotes": 15102,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "BAHARI BIN HARON",
+          "party": "UMNO",
+          "votes": 9978,
+          "coalition": "BN",
+          "sourcePartyLabel": "UMNO"
+        },
+        {
+          "name": "DATIN HAJAH ASIAH RIMAN",
+          "party": "S46",
+          "votes": 5124,
+          "sourcePartyLabel": "S46"
+        }
+      ],
+      "year": 1990,
+      "auditFlags": []
+    },
+    {
+      "id": "N. 8",
+      "code": "N. 8",
+      "name": "BEKOK",
+      "state": "JOHOR",
+      "parentCode": "P. 118",
+      "parentName": "LABIS",
+      "winner": "GR - DAP",
+      "group": "GR",
+      "winnerCandidate": "PANG HOK LIONG",
+      "winnerParty": "DAP",
+      "majority": 290,
+      "turnout": 70.47,
+      "electorate": 22012,
+      "validVotes": 14986,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "LIM SI CHENG",
+          "party": "MCA",
+          "votes": 7348,
+          "coalition": "BN",
+          "sourcePartyLabel": "MCA"
+        },
+        {
+          "name": "PANG HOK LIONG",
+          "party": "DAP",
+          "votes": 7638,
+          "sourcePartyLabel": "DAP"
+        }
+      ],
+      "year": 1990,
+      "auditFlags": []
+    },
+    {
+      "id": "N. 9",
+      "code": "N. 9",
+      "name": "ENDAU",
+      "state": "JOHOR",
+      "parentCode": "P. 119",
+      "parentName": "MERSING",
+      "winner": "BN - UMNO",
+      "group": "BN",
+      "winnerCandidate": "ISHAK AWANG",
+      "winnerParty": "UMNO",
+      "majority": 2774,
+      "turnout": 68.29,
+      "electorate": 15158,
+      "validVotes": 9864,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "ISHAK AWANG",
+          "party": "UMNO",
+          "votes": 6193,
+          "coalition": "BN",
+          "sourcePartyLabel": "UMNO"
+        },
+        {
+          "name": "DR. SHEIKH IBRAHIM B. SALLEH",
+          "party": "PAS",
+          "votes": 3419,
+          "sourcePartyLabel": "PAS"
+        },
+        {
+          "name": "HAJI HASHIM BIN BIDIN",
+          "party": "Independent",
+          "votes": 252,
+          "sourcePartyLabel": "INDEPENDENT"
+        }
+      ],
+      "year": 1990,
+      "auditFlags": []
+    },
+    {
+      "id": "N. 10",
+      "code": "N. 10",
+      "name": "TENGGAROH",
+      "state": "JOHOR",
+      "parentCode": "P. 119",
+      "parentName": "MERSING",
+      "winner": "BN - MIC",
+      "group": "BN",
+      "winnerCandidate": "A. SINGGATORE",
+      "winnerParty": "MIC",
+      "majority": 3265,
+      "turnout": 76.1,
+      "electorate": 19359,
+      "validVotes": 13961,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "A. SINGGATORE",
+          "party": "MIC",
+          "votes": 8613,
+          "coalition": "BN",
+          "sourcePartyLabel": "MIC"
+        },
+        {
+          "name": "LIM SER HOR",
+          "party": "DAP",
+          "votes": 5348,
+          "sourcePartyLabel": "DAP"
+        }
+      ],
+      "year": 1990,
+      "auditFlags": []
+    },
+    {
+      "id": "N. 11",
+      "code": "N. 11",
+      "name": "PALOH",
+      "state": "JOHOR",
+      "parentCode": "P. 120",
+      "parentName": "KLUANG",
+      "winner": "BN - MCA",
+      "group": "BN",
+      "winnerCandidate": "HOO SEONG CHANG",
+      "winnerParty": "MCA",
+      "majority": 3384,
+      "turnout": 74.96,
+      "electorate": 38602,
+      "validVotes": 27588,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "HOO SEONG CHANG",
+          "party": "MCA",
+          "votes": 15486,
+          "coalition": "BN",
+          "sourcePartyLabel": "MCA"
+        },
+        {
+          "name": "LIM KWI SIAM",
+          "party": "DAP",
+          "votes": 12102,
+          "sourcePartyLabel": "DAP"
+        }
+      ],
+      "year": 1990,
+      "auditFlags": []
+    },
+    {
+      "id": "N. 12",
+      "code": "N. 12",
+      "name": "GUNUNG LAMBAK",
+      "state": "JOHOR",
+      "parentCode": "P. 120",
+      "parentName": "KLUANG",
+      "winner": "BN - MCA",
+      "group": "BN",
+      "winnerCandidate": "NG KIM LAI",
+      "winnerParty": "MCA",
+      "majority": 2376,
+      "turnout": 77.7,
+      "electorate": 35562,
+      "validVotes": 26834,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "NG KIM LAI",
+          "party": "MCA",
+          "votes": 14605,
+          "coalition": "BN",
+          "sourcePartyLabel": "MCA"
+        },
+        {
+          "name": "KHOO CHING ONG",
+          "party": "DAP",
+          "votes": 12229,
+          "sourcePartyLabel": "DAP"
+        }
+      ],
+      "year": 1990,
+      "auditFlags": []
+    },
+    {
+      "id": "N. 13",
+      "code": "N. 13",
+      "name": "SRI MEDAN",
+      "state": "JOHOR",
+      "parentCode": "P. 121",
+      "parentName": "PARIT SULONG",
+      "winner": "BN - UMNO",
+      "group": "BN",
+      "winnerCandidate": "DATIN HAJAH ATKAH BT ABDULLAH",
+      "winnerParty": "UMNO",
+      "majority": 3514,
+      "turnout": 75.44,
+      "electorate": 26223,
+      "validVotes": 18480,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "DATIN HAJAH ATKAH BT ABDULLAH",
+          "party": "UMNO",
+          "votes": 10997,
+          "coalition": "BN",
+          "sourcePartyLabel": "UMNO"
+        },
+        {
+          "name": "HAJI KUSNI B SIMOH",
+          "party": "S46",
+          "votes": 7483,
+          "sourcePartyLabel": "S46"
+        }
+      ],
+      "year": 1990,
+      "auditFlags": []
+    },
+    {
+      "id": "N. 14",
+      "code": "N. 14",
+      "name": "SEMERAH",
+      "state": "JOHOR",
+      "parentCode": "P. 121",
+      "parentName": "PARIT SULONG",
+      "winner": "BN - MCA",
+      "group": "BN",
+      "winnerCandidate": "TAN TECK POH",
+      "winnerParty": "MCA",
+      "majority": 1041,
+      "turnout": 74.44,
+      "electorate": 30548,
+      "validVotes": 21713,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "TAN TECK POH",
+          "party": "MCA",
+          "votes": 11377,
+          "coalition": "BN",
+          "sourcePartyLabel": "MCA"
+        },
+        {
+          "name": "HAJI OTHMAN BIN HAJI TAHIR",
+          "party": "S46",
+          "votes": 10336,
+          "sourcePartyLabel": "S46"
+        }
+      ],
+      "year": 1990,
+      "auditFlags": []
+    },
+    {
+      "id": "N. 15",
+      "code": "N. 15",
+      "name": "BUKIT NANING",
+      "state": "JOHOR",
+      "parentCode": "P. 122",
+      "parentName": "BAKRI",
+      "winner": "BN - UMNO",
+      "group": "BN",
+      "winnerCandidate": "HAJI MASIRAN BIN HJ. ELIAS",
+      "winnerParty": "UMNO",
+      "majority": 3587,
+      "turnout": 77.52,
+      "electorate": 26203,
+      "validVotes": 19387,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "HAJI MASIRAN BIN HJ. ELIAS",
+          "party": "UMNO",
+          "votes": 11487,
+          "coalition": "BN",
+          "sourcePartyLabel": "UMNO"
+        },
+        {
+          "name": "MAZLAN BIN ABU",
+          "party": "S46",
+          "votes": 7900,
+          "sourcePartyLabel": "S46"
+        }
+      ],
+      "year": 1990,
+      "auditFlags": []
+    },
+    {
+      "id": "N. 16",
+      "code": "N. 16",
+      "name": "MAHARANI",
+      "state": "JOHOR",
+      "parentCode": "P. 122",
+      "parentName": "BAKRI",
+      "winner": "GR - DAP",
+      "group": "GR",
+      "winnerCandidate": "JOHN LIM WAN SHOW",
+      "winnerParty": "DAP",
+      "majority": 2462,
+      "turnout": 72.3,
+      "electorate": 21240,
+      "validVotes": 14990,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "NG KOK HWA",
+          "party": "MCA",
+          "votes": 6264,
+          "coalition": "BN",
+          "sourcePartyLabel": "MCA"
+        },
+        {
+          "name": "JOHN LIM WAN SHOW",
+          "party": "DAP",
+          "votes": 8726,
+          "sourcePartyLabel": "DAP"
+        }
+      ],
+      "year": 1990,
+      "auditFlags": []
+    },
+    {
+      "id": "N. 17",
+      "code": "N. 17",
+      "name": "PARIT BAKAR",
+      "state": "JOHOR",
+      "parentCode": "P. 123",
+      "parentName": "MUAR",
+      "winner": "S46",
+      "group": "S46",
+      "winnerCandidate": "HJ. ABD. KAHAR BIN AHMAD",
+      "winnerParty": "S46",
+      "majority": 295,
+      "turnout": 69.26,
+      "electorate": 19380,
+      "validVotes": 12893,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "ZAKARIA BIN MAHADI",
+          "party": "UMNO",
+          "votes": 6299,
+          "coalition": "BN",
+          "sourcePartyLabel": "UMNO"
+        },
+        {
+          "name": "HJ. ABD. KAHAR BIN AHMAD",
+          "party": "S46",
+          "votes": 6594,
+          "sourcePartyLabel": "S46"
+        }
+      ],
+      "year": 1990,
+      "auditFlags": []
+    },
+    {
+      "id": "N. 18",
+      "code": "N. 18",
+      "name": "PARIT JAWA",
+      "state": "JOHOR",
+      "parentCode": "P. 123",
+      "parentName": "MUAR",
+      "winner": "BN - UMNO",
+      "group": "BN",
+      "winnerCandidate": "HAJI MUNTAHA BIN HAJI KAILAN",
+      "winnerParty": "UMNO",
+      "majority": 1907,
+      "turnout": 74.27,
+      "electorate": 16690,
+      "validVotes": 11681,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "HAJI MUNTAHA BIN HAJI KAILAN",
+          "party": "UMNO",
+          "votes": 6794,
+          "coalition": "BN",
+          "sourcePartyLabel": "UMNO"
+        },
+        {
+          "name": "HAJI SURADI BIN SARIMON",
+          "party": "S46",
+          "votes": 4887,
+          "sourcePartyLabel": "S46"
+        }
+      ],
+      "year": 1990,
+      "auditFlags": []
+    },
+    {
+      "id": "N. 19",
+      "code": "N. 19",
+      "name": "PARIT YAANI",
+      "state": "JOHOR",
+      "parentCode": "P. 124",
+      "parentName": "SRI GADING",
+      "winner": "BN - UMNO",
+      "group": "BN",
+      "winnerCandidate": "MOHAMAD HAJI AZIZ",
+      "winnerParty": "UMNO",
+      "majority": 6320,
+      "turnout": 74.54,
+      "electorate": 20042,
+      "validVotes": 14168,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "MOHAMAD HAJI AZIZ",
+          "party": "UMNO",
+          "votes": 10244,
+          "coalition": "BN",
+          "sourcePartyLabel": "UMNO"
+        },
+        {
+          "name": "MOHD SAIDI BIN TAUL",
+          "party": "S46",
+          "votes": 3924,
+          "sourcePartyLabel": "S46"
+        }
+      ],
+      "year": 1990,
+      "auditFlags": []
+    },
+    {
+      "id": "N. 20",
+      "code": "N. 20",
+      "name": "PARIT RAJA",
+      "state": "JOHOR",
+      "parentCode": "P. 124",
+      "parentName": "SRI GADING",
+      "winner": "BN - UMNO",
+      "group": "BN",
+      "winnerCandidate": "ZAHAR BACHIK",
+      "winnerParty": "UMNO",
+      "majority": 6948,
+      "turnout": 76.43,
+      "electorate": 20965,
+      "validVotes": 15156,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "ZAHAR BACHIK",
+          "party": "UMNO",
+          "votes": 11052,
+          "coalition": "BN",
+          "sourcePartyLabel": "UMNO"
+        },
+        {
+          "name": "HAJI JAMALUDIN BIN KELING",
+          "party": "S46",
+          "votes": 4104,
+          "sourcePartyLabel": "S46"
+        }
+      ],
+      "year": 1990,
+      "auditFlags": []
+    },
+    {
+      "id": "N. 21",
+      "code": "N. 21",
+      "name": "PENGGARAM",
+      "state": "JOHOR",
+      "parentCode": "P. 125",
+      "parentName": "BATU PAHAT",
+      "winner": "BN - MCA",
+      "group": "BN",
+      "winnerCandidate": "DR CHUA SOI LEK",
+      "winnerParty": "MCA",
+      "majority": 4108,
+      "turnout": 74.82,
+      "electorate": 37072,
+      "validVotes": 26214,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "DR CHUA SOI LEK",
+          "party": "MCA",
+          "votes": 15161,
+          "coalition": "BN",
+          "sourcePartyLabel": "MCA"
+        },
+        {
+          "name": "LIM HWAH BENG",
+          "party": "DAP",
+          "votes": 11053,
+          "sourcePartyLabel": "DAP"
+        }
+      ],
+      "year": 1990,
+      "auditFlags": []
+    },
+    {
+      "id": "N. 22",
+      "code": "N. 22",
+      "name": "RENGIT",
+      "state": "JOHOR",
+      "parentCode": "P. 125",
+      "parentName": "BATU PAHAT",
+      "winner": "BN - UMNO",
+      "group": "BN",
+      "winnerCandidate": "HJ. ZAINAL ABIDIN BIN MOHD ZIN",
+      "winnerParty": "UMNO",
+      "majority": 5652,
+      "turnout": 72.04,
+      "electorate": 22764,
+      "validVotes": 15418,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "HJ. ZAINAL ABIDIN BIN MOHD ZIN",
+          "party": "UMNO",
+          "votes": 10535,
+          "coalition": "BN",
+          "sourcePartyLabel": "UMNO"
+        },
+        {
+          "name": "UNGKU HAJI MOHD NOR",
+          "party": "PAS",
+          "votes": 4883,
+          "sourcePartyLabel": "PAS"
+        }
+      ],
+      "year": 1990,
+      "auditFlags": []
+    },
+    {
+      "id": "N. 23",
+      "code": "N. 23",
+      "name": "SIMPANG RENGGAM",
+      "state": "JOHOR",
+      "parentCode": "P. 126",
+      "parentName": "SUNGAI BENUT",
+      "winner": "BN - MCA",
+      "group": "BN",
+      "winnerCandidate": "DATO' LOW BOON HONG",
+      "winnerParty": "MCA",
+      "majority": 7380,
+      "turnout": 72.89,
+      "electorate": 29076,
+      "validVotes": 19656,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "DATO' LOW BOON HONG",
+          "party": "MCA",
+          "votes": 13518,
+          "coalition": "BN",
+          "sourcePartyLabel": "MCA"
+        },
+        {
+          "name": "ARIAKRISHNAN A/L MUTHU",
+          "party": "AMIPF",
+          "votes": 6138,
+          "sourcePartyLabel": "AMIPF"
+        }
+      ],
+      "year": 1990,
+      "auditFlags": []
+    },
+    {
+      "id": "N. 24",
+      "code": "N. 24",
+      "name": "BENUT",
+      "state": "JOHOR",
+      "parentCode": "P. 126",
+      "parentName": "SUNGAI BENUT",
+      "winner": "BN - UMNO",
+      "group": "BN",
+      "winnerCandidate": "HAJAH KHATIJAH MOHD SOM",
+      "winnerParty": "UMNO",
+      "majority": 4851,
+      "turnout": 71.84,
+      "electorate": 21133,
+      "validVotes": 14027,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "HAJAH KHATIJAH MOHD SOM",
+          "party": "UMNO",
+          "votes": 9439,
+          "coalition": "BN",
+          "sourcePartyLabel": "UMNO"
+        },
+        {
+          "name": "HAJI AMBOK MASEK HJ ABD LATIF",
+          "party": "PAS",
+          "votes": 4588,
+          "sourcePartyLabel": "PAS"
+        }
+      ],
+      "year": 1990,
+      "auditFlags": []
+    },
+    {
+      "id": "N. 25",
+      "code": "N. 25",
+      "name": "KULAI",
+      "state": "JOHOR",
+      "parentCode": "P. 127",
+      "parentName": "SENAI",
+      "winner": "BN - GERAKAN",
+      "group": "BN",
+      "winnerCandidate": "KHOO CHEE WAT",
+      "winnerParty": "GERAKAN",
+      "majority": 1691,
+      "turnout": 74.54,
+      "electorate": 37367,
+      "validVotes": 27043,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "KHOO CHEE WAT",
+          "party": "GERAKAN",
+          "votes": 14367,
+          "coalition": "BN",
+          "sourcePartyLabel": "GERAKAN"
+        },
+        {
+          "name": "SONG SING KWEE",
+          "party": "DAP",
+          "votes": 12676,
+          "sourcePartyLabel": "DAP"
+        }
+      ],
+      "year": 1990,
+      "auditFlags": []
+    },
+    {
+      "id": "N. 26",
+      "code": "N. 26",
+      "name": "BANDAR TENGGARA",
+      "state": "JOHOR",
+      "parentCode": "P. 127",
+      "parentName": "SENAI",
+      "winner": "BN - UMNO",
+      "group": "BN",
+      "winnerCandidate": "HAJI ADAM BIN ABDUL HAMID",
+      "winnerParty": "UMNO",
+      "majority": 8145,
+      "turnout": 80.03,
+      "electorate": 28336,
+      "validVotes": 21635,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "HAJI ADAM BIN ABDUL HAMID",
+          "party": "UMNO",
+          "votes": 14890,
+          "coalition": "BN",
+          "sourcePartyLabel": "UMNO"
+        },
+        {
+          "name": "OTHMAN HAJI ISMAIL",
+          "party": "S46",
+          "votes": 6745,
+          "sourcePartyLabel": "S46"
+        }
+      ],
+      "year": 1990,
+      "auditFlags": []
+    },
+    {
+      "id": "N. 27",
+      "code": "N. 27",
+      "name": "SEDILI",
+      "state": "JOHOR",
+      "parentCode": "P. 128",
+      "parentName": "KOTA TINGGI",
+      "winner": "BN - UMNO",
+      "group": "BN",
+      "winnerCandidate": "MOHAMADON BIN ABU BAKAR",
+      "winnerParty": "UMNO",
+      "majority": 8224,
+      "turnout": 77.29,
+      "electorate": 27895,
+      "validVotes": 20232,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "MOHAMADON BIN ABU BAKAR",
+          "party": "UMNO",
+          "votes": 14228,
+          "coalition": "BN",
+          "sourcePartyLabel": "UMNO"
+        },
+        {
+          "name": "SYED ABU BAKAR HOOD",
+          "party": "S46",
+          "votes": 6004,
+          "sourcePartyLabel": "S46"
+        }
+      ],
+      "year": 1990,
+      "auditFlags": []
+    },
+    {
+      "id": "N. 28",
+      "code": "N. 28",
+      "name": "PENGERANG",
+      "state": "JOHOR",
+      "parentCode": "P. 128",
+      "parentName": "KOTA TINGGI",
+      "winner": "BN - UMNO",
+      "group": "BN",
+      "winnerCandidate": "HASMONI SALIM",
+      "winnerParty": "UMNO",
+      "majority": 16378,
+      "turnout": 82.11,
+      "electorate": 32635,
+      "validVotes": 25748,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "HASMONI SALIM",
+          "party": "UMNO",
+          "votes": 21063,
+          "coalition": "BN",
+          "sourcePartyLabel": "UMNO"
+        },
+        {
+          "name": "CIKGU ESA HAJI IBRAHIM",
+          "party": "S46",
+          "votes": 4685,
+          "sourcePartyLabel": "S46"
+        }
+      ],
+      "year": 1990,
+      "auditFlags": []
+    },
+    {
+      "id": "N. 29",
+      "code": "N. 29",
+      "name": "TIRAM",
+      "state": "JOHOR",
+      "parentCode": "P. 129",
+      "parentName": "TEBRAU",
+      "winner": "BN - UMNO",
+      "group": "BN",
+      "winnerCandidate": "HAJI ALI HASSAN",
+      "winnerParty": "UMNO",
+      "majority": 8685,
+      "turnout": 72.73,
+      "electorate": 33957,
+      "validVotes": 23289,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "HAJI ALI HASSAN",
+          "party": "UMNO",
+          "votes": 15987,
+          "coalition": "BN",
+          "sourcePartyLabel": "UMNO"
+        },
+        {
+          "name": "MOHD SHAFBLY B YAHYA",
+          "party": "S46",
+          "votes": 7302,
+          "sourcePartyLabel": "S46"
+        }
+      ],
+      "year": 1990,
+      "auditFlags": []
+    },
+    {
+      "id": "N. 30",
+      "code": "N. 30",
+      "name": "PASIR GUDANG",
+      "state": "JOHOR",
+      "parentCode": "P. 129",
+      "parentName": "TEBRAU",
+      "winner": "BN - MIC",
+      "group": "BN",
+      "winnerCandidate": "K. S. BALAKRISHNAN",
+      "winnerParty": "MIC",
+      "majority": 6784,
+      "turnout": 72.04,
+      "electorate": 45679,
+      "validVotes": 30676,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "K. S. BALAKRISHNAN",
+          "party": "MIC",
+          "votes": 18730,
+          "coalition": "BN",
+          "sourcePartyLabel": "MIC"
+        },
+        {
+          "name": "G. S. NIJAR",
+          "party": "PRM",
+          "votes": 11946,
+          "sourcePartyLabel": "PRM"
+        }
+      ],
+      "year": 1990,
+      "auditFlags": []
+    },
+    {
+      "id": "N. 31",
+      "code": "N. 31",
+      "name": "TANJONG PUTERI",
+      "state": "JOHOR",
+      "parentCode": "P. 130",
+      "parentName": "JOHOR BAHRU",
+      "winner": "BN - UMNO",
+      "group": "BN",
+      "winnerCandidate": "MOHAMAD BIN KASBI",
+      "winnerParty": "UMNO",
+      "majority": 3921,
+      "turnout": 70.35,
+      "electorate": 37798,
+      "validVotes": 25495,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "MOHAMAD BIN KASBI",
+          "party": "UMNO",
+          "votes": 14708,
+          "coalition": "BN",
+          "sourcePartyLabel": "UMNO"
+        },
+        {
+          "name": "RAZAK AHMAD",
+          "party": "PRM",
+          "votes": 10787,
+          "sourcePartyLabel": "PRM"
+        }
+      ],
+      "year": 1990,
+      "auditFlags": []
+    },
+    {
+      "id": "N. 32",
+      "code": "N. 32",
+      "name": "GERTAK MERAH",
+      "state": "JOHOR",
+      "parentCode": "P. 130",
+      "parentName": "JOHOR BAHRU",
+      "winner": "BN - MCA",
+      "group": "BN",
+      "winnerCandidate": "FREDDIE LONG HOO HIN",
+      "winnerParty": "MCA",
+      "majority": 3166,
+      "turnout": 64.13,
+      "electorate": 27135,
+      "validVotes": 16904,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "FREDDIE LONG HOO HIN",
+          "party": "MCA",
+          "votes": 10035,
+          "coalition": "BN",
+          "sourcePartyLabel": "MCA"
+        },
+        {
+          "name": "ZAHRAH YUSOF",
+          "party": "S46",
+          "votes": 6869,
+          "sourcePartyLabel": "S46"
+        }
+      ],
+      "year": 1990,
+      "auditFlags": []
+    },
+    {
+      "id": "N. 33",
+      "code": "N. 33",
+      "name": "TAMBATAN",
+      "state": "JOHOR",
+      "parentCode": "P. 131",
+      "parentName": "PULAI",
+      "winner": "BN - UMNO",
+      "group": "BN",
+      "winnerCandidate": "ABDUL KADIR BIN ANNUAR",
+      "winnerParty": "UMNO",
+      "majority": 6030,
+      "turnout": 74.31,
+      "electorate": 27283,
+      "validVotes": 19678,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "ABDUL KADIR BIN ANNUAR",
+          "party": "UMNO",
+          "votes": 12854,
+          "coalition": "BN",
+          "sourcePartyLabel": "UMNO"
+        },
+        {
+          "name": "SAMAT BIN ATAN",
+          "party": "S46",
+          "votes": 6824,
+          "sourcePartyLabel": "S46"
+        }
+      ],
+      "year": 1990,
+      "auditFlags": []
+    },
+    {
+      "id": "N. 34",
+      "code": "N. 34",
+      "name": "GELANG PATAH",
+      "state": "JOHOR",
+      "parentCode": "P. 131",
+      "parentName": "PULAI",
+      "winner": "BN - MCA",
+      "group": "BN",
+      "winnerCandidate": "TEU SI @ CHANG SEE TEN",
+      "winnerParty": "MCA",
+      "majority": 4058,
+      "turnout": 77.36,
+      "electorate": 37307,
+      "validVotes": 27584,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "TEU SI @ CHANG SEE TEN",
+          "party": "MCA",
+          "votes": 15821,
+          "coalition": "BN",
+          "sourcePartyLabel": "MCA"
+        },
+        {
+          "name": "MOHD MANDAK BIN HJ MOHD KASSIM",
+          "party": "S46",
+          "votes": 11763,
+          "sourcePartyLabel": "S46"
+        }
+      ],
+      "year": 1990,
+      "auditFlags": []
+    },
+    {
+      "id": "N. 35",
+      "code": "N. 35",
+      "name": "PULAI SEBATANG",
+      "state": "JOHOR",
+      "parentCode": "P. 132",
+      "parentName": "PONTIAN",
+      "winner": "BN - UMNO",
+      "group": "BN",
+      "winnerCandidate": "NASIR BIN SAFAR",
+      "winnerParty": "UMNO",
+      "majority": 2400,
+      "turnout": 74.7,
+      "electorate": 30704,
+      "validVotes": 21666,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "NASIR BIN SAFAR",
+          "party": "UMNO",
+          "votes": 12033,
+          "coalition": "BN",
+          "sourcePartyLabel": "UMNO"
+        },
+        {
+          "name": "DR NASIR",
+          "party": "S46",
+          "votes": 9633,
+          "sourcePartyLabel": "S46"
+        }
+      ],
+      "year": 1990,
+      "auditFlags": []
+    },
+    {
+      "id": "N. 36",
+      "code": "N. 36",
+      "name": "KUKUP",
+      "state": "JOHOR",
+      "parentCode": "P. 132",
+      "parentName": "PONTIAN",
+      "winner": "BN - UMNO",
+      "group": "BN",
+      "winnerCandidate": "DATO' AHMAD BIN ABDULLAH",
+      "winnerParty": "UMNO",
+      "majority": 6953,
+      "turnout": 75.12,
+      "electorate": 24768,
+      "validVotes": 17557,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "DATO' AHMAD BIN ABDULLAH",
+          "party": "UMNO",
+          "votes": 12255,
+          "coalition": "BN",
+          "sourcePartyLabel": "UMNO"
+        },
+        {
+          "name": "SALLEH BAJURI",
+          "party": "S46",
+          "votes": 5302,
+          "sourcePartyLabel": "S46"
+        }
+      ],
+      "year": 1990,
+      "auditFlags": []
+    }
+  ]
+}

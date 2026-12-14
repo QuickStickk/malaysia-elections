@@ -1,0 +1,667 @@
+{
+  "schemaVersion": 1,
+  "level": "state",
+  "state": "Perak",
+  "year": 1955,
+  "source": "Tindak Malaysia — HISTORICAL-ELECTION-RESULTS",
+  "sourceFile": "source/1955-perak.csv",
+  "sourceUrl": null,
+  "rows": [
+    {
+      "id": "Seat 1",
+      "code": "Seat 1",
+      "name": "KRIAN EAST",
+      "state": "PERAK",
+      "parentCode": "",
+      "parentName": "",
+      "winner": "ALLIANCE - UMNO",
+      "group": "ALLIANCE",
+      "winnerCandidate": "AHMAD BIN HAJI YUSOF",
+      "winnerParty": "UMNO",
+      "majority": 240,
+      "turnout": 59.6,
+      "electorate": 12911,
+      "validVotes": 7454,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "AHMAD BIN HAJI YUSOF",
+          "party": "UMNO",
+          "votes": 3847,
+          "coalition": "ALLIANCE",
+          "sourcePartyLabel": "UMNO"
+        },
+        {
+          "name": "USTAZ OTHMAN BIN HAMZAH",
+          "party": "PMIA",
+          "votes": 3607,
+          "sourcePartyLabel": "PMIA"
+        }
+      ],
+      "year": 1955,
+      "auditFlags": []
+    },
+    {
+      "id": "Seat 2",
+      "code": "Seat 2",
+      "name": "KRIAN WEST",
+      "state": "PERAK",
+      "parentCode": "",
+      "parentName": "",
+      "winner": "PMIA",
+      "group": "PMIA",
+      "winnerCandidate": "MD. KAMIL BIN HAJI AHMAD",
+      "winnerParty": "PMIA",
+      "majority": 1190,
+      "turnout": 72.59,
+      "electorate": 14062,
+      "validVotes": 9964,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "HAJI SALLEH BIN HAJI ABDUL HAMID",
+          "party": "UMNO",
+          "votes": 4387,
+          "coalition": "ALLIANCE",
+          "sourcePartyLabel": "UMNO"
+        },
+        {
+          "name": "MD. KAMIL BIN HAJI AHMAD",
+          "party": "PMIA",
+          "votes": 5577,
+          "sourcePartyLabel": "PMIA"
+        }
+      ],
+      "year": 1955,
+      "auditFlags": []
+    },
+    {
+      "id": "Seat 3",
+      "code": "Seat 3",
+      "name": "BATANG PADANG NORTH",
+      "state": "PERAK",
+      "parentCode": "",
+      "parentName": "",
+      "winner": "ALLIANCE - MCA",
+      "group": "ALLIANCE",
+      "winnerCandidate": "KOK YOON SAN",
+      "winnerParty": "MCA",
+      "majority": null,
+      "turnout": null,
+      "electorate": null,
+      "validVotes": null,
+      "uncontested": true,
+      "candidates": [
+        {
+          "name": "KOK YOON SAN",
+          "party": "MCA",
+          "votes": null,
+          "coalition": "ALLIANCE",
+          "sourcePartyLabel": "MCA"
+        }
+      ],
+      "year": 1955,
+      "auditFlags": []
+    },
+    {
+      "id": "Seat 4",
+      "code": "Seat 4",
+      "name": "BATANG PADANG SOUTH",
+      "state": "PERAK",
+      "parentCode": "",
+      "parentName": "",
+      "winner": "ALLIANCE - UMNO",
+      "group": "ALLIANCE",
+      "winnerCandidate": "MOHAMED SHAZILLI BIN HAJI TAJUDDIN",
+      "winnerParty": "UMNO",
+      "majority": 2764,
+      "turnout": 63.63,
+      "electorate": 7111,
+      "validVotes": 4482,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "MOHAMED SHAZILLI BIN HAJI TAJUDDIN",
+          "party": "UMNO",
+          "votes": 3623,
+          "coalition": "ALLIANCE",
+          "sourcePartyLabel": "UMNO"
+        },
+        {
+          "name": "MOHAMED SHAMSUDDIN BIN HAJI HAMZAH",
+          "party": "NAP",
+          "votes": 859,
+          "sourcePartyLabel": "NAP"
+        }
+      ],
+      "year": 1955,
+      "auditFlags": []
+    },
+    {
+      "id": "Seat 5",
+      "code": "Seat 5",
+      "name": "TAIPING",
+      "state": "PERAK",
+      "parentCode": "",
+      "parentName": "",
+      "winner": "ALLIANCE - MCA",
+      "group": "ALLIANCE",
+      "winnerCandidate": "LEE KIM LOON",
+      "winnerParty": "MCA",
+      "majority": null,
+      "turnout": null,
+      "electorate": null,
+      "validVotes": null,
+      "uncontested": true,
+      "candidates": [
+        {
+          "name": "LEE KIM LOON",
+          "party": "MCA",
+          "votes": null,
+          "coalition": "ALLIANCE",
+          "sourcePartyLabel": "MCA"
+        }
+      ],
+      "year": 1955,
+      "auditFlags": []
+    },
+    {
+      "id": "Seat 6",
+      "code": "Seat 6",
+      "name": "SELAMA AND LARUT NORTH",
+      "state": "PERAK",
+      "parentCode": "",
+      "parentName": "",
+      "winner": "ALLIANCE - UMNO",
+      "group": "ALLIANCE",
+      "winnerCandidate": "HAJI HUSSEIN BIN HAJI YAACOB",
+      "winnerParty": "UMNO",
+      "majority": 4951,
+      "turnout": 74.78,
+      "electorate": 15023,
+      "validVotes": 11034,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "HAJI HUSSEIN BIN HAJI YAACOB",
+          "party": "UMNO",
+          "votes": 7369,
+          "coalition": "ALLIANCE",
+          "sourcePartyLabel": "UMNO"
+        },
+        {
+          "name": "HAJI BAHAZIN BIN HAJI ALI AHMAD",
+          "party": "NAP",
+          "votes": 1247,
+          "sourcePartyLabel": "NAP"
+        },
+        {
+          "name": "HAJI MOHD. YUNUS BIN HAJI MOHD. HASHIM",
+          "party": "PURTOBOHAN",
+          "votes": 2418,
+          "sourcePartyLabel": "PURTOBOHAN"
+        }
+      ],
+      "year": 1955,
+      "auditFlags": []
+    },
+    {
+      "id": "Seat 7",
+      "code": "Seat 7",
+      "name": "LARUT SOUTH AND MATANG",
+      "state": "PERAK",
+      "parentCode": "",
+      "parentName": "",
+      "winner": "ALLIANCE - UMNO",
+      "group": "ALLIANCE",
+      "winnerCandidate": "MOHAMAD GHAZALI BIN JAWI",
+      "winnerParty": "UMNO",
+      "majority": 3074,
+      "turnout": 48.29,
+      "electorate": 12569,
+      "validVotes": 5946,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "MOHAMAD GHAZALI BIN JAWI",
+          "party": "UMNO",
+          "votes": 4183,
+          "coalition": "ALLIANCE",
+          "sourcePartyLabel": "UMNO"
+        },
+        {
+          "name": "ABU BAKAR BIN MAD DAK",
+          "party": "NAP",
+          "votes": 654,
+          "sourcePartyLabel": "NAP"
+        },
+        {
+          "name": "USTAZ BAHARUDDIN BIN HAJI A. LATIF",
+          "party": "PMIA",
+          "votes": 1109,
+          "sourcePartyLabel": "PMIA"
+        }
+      ],
+      "year": 1955,
+      "auditFlags": []
+    },
+    {
+      "id": "Seat 8",
+      "code": "Seat 8",
+      "name": "DINDINGS",
+      "state": "PERAK",
+      "parentCode": "",
+      "parentName": "",
+      "winner": "ALLIANCE - UMNO",
+      "group": "ALLIANCE",
+      "winnerCandidate": "HAJI ISHAK BIN HAJI MAHMUD",
+      "winnerParty": "UMNO",
+      "majority": null,
+      "turnout": null,
+      "electorate": null,
+      "validVotes": null,
+      "uncontested": true,
+      "candidates": [
+        {
+          "name": "HAJI ISHAK BIN HAJI MAHMUD",
+          "party": "UMNO",
+          "votes": null,
+          "coalition": "ALLIANCE",
+          "sourcePartyLabel": "UMNO"
+        }
+      ],
+      "year": 1955,
+      "auditFlags": []
+    },
+    {
+      "id": "Seat 9",
+      "code": "Seat 9",
+      "name": "KUALA KANGSAR",
+      "state": "PERAK",
+      "parentCode": "",
+      "parentName": "",
+      "winner": "ALLIANCE - UMNO",
+      "group": "ALLIANCE",
+      "winnerCandidate": "KHALID ABAS BIN ADAM",
+      "winnerParty": "UMNO",
+      "majority": 7066,
+      "turnout": 67.6,
+      "electorate": 17959,
+      "validVotes": 12010,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "KHALID ABAS BIN ADAM",
+          "party": "UMNO",
+          "votes": 9129,
+          "coalition": "ALLIANCE",
+          "sourcePartyLabel": "UMNO"
+        },
+        {
+          "name": "HAJI MUHAIYUDDIN BIN HAJI ABDUL RAHMAN",
+          "party": "NAP",
+          "votes": 818,
+          "sourcePartyLabel": "NAP"
+        },
+        {
+          "name": "HASSAN BIN ALI",
+          "party": "PURTOBOHAN",
+          "votes": 2063,
+          "sourcePartyLabel": "PURTOBOHAN"
+        }
+      ],
+      "year": 1955,
+      "auditFlags": []
+    },
+    {
+      "id": "Seat 10",
+      "code": "Seat 10",
+      "name": "UPPER PERAK",
+      "state": "PERAK",
+      "parentCode": "",
+      "parentName": "",
+      "winner": "ALLIANCE - UMNO",
+      "group": "ALLIANCE",
+      "winnerCandidate": "CHE AHMAD BIN SAID",
+      "winnerParty": "UMNO",
+      "majority": null,
+      "turnout": null,
+      "electorate": null,
+      "validVotes": null,
+      "uncontested": true,
+      "candidates": [
+        {
+          "name": "CHE AHMAD BIN SAID",
+          "party": "UMNO",
+          "votes": null,
+          "coalition": "ALLIANCE",
+          "sourcePartyLabel": "UMNO"
+        }
+      ],
+      "year": 1955,
+      "auditFlags": []
+    },
+    {
+      "id": "Seat 11",
+      "code": "Seat 11",
+      "name": "LOWER PERAK NORTH",
+      "state": "PERAK",
+      "parentCode": "",
+      "parentName": "",
+      "winner": "ALLIANCE - UMNO",
+      "group": "ALLIANCE",
+      "winnerCandidate": "CHE YAHYA BIN HAJI HARUN",
+      "winnerParty": "UMNO",
+      "majority": null,
+      "turnout": null,
+      "electorate": null,
+      "validVotes": null,
+      "uncontested": true,
+      "candidates": [
+        {
+          "name": "CHE YAHYA BIN HAJI HARUN",
+          "party": "UMNO",
+          "votes": null,
+          "coalition": "ALLIANCE",
+          "sourcePartyLabel": "UMNO"
+        }
+      ],
+      "year": 1955,
+      "auditFlags": []
+    },
+    {
+      "id": "Seat 12",
+      "code": "Seat 12",
+      "name": "PARIT",
+      "state": "PERAK",
+      "parentCode": "",
+      "parentName": "",
+      "winner": "ALLIANCE - UMNO",
+      "group": "ALLIANCE",
+      "winnerCandidate": "HARUN BIN KULOP SEMAN",
+      "winnerParty": "UMNO",
+      "majority": 5824,
+      "turnout": 83.23,
+      "electorate": 11923,
+      "validVotes": 9862,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "HARUN BIN KULOP SEMAN",
+          "party": "UMNO",
+          "votes": 7843,
+          "coalition": "ALLIANCE",
+          "sourcePartyLabel": "UMNO"
+        },
+        {
+          "name": "MEOR AHMAD BIN YUSOF",
+          "party": "NAP",
+          "votes": 2019,
+          "sourcePartyLabel": "NAP"
+        }
+      ],
+      "year": 1955,
+      "auditFlags": []
+    },
+    {
+      "id": "Seat 13",
+      "code": "Seat 13",
+      "name": "TELUK ANSON",
+      "state": "PERAK",
+      "parentCode": "",
+      "parentName": "",
+      "winner": "ALLIANCE - MCA",
+      "group": "ALLIANCE",
+      "winnerCandidate": "MR. WOO SAIK HONG",
+      "winnerParty": "MCA",
+      "majority": null,
+      "turnout": null,
+      "electorate": null,
+      "validVotes": null,
+      "uncontested": true,
+      "candidates": [
+        {
+          "name": "MR. WOO SAIK HONG",
+          "party": "MCA",
+          "votes": null,
+          "coalition": "ALLIANCE",
+          "sourcePartyLabel": "MCA"
+        }
+      ],
+      "year": 1955,
+      "auditFlags": []
+    },
+    {
+      "id": "Seat 14",
+      "code": "Seat 14",
+      "name": "LOWER PERAK SOUTH",
+      "state": "PERAK",
+      "parentCode": "",
+      "parentName": "",
+      "winner": "ALLIANCE - UMNO",
+      "group": "ALLIANCE",
+      "winnerCandidate": "LOPE HASHIM BIN KETONG",
+      "winnerParty": "UMNO",
+      "majority": 3124,
+      "turnout": 70.22,
+      "electorate": 10954,
+      "validVotes": 7602,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "LOPE HASHIM BIN KETONG",
+          "party": "UMNO",
+          "votes": 5133,
+          "coalition": "ALLIANCE",
+          "sourcePartyLabel": "UMNO"
+        },
+        {
+          "name": "MOHAMMED SAMAD BIN ISA",
+          "party": "NAP",
+          "votes": 460,
+          "sourcePartyLabel": "NAP"
+        },
+        {
+          "name": "HAJI AHMAD BIN HAJI MOHAMED ALI",
+          "party": "PMIA",
+          "votes": 2009,
+          "sourcePartyLabel": "PMIA"
+        }
+      ],
+      "year": 1955,
+      "auditFlags": []
+    },
+    {
+      "id": "Seat 15",
+      "code": "Seat 15",
+      "name": "IPOH NORTH",
+      "state": "PERAK",
+      "parentCode": "",
+      "parentName": "",
+      "winner": "ALLIANCE - MIC",
+      "group": "ALLIANCE",
+      "winnerCandidate": "R.M. N. NATESA PILLAY",
+      "winnerParty": "MIC",
+      "majority": 972,
+      "turnout": 43.67,
+      "electorate": 3513,
+      "validVotes": 1518,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "R.M. N. NATESA PILLAY",
+          "party": "MIC",
+          "votes": 1245,
+          "coalition": "ALLIANCE",
+          "sourcePartyLabel": "MIC"
+        },
+        {
+          "name": "S. NALLIAH",
+          "party": "PPP",
+          "votes": 273,
+          "sourcePartyLabel": "PPP"
+        }
+      ],
+      "year": 1955,
+      "auditFlags": []
+    },
+    {
+      "id": "Seat 16",
+      "code": "Seat 16",
+      "name": "IPOH SOUTH",
+      "state": "PERAK",
+      "parentCode": "",
+      "parentName": "",
+      "winner": "ALLIANCE - UMNO",
+      "group": "ALLIANCE",
+      "winnerCandidate": "ISMAIL BIN ABDUL MAJID",
+      "winnerParty": "UMNO",
+      "majority": 1843,
+      "turnout": 42.36,
+      "electorate": 5413,
+      "validVotes": 2269,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "ISMAIL BIN ABDUL MAJID",
+          "party": "UMNO",
+          "votes": 2056,
+          "coalition": "ALLIANCE",
+          "sourcePartyLabel": "UMNO"
+        },
+        {
+          "name": "MOHAMED YUSOFF BIN HAJI ABDUL SAMAD",
+          "party": "NAP",
+          "votes": 213,
+          "sourcePartyLabel": "NAP"
+        }
+      ],
+      "year": 1955,
+      "auditFlags": []
+    },
+    {
+      "id": "Seat 17",
+      "code": "Seat 17",
+      "name": "IPOH EAST",
+      "state": "PERAK",
+      "parentCode": "",
+      "parentName": "",
+      "winner": "ALLIANCE - MCA",
+      "group": "ALLIANCE",
+      "winnerCandidate": "YAP YIN FAH",
+      "winnerParty": "MCA",
+      "majority": 961,
+      "turnout": 52.08,
+      "electorate": 4153,
+      "validVotes": 2155,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "YAP YIN FAH",
+          "party": "MCA",
+          "votes": 1558,
+          "coalition": "ALLIANCE",
+          "sourcePartyLabel": "MCA"
+        },
+        {
+          "name": "D. R. SEENIVASAGAM",
+          "party": "PPP",
+          "votes": 597,
+          "sourcePartyLabel": "PPP"
+        }
+      ],
+      "year": 1955,
+      "auditFlags": []
+    },
+    {
+      "id": "Seat 18",
+      "code": "Seat 18",
+      "name": "KINTA NORTH",
+      "state": "PERAK",
+      "parentCode": "",
+      "parentName": "",
+      "winner": "ALLIANCE - UMNO",
+      "group": "ALLIANCE",
+      "winnerCandidate": "TAJUDIN BIN ALI",
+      "winnerParty": "UMNO",
+      "majority": 4966,
+      "turnout": 62.49,
+      "electorate": 11469,
+      "validVotes": 7116,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "TAJUDIN BIN ALI",
+          "party": "UMNO",
+          "votes": 6041,
+          "coalition": "ALLIANCE",
+          "sourcePartyLabel": "UMNO"
+        },
+        {
+          "name": "MOHD. CHOLAN BIN HAJI RAWI",
+          "party": "NAP",
+          "votes": 1075,
+          "sourcePartyLabel": "NAP"
+        }
+      ],
+      "year": 1955,
+      "auditFlags": []
+    },
+    {
+      "id": "Seat 19",
+      "code": "Seat 19",
+      "name": "SUNGEI SIPUT",
+      "state": "PERAK",
+      "parentCode": "",
+      "parentName": "",
+      "winner": "ALLIANCE - UMNO",
+      "group": "ALLIANCE",
+      "winnerCandidate": "INCHE SHA'ARI BIN PIAI",
+      "winnerParty": "UMNO",
+      "majority": null,
+      "turnout": null,
+      "electorate": null,
+      "validVotes": null,
+      "uncontested": true,
+      "candidates": [
+        {
+          "name": "INCHE SHA'ARI BIN PIAI",
+          "party": "UMNO",
+          "votes": null,
+          "coalition": "ALLIANCE",
+          "sourcePartyLabel": "UMNO"
+        }
+      ],
+      "year": 1955,
+      "auditFlags": []
+    },
+    {
+      "id": "Seat 20",
+      "code": "Seat 20",
+      "name": "KINTA SOUTH",
+      "state": "PERAK",
+      "parentCode": "",
+      "parentName": "",
+      "winner": "ALLIANCE - MCA",
+      "group": "ALLIANCE",
+      "winnerCandidate": "MR. TEH SIEW ENG",
+      "winnerParty": "MCA",
+      "majority": null,
+      "turnout": null,
+      "electorate": null,
+      "validVotes": null,
+      "uncontested": true,
+      "candidates": [
+        {
+          "name": "MR. TEH SIEW ENG",
+          "party": "MCA",
+          "votes": null,
+          "coalition": "ALLIANCE",
+          "sourcePartyLabel": "MCA"
+        }
+      ],
+      "year": 1955,
+      "auditFlags": []
+    }
+  ]
+}

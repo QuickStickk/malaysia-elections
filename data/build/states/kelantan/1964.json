@@ -1,0 +1,1031 @@
+{
+  "schemaVersion": 1,
+  "level": "state",
+  "state": "Kelantan",
+  "year": 1964,
+  "source": "Tindak Malaysia — HISTORICAL-ELECTION-RESULTS",
+  "sourceFile": "source/1964.csv",
+  "sourceUrl": null,
+  "rows": [
+    {
+      "id": "S. 1",
+      "code": "S. 1",
+      "name": "TUMPAT BARAT",
+      "state": "KELANTAN",
+      "parentCode": "P. 15",
+      "parentName": "TUMPAT",
+      "winner": "PMIP",
+      "group": "PMIP",
+      "winnerCandidate": "HAJI DAUD",
+      "winnerParty": "PMIP",
+      "majority": 2043,
+      "turnout": 78.35,
+      "electorate": 8237,
+      "validVotes": 6125,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "MOHAMED BIN MUSA",
+          "party": "UMNO",
+          "votes": 2041,
+          "coalition": "ALLIANCE",
+          "sourcePartyLabel": "UMNO"
+        },
+        {
+          "name": "HAJI DAUD",
+          "party": "PMIP",
+          "votes": 4084,
+          "sourcePartyLabel": "PMIP"
+        }
+      ],
+      "year": 1964,
+      "auditFlags": []
+    },
+    {
+      "id": "S. 2",
+      "code": "S. 2",
+      "name": "TUMPAT TENGAH",
+      "state": "KELANTAN",
+      "parentCode": "P. 15",
+      "parentName": "TUMPAT",
+      "winner": "ALLIANCE - UMNO",
+      "group": "ALLIANCE",
+      "winnerCandidate": "MAHMOOD BIN MAT AMIN",
+      "winnerParty": "UMNO",
+      "majority": 1269,
+      "turnout": 82.6,
+      "electorate": 9154,
+      "validVotes": 7165,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "MAHMOOD BIN MAT AMIN",
+          "party": "UMNO",
+          "votes": 4217,
+          "coalition": "ALLIANCE",
+          "sourcePartyLabel": "UMNO"
+        },
+        {
+          "name": "HAJI ABDUL RAHMAN",
+          "party": "PMIP",
+          "votes": 2948,
+          "sourcePartyLabel": "PMIP"
+        }
+      ],
+      "year": 1964,
+      "auditFlags": []
+    },
+    {
+      "id": "S. 3",
+      "code": "S. 3",
+      "name": "TUMPAT TIMOR",
+      "state": "KELANTAN",
+      "parentCode": "P. 15",
+      "parentName": "TUMPAT",
+      "winner": "ALLIANCE - UMNO",
+      "group": "ALLIANCE",
+      "winnerCandidate": "OMAR BIN AWANG KECHIK",
+      "winnerParty": "UMNO",
+      "majority": 653,
+      "turnout": 84.91,
+      "electorate": 8496,
+      "validVotes": 6919,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "OMAR BIN AWANG KECHIK",
+          "party": "UMNO",
+          "votes": 3786,
+          "coalition": "ALLIANCE",
+          "sourcePartyLabel": "UMNO"
+        },
+        {
+          "name": "CHE' ISHAK",
+          "party": "PMIP",
+          "votes": 3133,
+          "sourcePartyLabel": "PMIP"
+        }
+      ],
+      "year": 1964,
+      "auditFlags": []
+    },
+    {
+      "id": "S. 4",
+      "code": "S. 4",
+      "name": "KUALA KELANTAN",
+      "state": "KELANTAN",
+      "parentCode": "P. 16",
+      "parentName": "KELANTAN HILIR",
+      "winner": "PMIP",
+      "group": "PMIP",
+      "winnerCandidate": "WAN YUSOFF HAJI YAAKUB",
+      "winnerParty": "PMIP",
+      "majority": 643,
+      "turnout": 78.34,
+      "electorate": 7407,
+      "validVotes": 5499,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "ABDUL MAJID",
+          "party": "UMNO",
+          "votes": 2428,
+          "coalition": "ALLIANCE",
+          "sourcePartyLabel": "UMNO"
+        },
+        {
+          "name": "WAN YUSOFF HAJI YAAKUB",
+          "party": "PMIP",
+          "votes": 3071,
+          "sourcePartyLabel": "PMIP"
+        }
+      ],
+      "year": 1964,
+      "auditFlags": []
+    },
+    {
+      "id": "S. 5",
+      "code": "S. 5",
+      "name": "KOTA BHARU UTARA",
+      "state": "KELANTAN",
+      "parentCode": "P. 16",
+      "parentName": "KELANTAN HILIR",
+      "winner": "PMIP",
+      "group": "PMIP",
+      "winnerCandidate": "ABDULLAH B. AHMAD",
+      "winnerParty": "PMIP",
+      "majority": 3132,
+      "turnout": 78.71,
+      "electorate": 9233,
+      "validVotes": 6918,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "YUSOFF BIN OTHMAN",
+          "party": "UMNO",
+          "votes": 1893,
+          "coalition": "ALLIANCE",
+          "sourcePartyLabel": "UMNO"
+        },
+        {
+          "name": "ABDULLAH B. AHMAD",
+          "party": "PMIP",
+          "votes": 5025,
+          "sourcePartyLabel": "PMIP"
+        }
+      ],
+      "year": 1964,
+      "auditFlags": []
+    },
+    {
+      "id": "S. 6",
+      "code": "S. 6",
+      "name": "KOTA BHARU PANTAI",
+      "state": "KELANTAN",
+      "parentCode": "P. 16",
+      "parentName": "KELANTAN HILIR",
+      "winner": "PMIP",
+      "group": "PMIP",
+      "winnerCandidate": "NIK ABDULLAH HJ. ARSHAD",
+      "winnerParty": "PMIP",
+      "majority": 2507,
+      "turnout": 80.56,
+      "electorate": 8811,
+      "validVotes": 6755,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "NIK HASSAN",
+          "party": "UMNO",
+          "votes": 2124,
+          "coalition": "ALLIANCE",
+          "sourcePartyLabel": "UMNO"
+        },
+        {
+          "name": "NIK ABDULLAH HJ. ARSHAD",
+          "party": "PMIP",
+          "votes": 4631,
+          "sourcePartyLabel": "PMIP"
+        }
+      ],
+      "year": 1964,
+      "auditFlags": []
+    },
+    {
+      "id": "S. 7",
+      "code": "S. 7",
+      "name": "MERANTI",
+      "state": "KELANTAN",
+      "parentCode": "P. 17",
+      "parentName": "PASIR MAS HILIR",
+      "winner": "PMIP",
+      "group": "PMIP",
+      "winnerCandidate": "NIK MAN BIN NIK MOHAMED",
+      "winnerParty": "PMIP",
+      "majority": 4766,
+      "turnout": 75.66,
+      "electorate": 7605,
+      "validVotes": 5630,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "WAN MOHAMAD ZAIN BIN HAJI WAN SULAIMAN",
+          "party": "UMNO",
+          "votes": 432,
+          "coalition": "ALLIANCE",
+          "sourcePartyLabel": "UMNO"
+        },
+        {
+          "name": "NIK MAN BIN NIK MOHAMED",
+          "party": "PMIP",
+          "votes": 5198,
+          "sourcePartyLabel": "PMIP"
+        }
+      ],
+      "year": 1964,
+      "auditFlags": []
+    },
+    {
+      "id": "S. 8",
+      "code": "S. 8",
+      "name": "TENDONG",
+      "state": "KELANTAN",
+      "parentCode": "P. 17",
+      "parentName": "PASIR MAS HILIR",
+      "winner": "PMIP",
+      "group": "PMIP",
+      "winnerCandidate": "HAJI CHE' HASSAN BIN HAJI ISMAIL",
+      "winnerParty": "PMIP",
+      "majority": 2171,
+      "turnout": 80.96,
+      "electorate": 8536,
+      "validVotes": 6661,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "JA'AFAR BIN IDRIS @ JA'AFAR BIN DERPAH",
+          "party": "UMNO",
+          "votes": 2245,
+          "coalition": "ALLIANCE",
+          "sourcePartyLabel": "UMNO"
+        },
+        {
+          "name": "HAJI CHE' HASSAN BIN HAJI ISMAIL",
+          "party": "PMIP",
+          "votes": 4416,
+          "sourcePartyLabel": "PMIP"
+        }
+      ],
+      "year": 1964,
+      "auditFlags": []
+    },
+    {
+      "id": "S. 9",
+      "code": "S. 9",
+      "name": "BANDAR PASIR MAS",
+      "state": "KELANTAN",
+      "parentCode": "P. 17",
+      "parentName": "PASIR MAS HILIR",
+      "winner": "PMIP",
+      "group": "PMIP",
+      "winnerCandidate": "HAJI OMAR BIN AWANG",
+      "winnerParty": "PMIP",
+      "majority": 1188,
+      "turnout": 77.25,
+      "electorate": 8523,
+      "validVotes": 6364,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "ABDULLAH BIN CHE' HIM",
+          "party": "UMNO",
+          "votes": 2588,
+          "coalition": "ALLIANCE",
+          "sourcePartyLabel": "UMNO"
+        },
+        {
+          "name": "HAJI OMAR BIN AWANG",
+          "party": "PMIP",
+          "votes": 3776,
+          "sourcePartyLabel": "PMIP"
+        }
+      ],
+      "year": 1964,
+      "auditFlags": []
+    },
+    {
+      "id": "S. 10",
+      "code": "S. 10",
+      "name": "BANDAR HILIR",
+      "state": "KELANTAN",
+      "parentCode": "P. 18",
+      "parentName": "KOTA BHARU HILIR",
+      "winner": "ALLIANCE - MCA",
+      "group": "ALLIANCE",
+      "winnerCandidate": "FOO CHOW YONG",
+      "winnerParty": "MCA",
+      "majority": 2444,
+      "turnout": 75.36,
+      "electorate": 9492,
+      "validVotes": 6870,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "FOO CHOW YONG",
+          "party": "MCA",
+          "votes": 4657,
+          "coalition": "ALLIANCE",
+          "sourcePartyLabel": "MCA"
+        },
+        {
+          "name": "T. JAAFAR B. T. AHMAD",
+          "party": "PMIP",
+          "votes": 2213,
+          "sourcePartyLabel": "PMIP"
+        }
+      ],
+      "year": 1964,
+      "auditFlags": []
+    },
+    {
+      "id": "S. 11",
+      "code": "S. 11",
+      "name": "BANDAR HULU",
+      "state": "KELANTAN",
+      "parentCode": "P. 18",
+      "parentName": "KOTA BHARU HILIR",
+      "winner": "ALLIANCE - UMNO",
+      "group": "ALLIANCE",
+      "winnerCandidate": "IBRAHIM ISMAIL",
+      "winnerParty": "UMNO",
+      "majority": 63,
+      "turnout": 70.54,
+      "electorate": 12222,
+      "validVotes": 8255,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "IBRAHIM ISMAIL",
+          "party": "UMNO",
+          "votes": 4159,
+          "coalition": "ALLIANCE",
+          "sourcePartyLabel": "UMNO"
+        },
+        {
+          "name": "HAJI CHE MUDA",
+          "party": "PMIP",
+          "votes": 4096,
+          "sourcePartyLabel": "PMIP"
+        }
+      ],
+      "year": 1964,
+      "auditFlags": []
+    },
+    {
+      "id": "S. 12",
+      "code": "S. 12",
+      "name": "KOTA BHARU TENGAH",
+      "state": "KELANTAN",
+      "parentCode": "P. 18",
+      "parentName": "KOTA BHARU HILIR",
+      "winner": "PMIP",
+      "group": "PMIP",
+      "winnerCandidate": "MOHD. ASRI",
+      "winnerParty": "PMIP",
+      "majority": 2236,
+      "turnout": 81.78,
+      "electorate": 9228,
+      "validVotes": 7212,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "HJ. IBRAHIM B. MOHAMED",
+          "party": "UMNO",
+          "votes": 2488,
+          "coalition": "ALLIANCE",
+          "sourcePartyLabel": "UMNO"
+        },
+        {
+          "name": "MOHD. ASRI",
+          "party": "PMIP",
+          "votes": 4724,
+          "sourcePartyLabel": "PMIP"
+        }
+      ],
+      "year": 1964,
+      "auditFlags": []
+    },
+    {
+      "id": "S. 13",
+      "code": "S. 13",
+      "name": "BACHOK UTARA",
+      "state": "KELANTAN",
+      "parentCode": "P. 19",
+      "parentName": "BACHOK",
+      "winner": "PMIP",
+      "group": "PMIP",
+      "winnerCandidate": "SHAFIE BIN AHMAD",
+      "winnerParty": "PMIP",
+      "majority": 1724,
+      "turnout": 84.57,
+      "electorate": 9204,
+      "validVotes": 7346,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "ISMAIL BIN YAHAYA",
+          "party": "UMNO",
+          "votes": 2811,
+          "coalition": "ALLIANCE",
+          "sourcePartyLabel": "UMNO"
+        },
+        {
+          "name": "SHAFIE BIN AHMAD",
+          "party": "PMIP",
+          "votes": 4535,
+          "sourcePartyLabel": "PMIP"
+        }
+      ],
+      "year": 1964,
+      "auditFlags": []
+    },
+    {
+      "id": "S. 14",
+      "code": "S. 14",
+      "name": "BACHOK TENGAH",
+      "state": "KELANTAN",
+      "parentCode": "P. 19",
+      "parentName": "BACHOK",
+      "winner": "PMIP",
+      "group": "PMIP",
+      "winnerCandidate": "MOHD. AMIN B. HJ YAAKUB",
+      "winnerParty": "PMIP",
+      "majority": 1849,
+      "turnout": 83.01,
+      "electorate": 8552,
+      "validVotes": 6767,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "CHE YUSOFF SALLEH",
+          "party": "UMNO",
+          "votes": 2459,
+          "coalition": "ALLIANCE",
+          "sourcePartyLabel": "UMNO"
+        },
+        {
+          "name": "MOHD. AMIN B. HJ YAAKUB",
+          "party": "PMIP",
+          "votes": 4308,
+          "sourcePartyLabel": "PMIP"
+        }
+      ],
+      "year": 1964,
+      "auditFlags": []
+    },
+    {
+      "id": "S. 15",
+      "code": "S. 15",
+      "name": "BACHOK SELATAN",
+      "state": "KELANTAN",
+      "parentCode": "P. 19",
+      "parentName": "BACHOK",
+      "winner": "PMIP",
+      "group": "PMIP",
+      "winnerCandidate": "HAJI OTHMAN B. HAJI ISMAIL",
+      "winnerParty": "PMIP",
+      "majority": 855,
+      "turnout": 81.79,
+      "electorate": 8518,
+      "validVotes": 6665,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "MOHD. ZAIN BIN ABDULLAH",
+          "party": "UMNO",
+          "votes": 2905,
+          "coalition": "ALLIANCE",
+          "sourcePartyLabel": "UMNO"
+        },
+        {
+          "name": "HAJI OTHMAN B. HAJI ISMAIL",
+          "party": "PMIP",
+          "votes": 3760,
+          "sourcePartyLabel": "PMIP"
+        }
+      ],
+      "year": 1964,
+      "auditFlags": []
+    },
+    {
+      "id": "S. 16",
+      "code": "S. 16",
+      "name": "KOTA BHARU TIMOR",
+      "state": "KELANTAN",
+      "parentCode": "P. 20",
+      "parentName": "KOTA BHARU HULU",
+      "winner": "PMIP",
+      "group": "PMIP",
+      "winnerCandidate": "SAUFI BIN IDRIS",
+      "winnerParty": "PMIP",
+      "majority": 1884,
+      "turnout": 78.79,
+      "electorate": 10093,
+      "validVotes": 7602,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "WAN AZIZI BIN HAJI WAN OMAR",
+          "party": "UMNO",
+          "votes": 2859,
+          "coalition": "ALLIANCE",
+          "sourcePartyLabel": "UMNO"
+        },
+        {
+          "name": "SAUFI BIN IDRIS",
+          "party": "PMIP",
+          "votes": 4743,
+          "sourcePartyLabel": "PMIP"
+        }
+      ],
+      "year": 1964,
+      "auditFlags": []
+    },
+    {
+      "id": "S. 17",
+      "code": "S. 17",
+      "name": "KOTA BHARU BARAT",
+      "state": "KELANTAN",
+      "parentCode": "P. 20",
+      "parentName": "KOTA BHARU HULU",
+      "winner": "PMIP",
+      "group": "PMIP",
+      "winnerCandidate": "AB. RAHMAN B. AG. SULONG",
+      "winnerParty": "PMIP",
+      "majority": 4074,
+      "turnout": 83.14,
+      "electorate": 9483,
+      "validVotes": 7500,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "AHMAD BIN YUSOFF",
+          "party": "UMNO",
+          "votes": 1713,
+          "coalition": "ALLIANCE",
+          "sourcePartyLabel": "UMNO"
+        },
+        {
+          "name": "AB. RAHMAN B. AG. SULONG",
+          "party": "PMIP",
+          "votes": 5787,
+          "sourcePartyLabel": "PMIP"
+        }
+      ],
+      "year": 1964,
+      "auditFlags": []
+    },
+    {
+      "id": "S. 18",
+      "code": "S. 18",
+      "name": "KOTA BHARU SELATAN",
+      "state": "KELANTAN",
+      "parentCode": "P. 20",
+      "parentName": "KOTA BHARU HULU",
+      "winner": "PMIP",
+      "group": "PMIP",
+      "winnerCandidate": "HAJI ISHAK LOFTI BIN OMAR",
+      "winnerParty": "PMIP",
+      "majority": 1551,
+      "turnout": 83.9,
+      "electorate": 10402,
+      "validVotes": 8361,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "MEOR ABDULLAH BIN MEOR AHMAD",
+          "party": "UMNO",
+          "votes": 3405,
+          "coalition": "ALLIANCE",
+          "sourcePartyLabel": "UMNO"
+        },
+        {
+          "name": "HAJI ISHAK LOFTI BIN OMAR",
+          "party": "PMIP",
+          "votes": 4956,
+          "sourcePartyLabel": "PMIP"
+        }
+      ],
+      "year": 1964,
+      "auditFlags": []
+    },
+    {
+      "id": "S. 19",
+      "code": "S. 19",
+      "name": "RANTAU PANJANG",
+      "state": "KELANTAN",
+      "parentCode": "P. 21",
+      "parentName": "PASIR MAS HULU",
+      "winner": "PMIP",
+      "group": "PMIP",
+      "winnerCandidate": "AHMAD YATIM",
+      "winnerParty": "PMIP",
+      "majority": 1100,
+      "turnout": 72.12,
+      "electorate": 6643,
+      "validVotes": 4614,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "WAN MAHMOOD BIN WAN KONOK",
+          "party": "UMNO",
+          "votes": 1757,
+          "coalition": "ALLIANCE",
+          "sourcePartyLabel": "UMNO"
+        },
+        {
+          "name": "AHMAD YATIM",
+          "party": "PMIP",
+          "votes": 2857,
+          "sourcePartyLabel": "PMIP"
+        }
+      ],
+      "year": 1964,
+      "auditFlags": []
+    },
+    {
+      "id": "S. 20",
+      "code": "S. 20",
+      "name": "LEMAL",
+      "state": "KELANTAN",
+      "parentCode": "P. 21",
+      "parentName": "PASIR MAS HULU",
+      "winner": "PMIP",
+      "group": "PMIP",
+      "winnerCandidate": "HJ. HARON BIN HJ. SULONG",
+      "winnerParty": "PMIP",
+      "majority": 1667,
+      "turnout": 78.2,
+      "electorate": 6611,
+      "validVotes": 4919,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "MOHD. ZAIN BIN HAJI AWANG",
+          "party": "UMNO",
+          "votes": 1626,
+          "coalition": "ALLIANCE",
+          "sourcePartyLabel": "UMNO"
+        },
+        {
+          "name": "HJ. HARON BIN HJ. SULONG",
+          "party": "PMIP",
+          "votes": 3293,
+          "sourcePartyLabel": "PMIP"
+        }
+      ],
+      "year": 1964,
+      "auditFlags": []
+    },
+    {
+      "id": "S. 21",
+      "code": "S. 21",
+      "name": "TOK UBAN",
+      "state": "KELANTAN",
+      "parentCode": "P. 21",
+      "parentName": "PASIR MAS HULU",
+      "winner": "PMIP",
+      "group": "PMIP",
+      "winnerCandidate": "ABDULLAH BIN YUSOFF",
+      "winnerParty": "PMIP",
+      "majority": 1668,
+      "turnout": 80.25,
+      "electorate": 7510,
+      "validVotes": 5684,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "HAMZAH BIN HAJI ISMAIL",
+          "party": "UMNO",
+          "votes": 2008,
+          "coalition": "ALLIANCE",
+          "sourcePartyLabel": "UMNO"
+        },
+        {
+          "name": "ABDULLAH BIN YUSOFF",
+          "party": "PMIP",
+          "votes": 3676,
+          "sourcePartyLabel": "PMIP"
+        }
+      ],
+      "year": 1964,
+      "auditFlags": []
+    },
+    {
+      "id": "S. 22",
+      "code": "S. 22",
+      "name": "PASIR PUTEH UTARA",
+      "state": "KELANTAN",
+      "parentCode": "P. 22",
+      "parentName": "PASIR PUTEH",
+      "winner": "PMIP",
+      "group": "PMIP",
+      "winnerCandidate": "ABDUL KADIR BIN MAT SAAD",
+      "winnerParty": "PMIP",
+      "majority": 1162,
+      "turnout": 84.04,
+      "electorate": 8789,
+      "validVotes": 6986,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "WAN MUHAMMAD BIN WAN ABU BAKAR",
+          "party": "UMNO",
+          "votes": 2912,
+          "coalition": "ALLIANCE",
+          "sourcePartyLabel": "UMNO"
+        },
+        {
+          "name": "ABDUL KADIR BIN MAT SAAD",
+          "party": "PMIP",
+          "votes": 4074,
+          "sourcePartyLabel": "PMIP"
+        }
+      ],
+      "year": 1964,
+      "auditFlags": []
+    },
+    {
+      "id": "S. 23",
+      "code": "S. 23",
+      "name": "PASIR PUTEH TENGAH",
+      "state": "KELANTAN",
+      "parentCode": "P. 22",
+      "parentName": "PASIR PUTEH",
+      "winner": "ALLIANCE - UMNO",
+      "group": "ALLIANCE",
+      "winnerCandidate": "HAJI MOHAMMAD BIN HJ. ISMAIL",
+      "winnerParty": "UMNO",
+      "majority": 460,
+      "turnout": 86.35,
+      "electorate": 9033,
+      "validVotes": 7458,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "HAJI MOHAMMAD BIN HJ. ISMAIL",
+          "party": "UMNO",
+          "votes": 3959,
+          "coalition": "ALLIANCE",
+          "sourcePartyLabel": "UMNO"
+        },
+        {
+          "name": "WAN SULAIMAN BIN WAN IBRAHIM",
+          "party": "PMIP",
+          "votes": 3499,
+          "sourcePartyLabel": "PMIP"
+        }
+      ],
+      "year": 1964,
+      "auditFlags": []
+    },
+    {
+      "id": "S. 24",
+      "code": "S. 24",
+      "name": "PASIR PUTEH TENGGARA",
+      "state": "KELANTAN",
+      "parentCode": "P. 22",
+      "parentName": "PASIR PUTEH",
+      "winner": "PMIP",
+      "group": "PMIP",
+      "winnerCandidate": "AB. RAHMAN BIN MOHD. SALLEH",
+      "winnerParty": "PMIP",
+      "majority": 590,
+      "turnout": 87.28,
+      "electorate": 9220,
+      "validVotes": 7592,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "RAJA MAHMUD BIN RAJA MAMAT",
+          "party": "UMNO",
+          "votes": 3501,
+          "coalition": "ALLIANCE",
+          "sourcePartyLabel": "UMNO"
+        },
+        {
+          "name": "AB. RAHMAN BIN MOHD. SALLEH",
+          "party": "PMIP",
+          "votes": 4091,
+          "sourcePartyLabel": "PMIP"
+        }
+      ],
+      "year": 1964,
+      "auditFlags": []
+    },
+    {
+      "id": "S. 25",
+      "code": "S. 25",
+      "name": "MACHANG UTARA",
+      "state": "KELANTAN",
+      "parentCode": "P. 23",
+      "parentName": "TANAH MERAH",
+      "winner": "ALLIANCE - UMNO",
+      "group": "ALLIANCE",
+      "winnerCandidate": "MOHYIDDIN B. CHE TENGAH",
+      "winnerParty": "UMNO",
+      "majority": 133,
+      "turnout": 84.92,
+      "electorate": 10333,
+      "validVotes": 8433,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "MOHYIDDIN B. CHE TENGAH",
+          "party": "UMNO",
+          "votes": 4283,
+          "coalition": "ALLIANCE",
+          "sourcePartyLabel": "UMNO"
+        },
+        {
+          "name": "HAJI MOHAMED BIN NASIR",
+          "party": "PMIP",
+          "votes": 4150,
+          "sourcePartyLabel": "PMIP"
+        }
+      ],
+      "year": 1964,
+      "auditFlags": []
+    },
+    {
+      "id": "S. 26",
+      "code": "S. 26",
+      "name": "TANAH MERAH TIMOR",
+      "state": "KELANTAN",
+      "parentCode": "P. 23",
+      "parentName": "TANAH MERAH",
+      "winner": "PMIP",
+      "group": "PMIP",
+      "winnerCandidate": "CHE OMAR BIN MUHAMAD @ MAMAT",
+      "winnerParty": "PMIP",
+      "majority": 390,
+      "turnout": 77.31,
+      "electorate": 11441,
+      "validVotes": 8446,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "ISMAIL BIN ABD. SAMAD",
+          "party": "UMNO",
+          "votes": 4028,
+          "coalition": "ALLIANCE",
+          "sourcePartyLabel": "UMNO"
+        },
+        {
+          "name": "CHE OMAR BIN MUHAMAD @ MAMAT",
+          "party": "PMIP",
+          "votes": 4418,
+          "sourcePartyLabel": "PMIP"
+        }
+      ],
+      "year": 1964,
+      "auditFlags": []
+    },
+    {
+      "id": "S. 27",
+      "code": "S. 27",
+      "name": "TANAH MERAH BARAT",
+      "state": "KELANTAN",
+      "parentCode": "P. 23",
+      "parentName": "TANAH MERAH",
+      "winner": "PMIP",
+      "group": "PMIP",
+      "winnerCandidate": "CHE YUSOFF BIN ABDUL LATIFF",
+      "winnerParty": "PMIP",
+      "majority": 483,
+      "turnout": 77.74,
+      "electorate": 9476,
+      "validVotes": 7029,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "MOHD. ZIN BIN ISMAIL",
+          "party": "UMNO",
+          "votes": 3273,
+          "coalition": "ALLIANCE",
+          "sourcePartyLabel": "UMNO"
+        },
+        {
+          "name": "CHE YUSOFF BIN ABDUL LATIFF",
+          "party": "PMIP",
+          "votes": 3756,
+          "sourcePartyLabel": "PMIP"
+        }
+      ],
+      "year": 1964,
+      "auditFlags": []
+    },
+    {
+      "id": "S. 28",
+      "code": "S. 28",
+      "name": "MACHANG SELATAN",
+      "state": "KELANTAN",
+      "parentCode": "P. 24",
+      "parentName": "ULU KELANTAN",
+      "winner": "ALLIANCE - UMNO",
+      "group": "ALLIANCE",
+      "winnerCandidate": "YAACOB B. ISMAIL",
+      "winnerParty": "UMNO",
+      "majority": 106,
+      "turnout": 82.08,
+      "electorate": 11464,
+      "validVotes": 9068,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "YAACOB B. ISMAIL",
+          "party": "UMNO",
+          "votes": 4587,
+          "coalition": "ALLIANCE",
+          "sourcePartyLabel": "UMNO"
+        },
+        {
+          "name": "HAJI MOH.D NOOR BIN HAJI YUSOFF",
+          "party": "PMIP",
+          "votes": 4481,
+          "sourcePartyLabel": "PMIP"
+        }
+      ],
+      "year": 1964,
+      "auditFlags": []
+    },
+    {
+      "id": "S. 29",
+      "code": "S. 29",
+      "name": "ULU KELANTAN TIMOR",
+      "state": "KELANTAN",
+      "parentCode": "P. 24",
+      "parentName": "ULU KELANTAN",
+      "winner": "ALLIANCE - UMNO",
+      "group": "ALLIANCE",
+      "winnerCandidate": "YUSOFF BIN HAJI MOHAMED SALLEH",
+      "winnerParty": "UMNO",
+      "majority": 2325,
+      "turnout": 73.87,
+      "electorate": 11757,
+      "validVotes": 8181,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "YUSOFF BIN HAJI MOHAMED SALLEH",
+          "party": "UMNO",
+          "votes": 5253,
+          "coalition": "ALLIANCE",
+          "sourcePartyLabel": "UMNO"
+        },
+        {
+          "name": "HAJI WAN ISMAIL BIN WAN AHMAD",
+          "party": "PMIP",
+          "votes": 2928,
+          "sourcePartyLabel": "PMIP"
+        }
+      ],
+      "year": 1964,
+      "auditFlags": []
+    },
+    {
+      "id": "S. 30",
+      "code": "S. 30",
+      "name": "ULU KELANTAN BARAT",
+      "state": "KELANTAN",
+      "parentCode": "P. 24",
+      "parentName": "ULU KELANTAN",
+      "winner": "ALLIANCE - UMNO",
+      "group": "ALLIANCE",
+      "winnerCandidate": "ISMAIL BIN DAUD",
+      "winnerParty": "UMNO",
+      "majority": 1111,
+      "turnout": 80.62,
+      "electorate": 6258,
+      "validVotes": 4853,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "ISMAIL BIN DAUD",
+          "party": "UMNO",
+          "votes": 2982,
+          "coalition": "ALLIANCE",
+          "sourcePartyLabel": "UMNO"
+        },
+        {
+          "name": "KHAIDIR BIN KHATIB",
+          "party": "PMIP",
+          "votes": 1871,
+          "sourcePartyLabel": "PMIP"
+        }
+      ],
+      "year": 1964,
+      "auditFlags": []
+    }
+  ]
+}

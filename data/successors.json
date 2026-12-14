@@ -1,0 +1,20 @@
+{
+  "schemaVersion": 1,
+  "note": "Coalition labels change even when the same parties keep winning. When two elections are compared, an applicable entry lets the older election's label be counted under its successor. Each entry is a documented, checkable claim; the UI shows the reason and lets the reader switch it off.",
+  "successors": [
+    {
+      "from": "BN",
+      "to": "GPS",
+      "since": 2018,
+      "scope": { "level": "state", "state": "Sarawak" },
+      "reason": "Sarawak's Barisan Nasional parties (PBB, PRS, SUPP and SPDP/PDP) left BN in 2018 and formed Gabungan Parti Sarawak. The parties that won as BN in Sarawak in 2016 are the ones that won as GPS in 2021."
+    },
+    {
+      "from": "ALLIANCE",
+      "to": "BN",
+      "since": 1974,
+      "scope": { "level": "any" },
+      "reason": "Barisan Nasional was formed in 1973 by widening the Alliance (UMNO, MCA, MIC) and first contested the 1974 general election."
+    }
+  ]
+}

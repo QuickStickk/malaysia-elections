@@ -1,0 +1,125 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Malaysia Election Atlas</title>
+  <meta name="description" content="Browse Malaysian federal and state election results since 1955: seat maps, coalition builder, seat-by-seat results and comparisons between elections.">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 32 32%27%3E%3Crect width=%2716%27 height=%2716%27 fill=%27%232f4b9a%27/%3E%3Crect x=%2716%27 width=%2716%27 height=%2716%27 fill=%27%23e0364c%27/%3E%3Crect y=%2716%27 width=%2716%27 height=%2716%27 fill=%27%230e8c8c%27/%3E%3Crect x=%2716%27 y=%2716%27 width=%2716%27 height=%2716%27 fill=%27%23f0a202%27/%3E%3C/svg%3E">
+  <link rel="stylesheet" href="css/style.css">
+  <script type="module" src="js/main.js"></script>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to results</a>
+
+  <header class="top">
+    <a class="brand" href="#/federal" aria-label="Malaysia Election Atlas home">
+      <span class="brand-mark" aria-hidden="true"></span>
+      <span>Malaysia Election Atlas</span>
+    </a>
+    <nav class="pickers" aria-label="Choose an election">
+      <div class="seg" role="group" aria-label="Level">
+        <button type="button" data-level="federal">Federal</button>
+        <button type="button" data-level="state">State</button>
+      </div>
+      <label class="pick" id="stateField" hidden>
+        <span>State</span>
+        <select id="stateSelect"></select>
+      </label>
+      <label class="pick">
+        <span>Election</span>
+        <select id="yearSelect"></select>
+      </label>
+      <label class="pick">
+        <span>Compare with</span>
+        <select id="compareSelect"></select>
+      </label>
+    </nav>
+  </header>
+
+  <main id="main">
+    <section class="hero" aria-live="polite">
+      <div>
+        <p class="eyebrow" id="heroEyebrow"></p>
+        <h1 id="heroTitle">Loading…</h1>
+      </div>
+      <dl class="stats" id="heroStats"></dl>
+      <div class="tabs seg" role="group" aria-label="View">
+        <button type="button" data-tab="results">Results</button>
+        <button type="button" data-tab="trend">Over time</button>
+      </div>
+    </section>
+
+    <div id="resultsView" class="layout">
+      <section class="panel bars-panel" aria-labelledby="barsTitle">
+        <div class="panel-head">
+          <h2 id="barsTitle">Seats won</h2>
+          <div class="seg small" role="group" aria-label="Count by">
+            <button type="button" data-mode="group">Coalition</button>
+            <button type="button" data-mode="party">Party</button>
+          </div>
+        </div>
+        <div id="coalition" class="coalition" hidden></div>
+        <p class="hint" id="barsHint">Select one or more bars to build a coalition and see its seats on the map. You can also drag one bar onto another.</p>
+        <ol id="bars" class="bars"></ol>
+        <button type="button" id="moreBars" class="link" hidden></button>
+        <div id="changed" class="changed" hidden></div>
+      </section>
+
+      <section class="panel map-panel" aria-labelledby="mapTitle">
+        <div class="panel-head">
+          <h2 id="mapTitle">Map</h2>
+          <div class="map-tools">
+            <label class="check" id="layoutField" hidden><input type="checkbox" id="layoutToggle" checked> Compact layout</label>
+            <div class="seg small" role="group" aria-label="Map style">
+              <button type="button" data-view="map">Boundaries</button>
+              <button type="button" data-view="grid">Seat grid</button>
+            </div>
+          </div>
+        </div>
+        <div id="map" class="map" aria-label="Seat map. Every seat is also in the list."></div>
+        <ul id="legend" class="legend"></ul>
+        <p id="mapNote" class="note"></p>
+      </section>
+
+      <section class="panel list-panel" aria-labelledby="listTitle">
+        <div class="panel-head">
+          <h2 id="listTitle">All seats</h2>
+          <label class="pick inline">
+            <span>Sort</span>
+            <select id="sortSelect">
+              <option value="code">Seat order</option>
+              <option value="majority-desc">Biggest majority</option>
+              <option value="majority-asc">Smallest majority</option>
+              <option value="turnout-desc">Highest turnout</option>
+              <option value="name">Name A–Z</option>
+            </select>
+          </label>
+        </div>
+        <input id="search" class="search" type="search" placeholder="Search seat, candidate or party" aria-label="Search seats" autocomplete="off">
+        <p id="filterNote" class="note" hidden></p>
+        <ul id="seatList" class="seat-list"></ul>
+      </section>
+    </div>
+
+    <section id="trendView" class="panel trend" hidden aria-labelledby="trendTitle">
+      <div class="panel-head">
+        <h2 id="trendTitle">Seats won over time</h2>
+      </div>
+      <div id="trendChart"></div>
+      <ul id="trendLegend" class="legend"></ul>
+      <p class="note" id="trendNote"></p>
+      <details class="table-alt"><summary>Show as a table</summary><div id="trendTable"></div></details>
+    </section>
+  </main>
+
+  <aside id="card" class="card" role="dialog" aria-modal="false" aria-labelledby="cardTitle" hidden>
+    <button type="button" id="cardClose" class="card-close" aria-label="Close seat details">×</button>
+    <div id="cardBody"></div>
+  </aside>
+
+  <footer class="foot">
+    <p>Results are imported from <a href="https://github.com/TindakMalaysia/HISTORICAL-ELECTION-RESULTS" rel="noopener">Tindak Malaysia's historical election results</a> and are <strong>source imports, not independently audited official returns</strong>. Seats with discrepancies carry a visible flag. Boundary maps are CC0 from <a href="https://electiondata.my/data-catalogue/" rel="noopener">ElectionData.MY</a>. See <a href="methodology/data-sources.md">data sources</a>, <a href="methodology/map-boundaries.md">map methodology</a> and <a href="DATA_LICENSE.md">licensing</a>.</p>
+  </footer>
+</body>
+</html>

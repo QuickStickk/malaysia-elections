@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+message: "If you use the Malaysia Election Atlas software or refer to its compiled research datasets, please cite the project and the original data sources described in the repository."
+type: software
+title: "Malaysia Election Atlas"
+authors:
+  - name: "SRonaldooo"
+repository-code: "https://github.com/SRonaldooo/malaysia-election-atlas"
+url: "https://sronaldooo.github.io/malaysia-election-atlas/"
+abstract: >-
+  An open, static research interface for exploring constituency-level federal
+  and state election history in Malaysia. It preserves source-seat results,
+  documents historical boundary vintages and predecessor relationships, and
+  avoids reallocating historical votes across changed constituency boundaries.
+keywords:
+  - Malaysia
+  - elections
+  - electoral history
+  - constituency boundaries
+  - open data
+  - cartography

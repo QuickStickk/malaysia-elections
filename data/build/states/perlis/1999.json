@@ -1,0 +1,521 @@
+{
+  "schemaVersion": 1,
+  "level": "state",
+  "state": "Perlis",
+  "year": 1999,
+  "source": "Tindak Malaysia — HISTORICAL-ELECTION-RESULTS",
+  "sourceFile": "source/1999.csv",
+  "sourceUrl": null,
+  "rows": [
+    {
+      "id": "N.1",
+      "code": "N.1",
+      "name": "TITI TINGGI",
+      "state": "PERLIS",
+      "parentCode": "P. 1",
+      "parentName": "PADANG BESAR",
+      "winner": "BN - MCA",
+      "group": "BN",
+      "winnerCandidate": "LOH YOON FOO",
+      "winnerParty": "MCA",
+      "majority": 1112,
+      "turnout": 78.32,
+      "electorate": 6771,
+      "validVotes": 4672,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "LOH YOON FOO",
+          "party": "MCA",
+          "votes": 2892,
+          "coalition": "BN",
+          "sourcePartyLabel": "MCA"
+        },
+        {
+          "name": "CIKGU IBRAHIM BIN SAID",
+          "party": "PAS",
+          "votes": 1780,
+          "sourcePartyLabel": "PAS"
+        }
+      ],
+      "year": 1999,
+      "auditFlags": []
+    },
+    {
+      "id": "N.2",
+      "code": "N.2",
+      "name": "BESERI",
+      "state": "PERLIS",
+      "parentCode": "P. 1",
+      "parentName": "PADANG BESAR",
+      "winner": "BN - UMNO",
+      "group": "BN",
+      "winnerCandidate": "ZAHIDI BIN ZAINUL ABIDIN",
+      "winnerParty": "UMNO",
+      "majority": 819,
+      "turnout": 73.77,
+      "electorate": 6871,
+      "validVotes": 4729,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "ZAHIDI BIN ZAINUL ABIDIN",
+          "party": "UMNO",
+          "votes": 2774,
+          "coalition": "BN",
+          "sourcePartyLabel": "UMNO"
+        },
+        {
+          "name": "HAJI ABD. RAHMAN BIN HAJI REJAB",
+          "party": "PAS",
+          "votes": 1955,
+          "sourcePartyLabel": "PAS"
+        }
+      ],
+      "year": 1999,
+      "auditFlags": []
+    },
+    {
+      "id": "N.3",
+      "code": "N.3",
+      "name": "CHUPING",
+      "state": "PERLIS",
+      "parentCode": "P. 1",
+      "parentName": "PADANG BESAR",
+      "winner": "BN - UMNO",
+      "group": "BN",
+      "winnerCandidate": "YAZIZ @ YAZID BIN MAT",
+      "winnerParty": "UMNO",
+      "majority": 1260,
+      "turnout": 85.31,
+      "electorate": 7501,
+      "validVotes": 6252,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "YAZIZ @ YAZID BIN MAT",
+          "party": "UMNO",
+          "votes": 3756,
+          "coalition": "BN",
+          "sourcePartyLabel": "UMNO"
+        },
+        {
+          "name": "WAN KHARIZAL BIN WAN KHAZIM",
+          "party": "PAS",
+          "votes": 2496,
+          "sourcePartyLabel": "PAS"
+        }
+      ],
+      "year": 1999,
+      "auditFlags": []
+    },
+    {
+      "id": "N.4",
+      "code": "N.4",
+      "name": "MATA AYER",
+      "state": "PERLIS",
+      "parentCode": "P. 1",
+      "parentName": "PADANG BESAR",
+      "winner": "BN - UMNO",
+      "group": "BN",
+      "winnerCandidate": "ISHAK BIN ARSHAD",
+      "winnerParty": "UMNO",
+      "majority": 664,
+      "turnout": 83.87,
+      "electorate": 4880,
+      "validVotes": 3772,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "ISHAK BIN ARSHAD",
+          "party": "UMNO",
+          "votes": 2218,
+          "coalition": "BN",
+          "sourcePartyLabel": "UMNO"
+        },
+        {
+          "name": "SUWARDI BIN YAACOB",
+          "party": "PAS",
+          "votes": 1554,
+          "sourcePartyLabel": "PAS"
+        }
+      ],
+      "year": 1999,
+      "auditFlags": []
+    },
+    {
+      "id": "N.5",
+      "code": "N.5",
+      "name": "SANTAN",
+      "state": "PERLIS",
+      "parentCode": "P. 1",
+      "parentName": "PADANG BESAR",
+      "winner": "BA - PAS",
+      "group": "BA",
+      "winnerCandidate": "USTAZ ZOLKHARNAIN BIN ABIDIN",
+      "winnerParty": "PAS",
+      "majority": 269,
+      "turnout": 85.34,
+      "electorate": 6455,
+      "validVotes": 5335,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "DATO' BAHARI BIN HAJI TAIB",
+          "party": "UMNO",
+          "votes": 2533,
+          "coalition": "BN",
+          "sourcePartyLabel": "UMNO"
+        },
+        {
+          "name": "USTAZ ZOLKHARNAIN BIN ABIDIN",
+          "party": "PAS",
+          "votes": 2802,
+          "sourcePartyLabel": "PAS"
+        }
+      ],
+      "year": 1999,
+      "auditFlags": []
+    },
+    {
+      "id": "N.6",
+      "code": "N.6",
+      "name": "BINTONG",
+      "state": "PERLIS",
+      "parentCode": "P. 2",
+      "parentName": "KANGAR",
+      "winner": "BN - UMNO",
+      "group": "BN",
+      "winnerCandidate": "MD. ISA BIN SABU",
+      "winnerParty": "UMNO",
+      "majority": 306,
+      "turnout": 82.56,
+      "electorate": 7751,
+      "validVotes": 6264,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "MD. ISA BIN SABU",
+          "party": "UMNO",
+          "votes": 3285,
+          "coalition": "BN",
+          "sourcePartyLabel": "UMNO"
+        },
+        {
+          "name": "ABDUL BIN ZAKARIA",
+          "party": "PAS",
+          "votes": 2979,
+          "sourcePartyLabel": "PAS"
+        }
+      ],
+      "year": 1999,
+      "auditFlags": []
+    },
+    {
+      "id": "N.7",
+      "code": "N.7",
+      "name": "SENA",
+      "state": "PERLIS",
+      "parentCode": "P. 2",
+      "parentName": "KANGAR",
+      "winner": "BN - UMNO",
+      "group": "BN",
+      "winnerCandidate": "AZIHANI BT. DATO' ALI",
+      "winnerParty": "UMNO",
+      "majority": 544,
+      "turnout": 80.91,
+      "electorate": 7490,
+      "validVotes": 5878,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "AZIHANI BT. DATO' ALI",
+          "party": "UMNO",
+          "votes": 3211,
+          "coalition": "BN",
+          "sourcePartyLabel": "UMNO"
+        },
+        {
+          "name": "MOHAMMAD FAISOL B. ABD. RAHMAN",
+          "party": "PAS",
+          "votes": 2667,
+          "sourcePartyLabel": "PAS"
+        }
+      ],
+      "year": 1999,
+      "auditFlags": []
+    },
+    {
+      "id": "N.8",
+      "code": "N.8",
+      "name": "INDERA KAYANGAN",
+      "state": "PERLIS",
+      "parentCode": "P. 2",
+      "parentName": "KANGAR",
+      "winner": "BN - MCA",
+      "group": "BN",
+      "winnerCandidate": "KHOR LIAN TEE @ KHOR LIANG TEE",
+      "winnerParty": "MCA",
+      "majority": 1974,
+      "turnout": 75.54,
+      "electorate": 7977,
+      "validVotes": 5676,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "KHOR LIAN TEE @ KHOR LIANG TEE",
+          "party": "MCA",
+          "votes": 3825,
+          "coalition": "BN",
+          "sourcePartyLabel": "MCA"
+        },
+        {
+          "name": "KO CHU LIANG",
+          "party": "PKN",
+          "votes": 1851,
+          "sourcePartyLabel": "PKN"
+        }
+      ],
+      "year": 1999,
+      "auditFlags": []
+    },
+    {
+      "id": "N.9",
+      "code": "N.9",
+      "name": "KUALA PERLIS",
+      "state": "PERLIS",
+      "parentCode": "P. 2",
+      "parentName": "KANGAR",
+      "winner": "BN - UMNO",
+      "group": "BN",
+      "winnerCandidate": "BAKAR BIN SAAD",
+      "winnerParty": "UMNO",
+      "majority": 1320,
+      "turnout": 78.43,
+      "electorate": 7426,
+      "validVotes": 5654,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "BAKAR BIN SAAD",
+          "party": "UMNO",
+          "votes": 3487,
+          "coalition": "BN",
+          "sourcePartyLabel": "UMNO"
+        },
+        {
+          "name": "NADZAHARUDDIN BIN MOHD. NOOR",
+          "party": "PAS",
+          "votes": 2167,
+          "sourcePartyLabel": "PAS"
+        }
+      ],
+      "year": 1999,
+      "auditFlags": []
+    },
+    {
+      "id": "N.10",
+      "code": "N.10",
+      "name": "KAYANG",
+      "state": "PERLIS",
+      "parentCode": "P. 2",
+      "parentName": "KANGAR",
+      "winner": "BN - UMNO",
+      "group": "BN",
+      "winnerCandidate": "MOHAMAD HADZI B. HJ. NORDIN",
+      "winnerParty": "UMNO",
+      "majority": 331,
+      "turnout": 83.04,
+      "electorate": 6580,
+      "validVotes": 5319,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "MOHAMAD HADZI B. HJ. NORDIN",
+          "party": "UMNO",
+          "votes": 2825,
+          "coalition": "BN",
+          "sourcePartyLabel": "UMNO"
+        },
+        {
+          "name": "HJ. MARZUKHI B HJ. OTHMAN",
+          "party": "PAS",
+          "votes": 2494,
+          "sourcePartyLabel": "PAS"
+        }
+      ],
+      "year": 1999,
+      "auditFlags": []
+    },
+    {
+      "id": "N.11",
+      "code": "N.11",
+      "name": "PAUH",
+      "state": "PERLIS",
+      "parentCode": "P. 3",
+      "parentName": "ARAU",
+      "winner": "BN - UMNO",
+      "group": "BN",
+      "winnerCandidate": "HJ. ABU BAKAR B. HJ. ISMAIL (CIKGU BAKAR)",
+      "winnerParty": "UMNO",
+      "majority": 1663,
+      "turnout": 79.9,
+      "electorate": 7334,
+      "validVotes": 5643,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "HJ. ABU BAKAR B. HJ. ISMAIL (CIKGU BAKAR)",
+          "party": "UMNO",
+          "votes": 3653,
+          "coalition": "BN",
+          "sourcePartyLabel": "UMNO"
+        },
+        {
+          "name": "ZULMI BIN SABRI",
+          "party": "PKN",
+          "votes": 1990,
+          "sourcePartyLabel": "PKN"
+        }
+      ],
+      "year": 1999,
+      "auditFlags": []
+    },
+    {
+      "id": "N.12",
+      "code": "N.12",
+      "name": "TAMBUN TULANG",
+      "state": "PERLIS",
+      "parentCode": "P. 3",
+      "parentName": "ARAU",
+      "winner": "BN - UMNO",
+      "group": "BN",
+      "winnerCandidate": "DATO' SERI SHAHIDAN KASSIM",
+      "winnerParty": "UMNO",
+      "majority": 877,
+      "turnout": 82.72,
+      "electorate": 7467,
+      "validVotes": 6051,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "DATO' SERI SHAHIDAN KASSIM",
+          "party": "UMNO",
+          "votes": 3464,
+          "coalition": "BN",
+          "sourcePartyLabel": "UMNO"
+        },
+        {
+          "name": "HJ. ISMAIL BIN HJ. AHMAD",
+          "party": "PAS",
+          "votes": 2587,
+          "sourcePartyLabel": "PAS"
+        }
+      ],
+      "year": 1999,
+      "auditFlags": []
+    },
+    {
+      "id": "N.13",
+      "code": "N.13",
+      "name": "GUAR SANJI",
+      "state": "PERLIS",
+      "parentCode": "P. 3",
+      "parentName": "ARAU",
+      "winner": "BA - PAS",
+      "group": "BA",
+      "winnerCandidate": "USTAZ AHMAD BIN ALI",
+      "winnerParty": "PAS",
+      "majority": 603,
+      "turnout": 84.32,
+      "electorate": 7302,
+      "validVotes": 6033,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "CIKGU AZIB BIN HJ. SAAD",
+          "party": "UMNO",
+          "votes": 2715,
+          "coalition": "BN",
+          "sourcePartyLabel": "UMNO"
+        },
+        {
+          "name": "USTAZ AHMAD BIN ALI",
+          "party": "PAS",
+          "votes": 3318,
+          "sourcePartyLabel": "PAS"
+        }
+      ],
+      "year": 1999,
+      "auditFlags": []
+    },
+    {
+      "id": "N.14",
+      "code": "N.14",
+      "name": "SIMPANG EMPAT",
+      "state": "PERLIS",
+      "parentCode": "P. 3",
+      "parentName": "ARAU",
+      "winner": "BN - UMNO",
+      "group": "BN",
+      "winnerCandidate": "ZAHARI BIN BAKAR",
+      "winnerParty": "UMNO",
+      "majority": 248,
+      "turnout": 80.43,
+      "electorate": 6258,
+      "validVotes": 4920,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "ZAHARI BIN BAKAR",
+          "party": "UMNO",
+          "votes": 2584,
+          "coalition": "BN",
+          "sourcePartyLabel": "UMNO"
+        },
+        {
+          "name": "DR. CHE ROSLI B. CHE MAT",
+          "party": "PAS",
+          "votes": 2336,
+          "sourcePartyLabel": "PAS"
+        }
+      ],
+      "year": 1999,
+      "auditFlags": []
+    },
+    {
+      "id": "N.15",
+      "code": "N.15",
+      "name": "SANGLANG",
+      "state": "PERLIS",
+      "parentCode": "P. 3",
+      "parentName": "ARAU",
+      "winner": "BA - PAS",
+      "group": "BA",
+      "winnerCandidate": "UST. HASHIM B. HJ. JASIN",
+      "winnerParty": "PAS",
+      "majority": 333,
+      "turnout": 81.43,
+      "electorate": 7670,
+      "validVotes": 6157,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "UST. HJ. KARIM BIN SALLEH",
+          "party": "UMNO",
+          "votes": 2912,
+          "coalition": "BN",
+          "sourcePartyLabel": "UMNO"
+        },
+        {
+          "name": "UST. HASHIM B. HJ. JASIN",
+          "party": "PAS",
+          "votes": 3245,
+          "sourcePartyLabel": "PAS"
+        }
+      ],
+      "year": 1999,
+      "auditFlags": []
+    }
+  ]
+}

@@ -1,0 +1,2345 @@
+{
+  "schemaVersion": 1,
+  "level": "state",
+  "state": "Sarawak",
+  "year": 1969,
+  "source": "Tindak Malaysia — HISTORICAL-ELECTION-RESULTS",
+  "sourceFile": "source/1969.csv",
+  "sourceUrl": null,
+  "rows": [
+    {
+      "id": "S. 1",
+      "code": "S. 1",
+      "name": "LUNDU",
+      "state": "SARAWAK",
+      "parentCode": "P. 121",
+      "parentName": "BAU - LUNDU",
+      "winner": "SUPP",
+      "group": "SUPP",
+      "winnerCandidate": "CHONG KIM MOOK",
+      "winnerParty": "SUPP",
+      "majority": 221,
+      "turnout": 90.75,
+      "electorate": 6000,
+      "validVotes": 5223,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "T.K. SUUD BIN UDIN",
+          "party": "BUMIPUTERA",
+          "votes": 1198,
+          "sourcePartyLabel": "BUMIPUTERA"
+        },
+        {
+          "name": "SIDI MUNAN",
+          "party": "PESAKA (1)",
+          "votes": 1275,
+          "sourcePartyLabel": "PESAKA (1)"
+        },
+        {
+          "name": "CHARLES LINANG",
+          "party": "SNAP",
+          "votes": 1105,
+          "sourcePartyLabel": "SNAP"
+        },
+        {
+          "name": "CHONG KIM MOOK",
+          "party": "SUPP",
+          "votes": 1496,
+          "sourcePartyLabel": "SUPP"
+        },
+        {
+          "name": "JIMMY SOH MOH HUAT",
+          "party": "Independent",
+          "votes": 82,
+          "sourcePartyLabel": "INDEPENDENT"
+        },
+        {
+          "name": "PETER CHUNG",
+          "party": "Independent",
+          "votes": 67,
+          "sourcePartyLabel": "INDEPENDENT"
+        }
+      ],
+      "year": 1969,
+      "auditFlags": []
+    },
+    {
+      "id": "S. 2",
+      "code": "S. 2",
+      "name": "BAU",
+      "state": "SARAWAK",
+      "parentCode": "P. 121",
+      "parentName": "BAU - LUNDU",
+      "winner": "SUPP",
+      "group": "SUPP",
+      "winnerCandidate": "ONG AH KIM",
+      "winnerParty": "SUPP",
+      "majority": 677,
+      "turnout": 88.94,
+      "electorate": 9424,
+      "validVotes": 7741,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "ALOYSIUS DOM NAGOK",
+          "party": "BUMIPUTERA",
+          "votes": 1257,
+          "sourcePartyLabel": "BUMIPUTERA"
+        },
+        {
+          "name": "GABRIEL DAN ANAK NGANJAU",
+          "party": "PESAKA (1)",
+          "votes": 818,
+          "sourcePartyLabel": "PESAKA (1)"
+        },
+        {
+          "name": "MICHAEL SADIN",
+          "party": "SNAP",
+          "votes": 2225,
+          "sourcePartyLabel": "SNAP"
+        },
+        {
+          "name": "ONG AH KIM",
+          "party": "SUPP",
+          "votes": 2902,
+          "sourcePartyLabel": "SUPP"
+        },
+        {
+          "name": "ONG GUAN CHENG",
+          "party": "Independent",
+          "votes": 539,
+          "sourcePartyLabel": "INDEPENDENT"
+        }
+      ],
+      "year": 1969,
+      "auditFlags": []
+    },
+    {
+      "id": "S. 3",
+      "code": "S. 3",
+      "name": "KUCHING BARAT",
+      "state": "SARAWAK",
+      "parentCode": "P. 122",
+      "parentName": "BANDAR KUCHING",
+      "winner": "SARAWAK ALLIANCE  - SCA",
+      "group": "SARAWAK ALLIANCE",
+      "winnerCandidate": "CHENG YEW KIEW",
+      "winnerParty": "SCA",
+      "majority": 1307,
+      "turnout": 85.94,
+      "electorate": 12914,
+      "validVotes": 10781,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "CHENG YEW KIEW",
+          "party": "SCA",
+          "votes": 5410,
+          "sourcePartyLabel": "SCA"
+        },
+        {
+          "name": "HAJI MOHD. ALI BIN AHMAD",
+          "party": "SNAP",
+          "votes": 1076,
+          "sourcePartyLabel": "SNAP"
+        },
+        {
+          "name": "ONG KEE HUI",
+          "party": "SUPP",
+          "votes": 4103,
+          "sourcePartyLabel": "SUPP"
+        },
+        {
+          "name": "KING SHIH FAN",
+          "party": "Independent",
+          "votes": 192,
+          "sourcePartyLabel": "INDEPENDENT"
+        }
+      ],
+      "year": 1969,
+      "auditFlags": []
+    },
+    {
+      "id": "S. 4",
+      "code": "S. 4",
+      "name": "KUCHING TIMOR",
+      "state": "SARAWAK",
+      "parentCode": "P. 122",
+      "parentName": "BANDAR KUCHING",
+      "winner": "SUPP",
+      "group": "SUPP",
+      "winnerCandidate": "STEPHEN K.T. YONG",
+      "winnerParty": "SUPP",
+      "majority": 6571,
+      "turnout": 80.97,
+      "electorate": 11963,
+      "validVotes": 9395,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "LO YIK FONG",
+          "party": "SCA",
+          "votes": 989,
+          "sourcePartyLabel": "SCA"
+        },
+        {
+          "name": "THOMAS LIM THIAN HUAT",
+          "party": "SNAP",
+          "votes": 641,
+          "sourcePartyLabel": "SNAP"
+        },
+        {
+          "name": "STEPHEN K.T. YONG",
+          "party": "SUPP",
+          "votes": 7560,
+          "sourcePartyLabel": "SUPP"
+        },
+        {
+          "name": "TEO SING CHIU",
+          "party": "Independent",
+          "votes": 124,
+          "sourcePartyLabel": "INDEPENDENT"
+        },
+        {
+          "name": "KENNETH LAU AH LAH",
+          "party": "Independent",
+          "votes": 81,
+          "sourcePartyLabel": "INDEPENDENT"
+        }
+      ],
+      "year": 1969,
+      "auditFlags": []
+    },
+    {
+      "id": "S. 5",
+      "code": "S. 5",
+      "name": "SEMARIANG",
+      "state": "SARAWAK",
+      "parentCode": "P. 123",
+      "parentName": "SANTUBONG",
+      "winner": "SARAWAK ALLIANCE - BUMIPUTERA",
+      "group": "SARAWAK ALLIANCE",
+      "winnerCandidate": "AJIBAH ABOL",
+      "winnerParty": "BUMIPUTERA",
+      "majority": 2262,
+      "turnout": 84.73,
+      "electorate": 7477,
+      "validVotes": 5934,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "AJIBAH ABOL",
+          "party": "BUMIPUTERA",
+          "votes": 3233,
+          "sourcePartyLabel": "BUMIPUTERA"
+        },
+        {
+          "name": "ABANG BUENG BIN ABANG AMIN",
+          "party": "SNAP",
+          "votes": 526,
+          "sourcePartyLabel": "SNAP"
+        },
+        {
+          "name": "ABDUL KADIR MERICAN",
+          "party": "SUPP",
+          "votes": 971,
+          "sourcePartyLabel": "SUPP"
+        },
+        {
+          "name": "CHEGU SHUKRI",
+          "party": "Independent",
+          "votes": 954,
+          "sourcePartyLabel": "INDEPENDENT"
+        },
+        {
+          "name": "HAJI BEN BIN JOMEL",
+          "party": "Independent",
+          "votes": 250,
+          "sourcePartyLabel": "INDEPENDENT"
+        }
+      ],
+      "year": 1969,
+      "auditFlags": []
+    },
+    {
+      "id": "S. 6",
+      "code": "S. 6",
+      "name": "SEKAMA",
+      "state": "SARAWAK",
+      "parentCode": "P. 123",
+      "parentName": "SANTUBONG",
+      "winner": "SUPP",
+      "group": "SUPP",
+      "winnerCandidate": "SIM KHENG HONG",
+      "winnerParty": "SUPP",
+      "majority": 2199,
+      "turnout": 77.95,
+      "electorate": 10269,
+      "validVotes": 7589,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "CLARENCE TAN",
+          "party": "SCA",
+          "votes": 2236,
+          "sourcePartyLabel": "SCA"
+        },
+        {
+          "name": "PAUL B. KUEH JEE IT",
+          "party": "SNAP",
+          "votes": 738,
+          "sourcePartyLabel": "SNAP"
+        },
+        {
+          "name": "SIM KHENG HONG",
+          "party": "SUPP",
+          "votes": 4435,
+          "sourcePartyLabel": "SUPP"
+        },
+        {
+          "name": "CHAI KUET SUNG",
+          "party": "Independent",
+          "votes": 180,
+          "sourcePartyLabel": "INDEPENDENT"
+        }
+      ],
+      "year": 1969,
+      "auditFlags": []
+    },
+    {
+      "id": "S. 7",
+      "code": "S. 7",
+      "name": "SEBANDI",
+      "state": "SARAWAK",
+      "parentCode": "P. 124",
+      "parentName": "SAMARAHAN",
+      "winner": "SARAWAK ALLIANCE - BUMIPUTERA",
+      "group": "SARAWAK ALLIANCE",
+      "winnerCandidate": "IKHWAN BIN ABANG HAJI ZAINEI",
+      "winnerParty": "BUMIPUTERA",
+      "majority": 2225,
+      "turnout": 84.3,
+      "electorate": 7930,
+      "validVotes": 6354,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "IKHWAN BIN ABANG HAJI ZAINEI",
+          "party": "BUMIPUTERA",
+          "votes": 3755,
+          "sourcePartyLabel": "BUMIPUTERA"
+        },
+        {
+          "name": "ABANG HAJI ADENAN BIN ABANG HAJI AZAHARI",
+          "party": "PESAKA (1)",
+          "votes": 1069,
+          "sourcePartyLabel": "PESAKA (1)"
+        },
+        {
+          "name": "TUA KAMPONG SUAIDI",
+          "party": "SUPP",
+          "votes": 1530,
+          "sourcePartyLabel": "SUPP"
+        }
+      ],
+      "year": 1969,
+      "auditFlags": []
+    },
+    {
+      "id": "S. 8",
+      "code": "S. 8",
+      "name": "MUARA TUANG",
+      "state": "SARAWAK",
+      "parentCode": "P. 124",
+      "parentName": "SAMARAHAN",
+      "winner": "SARAWAK ALLIANCE - BUMIPUTERA",
+      "group": "SARAWAK ALLIANCE",
+      "winnerCandidate": "MOHAMAD MUSA",
+      "winnerParty": "BUMIPUTERA",
+      "majority": 702,
+      "turnout": 89,
+      "electorate": 4890,
+      "validVotes": 4177,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "MOHAMAD MUSA",
+          "party": "BUMIPUTERA",
+          "votes": 1934,
+          "sourcePartyLabel": "BUMIPUTERA"
+        },
+        {
+          "name": "DATO ABANG OTHMAN",
+          "party": "SNAP",
+          "votes": 717,
+          "sourcePartyLabel": "SNAP"
+        },
+        {
+          "name": "CHUNG KOK CHIONG",
+          "party": "SUPP",
+          "votes": 1232,
+          "sourcePartyLabel": "SUPP"
+        },
+        {
+          "name": "ARTHUR ERNEST MUDA",
+          "party": "Independent",
+          "votes": 294,
+          "sourcePartyLabel": "INDEPENDENT"
+        }
+      ],
+      "year": 1969,
+      "auditFlags": []
+    },
+    {
+      "id": "S. 9",
+      "code": "S. 9",
+      "name": "BATU KAWAH",
+      "state": "SARAWAK",
+      "parentCode": "P. 125",
+      "parentName": "PADAWAN",
+      "winner": "SUPP",
+      "group": "SUPP",
+      "winnerCandidate": "CHONG KIUN KONG",
+      "winnerParty": "SUPP",
+      "majority": 2098,
+      "turnout": 83.53,
+      "electorate": 8912,
+      "validVotes": 6932,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "SHII DAI SENG",
+          "party": "SCA",
+          "votes": 1534,
+          "sourcePartyLabel": "SCA"
+        },
+        {
+          "name": "MRS KONG YU SIUNG",
+          "party": "SNAP",
+          "votes": 1650,
+          "sourcePartyLabel": "SNAP"
+        },
+        {
+          "name": "CHONG KIUN KONG",
+          "party": "SUPP",
+          "votes": 3748,
+          "sourcePartyLabel": "SUPP"
+        }
+      ],
+      "year": 1969,
+      "auditFlags": []
+    },
+    {
+      "id": "S. 10",
+      "code": "S. 10",
+      "name": "BENGOH",
+      "state": "SARAWAK",
+      "parentCode": "P. 125",
+      "parentName": "PADAWAN",
+      "winner": "SUPP",
+      "group": "SUPP",
+      "winnerCandidate": "SEGUS AK GINYAI",
+      "winnerParty": "SUPP",
+      "majority": 264,
+      "turnout": 88.11,
+      "electorate": 4997,
+      "validVotes": 4287,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "HAJI MOHAMED BIN HAJI BAKERI",
+          "party": "BUMIPUTERA",
+          "votes": 231,
+          "sourcePartyLabel": "BUMIPUTERA"
+        },
+        {
+          "name": "GEORGE SI RICORD",
+          "party": "PESAKA (1)",
+          "votes": 498,
+          "sourcePartyLabel": "PESAKA (1)"
+        },
+        {
+          "name": "AKUI AK ASU",
+          "party": "SNAP",
+          "votes": 1532,
+          "sourcePartyLabel": "SNAP"
+        },
+        {
+          "name": "SEGUS AK GINYAI",
+          "party": "SUPP",
+          "votes": 1796,
+          "sourcePartyLabel": "SUPP"
+        },
+        {
+          "name": "WILLIAM LAIS",
+          "party": "Independent",
+          "votes": 230,
+          "sourcePartyLabel": "INDEPENDENT"
+        }
+      ],
+      "year": 1969,
+      "auditFlags": []
+    },
+    {
+      "id": "S. 11",
+      "code": "S. 11",
+      "name": "TARAT",
+      "state": "SARAWAK",
+      "parentCode": "P. 126",
+      "parentName": "SERIAN",
+      "winner": "SNAP",
+      "group": "SNAP",
+      "winnerCandidate": "NELSON KUNDAI NGARENG",
+      "winnerParty": "SNAP",
+      "majority": 1069,
+      "turnout": 89.54,
+      "electorate": 8605,
+      "validVotes": 7313,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "DATO' TEO KUI SENG",
+          "party": "SCA",
+          "votes": 2091,
+          "sourcePartyLabel": "SCA"
+        },
+        {
+          "name": "NELSON KUNDAI NGARENG",
+          "party": "SNAP",
+          "votes": 3160,
+          "sourcePartyLabel": "SNAP"
+        },
+        {
+          "name": "NYADANG AK NADOR",
+          "party": "SUPP",
+          "votes": 2062,
+          "sourcePartyLabel": "SUPP"
+        }
+      ],
+      "year": 1969,
+      "auditFlags": []
+    },
+    {
+      "id": "S. 12",
+      "code": "S. 12",
+      "name": "TEBAKANG",
+      "state": "SARAWAK",
+      "parentCode": "P. 126",
+      "parentName": "SERIAN",
+      "winner": "SNAP",
+      "group": "SNAP",
+      "winnerCandidate": "MICHAEL BEN",
+      "winnerParty": "SNAP",
+      "majority": 949,
+      "turnout": 88.57,
+      "electorate": 7754,
+      "validVotes": 6395,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "JUSTIN AHAN AK ENGKOYONG",
+          "party": "BUMIPUTERA",
+          "votes": 1606,
+          "sourcePartyLabel": "BUMIPUTERA"
+        },
+        {
+          "name": "MICHAEL BEN",
+          "party": "SNAP",
+          "votes": 2869,
+          "sourcePartyLabel": "SNAP"
+        },
+        {
+          "name": "RICHARD DAMPENG",
+          "party": "SUPP",
+          "votes": 1920,
+          "sourcePartyLabel": "SUPP"
+        }
+      ],
+      "year": 1969,
+      "auditFlags": []
+    },
+    {
+      "id": "S. 13",
+      "code": "S. 13",
+      "name": "SEMERA",
+      "state": "SARAWAK",
+      "parentCode": "P. 127",
+      "parentName": "SIMUNJAN",
+      "winner": "SARAWAK ALLIANCE  - SCA",
+      "group": "SARAWAK ALLIANCE",
+      "winnerCandidate": "LEE THIAM KEE (PUTEH)",
+      "winnerParty": "SCA",
+      "majority": 1852,
+      "turnout": 88.13,
+      "electorate": 5916,
+      "validVotes": 4829,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "LEE THIAM KEE (PUTEH)",
+          "party": "SCA",
+          "votes": 3092,
+          "sourcePartyLabel": "SCA"
+        },
+        {
+          "name": "WAN ALKAP",
+          "party": "SNAP",
+          "votes": 1240,
+          "sourcePartyLabel": "SNAP"
+        },
+        {
+          "name": "SALLEH BIN ZEN",
+          "party": "SUPP",
+          "votes": 497,
+          "sourcePartyLabel": "SUPP"
+        }
+      ],
+      "year": 1969,
+      "auditFlags": []
+    },
+    {
+      "id": "S. 14",
+      "code": "S. 14",
+      "name": "GEDONG",
+      "state": "SARAWAK",
+      "parentCode": "P. 127",
+      "parentName": "SIMUNJAN",
+      "winner": "SARAWAK ALLIANCE - BUMIPUTERA",
+      "group": "SARAWAK ALLIANCE",
+      "winnerCandidate": "ABANG HAJI ABDULRAHIM",
+      "winnerParty": "BUMIPUTERA",
+      "majority": 110,
+      "turnout": 85.84,
+      "electorate": 5637,
+      "validVotes": 4526,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "ABANG HAJI ABDULRAHIM",
+          "party": "BUMIPUTERA",
+          "votes": 1757,
+          "sourcePartyLabel": "BUMIPUTERA"
+        },
+        {
+          "name": "ANDREW JIKA LANDAU",
+          "party": "PESAKA (1)",
+          "votes": 600,
+          "sourcePartyLabel": "PESAKA (1)"
+        },
+        {
+          "name": "KAPITAN LIEW MING CHUNG",
+          "party": "SNAP",
+          "votes": 1647,
+          "sourcePartyLabel": "SNAP"
+        },
+        {
+          "name": "ENTRI AK TUSAN",
+          "party": "SUPP",
+          "votes": 522,
+          "sourcePartyLabel": "SUPP"
+        }
+      ],
+      "year": 1969,
+      "auditFlags": []
+    },
+    {
+      "id": "S. 15",
+      "code": "S. 15",
+      "name": "LINGGA - SEBUYAU",
+      "state": "SARAWAK",
+      "parentCode": "P. 128",
+      "parentName": "BATANG LUPAR",
+      "winner": "PESAKA (1)",
+      "group": "PESAKA (1)",
+      "winnerCandidate": "DATO' PENGHULU TAWI SLI",
+      "winnerParty": "PESAKA (1)",
+      "majority": 219,
+      "turnout": 77.41,
+      "electorate": 8376,
+      "validVotes": 6005,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "AWG. MORNI BIN AWG. JAYA",
+          "party": "BUMIPUTERA",
+          "votes": 698,
+          "sourcePartyLabel": "BUMIPUTERA"
+        },
+        {
+          "name": "DATO' PENGHULU TAWI SLI",
+          "party": "PESAKA (1)",
+          "votes": 2134,
+          "sourcePartyLabel": "PESAKA (1)"
+        },
+        {
+          "name": "AUGUSTINE MERCER AK JANGGA",
+          "party": "SNAP",
+          "votes": 1915,
+          "sourcePartyLabel": "SNAP"
+        },
+        {
+          "name": "BARBARA BAY",
+          "party": "SUPP",
+          "votes": 1160,
+          "sourcePartyLabel": "SUPP"
+        },
+        {
+          "name": "SYDNEY SENTU",
+          "party": "Independent",
+          "votes": 98,
+          "sourcePartyLabel": "INDEPENDENT"
+        }
+      ],
+      "year": 1969,
+      "auditFlags": []
+    },
+    {
+      "id": "S. 16",
+      "code": "S. 16",
+      "name": "SIMANGGANG",
+      "state": "SARAWAK",
+      "parentCode": "P. 128",
+      "parentName": "BATANG LUPAR",
+      "winner": "SNAP",
+      "group": "SNAP",
+      "winnerCandidate": "NELSON LIAP KUDU",
+      "winnerParty": "SNAP",
+      "majority": 634,
+      "turnout": 80.11,
+      "electorate": 9100,
+      "validVotes": 6845,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "RABALE BIN AHMAD (WANG)",
+          "party": "BUMIPUTERA",
+          "votes": 1048,
+          "sourcePartyLabel": "BUMIPUTERA"
+        },
+        {
+          "name": "JIMBAI AK MAJA",
+          "party": "PESAKA (1)",
+          "votes": 718,
+          "sourcePartyLabel": "PESAKA (1)"
+        },
+        {
+          "name": "NELSON LIAP KUDU",
+          "party": "SNAP",
+          "votes": 2513,
+          "sourcePartyLabel": "SNAP"
+        },
+        {
+          "name": "HOLLIS AK TINI",
+          "party": "SUPP",
+          "votes": 1879,
+          "sourcePartyLabel": "SUPP"
+        },
+        {
+          "name": "AWAN JOHARI BIN PENGIRAN AZID",
+          "party": "Independent",
+          "votes": 279,
+          "sourcePartyLabel": "INDEPENDENT"
+        },
+        {
+          "name": "JOSHUA JANGGA",
+          "party": "Independent",
+          "votes": 192,
+          "sourcePartyLabel": "INDEPENDENT"
+        },
+        {
+          "name": "GOH TEO CHEN",
+          "party": "Independent",
+          "votes": 143,
+          "sourcePartyLabel": "INDEPENDENT"
+        },
+        {
+          "name": "ANTHONY JIRAM",
+          "party": "Independent",
+          "votes": 73,
+          "sourcePartyLabel": "INDEPENDENT"
+        }
+      ],
+      "year": 1969,
+      "auditFlags": []
+    },
+    {
+      "id": "S. 17",
+      "code": "S. 17",
+      "name": "ENGKILILI - SKRANG",
+      "state": "SARAWAK",
+      "parentCode": "P. 129",
+      "parentName": "LUBOK ANTU",
+      "winner": "PESAKA (1)",
+      "group": "PESAKA (1)",
+      "winnerCandidate": "SIMON DEMBAB MAJA",
+      "winnerParty": "PESAKA (1)",
+      "majority": 125,
+      "turnout": 78.09,
+      "electorate": 4660,
+      "validVotes": 3248,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "SIMON DEMBAB MAJA",
+          "party": "PESAKA (1)",
+          "votes": 1101,
+          "sourcePartyLabel": "PESAKA (1)"
+        },
+        {
+          "name": "PENGERAN AK BLIANG",
+          "party": "SNAP",
+          "votes": 946,
+          "sourcePartyLabel": "SNAP"
+        },
+        {
+          "name": "CHANG SHUI FOH",
+          "party": "SUPP",
+          "votes": 976,
+          "sourcePartyLabel": "SUPP"
+        },
+        {
+          "name": "LEGAN AK PENGHULU NAROK",
+          "party": "Independent",
+          "votes": 225,
+          "sourcePartyLabel": "INDEPENDENT"
+        }
+      ],
+      "year": 1969,
+      "auditFlags": []
+    },
+    {
+      "id": "S. 18",
+      "code": "S. 18",
+      "name": "ULU AI",
+      "state": "SARAWAK",
+      "parentCode": "P. 129",
+      "parentName": "LUBOK ANTU",
+      "winner": "SNAP",
+      "group": "SNAP",
+      "winnerCandidate": "DAVID AK JEMUT",
+      "winnerParty": "SNAP",
+      "majority": 45,
+      "turnout": 76.07,
+      "electorate": 4254,
+      "validVotes": 2871,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "AHMAD BIN IBRAHIM @ LEEK",
+          "party": "BUMIPUTERA",
+          "votes": 80,
+          "sourcePartyLabel": "BUMIPUTERA"
+        },
+        {
+          "name": "TUTONG AK NINGKAN",
+          "party": "PESAKA (1)",
+          "votes": 889,
+          "sourcePartyLabel": "PESAKA (1)"
+        },
+        {
+          "name": "DAVID AK JEMUT",
+          "party": "SNAP",
+          "votes": 934,
+          "sourcePartyLabel": "SNAP"
+        },
+        {
+          "name": "RABIT AK NANANG",
+          "party": "SUPP",
+          "votes": 531,
+          "sourcePartyLabel": "SUPP"
+        },
+        {
+          "name": "PENGHULU MANAU",
+          "party": "Independent",
+          "votes": 351,
+          "sourcePartyLabel": "INDEPENDENT"
+        },
+        {
+          "name": "EBAI AK INYANG",
+          "party": "Independent",
+          "votes": 86,
+          "sourcePartyLabel": "INDEPENDENT"
+        }
+      ],
+      "year": 1969,
+      "auditFlags": []
+    },
+    {
+      "id": "S. 19",
+      "code": "S. 19",
+      "name": "SARIBAS",
+      "state": "SARAWAK",
+      "parentCode": "P. 130",
+      "parentName": "BETONG",
+      "winner": "SARAWAK ALLIANCE - BUMIPUTERA",
+      "group": "SARAWAK ALLIANCE",
+      "winnerCandidate": "KIHOK BIN AMAT",
+      "winnerParty": "BUMIPUTERA",
+      "majority": 537,
+      "turnout": 69.57,
+      "electorate": 6622,
+      "validVotes": 4341,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "KIHOK BIN AMAT",
+          "party": "BUMIPUTERA",
+          "votes": 1849,
+          "sourcePartyLabel": "BUMIPUTERA"
+        },
+        {
+          "name": "HAJI HAMZAWI BIN HAJI OMAR",
+          "party": "PESAKA (1)",
+          "votes": 747,
+          "sourcePartyLabel": "PESAKA (1)"
+        },
+        {
+          "name": "JOCELYN BEDURU AK MANAP",
+          "party": "SNAP",
+          "votes": 1312,
+          "sourcePartyLabel": "SNAP"
+        },
+        {
+          "name": "DENIS LAUT",
+          "party": "Independent",
+          "votes": 252,
+          "sourcePartyLabel": "INDEPENDENT"
+        },
+        {
+          "name": "CR LAILI",
+          "party": "Independent",
+          "votes": 181,
+          "sourcePartyLabel": "INDEPENDENT"
+        }
+      ],
+      "year": 1969,
+      "auditFlags": []
+    },
+    {
+      "id": "S. 20",
+      "code": "S. 20",
+      "name": "LAYAR",
+      "state": "SARAWAK",
+      "parentCode": "P. 130",
+      "parentName": "BETONG",
+      "winner": "SNAP",
+      "group": "SNAP",
+      "winnerCandidate": "DATO' STEPHEN KALONG NINGKAN",
+      "winnerParty": "SNAP",
+      "majority": 1389,
+      "turnout": 77.37,
+      "electorate": 6470,
+      "validVotes": 4625,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "EDMUND DERON",
+          "party": "PESAKA (1)",
+          "votes": 713,
+          "sourcePartyLabel": "PESAKA (1)"
+        },
+        {
+          "name": "DATO' STEPHEN KALONG NINGKAN",
+          "party": "SNAP",
+          "votes": 2546,
+          "sourcePartyLabel": "SNAP"
+        },
+        {
+          "name": "CHARLES H. INGKA",
+          "party": "Independent",
+          "votes": 1157,
+          "sourcePartyLabel": "INDEPENDENT"
+        },
+        {
+          "name": "JUING INSOLL",
+          "party": "Independent",
+          "votes": 209,
+          "sourcePartyLabel": "INDEPENDENT"
+        }
+      ],
+      "year": 1969,
+      "auditFlags": []
+    },
+    {
+      "id": "S. 21",
+      "code": "S. 21",
+      "name": "KALAKA",
+      "state": "SARAWAK",
+      "parentCode": "P. 131",
+      "parentName": "SARATOK",
+      "winner": "PESAKA (1)",
+      "group": "PESAKA (1)",
+      "winnerCandidate": "WAN ALWI BIN TUANKU IBRAHIM",
+      "winnerParty": "PESAKA (1)",
+      "majority": 556,
+      "turnout": 87.39,
+      "electorate": 5584,
+      "validVotes": 4617,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "AL-USTAZ HAJI ABG. KADIR HASSAN",
+          "party": "BUMIPUTERA",
+          "votes": 1407,
+          "sourcePartyLabel": "BUMIPUTERA"
+        },
+        {
+          "name": "WAN ALWI BIN TUANKU IBRAHIM",
+          "party": "PESAKA (1)",
+          "votes": 1963,
+          "sourcePartyLabel": "PESAKA (1)"
+        },
+        {
+          "name": "WILLIAM AK LAMPAS",
+          "party": "SNAP",
+          "votes": 1164,
+          "sourcePartyLabel": "SNAP"
+        },
+        {
+          "name": "HAJI JAIS BIN SEJIN",
+          "party": "Independent",
+          "votes": 83,
+          "sourcePartyLabel": "INDEPENDENT"
+        }
+      ],
+      "year": 1969,
+      "auditFlags": []
+    },
+    {
+      "id": "S. 22",
+      "code": "S. 22",
+      "name": "KRIAN",
+      "state": "SARAWAK",
+      "parentCode": "P. 131",
+      "parentName": "SARATOK",
+      "winner": "SNAP",
+      "group": "SNAP",
+      "winnerCandidate": "DUNSTAN ENDAWI AK ENCHANA",
+      "winnerParty": "SNAP",
+      "majority": 2061,
+      "turnout": 79.79,
+      "electorate": 6308,
+      "validVotes": 4629,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "MELING AK JAN",
+          "party": "PESAKA (1)",
+          "votes": 872,
+          "sourcePartyLabel": "PESAKA (1)"
+        },
+        {
+          "name": "DUNSTAN ENDAWI AK ENCHANA",
+          "party": "SNAP",
+          "votes": 2933,
+          "sourcePartyLabel": "SNAP"
+        },
+        {
+          "name": "ROBINSON JELEMIN",
+          "party": "SUPP",
+          "votes": 824,
+          "sourcePartyLabel": "SUPP"
+        }
+      ],
+      "year": 1969,
+      "auditFlags": []
+    },
+    {
+      "id": "S. 23",
+      "code": "S. 23",
+      "name": "KUALA RAJANG",
+      "state": "SARAWAK",
+      "parentCode": "P. 132",
+      "parentName": "SARIKEI",
+      "winner": "SARAWAK ALLIANCE - BUMIPUTERA",
+      "group": "SARAWAK ALLIANCE",
+      "winnerCandidate": "DATO' HAJI ABDUL RAHMAN YA'KUB",
+      "winnerParty": "BUMIPUTERA",
+      "majority": 1330,
+      "turnout": 88.75,
+      "electorate": 5732,
+      "validVotes": 4865,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "DATO' HAJI ABDUL RAHMAN YA'KUB",
+          "party": "BUMIPUTERA",
+          "votes": 2161,
+          "sourcePartyLabel": "BUMIPUTERA"
+        },
+        {
+          "name": "BILIANG AK TINGGI",
+          "party": "PESAKA (1)",
+          "votes": 371,
+          "sourcePartyLabel": "PESAKA (1)"
+        },
+        {
+          "name": "AINIE BIN DHOBBY",
+          "party": "SNAP",
+          "votes": 743,
+          "sourcePartyLabel": "SNAP"
+        },
+        {
+          "name": "DRAHMAN BIN KARIA",
+          "party": "SUPP",
+          "votes": 831,
+          "sourcePartyLabel": "SUPP"
+        },
+        {
+          "name": "THEN KWAN LONG",
+          "party": "Independent",
+          "votes": 656,
+          "sourcePartyLabel": "INDEPENDENT"
+        },
+        {
+          "name": "MAJIDI BIN SUHAILI",
+          "party": "Independent",
+          "votes": 103,
+          "sourcePartyLabel": "INDEPENDENT"
+        }
+      ],
+      "year": 1969,
+      "auditFlags": []
+    },
+    {
+      "id": "S. 24",
+      "code": "S. 24",
+      "name": "REPOK",
+      "state": "SARAWAK",
+      "parentCode": "P. 132",
+      "parentName": "SARIKEI",
+      "winner": "SUPP",
+      "group": "SUPP",
+      "winnerCandidate": "KHOO PENG LOONG",
+      "winnerParty": "SUPP",
+      "majority": 612,
+      "turnout": 85.83,
+      "electorate": 6225,
+      "validVotes": 5088,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "CHEN KO MING",
+          "party": "SCA",
+          "votes": 1787,
+          "sourcePartyLabel": "SCA"
+        },
+        {
+          "name": "NGO KING HUONG",
+          "party": "SNAP",
+          "votes": 844,
+          "sourcePartyLabel": "SNAP"
+        },
+        {
+          "name": "KHOO PENG LOONG",
+          "party": "SUPP",
+          "votes": 2399,
+          "sourcePartyLabel": "SUPP"
+        },
+        {
+          "name": "CHING TING CHICK",
+          "party": "Independent",
+          "votes": 58,
+          "sourcePartyLabel": "INDEPENDENT"
+        }
+      ],
+      "year": 1969,
+      "auditFlags": []
+    },
+    {
+      "id": "S. 25",
+      "code": "S. 25",
+      "name": "MATU-DARO",
+      "state": "SARAWAK",
+      "parentCode": "P. 133",
+      "parentName": "PAYANG",
+      "winner": "SARAWAK ALLIANCE - BUMIPUTERA",
+      "group": "SARAWAK ALLIANCE",
+      "winnerCandidate": "AWANG HIPNI BIN PENGIRAN ARU",
+      "winnerParty": "BUMIPUTERA",
+      "majority": 2795,
+      "turnout": 86.51,
+      "electorate": 6302,
+      "validVotes": 5166,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "AWANG HIPNI BIN PENGIRAN ARU",
+          "party": "BUMIPUTERA",
+          "votes": 3360,
+          "sourcePartyLabel": "BUMIPUTERA"
+        },
+        {
+          "name": "AWANG MASHOR BIN AWG. LAGA",
+          "party": "PESAKA (1)",
+          "votes": 565,
+          "sourcePartyLabel": "PESAKA (1)"
+        },
+        {
+          "name": "ABANG HAJI ABDUL RAZAK",
+          "party": "SNAP",
+          "votes": 124,
+          "sourcePartyLabel": "SNAP"
+        },
+        {
+          "name": "GEORGE BIN HAJI DRAHMAN",
+          "party": "SUPP",
+          "votes": 506,
+          "sourcePartyLabel": "SUPP"
+        },
+        {
+          "name": "WAINI BIN HAJI SAHARI",
+          "party": "Independent",
+          "votes": 429,
+          "sourcePartyLabel": "INDEPENDENT"
+        },
+        {
+          "name": "SIA SIONG YUNG",
+          "party": "Independent",
+          "votes": 136,
+          "sourcePartyLabel": "INDEPENDENT"
+        },
+        {
+          "name": "HAJI ROSLI BIN KIOK",
+          "party": "Independent",
+          "votes": 46,
+          "sourcePartyLabel": "INDEPENDENT"
+        }
+      ],
+      "year": 1969,
+      "auditFlags": []
+    },
+    {
+      "id": "S. 26",
+      "code": "S. 26",
+      "name": "BINATANG",
+      "state": "SARAWAK",
+      "parentCode": "P. 133",
+      "parentName": "PAYANG",
+      "winner": "SUPP",
+      "group": "SUPP",
+      "winnerCandidate": "ANTHONY TEO TIAO GIN",
+      "winnerParty": "SUPP",
+      "majority": 918,
+      "turnout": 82.62,
+      "electorate": 8961,
+      "validVotes": 7104,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "LUK TAI LIK",
+          "party": "SCA",
+          "votes": 2130,
+          "sourcePartyLabel": "SCA"
+        },
+        {
+          "name": "SANDOM AK NYUAK",
+          "party": "PESAKA (1)",
+          "votes": 1077,
+          "sourcePartyLabel": "PESAKA (1)"
+        },
+        {
+          "name": "TENG TUN HSIN",
+          "party": "SNAP",
+          "votes": 849,
+          "sourcePartyLabel": "SNAP"
+        },
+        {
+          "name": "ANTHONY TEO TIAO GIN",
+          "party": "SUPP",
+          "votes": 3048,
+          "sourcePartyLabel": "SUPP"
+        }
+      ],
+      "year": 1969,
+      "auditFlags": []
+    },
+    {
+      "id": "S. 27",
+      "code": "S. 27",
+      "name": "SIBU TENGAH",
+      "state": "SARAWAK",
+      "parentCode": "P. 134",
+      "parentName": "BANDAR SIBU",
+      "winner": "SUPP",
+      "group": "SUPP",
+      "winnerCandidate": "CHEW KIM POON",
+      "winnerParty": "SUPP",
+      "majority": 2372,
+      "turnout": 74.94,
+      "electorate": 10413,
+      "validVotes": 7441,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "CHIENG HIE KWONG",
+          "party": "SCA",
+          "votes": 2098,
+          "sourcePartyLabel": "SCA"
+        },
+        {
+          "name": "YAP SIEW HOE",
+          "party": "SNAP",
+          "votes": 493,
+          "sourcePartyLabel": "SNAP"
+        },
+        {
+          "name": "CHEW KIM POON",
+          "party": "SUPP",
+          "votes": 4470,
+          "sourcePartyLabel": "SUPP"
+        },
+        {
+          "name": "LIM UNG CHIEW",
+          "party": "Independent",
+          "votes": 380,
+          "sourcePartyLabel": "INDEPENDENT"
+        }
+      ],
+      "year": 1969,
+      "auditFlags": []
+    },
+    {
+      "id": "S. 28",
+      "code": "S. 28",
+      "name": "SIBU LUAR",
+      "state": "SARAWAK",
+      "parentCode": "P. 134",
+      "parentName": "BANDAR SIBU",
+      "winner": "SUPP",
+      "group": "SUPP",
+      "winnerCandidate": "WONG KAH SING",
+      "winnerParty": "SUPP",
+      "majority": 708,
+      "turnout": 76.72,
+      "electorate": 8366,
+      "validVotes": 6094,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "TAI SING CHII",
+          "party": "SCA",
+          "votes": 2261,
+          "sourcePartyLabel": "SCA"
+        },
+        {
+          "name": "JOSEPH C. C. TANG",
+          "party": "SNAP",
+          "votes": 562,
+          "sourcePartyLabel": "SNAP"
+        },
+        {
+          "name": "WONG KAH SING",
+          "party": "SUPP",
+          "votes": 2969,
+          "sourcePartyLabel": "SUPP"
+        },
+        {
+          "name": "PETER HWANG",
+          "party": "Independent",
+          "votes": 135,
+          "sourcePartyLabel": "INDEPENDENT"
+        },
+        {
+          "name": "JAMAL BIN HAJI DRIS",
+          "party": "Independent",
+          "votes": 92,
+          "sourcePartyLabel": "INDEPENDENT"
+        },
+        {
+          "name": "NGU TECK SING",
+          "party": "Independent",
+          "votes": 75,
+          "sourcePartyLabel": "INDEPENDENT"
+        }
+      ],
+      "year": 1969,
+      "auditFlags": []
+    },
+    {
+      "id": "S. 29",
+      "code": "S. 29",
+      "name": "IGAN",
+      "state": "SARAWAK",
+      "parentCode": "P. 135",
+      "parentName": "RAJANG",
+      "winner": "SARAWAK ALLIANCE  - SCA",
+      "group": "SARAWAK ALLIANCE",
+      "winnerCandidate": "LING BENG SIONG",
+      "winnerParty": "SCA",
+      "majority": 769,
+      "turnout": 87.73,
+      "electorate": 7313,
+      "validVotes": 6128,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "LING BENG SIONG",
+          "party": "SCA",
+          "votes": 3264,
+          "sourcePartyLabel": "SCA"
+        },
+        {
+          "name": "GELANGGANG AK MUJAN",
+          "party": "SNAP",
+          "votes": 213,
+          "sourcePartyLabel": "SNAP"
+        },
+        {
+          "name": "WONG TUONG KWANG",
+          "party": "SUPP",
+          "votes": 2495,
+          "sourcePartyLabel": "SUPP"
+        },
+        {
+          "name": "AMPI AK MATARI",
+          "party": "Independent",
+          "votes": 75,
+          "sourcePartyLabel": "INDEPENDENT"
+        },
+        {
+          "name": "JAWI AK SURENG",
+          "party": "Independent",
+          "votes": 46,
+          "sourcePartyLabel": "INDEPENDENT"
+        },
+        {
+          "name": "PENGHULU PENGABANG AK IMPAK",
+          "party": "Independent",
+          "votes": 35,
+          "sourcePartyLabel": "INDEPENDENT"
+        }
+      ],
+      "year": 1969,
+      "auditFlags": []
+    },
+    {
+      "id": "S. 30",
+      "code": "S. 30",
+      "name": "DUDONG",
+      "state": "SARAWAK",
+      "parentCode": "P. 135",
+      "parentName": "RAJANG",
+      "winner": "SUPP",
+      "group": "SUPP",
+      "winnerCandidate": "KONG CHUNG SIEW",
+      "winnerParty": "SUPP",
+      "majority": 241,
+      "turnout": 78.11,
+      "electorate": 6198,
+      "validVotes": 4561,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "JONATHAN BANGAU",
+          "party": "PESAKA (1)",
+          "votes": 1434,
+          "sourcePartyLabel": "PESAKA (1)"
+        },
+        {
+          "name": "SANDAH AK PENGHULU JARROW",
+          "party": "SNAP",
+          "votes": 1138,
+          "sourcePartyLabel": "SNAP"
+        },
+        {
+          "name": "KONG CHUNG SIEW",
+          "party": "SUPP",
+          "votes": 1675,
+          "sourcePartyLabel": "SUPP"
+        },
+        {
+          "name": "GALAU AK KUMBANG",
+          "party": "Independent",
+          "votes": 195,
+          "sourcePartyLabel": "INDEPENDENT"
+        },
+        {
+          "name": "LANGGAI AK ABOL",
+          "party": "Independent",
+          "votes": 119,
+          "sourcePartyLabel": "INDEPENDENT"
+        }
+      ],
+      "year": 1969,
+      "auditFlags": []
+    },
+    {
+      "id": "S. 31",
+      "code": "S. 31",
+      "name": "BALINGIAN",
+      "state": "SARAWAK",
+      "parentCode": "P. 136",
+      "parentName": "MUKAH",
+      "winner": "SARAWAK ALLIANCE - BUMIPUTERA",
+      "group": "SARAWAK ALLIANCE",
+      "winnerCandidate": "MOHD. PAUZI BIN HAMDANI",
+      "winnerParty": "BUMIPUTERA",
+      "majority": 699,
+      "turnout": 63.24,
+      "electorate": 8265,
+      "validVotes": 4865,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "MOHD. PAUZI BIN HAMDANI",
+          "party": "BUMIPUTERA",
+          "votes": 1555,
+          "sourcePartyLabel": "BUMIPUTERA"
+        },
+        {
+          "name": "SIPUK BIN ANI",
+          "party": "PESAKA (1)",
+          "votes": 523,
+          "sourcePartyLabel": "PESAKA (1)"
+        },
+        {
+          "name": "TAMPANG AK BASEK",
+          "party": "PESAKA (2)",
+          "votes": 267,
+          "sourcePartyLabel": "PESAKA (2)"
+        },
+        {
+          "name": "JANG AK KANDAWANG",
+          "party": "SNAP",
+          "votes": 827,
+          "sourcePartyLabel": "SNAP"
+        },
+        {
+          "name": "HO THIAN TING",
+          "party": "SUPP",
+          "votes": 856,
+          "sourcePartyLabel": "SUPP"
+        },
+        {
+          "name": "MOHD. NOH BIN HAMDAN",
+          "party": "Independent",
+          "votes": 606,
+          "sourcePartyLabel": "INDEPENDENT"
+        },
+        {
+          "name": "TAN YONG BEE",
+          "party": "Independent",
+          "votes": 231,
+          "sourcePartyLabel": "INDEPENDENT"
+        }
+      ],
+      "year": 1969,
+      "auditFlags": []
+    },
+    {
+      "id": "S. 32",
+      "code": "S. 32",
+      "name": "OYA",
+      "state": "SARAWAK",
+      "parentCode": "P. 136",
+      "parentName": "MUKAH",
+      "winner": "SARAWAK ALLIANCE - BUMIPUTERA",
+      "group": "SARAWAK ALLIANCE",
+      "winnerCandidate": "VINCENT FERRER SUYONG",
+      "winnerParty": "BUMIPUTERA",
+      "majority": 171,
+      "turnout": 75.26,
+      "electorate": 7533,
+      "validVotes": 5233,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "VINCENT FERRER SUYONG",
+          "party": "BUMIPUTERA",
+          "votes": 1510,
+          "sourcePartyLabel": "BUMIPUTERA"
+        },
+        {
+          "name": "ALEH AK JUENG",
+          "party": "PESAKA (1)",
+          "votes": 618,
+          "sourcePartyLabel": "PESAKA (1)"
+        },
+        {
+          "name": "AUGUSTINE DRUCE BIN DAWAN",
+          "party": "PESAKA (2)",
+          "votes": 702,
+          "sourcePartyLabel": "PESAKA (2)"
+        },
+        {
+          "name": "SIM BOON LIANG",
+          "party": "SNAP",
+          "votes": 1339,
+          "sourcePartyLabel": "SNAP"
+        },
+        {
+          "name": "TING UNG PANG",
+          "party": "SUPP",
+          "votes": 468,
+          "sourcePartyLabel": "SUPP"
+        },
+        {
+          "name": "IBRAHIM BIN TAKONG",
+          "party": "Independent",
+          "votes": 396,
+          "sourcePartyLabel": "INDEPENDENT"
+        },
+        {
+          "name": "SONG ING HUO",
+          "party": "Independent",
+          "votes": 200,
+          "sourcePartyLabel": "INDEPENDENT"
+        }
+      ],
+      "year": 1969,
+      "auditFlags": []
+    },
+    {
+      "id": "S. 33",
+      "code": "S. 33",
+      "name": "PAKAN",
+      "state": "SARAWAK",
+      "parentCode": "P. 137",
+      "parentName": "JULAU",
+      "winner": "PESAKA (1)",
+      "group": "PESAKA (1)",
+      "winnerCandidate": "MANDI AK SANAR",
+      "winnerParty": "PESAKA (1)",
+      "majority": 71,
+      "turnout": 70.73,
+      "electorate": 3851,
+      "validVotes": 2397,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "MANDI AK SANAR",
+          "party": "PESAKA (1)",
+          "votes": 748,
+          "sourcePartyLabel": "PESAKA (1)"
+        },
+        {
+          "name": "DUNDANG AK IBI",
+          "party": "SNAP",
+          "votes": 667,
+          "sourcePartyLabel": "SNAP"
+        },
+        {
+          "name": "LAU MEE EE",
+          "party": "Independent",
+          "votes": 677,
+          "sourcePartyLabel": "INDEPENDENT"
+        },
+        {
+          "name": "LAIYAU AK BOLENG",
+          "party": "Independent",
+          "votes": 305,
+          "sourcePartyLabel": "INDEPENDENT"
+        }
+      ],
+      "year": 1969,
+      "auditFlags": []
+    },
+    {
+      "id": "S. 34",
+      "code": "S. 34",
+      "name": "MELUAN",
+      "state": "SARAWAK",
+      "parentCode": "P. 137",
+      "parentName": "JULAU",
+      "winner": "SNAP",
+      "group": "SNAP",
+      "winnerCandidate": "GRAMONG AK JELIAN",
+      "winnerParty": "SNAP",
+      "majority": 70,
+      "turnout": 69.99,
+      "electorate": 3789,
+      "validVotes": 2305,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "PHILIP NYADANG AK JANTING",
+          "party": "PESAKA (1)",
+          "votes": 810,
+          "sourcePartyLabel": "PESAKA (1)"
+        },
+        {
+          "name": "GRAMONG AK JELIAN",
+          "party": "SNAP",
+          "votes": 880,
+          "sourcePartyLabel": "SNAP"
+        },
+        {
+          "name": "EMPALING",
+          "party": "Independent",
+          "votes": 381,
+          "sourcePartyLabel": "INDEPENDENT"
+        },
+        {
+          "name": "TEDONG AK ENTALAI",
+          "party": "Independent",
+          "votes": 234,
+          "sourcePartyLabel": "INDEPENDENT"
+        }
+      ],
+      "year": 1969,
+      "auditFlags": []
+    },
+    {
+      "id": "S. 35",
+      "code": "S. 35",
+      "name": "MACHAN",
+      "state": "SARAWAK",
+      "parentCode": "P. 138",
+      "parentName": "KANOWIT",
+      "winner": "PESAKA (1)",
+      "group": "PESAKA (1)",
+      "winnerCandidate": "THOMAS KANA",
+      "winnerParty": "PESAKA (1)",
+      "majority": 870,
+      "turnout": 80.9,
+      "electorate": 5496,
+      "validVotes": 4375,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "THOMAS KANA",
+          "party": "PESAKA (1)",
+          "votes": 2459,
+          "sourcePartyLabel": "PESAKA (1)"
+        },
+        {
+          "name": "STEPHEN MAPANG ANAK SANGGAU",
+          "party": "SNAP",
+          "votes": 327,
+          "sourcePartyLabel": "SNAP"
+        },
+        {
+          "name": "KONG FOH KIN",
+          "party": "SUPP",
+          "votes": 1589,
+          "sourcePartyLabel": "SUPP"
+        }
+      ],
+      "year": 1969,
+      "auditFlags": []
+    },
+    {
+      "id": "S. 36",
+      "code": "S. 36",
+      "name": "NGEMAH",
+      "state": "SARAWAK",
+      "parentCode": "P. 138",
+      "parentName": "KANOWIT",
+      "winner": "INDEPENDENT",
+      "group": "INDEPENDENT",
+      "winnerCandidate": "LIAS AK KANA",
+      "winnerParty": "Independent",
+      "majority": 136,
+      "turnout": 71.34,
+      "electorate": 4728,
+      "validVotes": 3106,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "PENGHULU FRANCIS UMPAU AK EMPAU",
+          "party": "PESAKA (1)",
+          "votes": 660,
+          "sourcePartyLabel": "PESAKA (1)"
+        },
+        {
+          "name": "JARRAU AK SERIT",
+          "party": "SNAP",
+          "votes": 603,
+          "sourcePartyLabel": "SNAP"
+        },
+        {
+          "name": "ANSI AK ANYAU",
+          "party": "SUPP",
+          "votes": 428,
+          "sourcePartyLabel": "SUPP"
+        },
+        {
+          "name": "LIAS AK KANA",
+          "party": "Independent",
+          "votes": 796,
+          "sourcePartyLabel": "INDEPENDENT"
+        },
+        {
+          "name": "GUNTOL AK BANA",
+          "party": "Independent",
+          "votes": 539,
+          "sourcePartyLabel": "INDEPENDENT"
+        },
+        {
+          "name": "UNGAI AK SUMPON",
+          "party": "Independent",
+          "votes": 47,
+          "sourcePartyLabel": "INDEPENDENT"
+        },
+        {
+          "name": "PENGHULU UJOK AK ANDENG",
+          "party": "Independent",
+          "votes": 33,
+          "sourcePartyLabel": "INDEPENDENT"
+        }
+      ],
+      "year": 1969,
+      "auditFlags": []
+    },
+    {
+      "id": "S. 37",
+      "code": "S. 37",
+      "name": "SONG",
+      "state": "SARAWAK",
+      "parentCode": "P. 139",
+      "parentName": "KAPIT",
+      "winner": "SNAP",
+      "group": "SNAP",
+      "winnerCandidate": "NGELAMBONG BANGAU",
+      "winnerParty": "SNAP",
+      "majority": 320,
+      "turnout": 76.17,
+      "electorate": 5917,
+      "validVotes": 4112,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "MANGAI AK LAJANG",
+          "party": "PESAKA (1)",
+          "votes": 1294,
+          "sourcePartyLabel": "PESAKA (1)"
+        },
+        {
+          "name": "NGELAMBONG BANGAU",
+          "party": "SNAP",
+          "votes": 1614,
+          "sourcePartyLabel": "SNAP"
+        },
+        {
+          "name": "DINGAI AK UJOM",
+          "party": "SUPP",
+          "votes": 1204,
+          "sourcePartyLabel": "SUPP"
+        }
+      ],
+      "year": 1969,
+      "auditFlags": []
+    },
+    {
+      "id": "S. 38",
+      "code": "S. 38",
+      "name": "PELAGUS",
+      "state": "SARAWAK",
+      "parentCode": "P. 139",
+      "parentName": "KAPIT",
+      "winner": "PESAKA (1)",
+      "group": "PESAKA (1)",
+      "winnerCandidate": "BENNET JARROW",
+      "winnerParty": "PESAKA (1)",
+      "majority": 320,
+      "turnout": 74.17,
+      "electorate": 4604,
+      "validVotes": 3174,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "BENNET JARROW",
+          "party": "PESAKA (1)",
+          "votes": 1389,
+          "sourcePartyLabel": "PESAKA (1)"
+        },
+        {
+          "name": "FRANCIS AK NYUAK",
+          "party": "SNAP",
+          "votes": 716,
+          "sourcePartyLabel": "SNAP"
+        },
+        {
+          "name": "JUGAH AK LASAK",
+          "party": "SUPP",
+          "votes": 1069,
+          "sourcePartyLabel": "SUPP"
+        }
+      ],
+      "year": 1969,
+      "auditFlags": []
+    },
+    {
+      "id": "S. 39",
+      "code": "S. 39",
+      "name": "BALEH",
+      "state": "SARAWAK",
+      "parentCode": "P. 140",
+      "parentName": "ULU RAJANG",
+      "winner": "PESAKA (1)",
+      "group": "PESAKA (1)",
+      "winnerCandidate": "KANYAN AK TEMENGGONG KOH",
+      "winnerParty": "PESAKA (1)",
+      "majority": 425,
+      "turnout": 80.32,
+      "electorate": 6412,
+      "validVotes": 4779,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "KANYAN AK TEMENGGONG KOH",
+          "party": "PESAKA (1)",
+          "votes": 1953,
+          "sourcePartyLabel": "PESAKA (1)"
+        },
+        {
+          "name": "WESLEY AJAN AK NABAU",
+          "party": "SNAP",
+          "votes": 1528,
+          "sourcePartyLabel": "SNAP"
+        },
+        {
+          "name": "KULLEH AK SEMADA",
+          "party": "SUPP",
+          "votes": 806,
+          "sourcePartyLabel": "SUPP"
+        },
+        {
+          "name": "PENGARAH SIBAT AK SEMADA",
+          "party": "Independent",
+          "votes": 492,
+          "sourcePartyLabel": "INDEPENDENT"
+        }
+      ],
+      "year": 1969,
+      "auditFlags": []
+    },
+    {
+      "id": "S. 40",
+      "code": "S. 40",
+      "name": "BELAGA",
+      "state": "SARAWAK",
+      "parentCode": "P. 140",
+      "parentName": "ULU RAJANG",
+      "winner": "SUPP",
+      "group": "SUPP",
+      "winnerCandidate": "NYIPA KILAH",
+      "winnerParty": "SUPP",
+      "majority": 84,
+      "turnout": 74.96,
+      "electorate": 3027,
+      "validVotes": 2133,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "TAJANG LAING",
+          "party": "PESAKA (1)",
+          "votes": 688,
+          "sourcePartyLabel": "PESAKA (1)"
+        },
+        {
+          "name": "LISUT TINGGANG",
+          "party": "SNAP",
+          "votes": 67,
+          "sourcePartyLabel": "SNAP"
+        },
+        {
+          "name": "NYIPA KILAH",
+          "party": "SUPP",
+          "votes": 772,
+          "sourcePartyLabel": "SUPP"
+        },
+        {
+          "name": "PENGHULU MATU PUSO",
+          "party": "Independent",
+          "votes": 606,
+          "sourcePartyLabel": "INDEPENDENT"
+        }
+      ],
+      "year": 1969,
+      "auditFlags": []
+    },
+    {
+      "id": "S. 41",
+      "code": "S. 41",
+      "name": "TATAU",
+      "state": "SARAWAK",
+      "parentCode": "P. 141",
+      "parentName": "BINTULU",
+      "winner": "SARAWAK ALLIANCE - BUMIPUTERA",
+      "group": "SARAWAK ALLIANCE",
+      "winnerCandidate": "AWG. ISMAIL BIN PG. ZAINUDDIN",
+      "winnerParty": "BUMIPUTERA",
+      "majority": 149,
+      "turnout": 73.21,
+      "electorate": 6450,
+      "validVotes": 4469,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "AWG. ISMAIL BIN PG. ZAINUDDIN",
+          "party": "BUMIPUTERA",
+          "votes": 1340,
+          "sourcePartyLabel": "BUMIPUTERA"
+        },
+        {
+          "name": "PENGHULU ANGKALOM AK LATIB",
+          "party": "PESAKA (1)",
+          "votes": 415,
+          "sourcePartyLabel": "PESAKA (1)"
+        },
+        {
+          "name": "NANANG AK ENTIGAI",
+          "party": "SNAP",
+          "votes": 1191,
+          "sourcePartyLabel": "SNAP"
+        },
+        {
+          "name": "GOH NGIAP JOON",
+          "party": "SUPP",
+          "votes": 827,
+          "sourcePartyLabel": "SUPP"
+        },
+        {
+          "name": "JULAIHI HANAFFIE",
+          "party": "Independent",
+          "votes": 571,
+          "sourcePartyLabel": "INDEPENDENT"
+        },
+        {
+          "name": "MENG CHENG",
+          "party": "Independent",
+          "votes": 125,
+          "sourcePartyLabel": "INDEPENDENT"
+        }
+      ],
+      "year": 1969,
+      "auditFlags": []
+    },
+    {
+      "id": "S. 42",
+      "code": "S. 42",
+      "name": "KEMENA",
+      "state": "SARAWAK",
+      "parentCode": "P. 141",
+      "parentName": "BINTULU",
+      "winner": "PESAKA (1)",
+      "group": "PESAKA (1)",
+      "winnerCandidate": "AHOK AK JALIN",
+      "winnerParty": "PESAKA (1)",
+      "majority": 211,
+      "turnout": 70.99,
+      "electorate": 6619,
+      "validVotes": 4350,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "ASGHAR KHAN",
+          "party": "BUMIPUTERA",
+          "votes": 1155,
+          "sourcePartyLabel": "BUMIPUTERA"
+        },
+        {
+          "name": "AHOK AK JALIN",
+          "party": "PESAKA (1)",
+          "votes": 1366,
+          "sourcePartyLabel": "PESAKA (1)"
+        },
+        {
+          "name": "TING LIAN TUNG",
+          "party": "SNAP",
+          "votes": 884,
+          "sourcePartyLabel": "SNAP"
+        },
+        {
+          "name": "PNG TAI YOK",
+          "party": "SUPP",
+          "votes": 733,
+          "sourcePartyLabel": "SUPP"
+        },
+        {
+          "name": "MEDAN AK SUHANG",
+          "party": "Independent",
+          "votes": 212,
+          "sourcePartyLabel": "INDEPENDENT"
+        }
+      ],
+      "year": 1969,
+      "auditFlags": []
+    },
+    {
+      "id": "S. 43",
+      "code": "S. 43",
+      "name": "SUBIS",
+      "state": "SARAWAK",
+      "parentCode": "P. 142",
+      "parentName": "MIRI - SUBIS",
+      "winner": "SNAP",
+      "group": "SNAP",
+      "winnerCandidate": "FRANCIS LOKE",
+      "winnerParty": "SNAP",
+      "majority": 308,
+      "turnout": 75.19,
+      "electorate": 7913,
+      "validVotes": 5367,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "JACKIE YONG",
+          "party": "PESAKA (1)",
+          "votes": 832,
+          "sourcePartyLabel": "PESAKA (1)"
+        },
+        {
+          "name": "FRANCIS LOKE",
+          "party": "SNAP",
+          "votes": 1728,
+          "sourcePartyLabel": "SNAP"
+        },
+        {
+          "name": "LEE FUONG CHEW",
+          "party": "SUPP",
+          "votes": 1420,
+          "sourcePartyLabel": "SUPP"
+        },
+        {
+          "name": "HASHIM BIN HAJI LADIS",
+          "party": "Independent",
+          "votes": 1387,
+          "sourcePartyLabel": "INDEPENDENT"
+        }
+      ],
+      "year": 1969,
+      "auditFlags": []
+    },
+    {
+      "id": "S. 44",
+      "code": "S. 44",
+      "name": "MIRI",
+      "state": "SARAWAK",
+      "parentCode": "P. 142",
+      "parentName": "MIRI - SUBIS",
+      "winner": "SARAWAK ALLIANCE  - SCA",
+      "group": "SARAWAK ALLIANCE",
+      "winnerCandidate": "CHIA CHIN SHIN",
+      "winnerParty": "SCA",
+      "majority": 365,
+      "turnout": 72.67,
+      "electorate": 9946,
+      "validVotes": 6951,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "CHIA CHIN SHIN",
+          "party": "SCA",
+          "votes": 2876,
+          "sourcePartyLabel": "SCA"
+        },
+        {
+          "name": "JOHN LEONG CHEE YUN",
+          "party": "SNAP",
+          "votes": 1256,
+          "sourcePartyLabel": "SNAP"
+        },
+        {
+          "name": "YANG SIEW SIANG",
+          "party": "SUPP",
+          "votes": 2511,
+          "sourcePartyLabel": "SUPP"
+        },
+        {
+          "name": "KEPOL SAMAT",
+          "party": "Independent",
+          "votes": 166,
+          "sourcePartyLabel": "INDEPENDENT"
+        },
+        {
+          "name": "LAU SIN WAI",
+          "party": "Independent",
+          "votes": 142,
+          "sourcePartyLabel": "INDEPENDENT"
+        }
+      ],
+      "year": 1969,
+      "auditFlags": []
+    },
+    {
+      "id": "S. 45",
+      "code": "S. 45",
+      "name": "MARUDI",
+      "state": "SARAWAK",
+      "parentCode": "P. 143",
+      "parentName": "BARAM",
+      "winner": "SNAP",
+      "group": "SNAP",
+      "winnerCandidate": "EDWARD JELI AK BLAYONG",
+      "winnerParty": "SNAP",
+      "majority": 2176,
+      "turnout": 73.9,
+      "electorate": 7290,
+      "validVotes": 5112,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "BAYA MALANG",
+          "party": "PESAKA (1)",
+          "votes": 910,
+          "sourcePartyLabel": "PESAKA (1)"
+        },
+        {
+          "name": "EDWARD JELI AK BLAYONG",
+          "party": "SNAP",
+          "votes": 3134,
+          "sourcePartyLabel": "SNAP"
+        },
+        {
+          "name": "TAMA WENG TINGGANG WAN",
+          "party": "SUPP",
+          "votes": 958,
+          "sourcePartyLabel": "SUPP"
+        },
+        {
+          "name": "PENGHULU ARIN",
+          "party": "Independent",
+          "votes": 110,
+          "sourcePartyLabel": "INDEPENDENT"
+        }
+      ],
+      "year": 1969,
+      "auditFlags": []
+    },
+    {
+      "id": "S. 46",
+      "code": "S. 46",
+      "name": "TELANG USAN",
+      "state": "SARAWAK",
+      "parentCode": "P. 143",
+      "parentName": "BARAM",
+      "winner": "SNAP",
+      "group": "SNAP",
+      "winnerCandidate": "BALAN SELING",
+      "winnerParty": "SNAP",
+      "majority": 850,
+      "turnout": 68.13,
+      "electorate": 5761,
+      "validVotes": 3562,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "ABENG NAWAN LAWAI",
+          "party": "PESAKA (1)",
+          "votes": 750,
+          "sourcePartyLabel": "PESAKA (1)"
+        },
+        {
+          "name": "BALAN SELING",
+          "party": "SNAP",
+          "votes": 1718,
+          "sourcePartyLabel": "SNAP"
+        },
+        {
+          "name": "LEE KEE BIAN",
+          "party": "Independent",
+          "votes": 868,
+          "sourcePartyLabel": "INDEPENDENT"
+        },
+        {
+          "name": "PENGHULU BALAN LAJAI",
+          "party": "Independent",
+          "votes": 226,
+          "sourcePartyLabel": "INDEPENDENT"
+        }
+      ],
+      "year": 1969,
+      "auditFlags": []
+    },
+    {
+      "id": "S. 47",
+      "code": "S. 47",
+      "name": "LIMBANG",
+      "state": "SARAWAK",
+      "parentCode": "P. 144",
+      "parentName": "LIMBANG - LAWAS",
+      "winner": "SNAP",
+      "group": "SNAP",
+      "winnerCandidate": "DATO' JAMES WONG KIM MIN",
+      "winnerParty": "SNAP",
+      "majority": 1867,
+      "turnout": 79.85,
+      "electorate": 6184,
+      "validVotes": 4608,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "HAJI ABU BAKAR BIN ABDULLAH",
+          "party": "BUMIPUTERA",
+          "votes": 1068,
+          "sourcePartyLabel": "BUMIPUTERA"
+        },
+        {
+          "name": "DATO' JAMES WONG KIM MIN",
+          "party": "SNAP",
+          "votes": 2935,
+          "sourcePartyLabel": "SNAP"
+        },
+        {
+          "name": "PUGI AK YABAI",
+          "party": "Independent",
+          "votes": 385,
+          "sourcePartyLabel": "INDEPENDENT"
+        },
+        {
+          "name": "TAHIR BIN HASSAN",
+          "party": "Independent",
+          "votes": 220,
+          "sourcePartyLabel": "INDEPENDENT"
+        }
+      ],
+      "year": 1969,
+      "auditFlags": []
+    },
+    {
+      "id": "S. 48",
+      "code": "S. 48",
+      "name": "LAWAS",
+      "state": "SARAWAK",
+      "parentCode": "P. 144",
+      "parentName": "LIMBANG - LAWAS",
+      "winner": "SARAWAK ALLIANCE - BUMIPUTERA",
+      "group": "SARAWAK ALLIANCE",
+      "winnerCandidate": "AWANG DAUD BIN AWANG METUSIN",
+      "winnerParty": "BUMIPUTERA",
+      "majority": 226,
+      "turnout": 84.44,
+      "electorate": 5380,
+      "validVotes": 4353,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "AWANG DAUD BIN AWANG METUSIN",
+          "party": "BUMIPUTERA",
+          "votes": 1698,
+          "sourcePartyLabel": "BUMIPUTERA"
+        },
+        {
+          "name": "RACHA UMONG",
+          "party": "PESAKA (1)",
+          "votes": 1053,
+          "sourcePartyLabel": "PESAKA (1)"
+        },
+        {
+          "name": "CHEGU PUDUN RANGAT",
+          "party": "SNAP",
+          "votes": 1472,
+          "sourcePartyLabel": "SNAP"
+        },
+        {
+          "name": "LING TUNG KIET",
+          "party": "Independent",
+          "votes": 82,
+          "sourcePartyLabel": "INDEPENDENT"
+        },
+        {
+          "name": "MAH CHUAN SIN",
+          "party": "Independent",
+          "votes": 48,
+          "sourcePartyLabel": "INDEPENDENT"
+        }
+      ],
+      "year": 1969,
+      "auditFlags": []
+    }
+  ]
+}

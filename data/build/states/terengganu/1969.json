@@ -1,0 +1,845 @@
+{
+  "schemaVersion": 1,
+  "level": "state",
+  "state": "Terengganu",
+  "year": 1969,
+  "source": "Tindak Malaysia — HISTORICAL-ELECTION-RESULTS",
+  "sourceFile": "source/1969.csv",
+  "sourceUrl": null,
+  "rows": [
+    {
+      "id": "S. 1",
+      "code": "S. 1",
+      "name": "KUALA BESUT",
+      "state": "TRENGGANU",
+      "parentCode": "P. 25",
+      "parentName": "BESUT",
+      "winner": "PMIP",
+      "group": "PMIP",
+      "winnerCandidate": "MOHAMAD BIN SAID",
+      "winnerParty": "PMIP",
+      "majority": 257,
+      "turnout": 78.33,
+      "electorate": 7341,
+      "validVotes": 5395,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "ZAKARIA BIN MUDA",
+          "party": "UMNO",
+          "votes": 2569,
+          "coalition": "ALLIANCE",
+          "sourcePartyLabel": "UMNO"
+        },
+        {
+          "name": "MOHAMAD BIN SAID",
+          "party": "PMIP",
+          "votes": 2826,
+          "sourcePartyLabel": "PMIP"
+        }
+      ],
+      "year": 1969,
+      "auditFlags": []
+    },
+    {
+      "id": "S. 2",
+      "code": "S. 2",
+      "name": "KAMPONG RAJA",
+      "state": "TRENGGANU",
+      "parentCode": "P. 25",
+      "parentName": "BESUT",
+      "winner": "ALLIANCE - UMNO",
+      "group": "ALLIANCE",
+      "winnerCandidate": "W. ISHAK BIN ALI",
+      "winnerParty": "UMNO",
+      "majority": 366,
+      "turnout": 82.64,
+      "electorate": 5392,
+      "validVotes": 4202,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "W. ISHAK BIN ALI",
+          "party": "UMNO",
+          "votes": 2284,
+          "coalition": "ALLIANCE",
+          "sourcePartyLabel": "UMNO"
+        },
+        {
+          "name": "MOHD. DAUD BIN ABDUL SAMAD",
+          "party": "PMIP",
+          "votes": 1918,
+          "sourcePartyLabel": "PMIP"
+        }
+      ],
+      "year": 1969,
+      "auditFlags": []
+    },
+    {
+      "id": "S. 3",
+      "code": "S. 3",
+      "name": "ULU BESUT",
+      "state": "TRENGGANU",
+      "parentCode": "P. 25",
+      "parentName": "BESUT",
+      "winner": "ALLIANCE - UMNO",
+      "group": "ALLIANCE",
+      "winnerCandidate": "JABIR BIN MOHD. SHAH",
+      "winnerParty": "UMNO",
+      "majority": 115,
+      "turnout": 76.4,
+      "electorate": 7807,
+      "validVotes": 5609,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "JABIR BIN MOHD. SHAH",
+          "party": "UMNO",
+          "votes": 2862,
+          "coalition": "ALLIANCE",
+          "sourcePartyLabel": "UMNO"
+        },
+        {
+          "name": "LUKMAN BIN ABDUL KADIR",
+          "party": "PMIP",
+          "votes": 2747,
+          "sourcePartyLabel": "PMIP"
+        }
+      ],
+      "year": 1969,
+      "auditFlags": []
+    },
+    {
+      "id": "S. 4",
+      "code": "S. 4",
+      "name": "BESUT TENGAH",
+      "state": "TRENGGANU",
+      "parentCode": "P. 25",
+      "parentName": "BESUT",
+      "winner": "ALLIANCE - UMNO",
+      "group": "ALLIANCE",
+      "winnerCandidate": "DOLLAH BIN JUSOH",
+      "winnerParty": "UMNO",
+      "majority": 711,
+      "turnout": 78.61,
+      "electorate": 7087,
+      "validVotes": 5271,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "DOLLAH BIN JUSOH",
+          "party": "UMNO",
+          "votes": 2991,
+          "coalition": "ALLIANCE",
+          "sourcePartyLabel": "UMNO"
+        },
+        {
+          "name": "HUSIN BIN OTHMAN",
+          "party": "PMIP",
+          "votes": 2280,
+          "sourcePartyLabel": "PMIP"
+        }
+      ],
+      "year": 1969,
+      "auditFlags": []
+    },
+    {
+      "id": "S. 5",
+      "code": "S. 5",
+      "name": "SETIU",
+      "state": "TRENGGANU",
+      "parentCode": "P. 25",
+      "parentName": "BESUT",
+      "winner": "ALLIANCE - UMNO",
+      "group": "ALLIANCE",
+      "winnerCandidate": "AB. GHANI BIN MOHD.AMIN",
+      "winnerParty": "UMNO",
+      "majority": 349,
+      "turnout": 77.35,
+      "electorate": 7895,
+      "validVotes": 5627,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "AB. GHANI BIN MOHD.AMIN",
+          "party": "UMNO",
+          "votes": 2988,
+          "coalition": "ALLIANCE",
+          "sourcePartyLabel": "UMNO"
+        },
+        {
+          "name": "AB. LATIF BIN MOHAMAD",
+          "party": "PMIP",
+          "votes": 2639,
+          "sourcePartyLabel": "PMIP"
+        }
+      ],
+      "year": 1969,
+      "auditFlags": []
+    },
+    {
+      "id": "S. 6",
+      "code": "S. 6",
+      "name": "BATU RAKIT",
+      "state": "TRENGGANU",
+      "parentCode": "P. 26",
+      "parentName": "KUALA TRENGGANU UTARA",
+      "winner": "ALLIANCE - UMNO",
+      "group": "ALLIANCE",
+      "winnerCandidate": "DATO' MANSOR BIN MOHD.",
+      "winnerParty": "UMNO",
+      "majority": 854,
+      "turnout": 73.27,
+      "electorate": 8460,
+      "validVotes": 5732,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "DATO' MANSOR BIN MOHD.",
+          "party": "UMNO",
+          "votes": 3293,
+          "coalition": "ALLIANCE",
+          "sourcePartyLabel": "UMNO"
+        },
+        {
+          "name": "HASHIM BIN YUSOF",
+          "party": "PMIP",
+          "votes": 2439,
+          "sourcePartyLabel": "PMIP"
+        }
+      ],
+      "year": 1969,
+      "auditFlags": []
+    },
+    {
+      "id": "S. 7",
+      "code": "S. 7",
+      "name": "KUALA NERUS",
+      "state": "TRENGGANU",
+      "parentCode": "P. 26",
+      "parentName": "KUALA TRENGGANU UTARA",
+      "winner": "ALLIANCE - UMNO",
+      "group": "ALLIANCE",
+      "winnerCandidate": "IBRAHIM FIKRI BIN MOHAMAD",
+      "winnerParty": "UMNO",
+      "majority": 324,
+      "turnout": 74.16,
+      "electorate": 7705,
+      "validVotes": 5284,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "IBRAHIM FIKRI BIN MOHAMAD",
+          "party": "UMNO",
+          "votes": 2804,
+          "coalition": "ALLIANCE",
+          "sourcePartyLabel": "UMNO"
+        },
+        {
+          "name": "AWANG BIN ABU BAKAR",
+          "party": "PMIP",
+          "votes": 2480,
+          "sourcePartyLabel": "PMIP"
+        }
+      ],
+      "year": 1969,
+      "auditFlags": []
+    },
+    {
+      "id": "S. 8",
+      "code": "S. 8",
+      "name": "JERAM",
+      "state": "TRENGGANU",
+      "parentCode": "P. 26",
+      "parentName": "KUALA TRENGGANU UTARA",
+      "winner": "PMIP",
+      "group": "PMIP",
+      "winnerCandidate": "HASHIM BIN EMBONG",
+      "winnerParty": "PMIP",
+      "majority": 49,
+      "turnout": 76.41,
+      "electorate": 6905,
+      "validVotes": 4881,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "ABDUL RASHID BIN MUHAMMAD",
+          "party": "UMNO",
+          "votes": 2416,
+          "coalition": "ALLIANCE",
+          "sourcePartyLabel": "UMNO"
+        },
+        {
+          "name": "HASHIM BIN EMBONG",
+          "party": "PMIP",
+          "votes": 2465,
+          "sourcePartyLabel": "PMIP"
+        }
+      ],
+      "year": 1969,
+      "auditFlags": []
+    },
+    {
+      "id": "S. 9",
+      "code": "S. 9",
+      "name": "LANGKAP",
+      "state": "TRENGGANU",
+      "parentCode": "P. 26",
+      "parentName": "KUALA TRENGGANU UTARA",
+      "winner": "ALLIANCE - UMNO",
+      "group": "ALLIANCE",
+      "winnerCandidate": "ABDUL RAHMAN BIN LONG",
+      "winnerParty": "UMNO",
+      "majority": 217,
+      "turnout": 77.57,
+      "electorate": 7117,
+      "validVotes": 5085,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "ABDUL RAHMAN BIN LONG",
+          "party": "UMNO",
+          "votes": 2651,
+          "coalition": "ALLIANCE",
+          "sourcePartyLabel": "UMNO"
+        },
+        {
+          "name": "ISMAIL BIN ABBAS",
+          "party": "PMIP",
+          "votes": 2434,
+          "sourcePartyLabel": "PMIP"
+        }
+      ],
+      "year": 1969,
+      "auditFlags": []
+    },
+    {
+      "id": "S. 10",
+      "code": "S. 10",
+      "name": "BANDAR",
+      "state": "TRENGGANU",
+      "parentCode": "P. 27",
+      "parentName": "KUALA TRENGGANU SELATAN",
+      "winner": "ALLIANCE - MCA",
+      "group": "ALLIANCE",
+      "winnerCandidate": "TOH SENG CHONG",
+      "winnerParty": "MCA",
+      "majority": 789,
+      "turnout": 69.65,
+      "electorate": 6510,
+      "validVotes": 4309,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "TOH SENG CHONG",
+          "party": "MCA",
+          "votes": 2111,
+          "coalition": "ALLIANCE",
+          "sourcePartyLabel": "MCA"
+        },
+        {
+          "name": "SAJA UDIN BIN MAARUFF",
+          "party": "PMIP",
+          "votes": 1322,
+          "sourcePartyLabel": "PMIP"
+        },
+        {
+          "name": "TAN TENG BENG",
+          "party": "PRM",
+          "votes": 876,
+          "sourcePartyLabel": "PRM"
+        }
+      ],
+      "year": 1969,
+      "auditFlags": []
+    },
+    {
+      "id": "S. 11",
+      "code": "S. 11",
+      "name": "LADANG",
+      "state": "TRENGGANU",
+      "parentCode": "P. 27",
+      "parentName": "KUALA TRENGGANU SELATAN",
+      "winner": "PMIP",
+      "group": "PMIP",
+      "winnerCandidate": "WAN MOHAMED BIN WAN NGAH",
+      "winnerParty": "PMIP",
+      "majority": 397,
+      "turnout": 70.33,
+      "electorate": 7436,
+      "validVotes": 4873,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "ABDULLAH BIN ABD. RAHMAN",
+          "party": "UMNO",
+          "votes": 2238,
+          "coalition": "ALLIANCE",
+          "sourcePartyLabel": "UMNO"
+        },
+        {
+          "name": "WAN MOHAMED BIN WAN NGAH",
+          "party": "PMIP",
+          "votes": 2635,
+          "sourcePartyLabel": "PMIP"
+        }
+      ],
+      "year": 1969,
+      "auditFlags": []
+    },
+    {
+      "id": "S. 12",
+      "code": "S. 12",
+      "name": "BUKIT BESAR",
+      "state": "TRENGGANU",
+      "parentCode": "P. 27",
+      "parentName": "KUALA TRENGGANU SELATAN",
+      "winner": "PMIP",
+      "group": "PMIP",
+      "winnerCandidate": "MOHD. GHAZALI BIN HAJI AHMAD",
+      "winnerParty": "PMIP",
+      "majority": 1058,
+      "turnout": 73.71,
+      "electorate": 6801,
+      "validVotes": 4678,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "SYED OMAR BIN CHIK",
+          "party": "UMNO",
+          "votes": 1810,
+          "coalition": "ALLIANCE",
+          "sourcePartyLabel": "UMNO"
+        },
+        {
+          "name": "MOHD. GHAZALI BIN HAJI AHMAD",
+          "party": "PMIP",
+          "votes": 2868,
+          "sourcePartyLabel": "PMIP"
+        }
+      ],
+      "year": 1969,
+      "auditFlags": []
+    },
+    {
+      "id": "S. 13",
+      "code": "S. 13",
+      "name": "BATU BUROK",
+      "state": "TRENGGANU",
+      "parentCode": "P. 27",
+      "parentName": "KUALA TRENGGANU SELATAN",
+      "winner": "PMIP",
+      "group": "PMIP",
+      "winnerCandidate": "MAT YASIN BIN DAUD @ USTAZ ISMAIL BIN MOHD. DAUD",
+      "winnerParty": "PMIP",
+      "majority": 922,
+      "turnout": 70.57,
+      "electorate": 8710,
+      "validVotes": 5720,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "HAJI ABDUL MUTALIB BIN HAJI SALLEH",
+          "party": "UMNO",
+          "votes": 2399,
+          "coalition": "ALLIANCE",
+          "sourcePartyLabel": "UMNO"
+        },
+        {
+          "name": "MAT YASIN BIN DAUD @ USTAZ ISMAIL BIN MOHD. DAUD",
+          "party": "PMIP",
+          "votes": 3321,
+          "sourcePartyLabel": "PMIP"
+        }
+      ],
+      "year": 1969,
+      "auditFlags": []
+    },
+    {
+      "id": "S. 14",
+      "code": "S. 14",
+      "name": "MARANG",
+      "state": "TRENGGANU",
+      "parentCode": "P. 28",
+      "parentName": "DUNGUN",
+      "winner": "PMIP",
+      "group": "PMIP",
+      "winnerCandidate": "KASIM BIN AHMAD",
+      "winnerParty": "PMIP",
+      "majority": 1075,
+      "turnout": 76.45,
+      "electorate": 9251,
+      "validVotes": 6475,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "ABDULLAH BIN HAJI MOHAMED",
+          "party": "UMNO",
+          "votes": 2700,
+          "coalition": "ALLIANCE",
+          "sourcePartyLabel": "UMNO"
+        },
+        {
+          "name": "KASIM BIN AHMAD",
+          "party": "PMIP",
+          "votes": 3775,
+          "sourcePartyLabel": "PMIP"
+        }
+      ],
+      "year": 1969,
+      "auditFlags": []
+    },
+    {
+      "id": "S. 15",
+      "code": "S. 15",
+      "name": "SURA",
+      "state": "TRENGGANU",
+      "parentCode": "P. 28",
+      "parentName": "DUNGUN",
+      "winner": "PMIP",
+      "group": "PMIP",
+      "winnerCandidate": "IBRAHIM BIN MAT NOH",
+      "winnerParty": "PMIP",
+      "majority": 82,
+      "turnout": 75.05,
+      "electorate": 5816,
+      "validVotes": 4054,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "WAN DIN BIN EMBONG",
+          "party": "UMNO",
+          "votes": 1986,
+          "coalition": "ALLIANCE",
+          "sourcePartyLabel": "UMNO"
+        },
+        {
+          "name": "IBRAHIM BIN MAT NOH",
+          "party": "PMIP",
+          "votes": 2068,
+          "sourcePartyLabel": "PMIP"
+        }
+      ],
+      "year": 1969,
+      "auditFlags": []
+    },
+    {
+      "id": "S. 16",
+      "code": "S. 16",
+      "name": "ULU DUNGUN",
+      "state": "TRENGGANU",
+      "parentCode": "P. 28",
+      "parentName": "DUNGUN",
+      "winner": "PMIP",
+      "group": "PMIP",
+      "winnerCandidate": "OMAR SHUKRI BIN EMBONG",
+      "winnerParty": "PMIP",
+      "majority": 973,
+      "turnout": 70.32,
+      "electorate": 10863,
+      "validVotes": 7053,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "MOHAMMED YASSIN BIN ABDUL MALEK",
+          "party": "UMNO",
+          "votes": 3040,
+          "coalition": "ALLIANCE",
+          "sourcePartyLabel": "UMNO"
+        },
+        {
+          "name": "OMAR SHUKRI BIN EMBONG",
+          "party": "PMIP",
+          "votes": 4013,
+          "sourcePartyLabel": "PMIP"
+        }
+      ],
+      "year": 1969,
+      "auditFlags": []
+    },
+    {
+      "id": "S. 17",
+      "code": "S. 17",
+      "name": "PAKA KERTEH",
+      "state": "TRENGGANU",
+      "parentCode": "P. 29",
+      "parentName": "KEMAMAN",
+      "winner": "ALLIANCE - UMNO",
+      "group": "ALLIANCE",
+      "winnerCandidate": "SULONG BIN MAHMOOD",
+      "winnerParty": "UMNO",
+      "majority": 550,
+      "turnout": 72.54,
+      "electorate": 7742,
+      "validVotes": 5216,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "SULONG BIN MAHMOOD",
+          "party": "UMNO",
+          "votes": 2883,
+          "coalition": "ALLIANCE",
+          "sourcePartyLabel": "UMNO"
+        },
+        {
+          "name": "ABDULLAH BIN MOHAMAD",
+          "party": "PMIP",
+          "votes": 2333,
+          "sourcePartyLabel": "PMIP"
+        }
+      ],
+      "year": 1969,
+      "auditFlags": []
+    },
+    {
+      "id": "S. 18",
+      "code": "S. 18",
+      "name": "KEMAMAN UTARA",
+      "state": "TRENGGANU",
+      "parentCode": "P. 29",
+      "parentName": "KEMAMAN",
+      "winner": "ALLIANCE - UMNO",
+      "group": "ALLIANCE",
+      "winnerCandidate": "C.W. ABDUL GHANI BIN ZAINAL",
+      "winnerParty": "UMNO",
+      "majority": 391,
+      "turnout": 71.46,
+      "electorate": 4824,
+      "validVotes": 3243,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "C.W. ABDUL GHANI BIN ZAINAL",
+          "party": "UMNO",
+          "votes": 1817,
+          "coalition": "ALLIANCE",
+          "sourcePartyLabel": "UMNO"
+        },
+        {
+          "name": "HAJI GHANI BIN ABU BAKAR",
+          "party": "PMIP",
+          "votes": 1426,
+          "sourcePartyLabel": "PMIP"
+        }
+      ],
+      "year": 1969,
+      "auditFlags": []
+    },
+    {
+      "id": "S. 19",
+      "code": "S. 19",
+      "name": "CHUKAI",
+      "state": "TRENGGANU",
+      "parentCode": "P. 29",
+      "parentName": "KEMAMAN",
+      "winner": "ALLIANCE - UMNO",
+      "group": "ALLIANCE",
+      "winnerCandidate": "TEH BINTI HASSAN",
+      "winnerParty": "UMNO",
+      "majority": 427,
+      "turnout": 68.41,
+      "electorate": 5375,
+      "validVotes": 3446,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "TEH BINTI HASSAN",
+          "party": "UMNO",
+          "votes": 1867,
+          "coalition": "ALLIANCE",
+          "sourcePartyLabel": "UMNO"
+        },
+        {
+          "name": "MOHD. SHAFFI BIN H.G. AHMAD",
+          "party": "PMIP",
+          "votes": 1440,
+          "sourcePartyLabel": "PMIP"
+        },
+        {
+          "name": "ISMAIL BIN YUSOFF",
+          "party": "Independent",
+          "votes": 139,
+          "sourcePartyLabel": "INDEPENDENT"
+        }
+      ],
+      "year": 1969,
+      "auditFlags": []
+    },
+    {
+      "id": "S. 20",
+      "code": "S. 20",
+      "name": "KEMAMAN SELATAN",
+      "state": "TRENGGANU",
+      "parentCode": "P. 29",
+      "parentName": "KEMAMAN",
+      "winner": "PMIP",
+      "group": "PMIP",
+      "winnerCandidate": "WAN YAHYA BIN HAJI WAN MOHD.",
+      "winnerParty": "PMIP",
+      "majority": 790,
+      "turnout": 67.67,
+      "electorate": 9012,
+      "validVotes": 5478,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "WAN ADNAN BIN ISMAIL",
+          "party": "UMNO",
+          "votes": 2344,
+          "coalition": "ALLIANCE",
+          "sourcePartyLabel": "UMNO"
+        },
+        {
+          "name": "WAN YAHYA BIN HAJI WAN MOHD.",
+          "party": "PMIP",
+          "votes": 3134,
+          "sourcePartyLabel": "PMIP"
+        }
+      ],
+      "year": 1969,
+      "auditFlags": []
+    },
+    {
+      "id": "S. 21",
+      "code": "S. 21",
+      "name": "KUALA TRENGGANU TENGAH",
+      "state": "TRENGGANU",
+      "parentCode": "P. 30",
+      "parentName": "TRENGGANU TENGAH",
+      "winner": "PMIP",
+      "group": "PMIP",
+      "winnerCandidate": "MOHAMED @ HARUN BIN JUSOH",
+      "winnerParty": "PMIP",
+      "majority": 542,
+      "turnout": 77.56,
+      "electorate": 8426,
+      "validVotes": 6080,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "ENGKU WOK ABDUL RAHMAN BIN ABDUL KADIR",
+          "party": "UMNO",
+          "votes": 2769,
+          "coalition": "ALLIANCE",
+          "sourcePartyLabel": "UMNO"
+        },
+        {
+          "name": "MOHAMED @ HARUN BIN JUSOH",
+          "party": "PMIP",
+          "votes": 3311,
+          "sourcePartyLabel": "PMIP"
+        }
+      ],
+      "year": 1969,
+      "auditFlags": []
+    },
+    {
+      "id": "S. 22",
+      "code": "S. 22",
+      "name": "BINJAI",
+      "state": "TRENGGANU",
+      "parentCode": "P. 30",
+      "parentName": "TRENGGANU TENGAH",
+      "winner": "PMIP",
+      "group": "PMIP",
+      "winnerCandidate": "HAJI MOHAMED TAIB BIN HAJI ISMAIL",
+      "winnerParty": "PMIP",
+      "majority": 508,
+      "turnout": 81.03,
+      "electorate": 8836,
+      "validVotes": 6594,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "SHARIFAH AZZAH APPLE BINTI SYED SHITH",
+          "party": "UMNO",
+          "votes": 3043,
+          "coalition": "ALLIANCE",
+          "sourcePartyLabel": "UMNO"
+        },
+        {
+          "name": "HAJI MOHAMED TAIB BIN HAJI ISMAIL",
+          "party": "PMIP",
+          "votes": 3551,
+          "sourcePartyLabel": "PMIP"
+        }
+      ],
+      "year": 1969,
+      "auditFlags": []
+    },
+    {
+      "id": "S. 23",
+      "code": "S. 23",
+      "name": "ULU TRENGGANU TIMOR",
+      "state": "TRENGGANU",
+      "parentCode": "P. 30",
+      "parentName": "TRENGGANU TENGAH",
+      "winner": "ALLIANCE - UMNO",
+      "group": "ALLIANCE",
+      "winnerCandidate": "ABDUL RAHMAN BIN KASSIM",
+      "winnerParty": "UMNO",
+      "majority": 385,
+      "turnout": 82.22,
+      "electorate": 7012,
+      "validVotes": 5218,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "ABDUL RAHMAN BIN KASSIM",
+          "party": "UMNO",
+          "votes": 2491,
+          "coalition": "ALLIANCE",
+          "sourcePartyLabel": "UMNO"
+        },
+        {
+          "name": "ABU BAKAR BIN ISMAIL",
+          "party": "PMIP",
+          "votes": 2106,
+          "sourcePartyLabel": "PMIP"
+        },
+        {
+          "name": "ABDULLAH BIN AHMAD",
+          "party": "Independent",
+          "votes": 621,
+          "sourcePartyLabel": "INDEPENDENT"
+        }
+      ],
+      "year": 1969,
+      "auditFlags": []
+    },
+    {
+      "id": "S. 24",
+      "code": "S. 24",
+      "name": "ULU TRENGGANU BARAT",
+      "state": "TRENGGANU",
+      "parentCode": "P. 30",
+      "parentName": "TRENGGANU TENGAH",
+      "winner": "ALLIANCE - UMNO",
+      "group": "ALLIANCE",
+      "winnerCandidate": "MAHMOOD BIN SULAIMAN",
+      "winnerParty": "UMNO",
+      "majority": 1051,
+      "turnout": 82.25,
+      "electorate": 7042,
+      "validVotes": 5227,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "MAHMOOD BIN SULAIMAN",
+          "party": "UMNO",
+          "votes": 3139,
+          "coalition": "ALLIANCE",
+          "sourcePartyLabel": "UMNO"
+        },
+        {
+          "name": "OMAR BIN ABD. RAHMAN",
+          "party": "PMIP",
+          "votes": 2088,
+          "sourcePartyLabel": "PMIP"
+        }
+      ],
+      "year": 1969,
+      "auditFlags": []
+    }
+  ]
+}

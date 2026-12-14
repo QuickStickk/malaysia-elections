@@ -1,0 +1,88 @@
+{
+  "version": 2,
+  "source": "ElectionData.MY open data lake — Electoral Maps / Delimitation",
+  "sourceUrl": "https://electiondata.my/data-catalogue/",
+  "licensing": "CC0",
+  "endpointPattern": "https://lake.electiondata.my/maps/delimitations/{region}_{year}_{type}.topojson",
+  "kinds": {
+    "parliament": {
+      "peninsular": {
+        "label": "Peninsular Malaysia",
+        "years": [
+          1954,
+          1958,
+          1974,
+          1984,
+          1994,
+          2003,
+          2018
+        ]
+      },
+      "sabah": {
+        "label": "Sabah",
+        "years": [
+          1966,
+          1974,
+          1984,
+          1994,
+          2003,
+          2019
+        ]
+      },
+      "sarawak": {
+        "label": "Sarawak",
+        "years": [
+          1968,
+          1977,
+          1987,
+          1996,
+          2005,
+          2015
+        ]
+      }
+    },
+    "dun": {
+      "peninsular": {
+        "label": "Peninsular Malaysia",
+        "years": [
+          1958,
+          1974,
+          1984,
+          1994,
+          2003,
+          2018
+        ]
+      },
+      "sabah": {
+        "label": "Sabah",
+        "years": [
+          1966,
+          1974,
+          1984,
+          1994,
+          2003,
+          2019
+        ]
+      },
+      "sarawak": {
+        "label": "Sarawak",
+        "years": [
+          1968,
+          1977,
+          1987,
+          1996,
+          2005,
+          2015
+        ]
+      }
+    }
+  },
+  "rules": [
+    "For each election, use the most recent digitised delimitation published on or before the election year.",
+    "For 1954/1955 state contests, the earliest digitised DUN layer is 1958; it is displayed only as an approximate geography reference and is not coloured with historical results.",
+    "When a historical source-seat code does not match the selected boundary vintage, leave that polygon uncoloured and retain the source-seat result in the table.",
+    "Never prorate or duplicate historical votes to create modern-boundary totals.",
+    "Singapore is listed as a historical Malaysian jurisdiction for 1963–1965, but no verified 1963 electoral-division polygon dataset is included. It is intentionally excluded from DUN boundary joins; contemporary basemap geography is context only and must not be presented as 1963 constituency boundaries."
+  ],
+  "format": "TopoJSON"
+}

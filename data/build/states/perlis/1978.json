@@ -1,0 +1,432 @@
+{
+  "schemaVersion": 1,
+  "level": "state",
+  "state": "Perlis",
+  "year": 1978,
+  "source": "Tindak Malaysia — HISTORICAL-ELECTION-RESULTS",
+  "sourceFile": "source/1978.csv",
+  "sourceUrl": null,
+  "rows": [
+    {
+      "id": "N.1",
+      "code": "N.1",
+      "name": "TITI TINGGI",
+      "state": "PERLIS",
+      "parentCode": "P.1",
+      "parentName": "KANGAR",
+      "winner": "BN - MCA",
+      "group": "BN",
+      "winnerCandidate": "LEONG CHOON LING",
+      "winnerParty": "MCA",
+      "majority": null,
+      "turnout": null,
+      "electorate": 5365,
+      "validVotes": null,
+      "uncontested": true,
+      "candidates": [
+        {
+          "name": "LEONG CHOON LING",
+          "party": "MCA",
+          "votes": null,
+          "coalition": "BN",
+          "sourcePartyLabel": "BN - MCA"
+        }
+      ],
+      "year": 1978,
+      "auditFlags": []
+    },
+    {
+      "id": "N.2",
+      "code": "N.2",
+      "name": "CHUPING",
+      "state": "PERLIS",
+      "parentCode": "P.1",
+      "parentName": "KANGAR",
+      "winner": "BN - UMNO",
+      "group": "BN",
+      "winnerCandidate": "AHMAD BIN HAJI SAID",
+      "winnerParty": "UMNO",
+      "majority": 393,
+      "turnout": 77.55,
+      "electorate": 6715,
+      "validVotes": 4889,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "AHMAD BIN HAJI SAID",
+          "party": "UMNO",
+          "votes": 2641,
+          "coalition": "BN",
+          "sourcePartyLabel": "BN - UMNO"
+        },
+        {
+          "name": "HASSAN BIN LEBAI OTHMAN",
+          "party": "PAS",
+          "votes": 2248,
+          "sourcePartyLabel": "PAS"
+        }
+      ],
+      "year": 1978,
+      "auditFlags": []
+    },
+    {
+      "id": "N.3",
+      "code": "N.3",
+      "name": "BINTONG",
+      "state": "PERLIS",
+      "parentCode": "P.1",
+      "parentName": "KANGAR",
+      "winner": "BN - UMNO",
+      "group": "BN",
+      "winnerCandidate": "DATUK JAAFAR BIN HASSAN",
+      "winnerParty": "UMNO",
+      "majority": 2185,
+      "turnout": 80.64,
+      "electorate": 5726,
+      "validVotes": 4337,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "DATUK JAAFAR BIN HASSAN",
+          "party": "UMNO",
+          "votes": 3261,
+          "coalition": "BN",
+          "sourcePartyLabel": "BN - UMNO"
+        },
+        {
+          "name": "ISMAIL BIN BABA",
+          "party": "PAS",
+          "votes": 1076,
+          "sourcePartyLabel": "PAS"
+        }
+      ],
+      "year": 1978,
+      "auditFlags": []
+    },
+    {
+      "id": "N.4",
+      "code": "N.4",
+      "name": "BANDAR KANGAR",
+      "state": "PERLIS",
+      "parentCode": "P.1",
+      "parentName": "KANGAR",
+      "winner": "BN - MCA",
+      "group": "BN",
+      "winnerCandidate": "TAN THEAN CHOO",
+      "winnerParty": "MCA",
+      "majority": 920,
+      "turnout": 74.14,
+      "electorate": 7406,
+      "validVotes": 5246,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "TAN THEAN CHOO",
+          "party": "MCA",
+          "votes": 3083,
+          "coalition": "BN",
+          "sourcePartyLabel": "BN - MCA"
+        },
+        {
+          "name": "ABD. RAHMAN BIN HAMID",
+          "party": "Independent",
+          "votes": 2163,
+          "sourcePartyLabel": "INDEPENDENT"
+        }
+      ],
+      "year": 1978,
+      "auditFlags": []
+    },
+    {
+      "id": "N.5",
+      "code": "N.5",
+      "name": "PAYA",
+      "state": "PERLIS",
+      "parentCode": "P.1",
+      "parentName": "KANGAR",
+      "winner": "BN - UMNO",
+      "group": "BN",
+      "winnerCandidate": "MAHMUD BIN HAJI HASHIM",
+      "winnerParty": "UMNO",
+      "majority": 967,
+      "turnout": 78.36,
+      "electorate": 6683,
+      "validVotes": 4989,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "MAHMUD BIN HAJI HASHIM",
+          "party": "UMNO",
+          "votes": 2978,
+          "coalition": "BN",
+          "sourcePartyLabel": "BN - UMNO"
+        },
+        {
+          "name": "HAJI AHMAD BIN LONG",
+          "party": "PAS",
+          "votes": 2011,
+          "sourcePartyLabel": "PAS"
+        }
+      ],
+      "year": 1978,
+      "auditFlags": []
+    },
+    {
+      "id": "N.6",
+      "code": "N.6",
+      "name": "ORAN",
+      "state": "PERLIS",
+      "parentCode": "P.1",
+      "parentName": "KANGAR",
+      "winner": "BN - UMNO",
+      "group": "BN",
+      "winnerCandidate": "ALI BIN AHMAD",
+      "winnerParty": "UMNO",
+      "majority": null,
+      "turnout": null,
+      "electorate": 3730,
+      "validVotes": null,
+      "uncontested": true,
+      "candidates": [
+        {
+          "name": "ALI BIN AHMAD",
+          "party": "UMNO",
+          "votes": null,
+          "coalition": "BN",
+          "sourcePartyLabel": "BN - UMNO"
+        }
+      ],
+      "year": 1978,
+      "auditFlags": []
+    },
+    {
+      "id": "N.7",
+      "code": "N.7",
+      "name": "KUALA PERLIS",
+      "state": "PERLIS",
+      "parentCode": "P.2",
+      "parentName": "ARAU",
+      "winner": "BN - UMNO",
+      "group": "BN",
+      "winnerCandidate": "MD. NOOR BIN YUB",
+      "winnerParty": "UMNO",
+      "majority": 705,
+      "turnout": 78.12,
+      "electorate": 5307,
+      "validVotes": 3901,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "MD. NOOR BIN YUB",
+          "party": "UMNO",
+          "votes": 2303,
+          "coalition": "BN",
+          "sourcePartyLabel": "BN - UMNO"
+        },
+        {
+          "name": "CHE GU DIN BIN SAAID",
+          "party": "PAS",
+          "votes": 1598,
+          "sourcePartyLabel": "PAS"
+        }
+      ],
+      "year": 1978,
+      "auditFlags": []
+    },
+    {
+      "id": "N.8",
+      "code": "N.8",
+      "name": "KAYANG",
+      "state": "PERLIS",
+      "parentCode": "P.2",
+      "parentName": "ARAU",
+      "winner": "BN - UMNO",
+      "group": "BN",
+      "winnerCandidate": "HAZIM BIN ABU BAKAR",
+      "winnerParty": "UMNO",
+      "majority": 902,
+      "turnout": 76.14,
+      "electorate": 5416,
+      "validVotes": 3915,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "HAZIM BIN ABU BAKAR",
+          "party": "UMNO",
+          "votes": 2223,
+          "coalition": "BN",
+          "sourcePartyLabel": "BN - UMNO"
+        },
+        {
+          "name": "AHMAD AMIN BIN IBNI",
+          "party": "PAS",
+          "votes": 1321,
+          "sourcePartyLabel": "PAS"
+        },
+        {
+          "name": "HASAN BIN MAN",
+          "party": "Independent",
+          "votes": 371,
+          "sourcePartyLabel": "INDEPENDENT"
+        }
+      ],
+      "year": 1978,
+      "auditFlags": []
+    },
+    {
+      "id": "N.9",
+      "code": "N.9",
+      "name": "UTAN AJI",
+      "state": "PERLIS",
+      "parentCode": "P.2",
+      "parentName": "ARAU",
+      "winner": "BN - UMNO",
+      "group": "BN",
+      "winnerCandidate": "IDRUS BIN KASSIM",
+      "winnerParty": "UMNO",
+      "majority": 516,
+      "turnout": 80.77,
+      "electorate": 5228,
+      "validVotes": 4030,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "IDRUS BIN KASSIM",
+          "party": "UMNO",
+          "votes": 2273,
+          "coalition": "BN",
+          "sourcePartyLabel": "BN - UMNO"
+        },
+        {
+          "name": "BAKRI BIN HASHIM",
+          "party": "PAS",
+          "votes": 1757,
+          "sourcePartyLabel": "PAS"
+        }
+      ],
+      "year": 1978,
+      "auditFlags": []
+    },
+    {
+      "id": "N.10",
+      "code": "N.10",
+      "name": "BANDAR ARAU",
+      "state": "PERLIS",
+      "parentCode": "P.2",
+      "parentName": "ARAU",
+      "winner": "BN - UMNO",
+      "group": "BN",
+      "winnerCandidate": "SYED AHMAD BIN SYED ALWI",
+      "winnerParty": "UMNO",
+      "majority": 138,
+      "turnout": 75.42,
+      "electorate": 5681,
+      "validVotes": 4085,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "SYED AHMAD BIN SYED ALWI",
+          "party": "UMNO",
+          "votes": 1668,
+          "coalition": "BN",
+          "sourcePartyLabel": "BN - UMNO"
+        },
+        {
+          "name": "HALIM BIN ISMAIL",
+          "party": "PAS",
+          "votes": 847,
+          "sourcePartyLabel": "PAS"
+        },
+        {
+          "name": "HUSSAIN BIN AB. RAHMAN",
+          "party": "Independent",
+          "votes": 1550,
+          "sourcePartyLabel": "INDEPENDENT"
+        }
+      ],
+      "year": 1978,
+      "auditFlags": [
+        {
+          "type": "candidate_votes_do_not_sum_to_valid_votes",
+          "candidateVotesTotal": 4065,
+          "sourceValidVotes": 4085,
+          "difference": -20
+        },
+        {
+          "type": "recorded_majority_differs_from_candidate_votes",
+          "calculatedMajority": 118,
+          "sourceMajority": 138,
+          "difference": 20
+        }
+      ]
+    },
+    {
+      "id": "N.11",
+      "code": "N.11",
+      "name": "KURONG ANAI",
+      "state": "PERLIS",
+      "parentCode": "P.2",
+      "parentName": "ARAU",
+      "winner": "BN - UMNO",
+      "group": "BN",
+      "winnerCandidate": "ABU BAKAR BIN HAJI AHMAD",
+      "winnerParty": "UMNO",
+      "majority": 521,
+      "turnout": 76.87,
+      "electorate": 5929,
+      "validVotes": 4275,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "ABU BAKAR BIN HAJI AHMAD",
+          "party": "UMNO",
+          "votes": 2398,
+          "coalition": "BN",
+          "sourcePartyLabel": "BN - UMNO"
+        },
+        {
+          "name": "AHMAD BIN SALLEH",
+          "party": "PAS",
+          "votes": 1877,
+          "sourcePartyLabel": "PAS"
+        }
+      ],
+      "year": 1978,
+      "auditFlags": []
+    },
+    {
+      "id": "N.12",
+      "code": "N.12",
+      "name": "SANGLANG",
+      "state": "PERLIS",
+      "parentCode": "P.2",
+      "parentName": "ARAU",
+      "winner": "BN - UMNO",
+      "group": "BN",
+      "winnerCandidate": "MD. ZAIN BIN HAMZAH",
+      "winnerParty": "UMNO",
+      "majority": 711,
+      "turnout": 78.25,
+      "electorate": 5386,
+      "validVotes": 3895,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "MD. ZAIN BIN HAMZAH",
+          "party": "UMNO",
+          "votes": 2303,
+          "coalition": "BN",
+          "sourcePartyLabel": "BN - UMNO"
+        },
+        {
+          "name": "AHMAD BIN HAJI PUTEH",
+          "party": "Independent",
+          "votes": 1592,
+          "sourcePartyLabel": "INDEPENDENT"
+        }
+      ],
+      "year": 1978,
+      "auditFlags": []
+    }
+  ]
+}

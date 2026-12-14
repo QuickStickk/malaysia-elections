@@ -1,0 +1,907 @@
+{
+  "schemaVersion": 1,
+  "level": "state",
+  "state": "Sabah",
+  "year": 1971,
+  "source": "SRonaldooo/sabah-election-atlas (migrated source data)",
+  "sourceFile": "history/sabah.json",
+  "sourceUrl": null,
+  "rows": [
+    {
+      "code": "S1",
+      "name": "KUDAT",
+      "state": "Sabah",
+      "parentCode": "P.105",
+      "parentName": "MARUDU",
+      "winner": "SABAH ALLIANCE - USNO",
+      "group": "SABAH ALLIANCE",
+      "winnerCandidate": "DATU ABDUL SALAM BIN DATU HARUN",
+      "winnerParty": "USNO",
+      "majority": null,
+      "turnout": null,
+      "electorate": null,
+      "validVotes": null,
+      "uncontested": true,
+      "candidates": [
+        {
+          "name": "DATU ABDUL SALAM BIN DATU HARUN",
+          "party": "USNO",
+          "coalition": "SABAH ALLIANCE",
+          "votes": null
+        }
+      ],
+      "year": 1971,
+      "originalId": "P.105_S1",
+      "mappedCodes": [],
+      "auditFlags": []
+    },
+    {
+      "code": "S2",
+      "name": "BENGKOKA - BANGGI",
+      "state": "Sabah",
+      "parentCode": "P.105",
+      "parentName": "MARUDU",
+      "winner": "SABAH ALLIANCE - USNO",
+      "group": "SABAH ALLIANCE",
+      "winnerCandidate": "TUN DATU HAJI MUSTAPHA BIN DATU HARUN",
+      "winnerParty": "USNO",
+      "majority": null,
+      "turnout": null,
+      "electorate": null,
+      "validVotes": null,
+      "uncontested": true,
+      "candidates": [
+        {
+          "name": "TUN DATU HAJI MUSTAPHA BIN DATU HARUN",
+          "party": "USNO",
+          "coalition": "SABAH ALLIANCE",
+          "votes": null
+        }
+      ],
+      "year": 1971,
+      "originalId": "P.105_S2",
+      "mappedCodes": [],
+      "auditFlags": []
+    },
+    {
+      "code": "S3",
+      "name": "LANGKON",
+      "state": "Sabah",
+      "parentCode": "P.106",
+      "parentName": "BANDAU",
+      "winner": "SABAH ALLIANCE - USNO",
+      "group": "SABAH ALLIANCE",
+      "winnerCandidate": "IDRUS MUSTAKIM",
+      "winnerParty": "USNO",
+      "majority": null,
+      "turnout": null,
+      "electorate": null,
+      "validVotes": null,
+      "uncontested": true,
+      "candidates": [
+        {
+          "name": "IDRUS MUSTAKIM",
+          "party": "USNO",
+          "coalition": "SABAH ALLIANCE",
+          "votes": null
+        }
+      ],
+      "year": 1971,
+      "originalId": "P.106_S3",
+      "mappedCodes": [],
+      "auditFlags": []
+    },
+    {
+      "code": "S4",
+      "name": "TANDEK",
+      "state": "Sabah",
+      "parentCode": "P.106",
+      "parentName": "BANDAU",
+      "winner": "SABAH ALLIANCE - USNO",
+      "group": "SABAH ALLIANCE",
+      "winnerCandidate": "MAJUNING BIN MAJUN @ MOHD.OMAR",
+      "winnerParty": "USNO",
+      "majority": null,
+      "turnout": null,
+      "electorate": null,
+      "validVotes": null,
+      "uncontested": true,
+      "candidates": [
+        {
+          "name": "MAJUNING BIN MAJUN @ MOHD.OMAR",
+          "party": "USNO",
+          "coalition": "SABAH ALLIANCE",
+          "votes": null
+        }
+      ],
+      "year": 1971,
+      "originalId": "P.106_S4",
+      "mappedCodes": [],
+      "auditFlags": []
+    },
+    {
+      "code": "S5",
+      "name": "USUKAN",
+      "state": "Sabah",
+      "parentCode": "P.107",
+      "parentName": "KOTA BELUD",
+      "winner": "SABAH ALLIANCE - USNO",
+      "group": "SABAH ALLIANCE",
+      "winnerCandidate": "TAN SRI MOHAMMAD SAID BIN KERUAK",
+      "winnerParty": "USNO",
+      "majority": null,
+      "turnout": null,
+      "electorate": null,
+      "validVotes": null,
+      "uncontested": true,
+      "candidates": [
+        {
+          "name": "TAN SRI MOHAMMAD SAID BIN KERUAK",
+          "party": "USNO",
+          "coalition": "SABAH ALLIANCE",
+          "votes": null
+        }
+      ],
+      "year": 1971,
+      "originalId": "P.107_S5",
+      "mappedCodes": [],
+      "auditFlags": []
+    },
+    {
+      "code": "S6",
+      "name": "SOROB",
+      "state": "Sabah",
+      "parentCode": "P.107",
+      "parentName": "KOTA BELUD",
+      "winner": "SABAH ALLIANCE - USNO",
+      "group": "SABAH ALLIANCE",
+      "winnerCandidate": "ISMAIL BIN GIMBAD",
+      "winnerParty": "USNO",
+      "majority": null,
+      "turnout": null,
+      "electorate": null,
+      "validVotes": null,
+      "uncontested": true,
+      "candidates": [
+        {
+          "name": "ISMAIL BIN GIMBAD",
+          "party": "USNO",
+          "coalition": "SABAH ALLIANCE",
+          "votes": null
+        }
+      ],
+      "year": 1971,
+      "originalId": "P.107_S6",
+      "mappedCodes": [],
+      "auditFlags": []
+    },
+    {
+      "code": "S7",
+      "name": "SULAMAN",
+      "state": "Sabah",
+      "parentCode": "P.108",
+      "parentName": "TUARAN",
+      "winner": "SABAH ALLIANCE - USNO",
+      "group": "SABAH ALLIANCE",
+      "winnerCandidate": "O.T. HAJI DAHLAN BIN HARUN",
+      "winnerParty": "USNO",
+      "majority": null,
+      "turnout": null,
+      "electorate": null,
+      "validVotes": null,
+      "uncontested": true,
+      "candidates": [
+        {
+          "name": "O.T. HAJI DAHLAN BIN HARUN",
+          "party": "USNO",
+          "coalition": "SABAH ALLIANCE",
+          "votes": null
+        }
+      ],
+      "year": 1971,
+      "originalId": "P.108_S7",
+      "mappedCodes": [],
+      "auditFlags": []
+    },
+    {
+      "code": "S8",
+      "name": "KIULU",
+      "state": "Sabah",
+      "parentCode": "P.108",
+      "parentName": "TUARAN",
+      "winner": "SABAH ALLIANCE - USNO",
+      "group": "SABAH ALLIANCE",
+      "winnerCandidate": "PAYAR JUMAN",
+      "winnerParty": "USNO",
+      "majority": null,
+      "turnout": null,
+      "electorate": null,
+      "validVotes": null,
+      "uncontested": true,
+      "candidates": [
+        {
+          "name": "PAYAR JUMAN",
+          "party": "USNO",
+          "coalition": "SABAH ALLIANCE",
+          "votes": null
+        }
+      ],
+      "year": 1971,
+      "originalId": "P.108_S8",
+      "mappedCodes": [],
+      "auditFlags": []
+    },
+    {
+      "code": "S9",
+      "name": "JESSELTON BANDAR",
+      "state": "Sabah",
+      "parentCode": "P.109",
+      "parentName": "JESSELTON",
+      "winner": "SABAH ALLIANCE - SCA",
+      "group": "SABAH ALLIANCE",
+      "winnerCandidate": "DATO PANG TET TSHUNG",
+      "winnerParty": "SCA",
+      "majority": null,
+      "turnout": null,
+      "electorate": null,
+      "validVotes": null,
+      "uncontested": true,
+      "candidates": [
+        {
+          "name": "DATO PANG TET TSHUNG",
+          "party": "SCA",
+          "coalition": "SABAH ALLIANCE",
+          "votes": null
+        }
+      ],
+      "year": 1971,
+      "originalId": "P.109_S9",
+      "mappedCodes": [],
+      "auditFlags": []
+    },
+    {
+      "code": "S10",
+      "name": "TANJONG ARU",
+      "state": "Sabah",
+      "parentCode": "P.109",
+      "parentName": "JESSELTON",
+      "winner": "SABAH ALLIANCE - USNO",
+      "group": "SABAH ALLIANCE",
+      "winnerCandidate": "HERMAN LUPING",
+      "winnerParty": "USNO",
+      "majority": null,
+      "turnout": null,
+      "electorate": null,
+      "validVotes": null,
+      "uncontested": true,
+      "candidates": [
+        {
+          "name": "HERMAN LUPING",
+          "party": "USNO",
+          "coalition": "SABAH ALLIANCE",
+          "votes": null
+        }
+      ],
+      "year": 1971,
+      "originalId": "P.109_S10",
+      "mappedCodes": [],
+      "auditFlags": []
+    },
+    {
+      "code": "S11",
+      "name": "MOYOG",
+      "state": "Sabah",
+      "parentCode": "P.110",
+      "parentName": "PENAMPANG",
+      "winner": "SABAH ALLIANCE - USNO",
+      "group": "SABAH ALLIANCE",
+      "winnerCandidate": "PETER JOINOD MOJUNTIN",
+      "winnerParty": "USNO",
+      "majority": null,
+      "turnout": null,
+      "electorate": null,
+      "validVotes": null,
+      "uncontested": true,
+      "candidates": [
+        {
+          "name": "PETER JOINOD MOJUNTIN",
+          "party": "USNO",
+          "coalition": "SABAH ALLIANCE",
+          "votes": null
+        }
+      ],
+      "year": 1971,
+      "originalId": "P.110_S11",
+      "mappedCodes": [],
+      "auditFlags": []
+    },
+    {
+      "code": "S12",
+      "name": "PAPAR",
+      "state": "Sabah",
+      "parentCode": "P.110",
+      "parentName": "PENAMPANG",
+      "winner": "SABAH ALLIANCE - USNO",
+      "group": "SABAH ALLIANCE",
+      "winnerCandidate": "HAJI MOHD. SALLEH BIN HAJI IBRAHIM",
+      "winnerParty": "USNO",
+      "majority": null,
+      "turnout": null,
+      "electorate": null,
+      "validVotes": null,
+      "uncontested": true,
+      "candidates": [
+        {
+          "name": "HAJI MOHD. SALLEH BIN HAJI IBRAHIM",
+          "party": "USNO",
+          "coalition": "SABAH ALLIANCE",
+          "votes": null
+        }
+      ],
+      "year": 1971,
+      "originalId": "P.110_S12",
+      "mappedCodes": [],
+      "auditFlags": []
+    },
+    {
+      "code": "S13",
+      "name": "BONGAWAN",
+      "state": "Sabah",
+      "parentCode": "P.111",
+      "parentName": "KIMANIS",
+      "winner": "SABAH ALLIANCE - USNO",
+      "group": "SABAH ALLIANCE",
+      "winnerCandidate": "DATO ALIUDIN BIN DATU HARUN",
+      "winnerParty": "USNO",
+      "majority": null,
+      "turnout": null,
+      "electorate": null,
+      "validVotes": null,
+      "uncontested": true,
+      "candidates": [
+        {
+          "name": "DATO ALIUDIN BIN DATU HARUN",
+          "party": "USNO",
+          "coalition": "SABAH ALLIANCE",
+          "votes": null
+        }
+      ],
+      "year": 1971,
+      "originalId": "P.111_S13",
+      "mappedCodes": [],
+      "auditFlags": []
+    },
+    {
+      "code": "S14",
+      "name": "KUALA PENYU",
+      "state": "Sabah",
+      "parentCode": "P.111",
+      "parentName": "KIMANIS",
+      "winner": "SABAH ALLIANCE - USNO",
+      "group": "SABAH ALLIANCE",
+      "winnerCandidate": "WONG FOOK SIANG @ FADZIL WONG",
+      "winnerParty": "USNO",
+      "majority": null,
+      "turnout": null,
+      "electorate": null,
+      "validVotes": null,
+      "uncontested": true,
+      "candidates": [
+        {
+          "name": "WONG FOOK SIANG @ FADZIL WONG",
+          "party": "USNO",
+          "coalition": "SABAH ALLIANCE",
+          "votes": null
+        }
+      ],
+      "year": 1971,
+      "originalId": "P.111_S14",
+      "mappedCodes": [],
+      "auditFlags": []
+    },
+    {
+      "code": "S15",
+      "name": "LABUAN",
+      "state": "Sabah",
+      "parentCode": "P.112",
+      "parentName": "LABUAN - BEAUFORT",
+      "winner": "SABAH ALLIANCE - USNO",
+      "group": "SABAH ALLIANCE",
+      "winnerCandidate": "DATO HARRIS BIN MOHAMMED SALLEH",
+      "winnerParty": "USNO",
+      "majority": null,
+      "turnout": null,
+      "electorate": null,
+      "validVotes": null,
+      "uncontested": true,
+      "candidates": [
+        {
+          "name": "DATO HARRIS BIN MOHAMMED SALLEH",
+          "party": "USNO",
+          "coalition": "SABAH ALLIANCE",
+          "votes": null
+        }
+      ],
+      "year": 1971,
+      "originalId": "P.112_S15",
+      "mappedCodes": [],
+      "auditFlags": []
+    },
+    {
+      "code": "S16",
+      "name": "BEAUFORT",
+      "state": "Sabah",
+      "parentCode": "P.112",
+      "parentName": "LABUAN - BEAUFORT",
+      "winner": "SABAH ALLIANCE - USNO",
+      "group": "SABAH ALLIANCE",
+      "winnerCandidate": "MOHD. DUN BIN BANIR",
+      "winnerParty": "USNO",
+      "majority": null,
+      "turnout": null,
+      "electorate": null,
+      "validVotes": null,
+      "uncontested": true,
+      "candidates": [
+        {
+          "name": "MOHD. DUN BIN BANIR",
+          "party": "USNO",
+          "coalition": "SABAH ALLIANCE",
+          "votes": null
+        }
+      ],
+      "year": 1971,
+      "originalId": "P.112_S16",
+      "mappedCodes": [],
+      "auditFlags": []
+    },
+    {
+      "code": "S17",
+      "name": "TENOM",
+      "state": "Sabah",
+      "parentCode": "P.113",
+      "parentName": "SABAH SELATAN",
+      "winner": "SABAH ALLIANCE - USNO",
+      "group": "SABAH ALLIANCE",
+      "winnerCandidate": "TINGKALOR BIN O.T. LAMPANG",
+      "winnerParty": "USNO",
+      "majority": null,
+      "turnout": null,
+      "electorate": null,
+      "validVotes": null,
+      "uncontested": true,
+      "candidates": [
+        {
+          "name": "TINGKALOR BIN O.T. LAMPANG",
+          "party": "USNO",
+          "coalition": "SABAH ALLIANCE",
+          "votes": null
+        }
+      ],
+      "year": 1971,
+      "originalId": "P.113_S17",
+      "mappedCodes": [],
+      "auditFlags": []
+    },
+    {
+      "code": "S18",
+      "name": "SIPITANG - ULU PADAS",
+      "state": "Sabah",
+      "parentCode": "P.113",
+      "parentName": "SABAH SELATAN",
+      "winner": "SABAH ALLIANCE - USNO",
+      "group": "SABAH ALLIANCE",
+      "winnerCandidate": "DATO HAJI MOHD. YASSIN BIN HAJI HASHIM",
+      "winnerParty": "USNO",
+      "majority": null,
+      "turnout": null,
+      "electorate": null,
+      "validVotes": null,
+      "uncontested": true,
+      "candidates": [
+        {
+          "name": "DATO HAJI MOHD. YASSIN BIN HAJI HASHIM",
+          "party": "USNO",
+          "coalition": "SABAH ALLIANCE",
+          "votes": null
+        }
+      ],
+      "year": 1971,
+      "originalId": "P.113_S18",
+      "mappedCodes": [],
+      "auditFlags": []
+    },
+    {
+      "code": "S19",
+      "name": "KENINGAU",
+      "state": "Sabah",
+      "parentCode": "P.114",
+      "parentName": "SABAH DALAM",
+      "winner": "SABAH ALLIANCE - USNO",
+      "group": "SABAH ALLIANCE",
+      "winnerCandidate": "ANTHONY UNDAN BIN ANDULAG",
+      "winnerParty": "USNO",
+      "majority": null,
+      "turnout": null,
+      "electorate": null,
+      "validVotes": null,
+      "uncontested": true,
+      "candidates": [
+        {
+          "name": "ANTHONY UNDAN BIN ANDULAG",
+          "party": "USNO",
+          "coalition": "SABAH ALLIANCE",
+          "votes": null
+        }
+      ],
+      "year": 1971,
+      "originalId": "P.114_S19",
+      "mappedCodes": [],
+      "auditFlags": []
+    },
+    {
+      "code": "S20",
+      "name": "PENSIANGAN - SOOK",
+      "state": "Sabah",
+      "parentCode": "P.114",
+      "parentName": "SABAH DALAM",
+      "winner": "SABAH ALLIANCE - USNO",
+      "group": "SABAH ALLIANCE",
+      "winnerCandidate": "STEPHEN KOROH",
+      "winnerParty": "USNO",
+      "majority": null,
+      "turnout": null,
+      "electorate": null,
+      "validVotes": null,
+      "uncontested": true,
+      "candidates": [
+        {
+          "name": "STEPHEN KOROH",
+          "party": "USNO",
+          "coalition": "SABAH ALLIANCE",
+          "votes": null
+        }
+      ],
+      "year": 1971,
+      "originalId": "P.114_S20",
+      "mappedCodes": [],
+      "auditFlags": []
+    },
+    {
+      "code": "S21",
+      "name": "RANAU",
+      "state": "Sabah",
+      "parentCode": "P.115",
+      "parentName": "KINABALU",
+      "winner": "SABAH ALLIANCE - USNO",
+      "group": "SABAH ALLIANCE",
+      "winnerCandidate": "ABDUL GHANI BIN AHMAD",
+      "winnerParty": "USNO",
+      "majority": null,
+      "turnout": null,
+      "electorate": null,
+      "validVotes": null,
+      "uncontested": true,
+      "candidates": [
+        {
+          "name": "ABDUL GHANI BIN AHMAD",
+          "party": "USNO",
+          "coalition": "SABAH ALLIANCE",
+          "votes": null
+        }
+      ],
+      "year": 1971,
+      "originalId": "P.115_S21",
+      "mappedCodes": [],
+      "auditFlags": []
+    },
+    {
+      "code": "S22",
+      "name": "TAMBUNAN",
+      "state": "Sabah",
+      "parentCode": "P.115",
+      "parentName": "KINABALU",
+      "winner": "SABAH ALLIANCE - USNO",
+      "group": "SABAH ALLIANCE",
+      "winnerCandidate": "ANTHONY GIBON",
+      "winnerParty": "USNO",
+      "majority": null,
+      "turnout": null,
+      "electorate": null,
+      "validVotes": null,
+      "uncontested": true,
+      "candidates": [
+        {
+          "name": "ANTHONY GIBON",
+          "party": "USNO",
+          "coalition": "SABAH ALLIANCE",
+          "votes": null
+        }
+      ],
+      "year": 1971,
+      "originalId": "P.115_S22",
+      "mappedCodes": [],
+      "auditFlags": []
+    },
+    {
+      "code": "S23",
+      "name": "SANDAKAN BANDAR",
+      "state": "Sabah",
+      "parentCode": "P.116",
+      "parentName": "SANDAKAN",
+      "winner": "SABAH ALLIANCE - SCA",
+      "group": "SABAH ALLIANCE",
+      "winnerCandidate": "TAN TZE SHU",
+      "winnerParty": "SCA",
+      "majority": null,
+      "turnout": null,
+      "electorate": null,
+      "validVotes": null,
+      "uncontested": true,
+      "candidates": [
+        {
+          "name": "TAN TZE SHU",
+          "party": "SCA",
+          "coalition": "SABAH ALLIANCE",
+          "votes": null
+        }
+      ],
+      "year": 1971,
+      "originalId": "P.116_S23",
+      "mappedCodes": [],
+      "auditFlags": []
+    },
+    {
+      "code": "S24",
+      "name": "ELOPURA",
+      "state": "Sabah",
+      "parentCode": "P.116",
+      "parentName": "SANDAKAN",
+      "winner": "SABAH ALLIANCE - SCA",
+      "group": "SABAH ALLIANCE",
+      "winnerCandidate": "NGUI TET MING",
+      "winnerParty": "SCA",
+      "majority": null,
+      "turnout": null,
+      "electorate": null,
+      "validVotes": null,
+      "uncontested": true,
+      "candidates": [
+        {
+          "name": "NGUI TET MING",
+          "party": "SCA",
+          "coalition": "SABAH ALLIANCE",
+          "votes": null
+        }
+      ],
+      "year": 1971,
+      "originalId": "P.116_S24",
+      "mappedCodes": [],
+      "auditFlags": []
+    },
+    {
+      "code": "S25",
+      "name": "SUGUT",
+      "state": "Sabah",
+      "parentCode": "P.117",
+      "parentName": "LABUK - SUGUT",
+      "winner": "SABAH ALLIANCE - USNO",
+      "group": "SABAH ALLIANCE",
+      "winnerCandidate": "DATO HABIB ABDUL RAHMAN BIN HABIB MAHMUD",
+      "winnerParty": "USNO",
+      "majority": null,
+      "turnout": null,
+      "electorate": null,
+      "validVotes": null,
+      "uncontested": true,
+      "candidates": [
+        {
+          "name": "DATO HABIB ABDUL RAHMAN BIN HABIB MAHMUD",
+          "party": "USNO",
+          "coalition": "SABAH ALLIANCE",
+          "votes": null
+        }
+      ],
+      "year": 1971,
+      "originalId": "P.117_S25",
+      "mappedCodes": [],
+      "auditFlags": []
+    },
+    {
+      "code": "S26",
+      "name": "LABUK",
+      "state": "Sabah",
+      "parentCode": "P.117",
+      "parentName": "LABUK - SUGUT",
+      "winner": "SABAH ALLIANCE - USNO",
+      "group": "SABAH ALLIANCE",
+      "winnerCandidate": "HAJI SALLEH BIN O.T. OTIK",
+      "winnerParty": "USNO",
+      "majority": null,
+      "turnout": null,
+      "electorate": null,
+      "validVotes": null,
+      "uncontested": true,
+      "candidates": [
+        {
+          "name": "HAJI SALLEH BIN O.T. OTIK",
+          "party": "USNO",
+          "coalition": "SABAH ALLIANCE",
+          "votes": null
+        }
+      ],
+      "year": 1971,
+      "originalId": "P.117_S26",
+      "mappedCodes": [],
+      "auditFlags": []
+    },
+    {
+      "code": "S27",
+      "name": "KUALA KINABATANGAN",
+      "state": "Sabah",
+      "parentCode": "P.118",
+      "parentName": "KINABATANGAN",
+      "winner": "SABAH ALLIANCE - USNO",
+      "group": "SABAH ALLIANCE",
+      "winnerCandidate": "SALLEH SULONG",
+      "winnerParty": "USNO",
+      "majority": null,
+      "turnout": null,
+      "electorate": null,
+      "validVotes": null,
+      "uncontested": true,
+      "candidates": [
+        {
+          "name": "SALLEH SULONG",
+          "party": "USNO",
+          "coalition": "SABAH ALLIANCE",
+          "votes": null
+        }
+      ],
+      "year": 1971,
+      "originalId": "P.118_S27",
+      "mappedCodes": [],
+      "auditFlags": []
+    },
+    {
+      "code": "S28",
+      "name": "LAMAG",
+      "state": "Sabah",
+      "parentCode": "P.118",
+      "parentName": "KINABATANGAN",
+      "winner": "SABAH ALLIANCE - USNO",
+      "group": "SABAH ALLIANCE",
+      "winnerCandidate": "PANGLIMA MOHD. ISMAIL BIN PG. SIAT",
+      "winnerParty": "USNO",
+      "majority": null,
+      "turnout": null,
+      "electorate": null,
+      "validVotes": null,
+      "uncontested": true,
+      "candidates": [
+        {
+          "name": "PANGLIMA MOHD. ISMAIL BIN PG. SIAT",
+          "party": "USNO",
+          "coalition": "SABAH ALLIANCE",
+          "votes": null
+        }
+      ],
+      "year": 1971,
+      "originalId": "P.118_S28",
+      "mappedCodes": [],
+      "auditFlags": []
+    },
+    {
+      "code": "S29",
+      "name": "LAHAD DATU",
+      "state": "Sabah",
+      "parentCode": "P.119",
+      "parentName": "DARVEL",
+      "winner": "SABAH ALLIANCE - USNO",
+      "group": "SABAH ALLIANCE",
+      "winnerCandidate": "JOHARI BIN ARIEF",
+      "winnerParty": "USNO",
+      "majority": null,
+      "turnout": null,
+      "electorate": null,
+      "validVotes": null,
+      "uncontested": true,
+      "candidates": [
+        {
+          "name": "JOHARI BIN ARIEF",
+          "party": "USNO",
+          "coalition": "SABAH ALLIANCE",
+          "votes": null
+        }
+      ],
+      "year": 1971,
+      "originalId": "P.119_S29",
+      "mappedCodes": [],
+      "auditFlags": []
+    },
+    {
+      "code": "S30",
+      "name": "SEMPORNA",
+      "state": "Sabah",
+      "parentCode": "P.119",
+      "parentName": "DARVEL",
+      "winner": "SABAH ALLIANCE - USNO",
+      "group": "SABAH ALLIANCE",
+      "winnerCandidate": "O.K.K. SAKARAN BIN DANDAI",
+      "winnerParty": "USNO",
+      "majority": null,
+      "turnout": null,
+      "electorate": null,
+      "validVotes": null,
+      "uncontested": true,
+      "candidates": [
+        {
+          "name": "O.K.K. SAKARAN BIN DANDAI",
+          "party": "USNO",
+          "coalition": "SABAH ALLIANCE",
+          "votes": null
+        }
+      ],
+      "year": 1971,
+      "originalId": "P.119_S30",
+      "mappedCodes": [],
+      "auditFlags": []
+    },
+    {
+      "code": "S31",
+      "name": "MEROTAI",
+      "state": "Sabah",
+      "parentCode": "P.120",
+      "parentName": "TAWAU",
+      "winner": "SABAH ALLIANCE - USNO",
+      "group": "SABAH ALLIANCE",
+      "winnerCandidate": "MOHAMAD KASSIM BIN KAMIDIN",
+      "winnerParty": "USNO",
+      "majority": null,
+      "turnout": null,
+      "electorate": null,
+      "validVotes": null,
+      "uncontested": true,
+      "candidates": [
+        {
+          "name": "MOHAMAD KASSIM BIN KAMIDIN",
+          "party": "USNO",
+          "coalition": "SABAH ALLIANCE",
+          "votes": null
+        }
+      ],
+      "year": 1971,
+      "originalId": "P.120_S31",
+      "mappedCodes": [],
+      "auditFlags": []
+    },
+    {
+      "code": "S32",
+      "name": "BALUNG",
+      "state": "Sabah",
+      "parentCode": "P.120",
+      "parentName": "TAWAU",
+      "winner": "SABAH ALLIANCE - SCA",
+      "group": "SABAH ALLIANCE",
+      "winnerCandidate": "EDWIN CHAN FOO SANG",
+      "winnerParty": "SCA",
+      "majority": null,
+      "turnout": null,
+      "electorate": null,
+      "validVotes": null,
+      "uncontested": true,
+      "candidates": [
+        {
+          "name": "EDWIN CHAN FOO SANG",
+          "party": "SCA",
+          "coalition": "SABAH ALLIANCE",
+          "votes": null
+        }
+      ],
+      "year": 1971,
+      "originalId": "P.120_S32",
+      "mappedCodes": [],
+      "auditFlags": []
+    }
+  ]
+}

@@ -1,0 +1,449 @@
+{
+  "schemaVersion": 1,
+  "level": "state",
+  "state": "Perlis",
+  "year": 1974,
+  "source": "Tindak Malaysia — HISTORICAL-ELECTION-RESULTS",
+  "sourceFile": "source/1974.csv",
+  "sourceUrl": null,
+  "rows": [
+    {
+      "id": "N.1",
+      "code": "N.1",
+      "name": "TITI TINGGI",
+      "state": "PERLIS",
+      "parentCode": "P.1",
+      "parentName": "KANGAR",
+      "winner": "BN - MCA",
+      "group": "BN",
+      "winnerCandidate": "LEONG CHOON LING",
+      "winnerParty": "MCA",
+      "majority": 1757,
+      "turnout": 75.15,
+      "electorate": 4362,
+      "validVotes": 3069,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "LEONG CHOON LING",
+          "party": "MCA",
+          "votes": 2413,
+          "coalition": "BN",
+          "sourcePartyLabel": "MCA"
+        },
+        {
+          "name": "NG CHENG FOO",
+          "party": "PSRM",
+          "votes": 656,
+          "sourcePartyLabel": "PSRM"
+        }
+      ],
+      "year": 1974,
+      "auditFlags": []
+    },
+    {
+      "id": "N.2",
+      "code": "N.2",
+      "name": "CHUPING",
+      "state": "PERLIS",
+      "parentCode": "P.1",
+      "parentName": "KANGAR",
+      "winner": "BN - UMNO",
+      "group": "BN",
+      "winnerCandidate": "AHMAD BIN HAJI SAID",
+      "winnerParty": "UMNO",
+      "majority": 1358,
+      "turnout": 78.84,
+      "electorate": 5321,
+      "validVotes": 3870,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "AHMAD BIN HAJI SAID",
+          "party": "UMNO",
+          "votes": 2470,
+          "coalition": "BN",
+          "sourcePartyLabel": "UMNO"
+        },
+        {
+          "name": "MD. LIGUAN BIN DARUS",
+          "party": "PSRM",
+          "votes": 288,
+          "sourcePartyLabel": "PSRM"
+        },
+        {
+          "name": "YA BIN ALI",
+          "party": "Independent",
+          "votes": 1112,
+          "sourcePartyLabel": "INDEPENDENT - BOOK"
+        }
+      ],
+      "year": 1974,
+      "auditFlags": []
+    },
+    {
+      "id": "N.3",
+      "code": "N.3",
+      "name": "BINTONG",
+      "state": "PERLIS",
+      "parentCode": "P.1",
+      "parentName": "KANGAR",
+      "winner": "BN - UMNO",
+      "group": "BN",
+      "winnerCandidate": "JAAFAR BIN HASSAN",
+      "winnerParty": "UMNO",
+      "majority": 2435,
+      "turnout": 83.46,
+      "electorate": 4941,
+      "validVotes": 3793,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "JAAFAR BIN HASSAN",
+          "party": "UMNO",
+          "votes": 3114,
+          "coalition": "BN",
+          "sourcePartyLabel": "UMNO"
+        },
+        {
+          "name": "SAAD BIN AHMAD",
+          "party": "PSRM",
+          "votes": 679,
+          "sourcePartyLabel": "PSRM"
+        }
+      ],
+      "year": 1974,
+      "auditFlags": []
+    },
+    {
+      "id": "N.4",
+      "code": "N.4",
+      "name": "BANDAR KANGAR",
+      "state": "PERLIS",
+      "parentCode": "P.1",
+      "parentName": "KANGAR",
+      "winner": "BN - MCA",
+      "group": "BN",
+      "winnerCandidate": "TAN THEAN CHOO",
+      "winnerParty": "MCA",
+      "majority": 1494,
+      "turnout": 78.25,
+      "electorate": 5587,
+      "validVotes": 4182,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "TAN THEAN CHOO",
+          "party": "MCA",
+          "votes": 2363,
+          "coalition": "BN",
+          "sourcePartyLabel": "MCA"
+        },
+        {
+          "name": "WAN KHAZIM BIN WAN DIN",
+          "party": "PSRM",
+          "votes": 869,
+          "sourcePartyLabel": "PSRM"
+        },
+        {
+          "name": "YEE KOK LIANG",
+          "party": "Independent",
+          "votes": 213,
+          "sourcePartyLabel": "INDEPENDENT - KEY"
+        },
+        {
+          "name": "IDRUS @ DARUS BIN OMAR",
+          "party": "Independent",
+          "votes": 737,
+          "sourcePartyLabel": "INDEPENDENT - BOOK"
+        }
+      ],
+      "year": 1974,
+      "auditFlags": []
+    },
+    {
+      "id": "N.5",
+      "code": "N.5",
+      "name": "PAYA",
+      "state": "PERLIS",
+      "parentCode": "P.1",
+      "parentName": "KANGAR",
+      "winner": "BN - UMNO",
+      "group": "BN",
+      "winnerCandidate": "MAHMUD BIN HJ. HASHIM",
+      "winnerParty": "UMNO",
+      "majority": null,
+      "turnout": null,
+      "electorate": 5891,
+      "validVotes": null,
+      "uncontested": true,
+      "candidates": [
+        {
+          "name": "MAHMUD BIN HJ. HASHIM",
+          "party": "UMNO",
+          "votes": null,
+          "coalition": "BN",
+          "sourcePartyLabel": "UMNO"
+        }
+      ],
+      "year": 1974,
+      "auditFlags": []
+    },
+    {
+      "id": "N.6",
+      "code": "N.6",
+      "name": "ORAN",
+      "state": "PERLIS",
+      "parentCode": "P.1",
+      "parentName": "KANGAR",
+      "winner": "BN - UMNO",
+      "group": "BN",
+      "winnerCandidate": "ABDULLAH B. HJ. HASSAN",
+      "winnerParty": "UMNO",
+      "majority": 456,
+      "turnout": 80.94,
+      "electorate": 3154,
+      "validVotes": 2434,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "ABDULLAH B. HJ. HASSAN",
+          "party": "UMNO",
+          "votes": 1418,
+          "coalition": "BN",
+          "sourcePartyLabel": "UMNO"
+        },
+        {
+          "name": "AMIN BIN ISHAK",
+          "party": "PSRM",
+          "votes": 35,
+          "sourcePartyLabel": "PSRM"
+        },
+        {
+          "name": "OTHMAN BIN MAT",
+          "party": "Independent",
+          "votes": 962,
+          "sourcePartyLabel": "INDEPENDENT - BOOK"
+        },
+        {
+          "name": "AMIN BIN ISHAK",
+          "party": "Independent",
+          "votes": 19,
+          "sourcePartyLabel": "INDEPENDENT"
+        }
+      ],
+      "year": 1974,
+      "auditFlags": []
+    },
+    {
+      "id": "N.7",
+      "code": "N.7",
+      "name": "KUALA PERLIS",
+      "state": "PERLIS",
+      "parentCode": "P.2",
+      "parentName": "ARAU",
+      "winner": "BN - UMNO",
+      "group": "BN",
+      "winnerCandidate": "MD. NOOR BIN YUB",
+      "winnerParty": "UMNO",
+      "majority": 781,
+      "turnout": 76.82,
+      "electorate": 4720,
+      "validVotes": 3281,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "MD. NOOR BIN YUB",
+          "party": "UMNO",
+          "votes": 2031,
+          "coalition": "BN",
+          "sourcePartyLabel": "UMNO"
+        },
+        {
+          "name": "OSMAN BIN ABD. RAHMAN",
+          "party": "PSRM",
+          "votes": 1250,
+          "sourcePartyLabel": "PSRM"
+        }
+      ],
+      "year": 1974,
+      "auditFlags": []
+    },
+    {
+      "id": "N.8",
+      "code": "N.8",
+      "name": "KAYANG",
+      "state": "PERLIS",
+      "parentCode": "P.2",
+      "parentName": "ARAU",
+      "winner": "BN - UMNO",
+      "group": "BN",
+      "winnerCandidate": "HAZIM BIN ABU BAKAR",
+      "winnerParty": "UMNO",
+      "majority": 886,
+      "turnout": 73.8,
+      "electorate": 4668,
+      "validVotes": 3138,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "HAZIM BIN ABU BAKAR",
+          "party": "UMNO",
+          "votes": 2012,
+          "coalition": "BN",
+          "sourcePartyLabel": "UMNO"
+        },
+        {
+          "name": "AHMAD AMIN BIN IDNI",
+          "party": "Independent",
+          "votes": 1126,
+          "sourcePartyLabel": "INDEPENDENT - BOOK"
+        }
+      ],
+      "year": 1974,
+      "auditFlags": []
+    },
+    {
+      "id": "N.9",
+      "code": "N.9",
+      "name": "UTAN AJI",
+      "state": "PERLIS",
+      "parentCode": "P.2",
+      "parentName": "ARAU",
+      "winner": "BN - UMNO",
+      "group": "BN",
+      "winnerCandidate": "SYED DARUS BIN SYED HASHIM",
+      "winnerParty": "UMNO",
+      "majority": 986,
+      "turnout": 81.11,
+      "electorate": 4637,
+      "validVotes": 3396,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "SYED DARUS BIN SYED HASHIM",
+          "party": "UMNO",
+          "votes": 2096,
+          "coalition": "BN",
+          "sourcePartyLabel": "UMNO"
+        },
+        {
+          "name": "SAAD MAN",
+          "party": "PSRM",
+          "votes": 1110,
+          "sourcePartyLabel": "PSRM"
+        },
+        {
+          "name": "YUSOF BIN OSMAN",
+          "party": "Independent",
+          "votes": 190,
+          "sourcePartyLabel": "INDEPENDENT - BOOK"
+        }
+      ],
+      "year": 1974,
+      "auditFlags": []
+    },
+    {
+      "id": "N.10",
+      "code": "N.10",
+      "name": "BANDAR ARAU",
+      "state": "PERLIS",
+      "parentCode": "P.2",
+      "parentName": "ARAU",
+      "winner": "BN - PAS",
+      "group": "BN",
+      "winnerCandidate": "HUSSAIN BIN ABDUL RAHMAN",
+      "winnerParty": "PAS",
+      "majority": 2299,
+      "turnout": 71.77,
+      "electorate": 5086,
+      "validVotes": 3329,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "HUSSAIN BIN ABDUL RAHMAN",
+          "party": "PAS",
+          "votes": 2814,
+          "coalition": "BN",
+          "sourcePartyLabel": "PAS"
+        },
+        {
+          "name": "ELIAS BIN ABU BAKAR",
+          "party": "Independent",
+          "votes": 515,
+          "sourcePartyLabel": "INDEPENDENT - BOOK"
+        }
+      ],
+      "year": 1974,
+      "auditFlags": []
+    },
+    {
+      "id": "N.11",
+      "code": "N.11",
+      "name": "KURONG ANAI",
+      "state": "PERLIS",
+      "parentCode": "P.2",
+      "parentName": "ARAU",
+      "winner": "BN - UMNO",
+      "group": "BN",
+      "winnerCandidate": "HAJI WAN AHMAD BIN WAN ABDULLAH",
+      "winnerParty": "UMNO",
+      "majority": 602,
+      "turnout": 73.16,
+      "electorate": 5439,
+      "validVotes": 3504,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "HAJI WAN AHMAD BIN WAN ABDULLAH",
+          "party": "UMNO",
+          "votes": 2053,
+          "coalition": "BN",
+          "sourcePartyLabel": "UMNO"
+        },
+        {
+          "name": "AISHAH SALLEH",
+          "party": "PSRM",
+          "votes": 1451,
+          "sourcePartyLabel": "PSRM"
+        }
+      ],
+      "year": 1974,
+      "auditFlags": []
+    },
+    {
+      "id": "N.12",
+      "code": "N.12",
+      "name": "SANGLANG",
+      "state": "PERLIS",
+      "parentCode": "P.2",
+      "parentName": "ARAU",
+      "winner": "BN - PAS",
+      "group": "BN",
+      "winnerCandidate": "AHMAD BIN LONG",
+      "winnerParty": "PAS",
+      "majority": 526,
+      "turnout": 80.85,
+      "electorate": 4915,
+      "validVotes": 3692,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "AHMAD BIN LONG",
+          "party": "PAS",
+          "votes": 2109,
+          "coalition": "BN",
+          "sourcePartyLabel": "PAS"
+        },
+        {
+          "name": "ABU BAKAR BIN HAMZAH",
+          "party": "Independent",
+          "votes": 1583,
+          "sourcePartyLabel": "INDEPENDENT - BOOK"
+        }
+      ],
+      "year": 1974,
+      "auditFlags": []
+    }
+  ]
+}

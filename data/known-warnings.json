@@ -1,0 +1,41 @@
+{
+  "schemaVersion": 1,
+  "observedAt": "2026-12-05",
+  "description": "Count ceilings plus row-level SHA-256 fingerprints for the remaining reviewed source-data discrepancies. Fingerprints are value-sensitive: they hash the source, category, seat and the discrepancy values themselves, so a flagged seat whose discrepancy changes fails the build. Five seats whose recorded winner is not the top vote-getter and one 1955 Selangor seat with no candidate votes were surfaced by the stricter checks added on 2026-12-05 and are pinned here as visible, unresolved regressions; they are not approvals. Earlier resolved fingerprints were removed only after documented correction overlays.",
+  "warningLimits": {
+    "candidate_votes_do_not_sum_to_valid_votes": 4,
+    "contested_candidate_votes_missing": 1,
+    "recorded_majority_differs_from_candidate_votes": 9,
+    "winner_is_not_top_vote_getter": 5
+  },
+  "policy": "A new warning category or a count above its ceiling fails the data build. When warningFingerprints is present, any new row-level fingerprint also fails even if the total count remains unchanged. Fewer warnings and removed fingerprints are allowed. The three resolved fingerprints were removed only after the two documented, value-guarded correction overlays were added. Remaining fingerprints track source discrepancies; they are not row-level approvals and do not certify source data as correct.",
+  "warningFingerprints": {
+    "candidate_votes_do_not_sum_to_valid_votes": [
+      "8c3d0a24acec1a1a55a02ffc547e274fab6d8a46d9bd24e36eee6a8e6c293dc7",
+      "90ffcdf798aa12c7ae2e65f3ed370ddd628a910f4771efb12cdb38006920da59",
+      "939b82be558d6ba4b147dd08711b79ce0fced53d828e807b08e3bf61a123ed27",
+      "c727ee8cc6b699d75bd3e43b4cdbd76f1eb0e0a53c9a8d4ecb629881a4699417"
+    ],
+    "contested_candidate_votes_missing": [
+      "ddd37baf1f7088d6318584ce567de02d9a604506f8c8ef738d0feb2018691cdb"
+    ],
+    "recorded_majority_differs_from_candidate_votes": [
+      "26e1d977bfd94278d3ef272b65f93746954873caf585e87504635095fd20ad65",
+      "38f15b319ed9d09755d835ffb0c1bc897695f08c23ff8be277bfa1684398b7e0",
+      "3aff0604c96bab78a4635281aad67cf3f93e7b9169709d0db83ae3aad8891a43",
+      "7ee2a68ea8bb52b51674fffeb0bdabf1094482a2316adf2be64b0babcbebf422",
+      "989d7b01783101bdcf4185dec288ba08abc33265647b24fbc96d5042b8645653",
+      "b961656c0dceb8f1ac3b949b25288304892cc3761accfc39406964af24e7f60b",
+      "c85b62de9d683ce97d19b9ffb6e1971482a9ae4560b306946f5805b3eb3a5b0b",
+      "de4ba8eba6aa483a56cbdbb84db00646bcbbf577ff305c0ee6c0faa5bd1ed196",
+      "f8353e0261a6c3d3073b03752bec35884ff7f1c6e107146f3bac2c6b726b1ad2"
+    ],
+    "winner_is_not_top_vote_getter": [
+      "477c63240ac0ecb3d000c920405dbbaf9498c89fbe7675de1acd90b54f2c3dfd",
+      "5ecdb4481241b255fea1823546bbe80199b54306114ad1ed75679bc9337a3c71",
+      "67b95e30e9b31cb8d7f27e6cd6c599fbab06621bc4c80bb46dcca60c94a8d27a",
+      "b0ec4eabf7465c100ec5607cdcc59ebe6b7811d12e3002ab4bb33ac54678fda3",
+      "edcad84cb090d52a5ce9832c1fd3e364093953fb25dc3c0d4e62af126e6cbe04"
+    ]
+  }
+}

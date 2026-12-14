@@ -1,0 +1,745 @@
+{
+  "schemaVersion": 1,
+  "level": "state",
+  "state": "Melaka",
+  "year": 1986,
+  "source": "Tindak Malaysia — HISTORICAL-ELECTION-RESULTS",
+  "sourceFile": "source/1986.csv",
+  "sourceUrl": null,
+  "rows": [
+    {
+      "id": "N. 1",
+      "code": "N. 1",
+      "name": "KUALA LINGGI",
+      "state": "MELAKA",
+      "parentCode": "P. 110",
+      "parentName": "ALOR GAJAH",
+      "winner": "BN - UMNO",
+      "group": "BN",
+      "winnerCandidate": "BAHARI BIN HASAN",
+      "winnerParty": "UMNO",
+      "majority": 2680,
+      "turnout": 72.28,
+      "electorate": 8363,
+      "validVotes": 5776,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "BAHARI BIN HASAN",
+          "party": "UMNO",
+          "votes": 3841,
+          "coalition": "BN",
+          "sourcePartyLabel": "UMNO"
+        },
+        {
+          "name": "AB. RAHMAN BIN HJ. HASAN",
+          "party": "PAS",
+          "votes": 774,
+          "sourcePartyLabel": "PAS"
+        },
+        {
+          "name": "MD. ALI BIN BAGUS",
+          "party": "Independent",
+          "votes": 1161,
+          "sourcePartyLabel": "INDEPENDENT - UMBRELLA"
+        }
+      ],
+      "year": 1986,
+      "auditFlags": []
+    },
+    {
+      "id": "N. 2",
+      "code": "N. 2",
+      "name": "SUNGAI BAHRU",
+      "state": "MELAKA",
+      "parentCode": "P. 110",
+      "parentName": "ALOR GAJAH",
+      "winner": "BN - UMNO",
+      "group": "BN",
+      "winnerCandidate": "MOHD. ALI BIN ABD. MAJID",
+      "winnerParty": "UMNO",
+      "majority": 3500,
+      "turnout": 70.94,
+      "electorate": 7678,
+      "validVotes": 5230,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "MOHD. ALI BIN ABD. MAJID",
+          "party": "UMNO",
+          "votes": 4365,
+          "coalition": "BN",
+          "sourcePartyLabel": "UMNO"
+        },
+        {
+          "name": "MAHAMED RAMLI @ RAMLEE BIN LASIM",
+          "party": "PAS",
+          "votes": 865,
+          "sourcePartyLabel": "PAS"
+        }
+      ],
+      "year": 1986,
+      "auditFlags": []
+    },
+    {
+      "id": "N. 3",
+      "code": "N. 3",
+      "name": "MASJID TANAH",
+      "state": "MELAKA",
+      "parentCode": "P. 110",
+      "parentName": "ALOR GAJAH",
+      "winner": "BN - UMNO",
+      "group": "BN",
+      "winnerCandidate": "A. RAHIM BIN TAMBY CHIK",
+      "winnerParty": "UMNO",
+      "majority": 4152,
+      "turnout": 70.32,
+      "electorate": 9331,
+      "validVotes": 6246,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "A. RAHIM BIN TAMBY CHIK",
+          "party": "UMNO",
+          "votes": 5199,
+          "coalition": "BN",
+          "sourcePartyLabel": "UMNO"
+        },
+        {
+          "name": "KASSIM BIN YUNUS",
+          "party": "PAS",
+          "votes": 1047,
+          "sourcePartyLabel": "PAS"
+        }
+      ],
+      "year": 1986,
+      "auditFlags": []
+    },
+    {
+      "id": "N. 4",
+      "code": "N. 4",
+      "name": "KELEMAK",
+      "state": "MELAKA",
+      "parentCode": "P. 110",
+      "parentName": "ALOR GAJAH",
+      "winner": "BN - UMNO",
+      "group": "BN",
+      "winnerCandidate": "MOHD. ZIN BIN HAJI ABD. GHANI",
+      "winnerParty": "UMNO",
+      "majority": 4592,
+      "turnout": 68.81,
+      "electorate": 9594,
+      "validVotes": 6362,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "MOHD. ZIN BIN HAJI ABD. GHANI",
+          "party": "UMNO",
+          "votes": 5477,
+          "coalition": "BN",
+          "sourcePartyLabel": "UMNO"
+        },
+        {
+          "name": "JALIL BIN MOHAMAD ISA",
+          "party": "PAS",
+          "votes": 885,
+          "sourcePartyLabel": "PAS"
+        }
+      ],
+      "year": 1986,
+      "auditFlags": []
+    },
+    {
+      "id": "N. 5",
+      "code": "N. 5",
+      "name": "PULAU SEBANG",
+      "state": "MELAKA",
+      "parentCode": "P. 111",
+      "parentName": "SELANDAR",
+      "winner": "BN - MCA",
+      "group": "BN",
+      "winnerCandidate": "POH AH TIAM",
+      "winnerParty": "MCA",
+      "majority": 1620,
+      "turnout": 63.68,
+      "electorate": 9406,
+      "validVotes": 5770,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "POH AH TIAM",
+          "party": "MCA",
+          "votes": 3695,
+          "coalition": "BN",
+          "sourcePartyLabel": "MCA"
+        },
+        {
+          "name": "ANG KUANG MENG",
+          "party": "DAP",
+          "votes": 2075,
+          "sourcePartyLabel": "DAP"
+        }
+      ],
+      "year": 1986,
+      "auditFlags": []
+    },
+    {
+      "id": "N. 6",
+      "code": "N. 6",
+      "name": "KEMUNING",
+      "state": "MELAKA",
+      "parentCode": "P. 111",
+      "parentName": "SELANDAR",
+      "winner": "BN - UMNO",
+      "group": "BN",
+      "winnerCandidate": "AHMAD BIN HAJI ABDULLAH",
+      "winnerParty": "UMNO",
+      "majority": 3649,
+      "turnout": 74.28,
+      "electorate": 7940,
+      "validVotes": 5623,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "AHMAD BIN HAJI ABDULLAH",
+          "party": "UMNO",
+          "votes": 4636,
+          "coalition": "BN",
+          "sourcePartyLabel": "UMNO"
+        },
+        {
+          "name": "TALIP @ LATIF BIN DOLAH @ DOLLAH",
+          "party": "PAS",
+          "votes": 987,
+          "sourcePartyLabel": "PAS"
+        }
+      ],
+      "year": 1986,
+      "auditFlags": []
+    },
+    {
+      "id": "N. 7",
+      "code": "N. 7",
+      "name": "TEBONG",
+      "state": "MELAKA",
+      "parentCode": "P. 111",
+      "parentName": "SELANDAR",
+      "winner": "BN - MIC",
+      "group": "BN",
+      "winnerCandidate": "ARUNASALAM A/L NARAYANAN",
+      "winnerParty": "MIC",
+      "majority": 3143,
+      "turnout": 72.51,
+      "electorate": 11151,
+      "validVotes": 7705,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "ARUNASALAM A/L NARAYANAN",
+          "party": "MIC",
+          "votes": 5211,
+          "coalition": "BN",
+          "sourcePartyLabel": "MIC"
+        },
+        {
+          "name": "WONG SHIN CHYE",
+          "party": "DAP",
+          "votes": 2068,
+          "sourcePartyLabel": "DAP"
+        },
+        {
+          "name": "ONG KWEE LAN",
+          "party": "NASMA",
+          "votes": 301,
+          "sourcePartyLabel": "NASMA"
+        },
+        {
+          "name": "PUNG SOON KEONG",
+          "party": "PP",
+          "votes": 125,
+          "sourcePartyLabel": "PP"
+        }
+      ],
+      "year": 1986,
+      "auditFlags": []
+    },
+    {
+      "id": "N. 8",
+      "code": "N. 8",
+      "name": "BUKIT ASAHAN",
+      "state": "MELAKA",
+      "parentCode": "P. 111",
+      "parentName": "SELANDAR",
+      "winner": "BN - UMNO",
+      "group": "BN",
+      "winnerCandidate": "JENAH BT. SARIP",
+      "winnerParty": "UMNO",
+      "majority": 3538,
+      "turnout": 72.32,
+      "electorate": 8816,
+      "validVotes": 6016,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "JENAH BT. SARIP",
+          "party": "UMNO",
+          "votes": 4777,
+          "coalition": "BN",
+          "sourcePartyLabel": "UMNO"
+        },
+        {
+          "name": "ABD. RAHIM BIN MOHD.",
+          "party": "PAS",
+          "votes": 1239,
+          "sourcePartyLabel": "PAS"
+        }
+      ],
+      "year": 1986,
+      "auditFlags": []
+    },
+    {
+      "id": "N. 9",
+      "code": "N. 9",
+      "name": "AYER MOLEK",
+      "state": "MELAKA",
+      "parentCode": "P. 112",
+      "parentName": "BATU BERENDAM",
+      "winner": "BN - UMNO",
+      "group": "BN",
+      "winnerCandidate": "MOHD. ALI BIN MOHD. RUSTAM",
+      "winnerParty": "UMNO",
+      "majority": 7069,
+      "turnout": 75.38,
+      "electorate": 16494,
+      "validVotes": 11899,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "MOHD. ALI BIN MOHD. RUSTAM",
+          "party": "UMNO",
+          "votes": 9484,
+          "coalition": "BN",
+          "sourcePartyLabel": "UMNO"
+        },
+        {
+          "name": "HUSAIN BIN KASIM",
+          "party": "PAS",
+          "votes": 2415,
+          "sourcePartyLabel": "PAS"
+        }
+      ],
+      "year": 1986,
+      "auditFlags": []
+    },
+    {
+      "id": "N. 10",
+      "code": "N. 10",
+      "name": "KRUBONG",
+      "state": "MELAKA",
+      "parentCode": "P. 112",
+      "parentName": "BATU BERENDAM",
+      "winner": "BN - MCA",
+      "group": "BN",
+      "winnerCandidate": "SEAH KWI TONG",
+      "winnerParty": "MCA",
+      "majority": 2363,
+      "turnout": 72.81,
+      "electorate": 17239,
+      "validVotes": 12053,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "SEAH KWI TONG",
+          "party": "MCA",
+          "votes": 7208,
+          "coalition": "BN",
+          "sourcePartyLabel": "MCA"
+        },
+        {
+          "name": "TAN TONG CHIEW",
+          "party": "DAP",
+          "votes": 4845,
+          "sourcePartyLabel": "DAP"
+        }
+      ],
+      "year": 1986,
+      "auditFlags": []
+    },
+    {
+      "id": "N. 11",
+      "code": "N. 11",
+      "name": "TANJONG MINYAK",
+      "state": "MELAKA",
+      "parentCode": "P. 112",
+      "parentName": "BATU BERENDAM",
+      "winner": "BN - UMNO",
+      "group": "BN",
+      "winnerCandidate": "YASIN BIN HJ. MOHD. SARIF",
+      "winnerParty": "UMNO",
+      "majority": 2154,
+      "turnout": 74.9,
+      "electorate": 12057,
+      "validVotes": 8744,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "YASIN BIN HJ. MOHD. SARIF",
+          "party": "UMNO",
+          "votes": 5133,
+          "coalition": "BN",
+          "sourcePartyLabel": "UMNO"
+        },
+        {
+          "name": "ABD. RAHMAN B. DAUD",
+          "party": "PAS",
+          "votes": 632,
+          "sourcePartyLabel": "PAS"
+        },
+        {
+          "name": "LIM SWEE",
+          "party": "DAP",
+          "votes": 2979,
+          "sourcePartyLabel": "DAP"
+        }
+      ],
+      "year": 1986,
+      "auditFlags": []
+    },
+    {
+      "id": "N. 12",
+      "code": "N. 12",
+      "name": "SUNGAI UDANG",
+      "state": "MELAKA",
+      "parentCode": "P. 112",
+      "parentName": "BATU BERENDAM",
+      "winner": "BN - UMNO",
+      "group": "BN",
+      "winnerCandidate": "AHMAD NORDIN BIN MD. AMIN",
+      "winnerParty": "UMNO",
+      "majority": 5061,
+      "turnout": 69.99,
+      "electorate": 16210,
+      "validVotes": 10851,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "AHMAD NORDIN BIN MD. AMIN",
+          "party": "UMNO",
+          "votes": 7956,
+          "coalition": "BN",
+          "sourcePartyLabel": "UMNO"
+        },
+        {
+          "name": "HASSAN BIN MD. DAHAN",
+          "party": "PAS",
+          "votes": 2895,
+          "sourcePartyLabel": "PAS"
+        }
+      ],
+      "year": 1986,
+      "auditFlags": []
+    },
+    {
+      "id": "N. 13",
+      "code": "N. 13",
+      "name": "TRANQUERAH",
+      "state": "MELAKA",
+      "parentCode": "P. 113",
+      "parentName": "KOTA MELAKA",
+      "winner": "DAP",
+      "group": "DAP",
+      "winnerCandidate": "SIM TONG HIM",
+      "winnerParty": "DAP",
+      "majority": 1988,
+      "turnout": 77.76,
+      "electorate": 19269,
+      "validVotes": 14650,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "NG PENG HONG @ NG PENG HAY",
+          "party": "MCA",
+          "votes": 6279,
+          "coalition": "BN",
+          "sourcePartyLabel": "MCA"
+        },
+        {
+          "name": "SIM TONG HIM",
+          "party": "DAP",
+          "votes": 8267,
+          "sourcePartyLabel": "DAP"
+        },
+        {
+          "name": "THEI NIU KIM",
+          "party": "PP",
+          "votes": 104,
+          "sourcePartyLabel": "PP"
+        }
+      ],
+      "year": 1986,
+      "auditFlags": []
+    },
+    {
+      "id": "N. 14",
+      "code": "N. 14",
+      "name": "KUBU",
+      "state": "MELAKA",
+      "parentCode": "P. 113",
+      "parentName": "KOTA MELAKA",
+      "winner": "DAP",
+      "group": "DAP",
+      "winnerCandidate": "YAU JIOK HUA @ YAU SIOK HUA",
+      "winnerParty": "DAP",
+      "majority": 4667,
+      "turnout": 77.52,
+      "electorate": 14260,
+      "validVotes": 10821,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "ANTHONY LOUIS TAYE",
+          "party": "GERAKAN",
+          "votes": 3077,
+          "coalition": "BN",
+          "sourcePartyLabel": "GERAKAN"
+        },
+        {
+          "name": "YAU JIOK HUA @ YAU SIOK HUA",
+          "party": "DAP",
+          "votes": 7744,
+          "sourcePartyLabel": "DAP"
+        }
+      ],
+      "year": 1986,
+      "auditFlags": []
+    },
+    {
+      "id": "N. 15",
+      "code": "N. 15",
+      "name": "DURIAN DAUN",
+      "state": "MELAKA",
+      "parentCode": "P. 113",
+      "parentName": "KOTA MELAKA",
+      "winner": "DAP",
+      "group": "DAP",
+      "winnerCandidate": "KERK KIM HOCK",
+      "winnerParty": "DAP",
+      "majority": 4808,
+      "turnout": 73.84,
+      "electorate": 15491,
+      "validVotes": 11202,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "LAI SEE LIONG",
+          "party": "MCA",
+          "votes": 3034,
+          "coalition": "BN",
+          "sourcePartyLabel": "MCA"
+        },
+        {
+          "name": "KERK KIM HOCK",
+          "party": "DAP",
+          "votes": 7842,
+          "sourcePartyLabel": "DAP"
+        },
+        {
+          "name": "LOW KIM SENG",
+          "party": "PP",
+          "votes": 111,
+          "sourcePartyLabel": "PP"
+        },
+        {
+          "name": "YONG WEE YOOK @ YONG WEE NGOK",
+          "party": "Independent",
+          "votes": 215,
+          "sourcePartyLabel": "INDEPENDENT - BICYCLE"
+        }
+      ],
+      "year": 1986,
+      "auditFlags": []
+    },
+    {
+      "id": "N. 16",
+      "code": "N. 16",
+      "name": "BANDAR HILIR",
+      "state": "MELAKA",
+      "parentCode": "P. 113",
+      "parentName": "KOTA MELAKA",
+      "winner": "BN - MCA",
+      "group": "BN",
+      "winnerCandidate": "GAN BOON LEONG",
+      "winnerParty": "MCA",
+      "majority": 2030,
+      "turnout": 75.65,
+      "electorate": 20014,
+      "validVotes": 14785,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "GAN BOON LEONG",
+          "party": "MCA",
+          "votes": 7870,
+          "coalition": "BN",
+          "sourcePartyLabel": "MCA"
+        },
+        {
+          "name": "JALILUDDIN BIN HJ. ABD. WAHID",
+          "party": "PAS",
+          "votes": 998,
+          "sourcePartyLabel": "PAS"
+        },
+        {
+          "name": "ANG KWEE TENG",
+          "party": "DAP",
+          "votes": 5840,
+          "sourcePartyLabel": "DAP"
+        },
+        {
+          "name": "ROSNAH BINTI KAMARUDIN",
+          "party": "Independent",
+          "votes": 77,
+          "sourcePartyLabel": "INDEPENDENT - KEY"
+        }
+      ],
+      "year": 1986,
+      "auditFlags": []
+    },
+    {
+      "id": "N. 17",
+      "code": "N. 17",
+      "name": "SERKAM",
+      "state": "MELAKA",
+      "parentCode": "P. 114",
+      "parentName": "JASIN",
+      "winner": "BN - UMNO",
+      "group": "BN",
+      "winnerCandidate": "ARIFIN BIN BABA",
+      "winnerParty": "UMNO",
+      "majority": 3953,
+      "turnout": 71.93,
+      "electorate": 13055,
+      "validVotes": 8999,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "ARIFIN BIN BABA",
+          "party": "UMNO",
+          "votes": 6476,
+          "coalition": "BN",
+          "sourcePartyLabel": "UMNO"
+        },
+        {
+          "name": "A. HAMID BIN SAMAD",
+          "party": "PAS",
+          "votes": 2523,
+          "sourcePartyLabel": "PAS"
+        }
+      ],
+      "year": 1986,
+      "auditFlags": []
+    },
+    {
+      "id": "N. 18",
+      "code": "N. 18",
+      "name": "AYER PANAS",
+      "state": "MELAKA",
+      "parentCode": "P. 114",
+      "parentName": "JASIN",
+      "winner": "BN - MCA",
+      "group": "BN",
+      "winnerCandidate": "LIM AH KOW @ LIM SOO KIANG",
+      "winnerParty": "MCA",
+      "majority": 3564,
+      "turnout": 70.55,
+      "electorate": 11146,
+      "validVotes": 7514,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "LIM AH KOW @ LIM SOO KIANG",
+          "party": "MCA",
+          "votes": 5539,
+          "coalition": "BN",
+          "sourcePartyLabel": "MCA"
+        },
+        {
+          "name": "ABU BAKAR BIN SAAMIN",
+          "party": "PAS",
+          "votes": 1975,
+          "sourcePartyLabel": "PAS"
+        }
+      ],
+      "year": 1986,
+      "auditFlags": []
+    },
+    {
+      "id": "N. 19",
+      "code": "N. 19",
+      "name": "RIM",
+      "state": "MELAKA",
+      "parentCode": "P. 114",
+      "parentName": "JASIN",
+      "winner": "BN - UMNO",
+      "group": "BN",
+      "winnerCandidate": "JAAFAR BIN LAJIS",
+      "winnerParty": "UMNO",
+      "majority": 2935,
+      "turnout": 71.19,
+      "electorate": 6627,
+      "validVotes": 4529,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "JAAFAR BIN LAJIS",
+          "party": "UMNO",
+          "votes": 3732,
+          "coalition": "BN",
+          "sourcePartyLabel": "UMNO"
+        },
+        {
+          "name": "TOMPANG BIN SAADAN",
+          "party": "PAS",
+          "votes": 797,
+          "sourcePartyLabel": "PAS"
+        }
+      ],
+      "year": 1986,
+      "auditFlags": []
+    },
+    {
+      "id": "N. 20",
+      "code": "N. 20",
+      "name": "SUNGAI RAMBAI",
+      "state": "MELAKA",
+      "parentCode": "P. 114",
+      "parentName": "JASIN",
+      "winner": "BN - UMNO",
+      "group": "BN",
+      "winnerCandidate": "ABU ZAHAR BIN ISNIN",
+      "winnerParty": "UMNO",
+      "majority": 2439,
+      "turnout": 70.73,
+      "electorate": 8772,
+      "validVotes": 5897,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "ABU ZAHAR BIN ISNIN",
+          "party": "UMNO",
+          "votes": 4168,
+          "coalition": "BN",
+          "sourcePartyLabel": "UMNO"
+        },
+        {
+          "name": "RAHIMI BIN BANI",
+          "party": "PAS",
+          "votes": 1729,
+          "sourcePartyLabel": "PAS"
+        }
+      ],
+      "year": 1986,
+      "auditFlags": []
+    }
+  ]
+}

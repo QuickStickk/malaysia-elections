@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "title": "Documented corrections to preserved source imports",
+  "policy": "Corrections are non-destructive overlays applied at build time. Original CSV and migrated history JSON files remain unchanged. Every correction has an expected-value guard, a source link, an evidence level and a visible note in the affected constituency profile.",
+  "corrections": [
+    {
+      "id": "perak-1982-jaganathan-reassigned-to-guntong",
+      "type": "move_candidate",
+      "state": "Perak",
+      "year": 1982,
+      "from": {
+        "code": "N.20",
+        "name": "GOPENG"
+      },
+      "to": {
+        "code": "N.21",
+        "name": "GUNTONG"
+      },
+      "candidate": {
+        "name": "JAGANATHAN A/L NARIANASAMY",
+        "votes": 731,
+        "party": "Independent"
+      },
+      "expectedSourceValidVotes": 21339,
+      "expectedTargetValidVotes": 26412,
+      "evidenceLevel": "secondary_archive_cross_check",
+      "description": "The preserved Tindak Malaysia 1982 CSV places Jaganathan's 731 Independent votes under Gopeng. The arkibPRU Gopeng profile lists only Loke Yuen Yow (12,018), Kalimuthu a/l Ranggayah (8,637) and Mohamad Nor bin Selah (684), matching Gopeng's 21,339 valid votes. The arkibPRU Guntong profile lists Chin Yoong Fee (16,098), Poon Soo Har (9,583) and Jaganathan (731), matching Guntong's 26,412 valid votes. The overlay moves only that candidate record; it does not change either seat's source-reported valid-vote total. This is a secondary archive cross-check, not an independent re-check against the original SPR gazette.",
+      "sources": [
+        {
+          "label": "arkibPRU — N.20 Gopeng, State Election Round 6",
+          "url": "https://www.fred.my/arkibpru/seats/se-06/n-20-gopeng?lang=en"
+        },
+        {
+          "label": "arkibPRU — N.21 Guntong, State Election Round 6",
+          "url": "https://www.fred.my/arkibpru/seats/se-06/n-21-guntong?lang=en"
+        },
+        {
+          "label": "Tindak Malaysia — 1982 DUN source file",
+          "url": "https://github.com/TindakMalaysia/HISTORICAL-ELECTION-RESULTS/blob/main/1982-ELECTION-RESULTS/MALAYSIA_1982_DUN_RESULTS.csv"
+        }
+      ]
+    },
+    {
+      "id": "sarawak-2021-lambir-official-corrigendum-majority",
+      "type": "field_override",
+      "state": "Sarawak",
+      "year": 2021,
+      "row": {
+        "code": "N. 72",
+        "name": "LAMBIR"
+      },
+      "field": "majority",
+      "expectedValue": 5562,
+      "replacementValue": 5790,
+      "evidenceLevel": "official_corrigendum",
+      "description": "The official corrigendum to P.U. (B) 687, published as P.U. (B) 1/2022, corrects the N.72 Lambir majority from 5,562 to 5,790 and candidate totals for Dr Ripin Lamat and Lila Binti Mohamad. The preserved candidate votes already reflect the corrected values (6,974 and 1,184); this overlay corrects the stale majority field only.",
+      "sources": [
+        {
+          "label": "P.U. (B) 1/2022 — official Sarawak election-result corrigendum",
+          "url": "https://mylaw.my/legislation/keputusan-pilihan-raya-yang-dipertandingkan-dan-penyata-pengundian-selepas-penjumlahan-rasmi-undi-bahagian-pilihan-raya-negeri-bagi-negeri-sarawak-pembetulan-2022"
+        },
+        {
+          "label": "KuchingTalk Undi — N.72 Lambir (with corrigendum note)",
+          "url": "https://undi.kuchingtalk.cc/en/seats/N.72"
+        },
+        {
+          "label": "Tindak Malaysia — 2021 Sarawak DUN composition source",
+          "url": "https://github.com/TindakMalaysia/HISTORICAL-ELECTION-RESULTS/blob/main/2021-SARAWAK-STATE-ELECTIONS/SARAWAK_2021_DUN_COMPOSITION.csv"
+        }
+      ]
+    }
+  ]
+}

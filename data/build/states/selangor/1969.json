@@ -1,0 +1,999 @@
+{
+  "schemaVersion": 1,
+  "level": "state",
+  "state": "Selangor",
+  "year": 1969,
+  "source": "Tindak Malaysia — HISTORICAL-ELECTION-RESULTS",
+  "sourceFile": "source/1969.csv",
+  "sourceUrl": null,
+  "rows": [
+    {
+      "id": "S. 1",
+      "code": "S. 1",
+      "name": "TANJONG KARANG",
+      "state": "SELANGOR",
+      "parentCode": "P. 65",
+      "parentName": "KUALA SELANGOR",
+      "winner": "ALLIANCE - UMNO",
+      "group": "ALLIANCE",
+      "winnerCandidate": "KAMARUSAMAN BIN AHMAD",
+      "winnerParty": "UMNO",
+      "majority": 1634,
+      "turnout": 69.08,
+      "electorate": 17344,
+      "validVotes": 10558,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "KAMARUSAMAN BIN AHMAD",
+          "party": "UMNO",
+          "votes": 6096,
+          "coalition": "ALLIANCE",
+          "sourcePartyLabel": "UMNO"
+        },
+        {
+          "name": "ADNAN BIN HAJI HASHIM",
+          "party": "PMIP",
+          "votes": 4462,
+          "sourcePartyLabel": "PMIP"
+        }
+      ],
+      "year": 1969,
+      "auditFlags": []
+    },
+    {
+      "id": "S. 2",
+      "code": "S. 2",
+      "name": "KUALA SELANGOR PEKAN",
+      "state": "SELANGOR",
+      "parentCode": "P. 65",
+      "parentName": "KUALA SELANGOR",
+      "winner": "ALLIANCE - MIC",
+      "group": "ALLIANCE",
+      "winnerCandidate": "N.S. MANIAM",
+      "winnerParty": "MIC",
+      "majority": 817,
+      "turnout": 75.96,
+      "electorate": 13723,
+      "validVotes": 9542,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "N.S. MANIAM",
+          "party": "MIC",
+          "votes": 4215,
+          "coalition": "ALLIANCE",
+          "sourcePartyLabel": "MIC"
+        },
+        {
+          "name": "ISMAIL BIN AMIL",
+          "party": "PMIP",
+          "votes": 1929,
+          "sourcePartyLabel": "PMIP"
+        },
+        {
+          "name": "NADARASA @ NADARAJA",
+          "party": "GERAKAN",
+          "votes": 3398,
+          "sourcePartyLabel": "GERAKAN"
+        }
+      ],
+      "year": 1969,
+      "auditFlags": []
+    },
+    {
+      "id": "S. 3",
+      "code": "S. 3",
+      "name": "KEPONG",
+      "state": "SELANGOR",
+      "parentCode": "P. 66",
+      "parentName": "BATU",
+      "winner": "GERAKAN",
+      "group": "GERAKAN",
+      "winnerCandidate": "DR TAN CHEE KOON",
+      "winnerParty": "GERAKAN",
+      "majority": 7019,
+      "turnout": 68.43,
+      "electorate": 30401,
+      "validVotes": 19601,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "LEE KIM SAI",
+          "party": "MCA",
+          "votes": 6291,
+          "coalition": "ALLIANCE",
+          "sourcePartyLabel": "MCA"
+        },
+        {
+          "name": "DR TAN CHEE KOON",
+          "party": "GERAKAN",
+          "votes": 13310,
+          "sourcePartyLabel": "GERAKAN"
+        }
+      ],
+      "year": 1969,
+      "auditFlags": []
+    },
+    {
+      "id": "S. 4",
+      "code": "S. 4",
+      "name": "PENCHALA",
+      "state": "SELANGOR",
+      "parentCode": "P. 66",
+      "parentName": "BATU",
+      "winner": "DAP",
+      "group": "DAP",
+      "winnerCandidate": "HOR CHEOK @ HO CHEUK FUEN",
+      "winnerParty": "DAP",
+      "majority": 5654,
+      "turnout": 60.27,
+      "electorate": 19780,
+      "validVotes": 11124,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "DATO' LIM JEW SIANG",
+          "party": "MCA",
+          "votes": 2735,
+          "coalition": "ALLIANCE",
+          "sourcePartyLabel": "MCA"
+        },
+        {
+          "name": "HOR CHEOK @ HO CHEUK FUEN",
+          "party": "DAP",
+          "votes": 8389,
+          "sourcePartyLabel": "DAP"
+        }
+      ],
+      "year": 1969,
+      "auditFlags": []
+    },
+    {
+      "id": "S. 5",
+      "code": "S. 5",
+      "name": "JERAM",
+      "state": "SELANGOR",
+      "parentCode": "P. 67",
+      "parentName": "KAPAR",
+      "winner": "ALLIANCE - UMNO",
+      "group": "ALLIANCE",
+      "winnerCandidate": "HUSSAIN ABDULLAH",
+      "winnerParty": "UMNO",
+      "majority": 1786,
+      "turnout": 75.43,
+      "electorate": 12727,
+      "validVotes": 8520,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "HUSSAIN ABDULLAH",
+          "party": "UMNO",
+          "votes": 5153,
+          "coalition": "ALLIANCE",
+          "sourcePartyLabel": "UMNO"
+        },
+        {
+          "name": "JARMANI BIN MD. UMAR",
+          "party": "PMIP",
+          "votes": 3367,
+          "sourcePartyLabel": "PMIP"
+        }
+      ],
+      "year": 1969,
+      "auditFlags": []
+    },
+    {
+      "id": "S. 6",
+      "code": "S. 6",
+      "name": "SEMENTA",
+      "state": "SELANGOR",
+      "parentCode": "P. 67",
+      "parentName": "KAPAR",
+      "winner": "DAP",
+      "group": "DAP",
+      "winnerCandidate": "CHUA KOW ENG",
+      "winnerParty": "DAP",
+      "majority": 1605,
+      "turnout": 69.81,
+      "electorate": 13641,
+      "validVotes": 8841,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "WONG TAI MOOI",
+          "party": "MCA",
+          "votes": 3059,
+          "coalition": "ALLIANCE",
+          "sourcePartyLabel": "MCA"
+        },
+        {
+          "name": "HAJI NORHADI HAJI HASSAN ALI",
+          "party": "PMIP",
+          "votes": 1118,
+          "sourcePartyLabel": "PMIP"
+        },
+        {
+          "name": "CHUA KOW ENG",
+          "party": "DAP",
+          "votes": 4664,
+          "sourcePartyLabel": "DAP"
+        }
+      ],
+      "year": 1969,
+      "auditFlags": []
+    },
+    {
+      "id": "S. 7",
+      "code": "S. 7",
+      "name": "SERENDAH",
+      "state": "SELANGOR",
+      "parentCode": "P. 68",
+      "parentName": "RAWANG",
+      "winner": "GERAKAN",
+      "group": "GERAKAN",
+      "winnerCandidate": "GANGA NAYAR",
+      "winnerParty": "GERAKAN",
+      "majority": 284,
+      "turnout": 68.66,
+      "electorate": 13929,
+      "validVotes": 8724,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "LIM CY HOWE",
+          "party": "MCA",
+          "votes": 4220,
+          "coalition": "ALLIANCE",
+          "sourcePartyLabel": "MCA"
+        },
+        {
+          "name": "GANGA NAYAR",
+          "party": "GERAKAN",
+          "votes": 4504,
+          "sourcePartyLabel": "GERAKAN"
+        }
+      ],
+      "year": 1969,
+      "auditFlags": []
+    },
+    {
+      "id": "S. 8",
+      "code": "S. 8",
+      "name": "KUANG",
+      "state": "SELANGOR",
+      "parentCode": "P. 68",
+      "parentName": "RAWANG",
+      "winner": "GERAKAN",
+      "group": "GERAKAN",
+      "winnerCandidate": "CHOU YEW KOH",
+      "winnerParty": "GERAKAN",
+      "majority": 31,
+      "turnout": 73.34,
+      "electorate": 10836,
+      "validVotes": 7336,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "OON SENG LEE",
+          "party": "MCA",
+          "votes": 3088,
+          "coalition": "ALLIANCE",
+          "sourcePartyLabel": "MCA"
+        },
+        {
+          "name": "MOHD. YUSUF BIN MA'AYA",
+          "party": "PMIP",
+          "votes": 1129,
+          "sourcePartyLabel": "PMIP"
+        },
+        {
+          "name": "CHOU YEW KOH",
+          "party": "GERAKAN",
+          "votes": 3119,
+          "sourcePartyLabel": "GERAKAN"
+        }
+      ],
+      "year": 1969,
+      "auditFlags": []
+    },
+    {
+      "id": "S. 9",
+      "code": "S. 9",
+      "name": "KAJANG",
+      "state": "SELANGOR",
+      "parentCode": "P. 69",
+      "parentName": "LANGAT",
+      "winner": "ALLIANCE - UMNO",
+      "group": "ALLIANCE",
+      "winnerCandidate": "MOHD. NAZIR BIN HAJI ABDUL JALIL",
+      "winnerParty": "UMNO",
+      "majority": 670,
+      "turnout": 67.94,
+      "electorate": 14830,
+      "validVotes": 9374,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "MOHD. NAZIR BIN HAJI ABDUL JALIL",
+          "party": "UMNO",
+          "votes": 5022,
+          "coalition": "ALLIANCE",
+          "sourcePartyLabel": "UMNO"
+        },
+        {
+          "name": "LOH CHEE FOOM",
+          "party": "GERAKAN",
+          "votes": 4352,
+          "sourcePartyLabel": "GERAKAN"
+        }
+      ],
+      "year": 1969,
+      "auditFlags": []
+    },
+    {
+      "id": "S. 10",
+      "code": "S. 10",
+      "name": "SEMENYIH",
+      "state": "SELANGOR",
+      "parentCode": "P. 69",
+      "parentName": "LANGAT",
+      "winner": "ALLIANCE - UMNO",
+      "group": "ALLIANCE",
+      "winnerCandidate": "SALMAH BINTI HAJI MOHD. SALLEH",
+      "winnerParty": "UMNO",
+      "majority": 461,
+      "turnout": 75.73,
+      "electorate": 8312,
+      "validVotes": 5743,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "SALMAH BINTI HAJI MOHD. SALLEH",
+          "party": "UMNO",
+          "votes": 3102,
+          "coalition": "ALLIANCE",
+          "sourcePartyLabel": "UMNO"
+        },
+        {
+          "name": "TANG KUN KEK",
+          "party": "GERAKAN",
+          "votes": 2641,
+          "sourcePartyLabel": "GERAKAN"
+        }
+      ],
+      "year": 1969,
+      "auditFlags": []
+    },
+    {
+      "id": "S. 11",
+      "code": "S. 11",
+      "name": "AMPANG",
+      "state": "SELANGOR",
+      "parentCode": "P. 70",
+      "parentName": "SETAPAK",
+      "winner": "DAP",
+      "group": "DAP",
+      "winnerCandidate": "WONG SWEE OY",
+      "winnerParty": "DAP",
+      "majority": 1033,
+      "turnout": 59.29,
+      "electorate": 31899,
+      "validVotes": 17795,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "MUHYEEDDIN ZAKARIA",
+          "party": "UMNO",
+          "votes": 6601,
+          "coalition": "ALLIANCE",
+          "sourcePartyLabel": "UMNO"
+        },
+        {
+          "name": "YUNUS HAJI YATIMI",
+          "party": "PMIP",
+          "votes": 3560,
+          "sourcePartyLabel": "PMIP"
+        },
+        {
+          "name": "WONG SWEE OY",
+          "party": "DAP",
+          "votes": 7634,
+          "sourcePartyLabel": "DAP"
+        }
+      ],
+      "year": 1969,
+      "auditFlags": []
+    },
+    {
+      "id": "S. 12",
+      "code": "S. 12",
+      "name": "SENTUL",
+      "state": "SELANGOR",
+      "parentCode": "P. 70",
+      "parentName": "SETAPAK",
+      "winner": "DAP",
+      "group": "DAP",
+      "winnerCandidate": "LEE BENG CHEANG",
+      "winnerParty": "DAP",
+      "majority": 3182,
+      "turnout": 54.94,
+      "electorate": 26070,
+      "validVotes": 13666,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "DR P. T. ARASU",
+          "party": "MIC",
+          "votes": 5242,
+          "coalition": "ALLIANCE",
+          "sourcePartyLabel": "MIC"
+        },
+        {
+          "name": "LEE BENG CHEANG",
+          "party": "DAP",
+          "votes": 8424,
+          "sourcePartyLabel": "DAP"
+        }
+      ],
+      "year": 1969,
+      "auditFlags": []
+    },
+    {
+      "id": "S. 13",
+      "code": "S. 13",
+      "name": "PANTAI",
+      "state": "SELANGOR",
+      "parentCode": "P. 71",
+      "parentName": "BUNGSAR",
+      "winner": "GERAKAN",
+      "group": "GERAKAN",
+      "winnerCandidate": "V. DAVID",
+      "winnerParty": "GERAKAN",
+      "majority": 10029,
+      "turnout": 62.69,
+      "electorate": 36961,
+      "validVotes": 22205,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "DR C. K. CHEAH",
+          "party": "MCA",
+          "votes": 6088,
+          "coalition": "ALLIANCE",
+          "sourcePartyLabel": "MCA"
+        },
+        {
+          "name": "V. DAVID",
+          "party": "GERAKAN",
+          "votes": 16117,
+          "sourcePartyLabel": "GERAKAN"
+        }
+      ],
+      "year": 1969,
+      "auditFlags": []
+    },
+    {
+      "id": "S. 14",
+      "code": "S. 14",
+      "name": "SALAK",
+      "state": "SELANGOR",
+      "parentCode": "P. 71",
+      "parentName": "BUNGSAR",
+      "winner": "DAP",
+      "group": "DAP",
+      "winnerCandidate": "GOH HOCK GUAN",
+      "winnerParty": "DAP",
+      "majority": 16194,
+      "turnout": 58.21,
+      "electorate": 44125,
+      "validVotes": 24476,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "SEOW YU BOON",
+          "party": "MCA",
+          "votes": 4141,
+          "coalition": "ALLIANCE",
+          "sourcePartyLabel": "MCA"
+        },
+        {
+          "name": "GOH HOCK GUAN",
+          "party": "DAP",
+          "votes": 20335,
+          "sourcePartyLabel": "DAP"
+        }
+      ],
+      "year": 1969,
+      "auditFlags": []
+    },
+    {
+      "id": "S. 15",
+      "code": "S. 15",
+      "name": "BUKIT NANAS",
+      "state": "SELANGOR",
+      "parentCode": "P. 72",
+      "parentName": "BUKIT BINTANG",
+      "winner": "DAP",
+      "group": "DAP",
+      "winnerCandidate": "LEE LAM THYE",
+      "winnerParty": "DAP",
+      "majority": 8685,
+      "turnout": 55.84,
+      "electorate": 34965,
+      "validVotes": 17865,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "LOONG FOONG BENG",
+          "party": "MCA",
+          "votes": 4590,
+          "coalition": "ALLIANCE",
+          "sourcePartyLabel": "MCA"
+        },
+        {
+          "name": "LEE LAM THYE",
+          "party": "DAP",
+          "votes": 13275,
+          "sourcePartyLabel": "DAP"
+        }
+      ],
+      "year": 1969,
+      "auditFlags": []
+    },
+    {
+      "id": "S. 16",
+      "code": "S. 16",
+      "name": "KAMPONG BAHRU",
+      "state": "SELANGOR",
+      "parentCode": "P. 72",
+      "parentName": "BUKIT BINTANG",
+      "winner": "ALLIANCE - UMNO",
+      "group": "ALLIANCE",
+      "winnerCandidate": "HAJI AHMAD BIN RAZALI",
+      "winnerParty": "UMNO",
+      "majority": 253,
+      "turnout": 60.29,
+      "electorate": 15666,
+      "validVotes": 9053,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "HAJI AHMAD BIN RAZALI",
+          "party": "UMNO",
+          "votes": 3805,
+          "coalition": "ALLIANCE",
+          "sourcePartyLabel": "UMNO"
+        },
+        {
+          "name": "MUHAMMAD BIN HANIFF",
+          "party": "PMIP",
+          "votes": 1696,
+          "sourcePartyLabel": "PMIP"
+        },
+        {
+          "name": "MOHAMED BIN MOHAMED SOOM",
+          "party": "GERAKAN",
+          "votes": 3552,
+          "sourcePartyLabel": "GERAKAN"
+        }
+      ],
+      "year": 1969,
+      "auditFlags": []
+    },
+    {
+      "id": "S. 17",
+      "code": "S. 17",
+      "name": "SERDANG",
+      "state": "SELANGOR",
+      "parentCode": "P. 73",
+      "parentName": "DAMANSARA",
+      "winner": "DAP",
+      "group": "DAP",
+      "winnerCandidate": "YAP PIAN HON",
+      "winnerParty": "DAP",
+      "majority": 3314,
+      "turnout": 70.14,
+      "electorate": 28595,
+      "validVotes": 19154,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "THUAN PHAIK POH",
+          "party": "MCA",
+          "votes": 7920,
+          "coalition": "ALLIANCE",
+          "sourcePartyLabel": "MCA"
+        },
+        {
+          "name": "YAP PIAN HON",
+          "party": "DAP",
+          "votes": 11234,
+          "sourcePartyLabel": "DAP"
+        }
+      ],
+      "year": 1969,
+      "auditFlags": []
+    },
+    {
+      "id": "S. 18",
+      "code": "S. 18",
+      "name": "BUKIT RAJA",
+      "state": "SELANGOR",
+      "parentCode": "P. 73",
+      "parentName": "DAMANSARA",
+      "winner": "DAP",
+      "group": "DAP",
+      "winnerCandidate": "K. RAMASEN",
+      "winnerParty": "DAP",
+      "majority": 1331,
+      "turnout": 68.33,
+      "electorate": 12736,
+      "validVotes": 8215,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "S.S. MURUGESU",
+          "party": "MIC",
+          "votes": 3442,
+          "coalition": "ALLIANCE",
+          "sourcePartyLabel": "MIC"
+        },
+        {
+          "name": "K. RAMASEN",
+          "party": "DAP",
+          "votes": 4773,
+          "sourcePartyLabel": "DAP"
+        }
+      ],
+      "year": 1969,
+      "auditFlags": []
+    },
+    {
+      "id": "S. 19",
+      "code": "S. 19",
+      "name": "PORT SWETTENHAM",
+      "state": "SELANGOR",
+      "parentCode": "P. 74",
+      "parentName": "KLANG",
+      "winner": "ALLIANCE - UMNO",
+      "group": "ALLIANCE",
+      "winnerCandidate": "RAJA ZULKIFLI BIN RAJA BORHAN",
+      "winnerParty": "UMNO",
+      "majority": 370,
+      "turnout": 63.86,
+      "electorate": 16700,
+      "validVotes": 10160,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "RAJA ZULKIFLI BIN RAJA BORHAN",
+          "party": "UMNO",
+          "votes": 5265,
+          "coalition": "ALLIANCE",
+          "sourcePartyLabel": "UMNO"
+        },
+        {
+          "name": "MOHD. HUSSAIN SUKOR",
+          "party": "DAP",
+          "votes": 4895,
+          "sourcePartyLabel": "DAP"
+        }
+      ],
+      "year": 1969,
+      "auditFlags": []
+    },
+    {
+      "id": "S. 20",
+      "code": "S. 20",
+      "name": "KAMPONG JAWA",
+      "state": "SELANGOR",
+      "parentCode": "P. 74",
+      "parentName": "KLANG",
+      "winner": "DAP",
+      "group": "DAP",
+      "winnerCandidate": "LIM THIAN KHENG",
+      "winnerParty": "DAP",
+      "majority": 580,
+      "turnout": 72.35,
+      "electorate": 17535,
+      "validVotes": 11492,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "DATO' CHEONG JIN HOE",
+          "party": "MCA",
+          "votes": 5280,
+          "coalition": "ALLIANCE",
+          "sourcePartyLabel": "MCA"
+        },
+        {
+          "name": "LIM THIAN KHENG",
+          "party": "DAP",
+          "votes": 5860,
+          "sourcePartyLabel": "DAP"
+        },
+        {
+          "name": "S. P. SARATHY",
+          "party": "Independent",
+          "votes": 352,
+          "sourcePartyLabel": "INDEPENDENT"
+        }
+      ],
+      "year": 1969,
+      "auditFlags": []
+    },
+    {
+      "id": "S. 21",
+      "code": "S. 21",
+      "name": "TELOK DATOH",
+      "state": "SELANGOR",
+      "parentCode": "P. 75",
+      "parentName": "KUALA LANGAT",
+      "winner": "ALLIANCE - UMNO",
+      "group": "ALLIANCE",
+      "winnerCandidate": "HORMAT RAFEI",
+      "winnerParty": "UMNO",
+      "majority": 1905,
+      "turnout": 70.66,
+      "electorate": 12523,
+      "validVotes": 7555,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "HORMAT RAFEI",
+          "party": "UMNO",
+          "votes": 4730,
+          "coalition": "ALLIANCE",
+          "sourcePartyLabel": "UMNO"
+        },
+        {
+          "name": "TANAWI BIN HAJI DAHLAN",
+          "party": "PMIP",
+          "votes": 2825,
+          "sourcePartyLabel": "PMIP"
+        }
+      ],
+      "year": 1969,
+      "auditFlags": []
+    },
+    {
+      "id": "S. 22",
+      "code": "S. 22",
+      "name": "MORIB",
+      "state": "SELANGOR",
+      "parentCode": "P. 75",
+      "parentName": "KUALA LANGAT",
+      "winner": "ALLIANCE - UMNO",
+      "group": "ALLIANCE",
+      "winnerCandidate": "DATO' HAJI HARUN",
+      "winnerParty": "UMNO",
+      "majority": 2116,
+      "turnout": 72.94,
+      "electorate": 12450,
+      "validVotes": 7960,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "DATO' HAJI HARUN",
+          "party": "UMNO",
+          "votes": 5038,
+          "coalition": "ALLIANCE",
+          "sourcePartyLabel": "UMNO"
+        },
+        {
+          "name": "MOHD. SHAHID ARSHAD",
+          "party": "PMIP",
+          "votes": 2922,
+          "sourcePartyLabel": "PMIP"
+        }
+      ],
+      "year": 1969,
+      "auditFlags": []
+    },
+    {
+      "id": "S. 23",
+      "code": "S. 23",
+      "name": "DENGKIL",
+      "state": "SELANGOR",
+      "parentCode": "P. 76",
+      "parentName": "SEPANG",
+      "winner": "ALLIANCE - UMNO",
+      "group": "ALLIANCE",
+      "winnerCandidate": "HAJI MOHD. SUHAIMI BIN DATO' HAJI KAMARUDDIN",
+      "winnerParty": "UMNO",
+      "majority": null,
+      "turnout": null,
+      "electorate": 10647,
+      "validVotes": null,
+      "uncontested": true,
+      "candidates": [
+        {
+          "name": "HAJI MOHD. SUHAIMI BIN DATO' HAJI KAMARUDDIN",
+          "party": "UMNO",
+          "votes": null,
+          "coalition": "ALLIANCE",
+          "sourcePartyLabel": "UMNO"
+        }
+      ],
+      "year": 1969,
+      "auditFlags": []
+    },
+    {
+      "id": "S. 24",
+      "code": "S. 24",
+      "name": "SUNGEI RAWANG",
+      "state": "SELANGOR",
+      "parentCode": "P. 76",
+      "parentName": "SEPANG",
+      "winner": "INDEPENDENT",
+      "group": "INDEPENDENT",
+      "winnerCandidate": "LIM TUAN SIONG",
+      "winnerParty": "Independent",
+      "majority": 417,
+      "turnout": 79.69,
+      "electorate": 10197,
+      "validVotes": 7553,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "SHIM KIM SIANG",
+          "party": "MCA",
+          "votes": 3147,
+          "coalition": "ALLIANCE",
+          "sourcePartyLabel": "MCA"
+        },
+        {
+          "name": "IBRAHIM BIN MAT SAMAN",
+          "party": "PMIP",
+          "votes": 842,
+          "sourcePartyLabel": "PMIP"
+        },
+        {
+          "name": "LIM TUAN SIONG",
+          "party": "Independent",
+          "votes": 3564,
+          "sourcePartyLabel": "INDEPENDENT"
+        }
+      ],
+      "year": 1969,
+      "auditFlags": []
+    },
+    {
+      "id": "S. 25",
+      "code": "S. 25",
+      "name": "SABAK",
+      "state": "SELANGOR",
+      "parentCode": "P. 77",
+      "parentName": "SABAK BERNAM",
+      "winner": "ALLIANCE - UMNO",
+      "group": "ALLIANCE",
+      "winnerCandidate": "LOPE SALLEH BIN HAJI ZAINAL ABIDIN",
+      "winnerParty": "UMNO",
+      "majority": 3955,
+      "turnout": 70.4,
+      "electorate": 13752,
+      "validVotes": 8613,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "LOPE SALLEH BIN HAJI ZAINAL ABIDIN",
+          "party": "UMNO",
+          "votes": 6284,
+          "coalition": "ALLIANCE",
+          "sourcePartyLabel": "UMNO"
+        },
+        {
+          "name": "KHALIL BIN AHMAD SUMERI",
+          "party": "PMIP",
+          "votes": 2329,
+          "sourcePartyLabel": "PMIP"
+        }
+      ],
+      "year": 1969,
+      "auditFlags": []
+    },
+    {
+      "id": "S. 26",
+      "code": "S. 26",
+      "name": "SUNGEI BESAR",
+      "state": "SELANGOR",
+      "parentCode": "P. 77",
+      "parentName": "SABAK BERNAM",
+      "winner": "ALLIANCE - UMNO",
+      "group": "ALLIANCE",
+      "winnerCandidate": "TAIBAN BIN HASSAN",
+      "winnerParty": "UMNO",
+      "majority": 2263,
+      "turnout": 66.85,
+      "electorate": 15793,
+      "validVotes": 9311,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "TAIBAN BIN HASSAN",
+          "party": "UMNO",
+          "votes": 5787,
+          "coalition": "ALLIANCE",
+          "sourcePartyLabel": "UMNO"
+        },
+        {
+          "name": "HASSAN SHUKRI",
+          "party": "PMIP",
+          "votes": 3524,
+          "sourcePartyLabel": "PMIP"
+        }
+      ],
+      "year": 1969,
+      "auditFlags": []
+    },
+    {
+      "id": "S. 27",
+      "code": "S. 27",
+      "name": "ULU BERNAM",
+      "state": "SELANGOR",
+      "parentCode": "P. 78",
+      "parentName": "ULU SELANGOR",
+      "winner": "ALLIANCE - UMNO",
+      "group": "ALLIANCE",
+      "winnerCandidate": "SHOIB BIN HAJI AHMAD",
+      "winnerParty": "UMNO",
+      "majority": 1439,
+      "turnout": 74.64,
+      "electorate": 11207,
+      "validVotes": 7699,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "SHOIB BIN HAJI AHMAD",
+          "party": "UMNO",
+          "votes": 4569,
+          "coalition": "ALLIANCE",
+          "sourcePartyLabel": "UMNO"
+        },
+        {
+          "name": "LAMSAH BIN HAJI AZHARI",
+          "party": "DAP",
+          "votes": 3130,
+          "sourcePartyLabel": "DAP"
+        }
+      ],
+      "year": 1969,
+      "auditFlags": []
+    },
+    {
+      "id": "S. 28",
+      "code": "S. 28",
+      "name": "KUALA KUBU",
+      "state": "SELANGOR",
+      "parentCode": "P. 78",
+      "parentName": "ULU SELANGOR",
+      "winner": "ALLIANCE - MCA",
+      "group": "ALLIANCE",
+      "winnerCandidate": "CHAN KEONG HON",
+      "winnerParty": "MCA",
+      "majority": 117,
+      "turnout": 77.62,
+      "electorate": 9638,
+      "validVotes": 6923,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "CHAN KEONG HON",
+          "party": "MCA",
+          "votes": 3520,
+          "coalition": "ALLIANCE",
+          "sourcePartyLabel": "MCA"
+        },
+        {
+          "name": "LIONG AH NAI",
+          "party": "DAP",
+          "votes": 3403,
+          "sourcePartyLabel": "DAP"
+        }
+      ],
+      "year": 1969,
+      "auditFlags": []
+    }
+  ]
+}

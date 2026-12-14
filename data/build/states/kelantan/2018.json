@@ -1,0 +1,1890 @@
+{
+  "schemaVersion": 1,
+  "level": "state",
+  "state": "Kelantan",
+  "year": 2018,
+  "source": "Tindak Malaysia — HISTORICAL-ELECTION-RESULTS",
+  "sourceFile": "source/2018.csv",
+  "sourceUrl": null,
+  "rows": [
+    {
+      "id": "N. 01",
+      "code": "N. 01",
+      "name": "PENGKALAN KUBOR",
+      "state": "KELANTAN",
+      "parentCode": "P. 019",
+      "parentName": "TUMPAT",
+      "winner": "GS - PAS",
+      "group": "GS",
+      "winnerCandidate": "USTAZ LAN",
+      "winnerParty": "PAS",
+      "majority": 1579,
+      "turnout": 75.91,
+      "electorate": 27395,
+      "validVotes": 20288,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "USTAZ HJ RAZI",
+          "party": "UMNO",
+          "votes": 8563,
+          "coalition": "BN",
+          "sourcePartyLabel": "UMNO"
+        },
+        {
+          "name": "DATO' ROSDI",
+          "party": "PPBM",
+          "votes": 1583,
+          "coalition": "PH",
+          "sourcePartyLabel": "PPBM"
+        },
+        {
+          "name": "USTAZ LAN",
+          "party": "PAS",
+          "votes": 10142,
+          "sourcePartyLabel": "PAS"
+        }
+      ],
+      "year": 2018,
+      "auditFlags": []
+    },
+    {
+      "id": "N. 02",
+      "code": "N. 02",
+      "name": "KELABORAN",
+      "state": "KELANTAN",
+      "parentCode": "P. 019",
+      "parentName": "TUMPAT",
+      "winner": "GS - PAS",
+      "group": "GS",
+      "winnerCandidate": "CIKGU NAN",
+      "winnerParty": "PAS",
+      "majority": 4929,
+      "turnout": 78.71,
+      "electorate": 28498,
+      "validVotes": 21885,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "CIKGU HASHIM",
+          "party": "UMNO",
+          "votes": 7493,
+          "coalition": "BN",
+          "sourcePartyLabel": "UMNO"
+        },
+        {
+          "name": "KAK JAH",
+          "party": "AMANAH",
+          "votes": 1970,
+          "coalition": "PH",
+          "sourcePartyLabel": "AMANAH"
+        },
+        {
+          "name": "CIKGU NAN",
+          "party": "PAS",
+          "votes": 12422,
+          "sourcePartyLabel": "PAS"
+        }
+      ],
+      "year": 2018,
+      "auditFlags": []
+    },
+    {
+      "id": "N. 03",
+      "code": "N. 03",
+      "name": "PASIR PEKAN",
+      "state": "KELANTAN",
+      "parentCode": "P. 019",
+      "parentName": "TUMPAT",
+      "winner": "GS - PAS",
+      "group": "GS",
+      "winnerCandidate": "DATO' UST MAD",
+      "winnerParty": "PAS",
+      "majority": 8352,
+      "turnout": 81.48,
+      "electorate": 28075,
+      "validVotes": 22384,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "HJ. WAN SANUSI",
+          "party": "UMNO",
+          "votes": 5946,
+          "coalition": "BN",
+          "sourcePartyLabel": "UMNO"
+        },
+        {
+          "name": "WAN JO",
+          "party": "AMANAH",
+          "votes": 2140,
+          "coalition": "PH",
+          "sourcePartyLabel": "AMANAH"
+        },
+        {
+          "name": "DATO' UST MAD",
+          "party": "PAS",
+          "votes": 14298,
+          "sourcePartyLabel": "PAS"
+        }
+      ],
+      "year": 2018,
+      "auditFlags": []
+    },
+    {
+      "id": "N. 04",
+      "code": "N. 04",
+      "name": "WAKAF BHARU",
+      "state": "KELANTAN",
+      "parentCode": "P. 019",
+      "parentName": "TUMPAT",
+      "winner": "GS - PAS",
+      "group": "GS",
+      "winnerCandidate": "HAJI RUSLI ABDULLAH",
+      "winnerParty": "PAS",
+      "majority": 387,
+      "turnout": 83.96,
+      "electorate": 26956,
+      "validVotes": 22186,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "DATUK ROSDI",
+          "party": "UMNO",
+          "votes": 9900,
+          "coalition": "BN",
+          "sourcePartyLabel": "UMNO"
+        },
+        {
+          "name": "ABE K",
+          "party": "AMANAH",
+          "votes": 1999,
+          "coalition": "PH",
+          "sourcePartyLabel": "AMANAH"
+        },
+        {
+          "name": "HAJI RUSLI ABDULLAH",
+          "party": "PAS",
+          "votes": 10287,
+          "sourcePartyLabel": "PAS"
+        }
+      ],
+      "year": 2018,
+      "auditFlags": []
+    },
+    {
+      "id": "N. 05",
+      "code": "N. 05",
+      "name": "KIJANG",
+      "state": "KELANTAN",
+      "parentCode": "P. 020",
+      "parentName": "PENGKALAN CHEPA",
+      "winner": "GS - PAS",
+      "group": "GS",
+      "winnerCandidate": "DR IZANI",
+      "winnerParty": "PAS",
+      "majority": 4717,
+      "turnout": 79.09,
+      "electorate": 22173,
+      "validVotes": 17107,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "AZUAN",
+          "party": "UMNO",
+          "votes": 5281,
+          "coalition": "BN",
+          "sourcePartyLabel": "UMNO"
+        },
+        {
+          "name": "NIK AZMI",
+          "party": "PKR",
+          "votes": 1828,
+          "coalition": "PH",
+          "sourcePartyLabel": "PKR"
+        },
+        {
+          "name": "DR IZANI",
+          "party": "PAS",
+          "votes": 9998,
+          "sourcePartyLabel": "PAS"
+        }
+      ],
+      "year": 2018,
+      "auditFlags": []
+    },
+    {
+      "id": "N. 06",
+      "code": "N. 06",
+      "name": "CHEMPAKA",
+      "state": "KELANTAN",
+      "parentCode": "P. 020",
+      "parentName": "PENGKALAN CHEPA",
+      "winner": "GS - PAS",
+      "group": "GS",
+      "winnerCandidate": "USTAZ FATHAN",
+      "winnerParty": "PAS",
+      "majority": 3474,
+      "turnout": 82.96,
+      "electorate": 24702,
+      "validVotes": 20042,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "FAREEZ",
+          "party": "UMNO",
+          "votes": 7075,
+          "coalition": "BN",
+          "sourcePartyLabel": "UMNO"
+        },
+        {
+          "name": "USTAZ NIK OMAR",
+          "party": "AMANAH",
+          "votes": 2418,
+          "coalition": "PH",
+          "sourcePartyLabel": "AMANAH"
+        },
+        {
+          "name": "USTAZ FATHAN",
+          "party": "PAS",
+          "votes": 10549,
+          "sourcePartyLabel": "PAS"
+        }
+      ],
+      "year": 2018,
+      "auditFlags": []
+    },
+    {
+      "id": "N. 07",
+      "code": "N. 07",
+      "name": "PANCHOR",
+      "state": "KELANTAN",
+      "parentCode": "P. 020",
+      "parentName": "PENGKALAN CHEPA",
+      "winner": "GS - PAS",
+      "group": "GS",
+      "winnerCandidate": "DATO' NIK AMAR",
+      "winnerParty": "PAS",
+      "majority": 7288,
+      "turnout": 80.08,
+      "electorate": 28509,
+      "validVotes": 22300,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "ZARINA EUSOPE",
+          "party": "UMNO",
+          "votes": 6309,
+          "coalition": "BN",
+          "sourcePartyLabel": "UMNO"
+        },
+        {
+          "name": "HAZMI HASSAN",
+          "party": "AMANAH",
+          "votes": 2394,
+          "coalition": "PH",
+          "sourcePartyLabel": "AMANAH"
+        },
+        {
+          "name": "DATO' NIK AMAR",
+          "party": "PAS",
+          "votes": 13597,
+          "sourcePartyLabel": "PAS"
+        }
+      ],
+      "year": 2018,
+      "auditFlags": []
+    },
+    {
+      "id": "N. 08",
+      "code": "N. 08",
+      "name": "TANJONG MAS",
+      "state": "KELANTAN",
+      "parentCode": "P. 021",
+      "parentName": "KOTA BHARU",
+      "winner": "GS - PAS",
+      "group": "GS",
+      "winnerCandidate": "KAK ANI",
+      "winnerParty": "PAS",
+      "majority": 7015,
+      "turnout": 77.21,
+      "electorate": 32114,
+      "validVotes": 24238,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "MADIHAH BINTI AB AZIZ",
+          "party": "UMNO",
+          "votes": 4945,
+          "coalition": "BN",
+          "sourcePartyLabel": "UMNO"
+        },
+        {
+          "name": "DR HAFIDZAH",
+          "party": "AMANAH",
+          "votes": 6139,
+          "coalition": "PH",
+          "sourcePartyLabel": "AMANAH"
+        },
+        {
+          "name": "KAK ANI",
+          "party": "PAS",
+          "votes": 13154,
+          "sourcePartyLabel": "PAS"
+        }
+      ],
+      "year": 2018,
+      "auditFlags": []
+    },
+    {
+      "id": "N. 09",
+      "code": "N. 09",
+      "name": "KOTA LAMA",
+      "state": "KELANTAN",
+      "parentCode": "P. 021",
+      "parentName": "KOTA BHARU",
+      "winner": "GS - PAS",
+      "group": "GS",
+      "winnerCandidate": "DATO' ANUAR TAN",
+      "winnerParty": "PAS",
+      "majority": 1445,
+      "turnout": 75.89,
+      "electorate": 28157,
+      "validVotes": 20960,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "CHUA HOCK KUAN",
+          "party": "MCA",
+          "votes": 5502,
+          "coalition": "BN",
+          "sourcePartyLabel": "MCA"
+        },
+        {
+          "name": "TAN SRI RASHID",
+          "party": "PPBM",
+          "votes": 6965,
+          "coalition": "PH",
+          "sourcePartyLabel": "PPBM"
+        },
+        {
+          "name": "DATO' ANUAR TAN",
+          "party": "PAS",
+          "votes": 8410,
+          "sourcePartyLabel": "PAS"
+        },
+        {
+          "name": "KHAIRUL NIZAM",
+          "party": "PSM",
+          "votes": 54,
+          "sourcePartyLabel": "PSM"
+        },
+        {
+          "name": "IZAT BUKHARY",
+          "party": "Independent",
+          "votes": 29,
+          "sourcePartyLabel": "INDEPENDENT - PEN"
+        }
+      ],
+      "year": 2018,
+      "auditFlags": []
+    },
+    {
+      "id": "N. 10",
+      "code": "N. 10",
+      "name": "BUNUT PAYONG",
+      "state": "KELANTAN",
+      "parentCode": "P. 021",
+      "parentName": "KOTA BHARU",
+      "winner": "GS - PAS",
+      "group": "GS",
+      "winnerCandidate": "DR.RAMLI",
+      "winnerParty": "PAS",
+      "majority": 4627,
+      "turnout": 78.32,
+      "electorate": 28437,
+      "validVotes": 21801,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "DATUK HAJI MOHAMED HASNAN BIN CHE HUSSIN",
+          "party": "UMNO",
+          "votes": 6294,
+          "coalition": "BN",
+          "sourcePartyLabel": "UMNO"
+        },
+        {
+          "name": "SANUSI BIN HJ OTHMAN",
+          "party": "AMANAH",
+          "votes": 4586,
+          "coalition": "PH",
+          "sourcePartyLabel": "AMANAH"
+        },
+        {
+          "name": "DR.RAMLI",
+          "party": "PAS",
+          "votes": 10921,
+          "sourcePartyLabel": "PAS"
+        }
+      ],
+      "year": 2018,
+      "auditFlags": []
+    },
+    {
+      "id": "N. 11",
+      "code": "N. 11",
+      "name": "TENDONG",
+      "state": "KELANTAN",
+      "parentCode": "P. 022",
+      "parentName": "PASIR MAS",
+      "winner": "GS - PAS",
+      "group": "GS",
+      "winnerCandidate": "ROZI MUHAMAD",
+      "winnerParty": "PAS",
+      "majority": 2251,
+      "turnout": 80.14,
+      "electorate": 23906,
+      "validVotes": 18490,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "DATO' HJ PAKYA",
+          "party": "UMNO",
+          "votes": 6700,
+          "coalition": "BN",
+          "sourcePartyLabel": "UMNO"
+        },
+        {
+          "name": "DR WAN ZUL",
+          "party": "PPBM",
+          "votes": 1360,
+          "coalition": "PH",
+          "sourcePartyLabel": "PPBM"
+        },
+        {
+          "name": "ROZI MUHAMAD",
+          "party": "PAS",
+          "votes": 8951,
+          "sourcePartyLabel": "PAS"
+        },
+        {
+          "name": "DATO' DR.IBRAHIM B. ALI",
+          "party": "Independent",
+          "votes": 1479,
+          "sourcePartyLabel": "INDEPENDENT - CUP"
+        }
+      ],
+      "year": 2018,
+      "auditFlags": []
+    },
+    {
+      "id": "N. 12",
+      "code": "N. 12",
+      "name": "PENGKALAN PASIR",
+      "state": "KELANTAN",
+      "parentCode": "P. 022",
+      "parentName": "PASIR MAS",
+      "winner": "GS - PAS",
+      "group": "GS",
+      "winnerCandidate": "DATO' HJ.HANIFA AHMAD",
+      "winnerParty": "PAS",
+      "majority": 4598,
+      "turnout": 76.23,
+      "electorate": 25817,
+      "validVotes": 19084,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "CHE JOHAN BIN CHE PA",
+          "party": "UMNO",
+          "votes": 5545,
+          "coalition": "BN",
+          "sourcePartyLabel": "UMNO"
+        },
+        {
+          "name": "UST.DR SHA'RANI",
+          "party": "AMANAH",
+          "votes": 2570,
+          "coalition": "PH",
+          "sourcePartyLabel": "AMANAH"
+        },
+        {
+          "name": "DATO' HJ.HANIFA AHMAD",
+          "party": "PAS",
+          "votes": 10143,
+          "sourcePartyLabel": "PAS"
+        },
+        {
+          "name": "Ir.SUHARTO BIN MAT NASIR",
+          "party": "Independent",
+          "votes": 826,
+          "sourcePartyLabel": "INDEPENDENT - CUP"
+        }
+      ],
+      "year": 2018,
+      "auditFlags": []
+    },
+    {
+      "id": "N. 13",
+      "code": "N. 13",
+      "name": "MERANTI",
+      "state": "KELANTAN",
+      "parentCode": "P. 022",
+      "parentName": "PASIR MAS",
+      "winner": "GS - PAS",
+      "group": "GS",
+      "winnerCandidate": "DATO' US HJ NASSURUDDIN HJ DAUD",
+      "winnerParty": "PAS",
+      "majority": 6100,
+      "turnout": 76.66,
+      "electorate": 21499,
+      "validVotes": 16019,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "ANUAR HUSIN (JASA)",
+          "party": "UMNO",
+          "votes": 4218,
+          "coalition": "BN",
+          "sourcePartyLabel": "UMNO"
+        },
+        {
+          "name": "ROMIZU",
+          "party": "AMANAH",
+          "votes": 971,
+          "coalition": "PH",
+          "sourcePartyLabel": "AMANAH"
+        },
+        {
+          "name": "DATO' US HJ NASSURUDDIN HJ DAUD",
+          "party": "PAS",
+          "votes": 10318,
+          "sourcePartyLabel": "PAS"
+        },
+        {
+          "name": "CHE DAUD BIN CHE MAN",
+          "party": "Independent",
+          "votes": 512,
+          "sourcePartyLabel": "INDEPENDENT - CUP"
+        }
+      ],
+      "year": 2018,
+      "auditFlags": []
+    },
+    {
+      "id": "N. 14",
+      "code": "N. 14",
+      "name": "CHETOK",
+      "state": "KELANTAN",
+      "parentCode": "P. 023",
+      "parentName": "RANTAU PANJANG",
+      "winner": "GS - PAS",
+      "group": "GS",
+      "winnerCandidate": "HAJI ZURAIDIN BIN ABDULLAH",
+      "winnerParty": "PAS",
+      "majority": 2657,
+      "turnout": 77.34,
+      "electorate": 22149,
+      "validVotes": 16698,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "USTAZ AFIFI",
+          "party": "UMNO",
+          "votes": 6044,
+          "coalition": "BN",
+          "sourcePartyLabel": "UMNO"
+        },
+        {
+          "name": "TOK IMAM LI",
+          "party": "AMANAH",
+          "votes": 1928,
+          "coalition": "PH",
+          "sourcePartyLabel": "AMANAH"
+        },
+        {
+          "name": "HAJI ZURAIDIN BIN ABDULLAH",
+          "party": "PAS",
+          "votes": 8701,
+          "sourcePartyLabel": "PAS"
+        },
+        {
+          "name": "ZAKARIA BIN HASAN",
+          "party": "Independent",
+          "votes": 25,
+          "sourcePartyLabel": "INDEPENDENT - CAR"
+        }
+      ],
+      "year": 2018,
+      "auditFlags": []
+    },
+    {
+      "id": "N. 15",
+      "code": "N. 15",
+      "name": "GUAL PERIOK",
+      "state": "KELANTAN",
+      "parentCode": "P. 023",
+      "parentName": "RANTAU PANJANG",
+      "winner": "GS - PAS",
+      "group": "GS",
+      "winnerCandidate": "USTAZ MAT",
+      "winnerParty": "PAS",
+      "majority": 2123,
+      "turnout": 71.34,
+      "electorate": 24046,
+      "validVotes": 16711,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "CIKGU LI",
+          "party": "UMNO",
+          "votes": 6509,
+          "coalition": "BN",
+          "sourcePartyLabel": "UMNO"
+        },
+        {
+          "name": "LAWYER WAN",
+          "party": "AMANAH",
+          "votes": 1570,
+          "coalition": "PH",
+          "sourcePartyLabel": "AMANAH"
+        },
+        {
+          "name": "USTAZ MAT",
+          "party": "PAS",
+          "votes": 8632,
+          "sourcePartyLabel": "PAS"
+        }
+      ],
+      "year": 2018,
+      "auditFlags": []
+    },
+    {
+      "id": "N. 16",
+      "code": "N. 16",
+      "name": "APAM PUTRA",
+      "state": "KELANTAN",
+      "parentCode": "P. 023",
+      "parentName": "RANTAU PANJANG",
+      "winner": "GS - PAS",
+      "group": "GS",
+      "winnerCandidate": "ABD RASUL",
+      "winnerParty": "PAS",
+      "majority": 348,
+      "turnout": 77.13,
+      "electorate": 19920,
+      "validVotes": 15002,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "AKBAR",
+          "party": "UMNO",
+          "votes": 6786,
+          "coalition": "BN",
+          "sourcePartyLabel": "UMNO"
+        },
+        {
+          "name": "SYAM GHAZ",
+          "party": "AMANAH",
+          "votes": 1082,
+          "coalition": "PH",
+          "sourcePartyLabel": "AMANAH"
+        },
+        {
+          "name": "ABD RASUL",
+          "party": "PAS",
+          "votes": 7134,
+          "sourcePartyLabel": "PAS"
+        }
+      ],
+      "year": 2018,
+      "auditFlags": []
+    },
+    {
+      "id": "N. 17",
+      "code": "N. 17",
+      "name": "SALOR",
+      "state": "KELANTAN",
+      "parentCode": "P. 024",
+      "parentName": "KUBANG KERIAN",
+      "winner": "GS - PAS",
+      "group": "GS",
+      "winnerCandidate": "HAJI SAIFUL",
+      "winnerParty": "PAS",
+      "majority": 4666,
+      "turnout": 80.39,
+      "electorate": 27164,
+      "validVotes": 21363,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "DATUK NOORDIN",
+          "party": "UMNO",
+          "votes": 6540,
+          "coalition": "BN",
+          "sourcePartyLabel": "UMNO"
+        },
+        {
+          "name": "HUSAM MUSA",
+          "party": "AMANAH",
+          "votes": 3617,
+          "coalition": "PH",
+          "sourcePartyLabel": "AMANAH"
+        },
+        {
+          "name": "HAJI SAIFUL",
+          "party": "PAS",
+          "votes": 11206,
+          "sourcePartyLabel": "PAS"
+        }
+      ],
+      "year": 2018,
+      "auditFlags": []
+    },
+    {
+      "id": "N. 18",
+      "code": "N. 18",
+      "name": "PASIR TUMBOH",
+      "state": "KELANTAN",
+      "parentCode": "P. 024",
+      "parentName": "KUBANG KERIAN",
+      "winner": "GS - PAS",
+      "group": "GS",
+      "winnerCandidate": "USTAZ ABD RAHMAN",
+      "winnerParty": "PAS",
+      "majority": 7421,
+      "turnout": 78.87,
+      "electorate": 26257,
+      "validVotes": 20278,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "BAKRI BIN YUSOFF",
+          "party": "UMNO",
+          "votes": 5049,
+          "coalition": "BN",
+          "sourcePartyLabel": "UMNO"
+        },
+        {
+          "name": "CIKGU NOOR YAZID",
+          "party": "AMANAH",
+          "votes": 2759,
+          "coalition": "PH",
+          "sourcePartyLabel": "AMANAH"
+        },
+        {
+          "name": "USTAZ ABD RAHMAN",
+          "party": "PAS",
+          "votes": 12470,
+          "sourcePartyLabel": "PAS"
+        }
+      ],
+      "year": 2018,
+      "auditFlags": []
+    },
+    {
+      "id": "N. 19",
+      "code": "N. 19",
+      "name": "DEMIT",
+      "state": "KELANTAN",
+      "parentCode": "P. 024",
+      "parentName": "KUBANG KERIAN",
+      "winner": "GS - PAS",
+      "group": "GS",
+      "winnerCandidate": "KAK TAZ",
+      "winnerParty": "PAS",
+      "majority": 9068,
+      "turnout": 78.04,
+      "electorate": 28597,
+      "validVotes": 21775,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "KAK LONG NURUL AMAL",
+          "party": "UMNO",
+          "votes": 4553,
+          "coalition": "BN",
+          "sourcePartyLabel": "UMNO"
+        },
+        {
+          "name": "DR.WAN AHMAD KAMIL",
+          "party": "AMANAH",
+          "votes": 3601,
+          "coalition": "PH",
+          "sourcePartyLabel": "AMANAH"
+        },
+        {
+          "name": "KAK TAZ",
+          "party": "PAS",
+          "votes": 13621,
+          "sourcePartyLabel": "PAS"
+        }
+      ],
+      "year": 2018,
+      "auditFlags": []
+    },
+    {
+      "id": "N. 20",
+      "code": "N. 20",
+      "name": "TAWANG",
+      "state": "KELANTAN",
+      "parentCode": "P. 025",
+      "parentName": "BACHOK",
+      "winner": "GS - PAS",
+      "group": "GS",
+      "winnerCandidate": "USTAZ HASSAN",
+      "winnerParty": "PAS",
+      "majority": 4583,
+      "turnout": 83.16,
+      "electorate": 31434,
+      "validVotes": 25399,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "DATUK MOHD RADZUAN BIN ABDULLAH",
+          "party": "UMNO",
+          "votes": 10408,
+          "coalition": "BN",
+          "sourcePartyLabel": "UMNO"
+        },
+        {
+          "name": "USTAZ HASSAN",
+          "party": "PAS",
+          "votes": 14991,
+          "sourcePartyLabel": "PAS"
+        }
+      ],
+      "year": 2018,
+      "auditFlags": []
+    },
+    {
+      "id": "N. 21",
+      "code": "N. 21",
+      "name": "PANTAI IRAMA",
+      "state": "KELANTAN",
+      "parentCode": "P. 025",
+      "parentName": "BACHOK",
+      "winner": "GS - PAS",
+      "group": "GS",
+      "winnerCandidate": "HAJI MIE",
+      "winnerParty": "PAS",
+      "majority": 2479,
+      "turnout": 82.34,
+      "electorate": 30719,
+      "validVotes": 24620,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "DATO' DR. ILIAS BIN HUSAIN",
+          "party": "UMNO",
+          "votes": 10348,
+          "coalition": "BN",
+          "sourcePartyLabel": "UMNO"
+        },
+        {
+          "name": "HJ ISMAIL",
+          "party": "AMANAH",
+          "votes": 1445,
+          "coalition": "PH",
+          "sourcePartyLabel": "AMANAH"
+        },
+        {
+          "name": "HAJI MIE",
+          "party": "PAS",
+          "votes": 12827,
+          "sourcePartyLabel": "PAS"
+        }
+      ],
+      "year": 2018,
+      "auditFlags": []
+    },
+    {
+      "id": "N. 22",
+      "code": "N. 22",
+      "name": "JELAWAT",
+      "state": "KELANTAN",
+      "parentCode": "P. 025",
+      "parentName": "BACHOK",
+      "winner": "GS - PAS",
+      "group": "GS",
+      "winnerCandidate": "CIKGU AZZIZ",
+      "winnerParty": "PAS",
+      "majority": 2495,
+      "turnout": 80.51,
+      "electorate": 30453,
+      "validVotes": 23856,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "PAK SU WAN",
+          "party": "UMNO",
+          "votes": 9968,
+          "coalition": "BN",
+          "sourcePartyLabel": "UMNO"
+        },
+        {
+          "name": "MOHD FAMI ZAKARIA",
+          "party": "PPBM",
+          "votes": 1425,
+          "coalition": "PH",
+          "sourcePartyLabel": "PPBM"
+        },
+        {
+          "name": "CIKGU AZZIZ",
+          "party": "PAS",
+          "votes": 12463,
+          "sourcePartyLabel": "PAS"
+        }
+      ],
+      "year": 2018,
+      "auditFlags": []
+    },
+    {
+      "id": "N. 23",
+      "code": "N. 23",
+      "name": "MELOR",
+      "state": "KELANTAN",
+      "parentCode": "P. 026",
+      "parentName": "KETEREH",
+      "winner": "GS - PAS",
+      "group": "GS",
+      "winnerCandidate": "DR. YUSNAN",
+      "winnerParty": "PAS",
+      "majority": 647,
+      "turnout": 82.8,
+      "electorate": 21240,
+      "validVotes": 17115,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "CIKGU HAJI AZMI",
+          "party": "UMNO",
+          "votes": 7173,
+          "coalition": "BN",
+          "sourcePartyLabel": "UMNO"
+        },
+        {
+          "name": "HJ AZIZ",
+          "party": "PKR",
+          "votes": 2122,
+          "coalition": "PH",
+          "sourcePartyLabel": "PKR"
+        },
+        {
+          "name": "DR. YUSNAN",
+          "party": "PAS",
+          "votes": 7820,
+          "sourcePartyLabel": "PAS"
+        }
+      ],
+      "year": 2018,
+      "auditFlags": []
+    },
+    {
+      "id": "N. 24",
+      "code": "N. 24",
+      "name": "KADOK",
+      "state": "KELANTAN",
+      "parentCode": "P. 026",
+      "parentName": "KETEREH",
+      "winner": "GS - PAS",
+      "group": "GS",
+      "winnerCandidate": "HJ AZAMI",
+      "winnerParty": "PAS",
+      "majority": 1864,
+      "turnout": 83.14,
+      "electorate": 16583,
+      "validVotes": 13432,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "AZAM ISMAIL",
+          "party": "UMNO",
+          "votes": 5161,
+          "coalition": "BN",
+          "sourcePartyLabel": "UMNO"
+        },
+        {
+          "name": "USTAZ HIM",
+          "party": "AMANAH",
+          "votes": 1246,
+          "coalition": "PH",
+          "sourcePartyLabel": "AMANAH"
+        },
+        {
+          "name": "HJ AZAMI",
+          "party": "PAS",
+          "votes": 7025,
+          "sourcePartyLabel": "PAS"
+        }
+      ],
+      "year": 2018,
+      "auditFlags": []
+    },
+    {
+      "id": "N. 25",
+      "code": "N. 25",
+      "name": "KOK LANAS",
+      "state": "KELANTAN",
+      "parentCode": "P. 026",
+      "parentName": "KETEREH",
+      "winner": "BN - UMNO",
+      "group": "BN",
+      "winnerCandidate": "DATUK ALWI",
+      "winnerParty": "UMNO",
+      "majority": 1122,
+      "turnout": 84,
+      "electorate": 27415,
+      "validVotes": 22499,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "DATUK ALWI",
+          "party": "UMNO",
+          "votes": 10921,
+          "coalition": "BN",
+          "sourcePartyLabel": "UMNO"
+        },
+        {
+          "name": "DR. HANAPI",
+          "party": "AMANAH",
+          "votes": 1779,
+          "coalition": "PH",
+          "sourcePartyLabel": "AMANAH"
+        },
+        {
+          "name": "USTAZ NIK",
+          "party": "PAS",
+          "votes": 9799,
+          "sourcePartyLabel": "PAS"
+        }
+      ],
+      "year": 2018,
+      "auditFlags": []
+    },
+    {
+      "id": "N. 26",
+      "code": "N. 26",
+      "name": "BUKIT PANAU",
+      "state": "KELANTAN",
+      "parentCode": "P. 027",
+      "parentName": "TANAH MERAH",
+      "winner": "GS - PAS",
+      "group": "GS",
+      "winnerCandidate": "DATO' ABDUL FATTAH",
+      "winnerParty": "PAS",
+      "majority": 4291,
+      "turnout": 80.88,
+      "electorate": 35135,
+      "validVotes": 27684,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "CIKGU DAYANG SANIAH",
+          "party": "UMNO",
+          "votes": 10215,
+          "coalition": "BN",
+          "sourcePartyLabel": "UMNO"
+        },
+        {
+          "name": "LAWYER HISHAM",
+          "party": "AMANAH",
+          "votes": 2963,
+          "coalition": "PH",
+          "sourcePartyLabel": "AMANAH"
+        },
+        {
+          "name": "DATO' ABDUL FATTAH",
+          "party": "PAS",
+          "votes": 14506,
+          "sourcePartyLabel": "PAS"
+        }
+      ],
+      "year": 2018,
+      "auditFlags": []
+    },
+    {
+      "id": "N. 27",
+      "code": "N. 27",
+      "name": "GUAL IPOH",
+      "state": "KELANTAN",
+      "parentCode": "P. 027",
+      "parentName": "TANAH MERAH",
+      "winner": "BN - UMNO",
+      "group": "BN",
+      "winnerCandidate": "CIKGU BAKRI",
+      "winnerParty": "UMNO",
+      "majority": 1415,
+      "turnout": 82.27,
+      "electorate": 20048,
+      "validVotes": 16102,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "CIKGU BAKRI",
+          "party": "UMNO",
+          "votes": 8509,
+          "coalition": "BN",
+          "sourcePartyLabel": "UMNO"
+        },
+        {
+          "name": "ABE SOBA",
+          "party": "AMANAH",
+          "votes": 499,
+          "coalition": "PH",
+          "sourcePartyLabel": "AMANAH"
+        },
+        {
+          "name": "CIKGU WAN YUSOFF",
+          "party": "PAS",
+          "votes": 7094,
+          "sourcePartyLabel": "PAS"
+        }
+      ],
+      "year": 2018,
+      "auditFlags": []
+    },
+    {
+      "id": "N. 28",
+      "code": "N. 28",
+      "name": "KEMAHANG",
+      "state": "KELANTAN",
+      "parentCode": "P. 027",
+      "parentName": "TANAH MERAH",
+      "winner": "GS - PAS",
+      "group": "GS",
+      "winnerCandidate": "DATO NIZAM",
+      "winnerParty": "PAS",
+      "majority": 923,
+      "turnout": 81.62,
+      "electorate": 17989,
+      "validVotes": 14336,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "WAN RAKEMI",
+          "party": "UMNO",
+          "votes": 6338,
+          "coalition": "BN",
+          "sourcePartyLabel": "UMNO"
+        },
+        {
+          "name": "BAHARI BIN MOHAMAD NOR",
+          "party": "PPBM",
+          "votes": 737,
+          "coalition": "PH",
+          "sourcePartyLabel": "PPBM"
+        },
+        {
+          "name": "DATO NIZAM",
+          "party": "PAS",
+          "votes": 7261,
+          "sourcePartyLabel": "PAS"
+        }
+      ],
+      "year": 2018,
+      "auditFlags": []
+    },
+    {
+      "id": "N. 29",
+      "code": "N. 29",
+      "name": "SELISING",
+      "state": "KELANTAN",
+      "parentCode": "P. 028",
+      "parentName": "PASIR PUTEH",
+      "winner": "GS - PAS",
+      "group": "GS",
+      "winnerCandidate": "USTAZ TUAN SARIPUDIN",
+      "winnerParty": "PAS",
+      "majority": 3120,
+      "turnout": 81.54,
+      "electorate": 21348,
+      "validVotes": 16968,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "ZUL ALI",
+          "party": "UMNO",
+          "votes": 6520,
+          "coalition": "BN",
+          "sourcePartyLabel": "UMNO"
+        },
+        {
+          "name": "CIKGU ISMAIL",
+          "party": "PKR",
+          "votes": 808,
+          "coalition": "PH",
+          "sourcePartyLabel": "PKR"
+        },
+        {
+          "name": "USTAZ TUAN SARIPUDIN",
+          "party": "PAS",
+          "votes": 9640,
+          "sourcePartyLabel": "PAS"
+        }
+      ],
+      "year": 2018,
+      "auditFlags": []
+    },
+    {
+      "id": "N. 30",
+      "code": "N. 30",
+      "name": "LIMBONGAN",
+      "state": "KELANTAN",
+      "parentCode": "P. 028",
+      "parentName": "PASIR PUTEH",
+      "winner": "GS - PAS",
+      "group": "GS",
+      "winnerCandidate": "USTAZ NAZLAN",
+      "winnerParty": "PAS",
+      "majority": 3138,
+      "turnout": 79.4,
+      "electorate": 25629,
+      "validVotes": 19909,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "TOK IMAM HANAFIAH",
+          "party": "UMNO",
+          "votes": 7425,
+          "coalition": "BN",
+          "sourcePartyLabel": "UMNO"
+        },
+        {
+          "name": "CIKGU ZARIR",
+          "party": "AMANAH",
+          "votes": 1921,
+          "coalition": "PH",
+          "sourcePartyLabel": "AMANAH"
+        },
+        {
+          "name": "USTAZ NAZLAN",
+          "party": "PAS",
+          "votes": 10563,
+          "sourcePartyLabel": "PAS"
+        }
+      ],
+      "year": 2018,
+      "auditFlags": []
+    },
+    {
+      "id": "N. 31",
+      "code": "N. 31",
+      "name": "SEMERAK",
+      "state": "KELANTAN",
+      "parentCode": "P. 028",
+      "parentName": "PASIR PUTEH",
+      "winner": "GS - PAS",
+      "group": "GS",
+      "winnerCandidate": "TOK WAN HASSAN",
+      "winnerParty": "PAS",
+      "majority": 632,
+      "turnout": 83.53,
+      "electorate": 20690,
+      "validVotes": 16874,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "CIKGU AWI",
+          "party": "UMNO",
+          "votes": 7646,
+          "coalition": "BN",
+          "sourcePartyLabel": "UMNO"
+        },
+        {
+          "name": "KAPTEN WAN MARZUDI",
+          "party": "PPBM",
+          "votes": 950,
+          "coalition": "PH",
+          "sourcePartyLabel": "PPBM"
+        },
+        {
+          "name": "TOK WAN HASSAN",
+          "party": "PAS",
+          "votes": 8278,
+          "sourcePartyLabel": "PAS"
+        }
+      ],
+      "year": 2018,
+      "auditFlags": []
+    },
+    {
+      "id": "N. 32",
+      "code": "N. 32",
+      "name": "GAAL",
+      "state": "KELANTAN",
+      "parentCode": "P. 028",
+      "parentName": "PASIR PUTEH",
+      "winner": "GS - PAS",
+      "group": "GS",
+      "winnerCandidate": "USTAZ RODZI",
+      "winnerParty": "PAS",
+      "majority": 1577,
+      "turnout": 82.88,
+      "electorate": 17744,
+      "validVotes": 14386,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "DATO' DR. KAISAN",
+          "party": "UMNO",
+          "votes": 5956,
+          "coalition": "BN",
+          "sourcePartyLabel": "UMNO"
+        },
+        {
+          "name": "ABE MAN BATU HITAM",
+          "party": "AMANAH",
+          "votes": 897,
+          "coalition": "PH",
+          "sourcePartyLabel": "AMANAH"
+        },
+        {
+          "name": "USTAZ RODZI",
+          "party": "PAS",
+          "votes": 7533,
+          "sourcePartyLabel": "PAS"
+        }
+      ],
+      "year": 2018,
+      "auditFlags": []
+    },
+    {
+      "id": "N. 33",
+      "code": "N. 33",
+      "name": "PULAI CHONDONG",
+      "state": "KELANTAN",
+      "parentCode": "P. 029",
+      "parentName": "MACHANG",
+      "winner": "GS - PAS",
+      "group": "GS",
+      "winnerCandidate": "USTAZ AZHAR",
+      "winnerParty": "PAS",
+      "majority": 2119,
+      "turnout": 82.65,
+      "electorate": 21644,
+      "validVotes": 17489,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "HJ AHMAD TARMIZI",
+          "party": "UMNO",
+          "votes": 7021,
+          "coalition": "BN",
+          "sourcePartyLabel": "UMNO"
+        },
+        {
+          "name": "CIKGU DIN",
+          "party": "PPBM",
+          "votes": 1328,
+          "coalition": "PH",
+          "sourcePartyLabel": "PPBM"
+        },
+        {
+          "name": "USTAZ AZHAR",
+          "party": "PAS",
+          "votes": 9140,
+          "sourcePartyLabel": "PAS"
+        }
+      ],
+      "year": 2018,
+      "auditFlags": []
+    },
+    {
+      "id": "N. 34",
+      "code": "N. 34",
+      "name": "TEMANGAN",
+      "state": "KELANTAN",
+      "parentCode": "P. 029",
+      "parentName": "MACHANG",
+      "winner": "GS - PAS",
+      "group": "GS",
+      "winnerCandidate": "DATO' DR. FADZLI HASSAN",
+      "winnerParty": "PAS",
+      "majority": 1897,
+      "turnout": 82.69,
+      "electorate": 20354,
+      "validVotes": 16439,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "CIKGU ADNAN",
+          "party": "UMNO",
+          "votes": 6814,
+          "coalition": "BN",
+          "sourcePartyLabel": "UMNO"
+        },
+        {
+          "name": "REDZUAN",
+          "party": "PKR",
+          "votes": 914,
+          "coalition": "PH",
+          "sourcePartyLabel": "PKR"
+        },
+        {
+          "name": "DATO' DR. FADZLI HASSAN",
+          "party": "PAS",
+          "votes": 8711,
+          "sourcePartyLabel": "PAS"
+        }
+      ],
+      "year": 2018,
+      "auditFlags": []
+    },
+    {
+      "id": "N. 35",
+      "code": "N. 35",
+      "name": "KEMUNING",
+      "state": "KELANTAN",
+      "parentCode": "P. 029",
+      "parentName": "MACHANG",
+      "winner": "GS - PAS",
+      "group": "GS",
+      "winnerCandidate": "USTAZ LI",
+      "winnerParty": "PAS",
+      "majority": 1035,
+      "turnout": 81.89,
+      "electorate": 26389,
+      "validVotes": 21066,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "ERIANDI",
+          "party": "UMNO",
+          "votes": 8934,
+          "coalition": "BN",
+          "sourcePartyLabel": "UMNO"
+        },
+        {
+          "name": "CIKGU KADIR",
+          "party": "AMANAH",
+          "votes": 2163,
+          "coalition": "PH",
+          "sourcePartyLabel": "AMANAH"
+        },
+        {
+          "name": "USTAZ LI",
+          "party": "PAS",
+          "votes": 9969,
+          "sourcePartyLabel": "PAS"
+        }
+      ],
+      "year": 2018,
+      "auditFlags": []
+    },
+    {
+      "id": "N. 36",
+      "code": "N. 36",
+      "name": "BUKIT BUNGA",
+      "state": "KELANTAN",
+      "parentCode": "P. 030",
+      "parentName": "JELI",
+      "winner": "BN - UMNO",
+      "group": "BN",
+      "winnerCandidate": "DATO' ADHAN KECHIK",
+      "winnerParty": "UMNO",
+      "majority": 1081,
+      "turnout": 80.94,
+      "electorate": 17352,
+      "validVotes": 13714,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "DATO' ADHAN KECHIK",
+          "party": "UMNO",
+          "votes": 7068,
+          "coalition": "BN",
+          "sourcePartyLabel": "UMNO"
+        },
+        {
+          "name": "ASRAN BIN ALIAS",
+          "party": "PPBM",
+          "votes": 659,
+          "coalition": "PH",
+          "sourcePartyLabel": "PPBM"
+        },
+        {
+          "name": "HAJI RAMZI BIN MOHD YUSOFF",
+          "party": "PAS",
+          "votes": 5987,
+          "sourcePartyLabel": "PAS"
+        }
+      ],
+      "year": 2018,
+      "auditFlags": []
+    },
+    {
+      "id": "N. 37",
+      "code": "N. 37",
+      "name": "AIR LANAS",
+      "state": "KELANTAN",
+      "parentCode": "P. 030",
+      "parentName": "JELI",
+      "winner": "BN - UMNO",
+      "group": "BN",
+      "winnerCandidate": "DATO' PA",
+      "winnerParty": "UMNO",
+      "majority": 359,
+      "turnout": 84.86,
+      "electorate": 17711,
+      "validVotes": 14735,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "DATO' PA",
+          "party": "UMNO",
+          "votes": 7243,
+          "coalition": "BN",
+          "sourcePartyLabel": "UMNO"
+        },
+        {
+          "name": "DR AMINUDDIN",
+          "party": "PPBM",
+          "votes": 608,
+          "coalition": "PH",
+          "sourcePartyLabel": "PPBM"
+        },
+        {
+          "name": "DATO' USTAZ LAH",
+          "party": "PAS",
+          "votes": 6884,
+          "sourcePartyLabel": "PAS"
+        }
+      ],
+      "year": 2018,
+      "auditFlags": []
+    },
+    {
+      "id": "N. 38",
+      "code": "N. 38",
+      "name": "KUALA BALAH",
+      "state": "KELANTAN",
+      "parentCode": "P. 030",
+      "parentName": "JELI",
+      "winner": "BN - UMNO",
+      "group": "BN",
+      "winnerCandidate": "DATUK AZIZ",
+      "winnerParty": "UMNO",
+      "majority": 878,
+      "turnout": 85.03,
+      "electorate": 12407,
+      "validVotes": 10306,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "DATUK AZIZ",
+          "party": "UMNO",
+          "votes": 5592,
+          "coalition": "BN",
+          "sourcePartyLabel": "UMNO"
+        },
+        {
+          "name": "HJ. PENDI",
+          "party": "PAS",
+          "votes": 4714,
+          "sourcePartyLabel": "PAS"
+        }
+      ],
+      "year": 2018,
+      "auditFlags": []
+    },
+    {
+      "id": "N. 39",
+      "code": "N. 39",
+      "name": "MENGKEBANG",
+      "state": "KELANTAN",
+      "parentCode": "P. 031",
+      "parentName": "KUALA KRAI",
+      "winner": "GS - PAS",
+      "group": "GS",
+      "winnerCandidate": "TOK IME MAT MIN",
+      "winnerParty": "PAS",
+      "majority": 3351,
+      "turnout": 80.9,
+      "electorate": 20218,
+      "validVotes": 16068,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "USTAZ ZAKI",
+          "party": "UMNO",
+          "votes": 5944,
+          "coalition": "BN",
+          "sourcePartyLabel": "UMNO"
+        },
+        {
+          "name": "CIKGU WAN AZLAN",
+          "party": "AMANAH",
+          "votes": 829,
+          "coalition": "PH",
+          "sourcePartyLabel": "AMANAH"
+        },
+        {
+          "name": "TOK IME MAT MIN",
+          "party": "PAS",
+          "votes": 9295,
+          "sourcePartyLabel": "PAS"
+        }
+      ],
+      "year": 2018,
+      "auditFlags": []
+    },
+    {
+      "id": "N. 40",
+      "code": "N. 40",
+      "name": "GUCHIL",
+      "state": "KELANTAN",
+      "parentCode": "P. 031",
+      "parentName": "KUALA KRAI",
+      "winner": "GS - PAS",
+      "group": "GS",
+      "winnerCandidate": "HILMI ABDULLAH",
+      "winnerParty": "PAS",
+      "majority": 2279,
+      "turnout": 75.51,
+      "electorate": 20560,
+      "validVotes": 15334,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "ZUBER BIN HASSAN",
+          "party": "UMNO",
+          "votes": 5285,
+          "coalition": "BN",
+          "sourcePartyLabel": "UMNO"
+        },
+        {
+          "name": "CIKGU ROSLAN",
+          "party": "PKR",
+          "votes": 2362,
+          "coalition": "PH",
+          "sourcePartyLabel": "PKR"
+        },
+        {
+          "name": "HILMI ABDULLAH",
+          "party": "PAS",
+          "votes": 7564,
+          "sourcePartyLabel": "PAS"
+        },
+        {
+          "name": "AZIZ AHMAD",
+          "party": "Independent",
+          "votes": 123,
+          "sourcePartyLabel": "INDEPENDENT - PEN"
+        }
+      ],
+      "year": 2018,
+      "auditFlags": []
+    },
+    {
+      "id": "N. 41",
+      "code": "N. 41",
+      "name": "MANEK URAI",
+      "state": "KELANTAN",
+      "parentCode": "P. 031",
+      "parentName": "KUALA KRAI",
+      "winner": "GS - PAS",
+      "group": "GS",
+      "winnerCandidate": "ABE UJI",
+      "winnerParty": "PAS",
+      "majority": 3735,
+      "turnout": 82.12,
+      "electorate": 17722,
+      "validVotes": 14175,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "CHE NI ZUKI",
+          "party": "UMNO",
+          "votes": 4948,
+          "coalition": "BN",
+          "sourcePartyLabel": "UMNO"
+        },
+        {
+          "name": "USTAZ MAT DAHAN",
+          "party": "PPBM",
+          "votes": 503,
+          "coalition": "PH",
+          "sourcePartyLabel": "PPBM"
+        },
+        {
+          "name": "ABE UJI",
+          "party": "PAS",
+          "votes": 8683,
+          "sourcePartyLabel": "PAS"
+        },
+        {
+          "name": "DERAMAN BIN MAMAT",
+          "party": "Independent",
+          "votes": 41,
+          "sourcePartyLabel": "INDEPENDENT - TREE"
+        }
+      ],
+      "year": 2018,
+      "auditFlags": []
+    },
+    {
+      "id": "N. 42",
+      "code": "N. 42",
+      "name": "DABONG",
+      "state": "KELANTAN",
+      "parentCode": "P. 031",
+      "parentName": "KUALA KRAI",
+      "winner": "GS - PAS",
+      "group": "GS",
+      "winnerCandidate": "TOK IME KU ZAKI",
+      "winnerParty": "PAS",
+      "majority": 589,
+      "turnout": 81.3,
+      "electorate": 11848,
+      "validVotes": 9394,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "MAT AWANG",
+          "party": "UMNO",
+          "votes": 4189,
+          "coalition": "BN",
+          "sourcePartyLabel": "UMNO"
+        },
+        {
+          "name": "LAWYER WAN",
+          "party": "AMANAH",
+          "votes": 427,
+          "coalition": "PH",
+          "sourcePartyLabel": "AMANAH"
+        },
+        {
+          "name": "TOK IME KU ZAKI",
+          "party": "PAS",
+          "votes": 4778,
+          "sourcePartyLabel": "PAS"
+        }
+      ],
+      "year": 2018,
+      "auditFlags": []
+    },
+    {
+      "id": "N. 43",
+      "code": "N. 43",
+      "name": "NENGGIRI",
+      "state": "KELANTAN",
+      "parentCode": "P. 032",
+      "parentName": "GUA MUSANG",
+      "winner": "BN - UMNO",
+      "group": "BN",
+      "winnerCandidate": "AB AZIZ",
+      "winnerParty": "UMNO",
+      "majority": 461,
+      "turnout": 78.28,
+      "electorate": 15010,
+      "validVotes": 11339,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "AB AZIZ",
+          "party": "UMNO",
+          "votes": 5506,
+          "coalition": "BN",
+          "sourcePartyLabel": "UMNO"
+        },
+        {
+          "name": "ABANG MAN",
+          "party": "PKR",
+          "votes": 788,
+          "coalition": "PH",
+          "sourcePartyLabel": "PKR"
+        },
+        {
+          "name": "TOK NGULU PI",
+          "party": "PAS",
+          "votes": 5045,
+          "sourcePartyLabel": "PAS"
+        }
+      ],
+      "year": 2018,
+      "auditFlags": []
+    },
+    {
+      "id": "N. 44",
+      "code": "N. 44",
+      "name": "PALOH",
+      "state": "KELANTAN",
+      "parentCode": "P. 032",
+      "parentName": "GUA MUSANG",
+      "winner": "BN - UMNO",
+      "group": "BN",
+      "winnerCandidate": "HJ. AMRAN BIN ARIFIN",
+      "winnerParty": "UMNO",
+      "majority": 1439,
+      "turnout": 77.49,
+      "electorate": 17115,
+      "validVotes": 12926,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "HJ. AMRAN BIN ARIFIN",
+          "party": "UMNO",
+          "votes": 6974,
+          "coalition": "BN",
+          "sourcePartyLabel": "UMNO"
+        },
+        {
+          "name": "UMMI NOR",
+          "party": "PKR",
+          "votes": 417,
+          "coalition": "PH",
+          "sourcePartyLabel": "PKR"
+        },
+        {
+          "name": "USTAZ MAN",
+          "party": "PAS",
+          "votes": 5535,
+          "sourcePartyLabel": "PAS"
+        }
+      ],
+      "year": 2018,
+      "auditFlags": []
+    },
+    {
+      "id": "N. 45",
+      "code": "N. 45",
+      "name": "GALAS",
+      "state": "KELANTAN",
+      "parentCode": "P. 032",
+      "parentName": "GUA MUSANG",
+      "winner": "BN - UMNO",
+      "group": "BN",
+      "winnerCandidate": "ABE DIN",
+      "winnerParty": "UMNO",
+      "majority": 1738,
+      "turnout": 79.39,
+      "electorate": 20399,
+      "validVotes": 15797,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "ABE DIN",
+          "party": "UMNO",
+          "votes": 7281,
+          "coalition": "BN",
+          "sourcePartyLabel": "UMNO"
+        },
+        {
+          "name": "NASIR",
+          "party": "DAP",
+          "votes": 2973,
+          "coalition": "PH",
+          "sourcePartyLabel": "DAP"
+        },
+        {
+          "name": "USTAZ MI",
+          "party": "PAS",
+          "votes": 5543,
+          "sourcePartyLabel": "PAS"
+        }
+      ],
+      "year": 2018,
+      "auditFlags": []
+    }
+  ]
+}

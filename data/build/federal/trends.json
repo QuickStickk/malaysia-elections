@@ -1,0 +1,216 @@
+{
+  "schemaVersion": 1,
+  "note": "National seat totals by winning group, computed from the imported source rows. Constituencies and boundaries changed between elections, so totals are not comparable seat-by-seat; vote shares are not aggregated because source files label candidates inconsistently (coalition vs party) across elections.",
+  "elections": [
+    {
+      "year": 1955,
+      "label": "1955 Federal Legislative Council election (Malaya)",
+      "seatCount": 52,
+      "contestedSeats": 51,
+      "seatsByGroup": {
+        "ALLIANCE": 51,
+        "PMIP": 1
+      }
+    },
+    {
+      "year": 1959,
+      "label": "1st General Election (1959)",
+      "seatCount": 104,
+      "contestedSeats": 101,
+      "seatsByGroup": {
+        "ALLIANCE": 74,
+        "PMIP": 13,
+        "SF": 8,
+        "PPP": 4,
+        "INDEPENDENT": 3,
+        "M.P.": 1,
+        "NEGARA": 1
+      }
+    },
+    {
+      "year": 1964,
+      "label": "2nd General Election (1964)",
+      "seatCount": 104,
+      "contestedSeats": 102,
+      "seatsByGroup": {
+        "ALLIANCE": 89,
+        "PMIP": 9,
+        "PPP": 2,
+        "SF": 2,
+        "PAP": 1,
+        "UDP": 1
+      }
+    },
+    {
+      "year": 1969,
+      "label": "3rd General Election (1969)",
+      "seatCount": 144,
+      "contestedSeats": 124,
+      "seatsByGroup": {
+        "ALLIANCE": 67,
+        "SABAH ALLIANCE": 16,
+        "DAP": 13,
+        "PMIP": 12,
+        "SNAP": 9,
+        "GERAKAN": 8,
+        "SARAWAK ALLIANCE": 7,
+        "SUPP": 5,
+        "PPP": 4,
+        "PESAKA": 2,
+        "INDEPENDENT": 1
+      }
+    },
+    {
+      "year": 1974,
+      "label": "4th General Election (1974)",
+      "seatCount": 154,
+      "contestedSeats": 107,
+      "seatsByGroup": {
+        "BN": 135,
+        "DAP": 9,
+        "SNAP": 9,
+        "PEKEMAS": 1
+      }
+    },
+    {
+      "year": 1978,
+      "label": "5th General Election (1978)",
+      "seatCount": 154,
+      "contestedSeats": 145,
+      "seatsByGroup": {
+        "BN": 130,
+        "DAP": 16,
+        "PAS": 5,
+        "INDEPENDENT": 2,
+        "SAPO": 1
+      }
+    },
+    {
+      "year": 1982,
+      "label": "6th General Election (1982)",
+      "seatCount": 154,
+      "contestedSeats": 142,
+      "seatsByGroup": {
+        "BN": 132,
+        "DAP": 9,
+        "INDEPENDENT": 8,
+        "PAS": 5
+      }
+    },
+    {
+      "year": 1986,
+      "label": "7th General Election (1986)",
+      "seatCount": 177,
+      "contestedSeats": 171,
+      "seatsByGroup": {
+        "BN": 148,
+        "DAP": 24,
+        "INDEPENDENT": 4,
+        "PAS": 1
+      }
+    },
+    {
+      "year": 1990,
+      "label": "8th General Election (1990)",
+      "seatCount": 180,
+      "contestedSeats": 178,
+      "seatsByGroup": {
+        "BN": 127,
+        "GR": 34,
+        "S46": 8,
+        "APU": 7,
+        "INDEPENDENT": 4
+      }
+    },
+    {
+      "year": 1995,
+      "label": "9th General Election (1995)",
+      "seatCount": 192,
+      "contestedSeats": 181,
+      "seatsByGroup": {
+        "BN": 162,
+        "DAP": 9,
+        "GR": 8,
+        "APU": 7,
+        "S46": 6
+      }
+    },
+    {
+      "year": 1999,
+      "label": "10th General Election (1999)",
+      "seatCount": 193,
+      "contestedSeats": 192,
+      "seatsByGroup": {
+        "BN": 148,
+        "BA": 42,
+        "PBS": 3
+      }
+    },
+    {
+      "year": 2004,
+      "label": "11th General Election (2004)",
+      "seatCount": 219,
+      "contestedSeats": 202,
+      "seatsByGroup": {
+        "BN": 198,
+        "DAP": 12,
+        "BA": 8,
+        "INDEPENDENT": 1
+      }
+    },
+    {
+      "year": 2008,
+      "label": "12th General Election (2008)",
+      "seatCount": 222,
+      "contestedSeats": 214,
+      "seatsByGroup": {
+        "BN": 140,
+        "PKR": 31,
+        "DAP": 28,
+        "PAS": 23
+      }
+    },
+    {
+      "year": 2013,
+      "label": "13th General Election (2013)",
+      "seatCount": 222,
+      "contestedSeats": 222,
+      "seatsByGroup": {
+        "BN": 133,
+        "PR": 89
+      }
+    },
+    {
+      "year": 2018,
+      "label": "14th General Election (2018)",
+      "seatCount": 222,
+      "contestedSeats": 222,
+      "seatsByGroup": {
+        "PH": 113,
+        "BN": 79,
+        "GS": 18,
+        "WARISAN": 8,
+        "INDEPENDENT": 3,
+        "GSABAH": 1
+      }
+    },
+    {
+      "year": 2022,
+      "label": "15th General Election (2022)",
+      "seatCount": 222,
+      "contestedSeats": 222,
+      "seatsByGroup": {
+        "PH": 81,
+        "PN": 74,
+        "BN": 30,
+        "GPS": 23,
+        "GRS": 6,
+        "WARISAN": 3,
+        "INDEPENDENT": 2,
+        "KDM": 1,
+        "MUDA": 1,
+        "PBM": 1
+      }
+    }
+  ]
+}

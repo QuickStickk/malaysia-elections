@@ -1,0 +1,755 @@
+{
+  "schemaVersion": 1,
+  "level": "state",
+  "state": "Perlis",
+  "year": 2022,
+  "source": "Tindak Malaysia — HISTORICAL-ELECTION-RESULTS",
+  "sourceFile": "source/2022.csv",
+  "sourceUrl": null,
+  "rows": [
+    {
+      "id": "N. 01",
+      "code": "N. 01",
+      "name": "TITI TINGGI",
+      "state": "PERLIS",
+      "parentCode": "P. 001",
+      "parentName": "PADANG BESAR",
+      "winner": "PN - PPBM",
+      "group": "PN",
+      "winnerCandidate": "IZIZAM BIN IBRAHIM (ADI)",
+      "winnerParty": "PPBM",
+      "majority": 3785,
+      "turnout": 72.73,
+      "electorate": 13403,
+      "validVotes": 9587,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "TEH CHAI AAN",
+          "party": "MCA",
+          "votes": 1816,
+          "coalition": "BN",
+          "sourcePartyLabel": "MCA"
+        },
+        {
+          "name": "TEH SENG CHUAN",
+          "party": "DAP",
+          "votes": 1512,
+          "coalition": "PH",
+          "sourcePartyLabel": "DAP"
+        },
+        {
+          "name": "IZIZAM BIN IBRAHIM (ADI)",
+          "party": "PPBM",
+          "votes": 5601,
+          "coalition": "PN",
+          "sourcePartyLabel": "PPBM"
+        },
+        {
+          "name": "SHAHRIL (CAEN)",
+          "party": "PEJUANG",
+          "votes": 152,
+          "sourcePartyLabel": "PEJUANG"
+        },
+        {
+          "name": "KHAW HOCK KONG",
+          "party": "WARISAN",
+          "votes": 81,
+          "sourcePartyLabel": "WARISAN"
+        },
+        {
+          "name": "ZAHIDI BIN ZAINUL ABIDIN",
+          "party": "Independent",
+          "votes": 425,
+          "sourcePartyLabel": "INDEPENDENT - BOOK"
+        }
+      ],
+      "year": 2022,
+      "auditFlags": []
+    },
+    {
+      "id": "N. 02",
+      "code": "N. 02",
+      "name": "BESERI",
+      "state": "PERLIS",
+      "parentCode": "P. 001",
+      "parentName": "PADANG BESAR",
+      "winner": "PN - PAS",
+      "group": "PN",
+      "winnerCandidate": "HAZIQ ASYRAF DUN",
+      "winnerParty": "PAS",
+      "majority": 1047,
+      "turnout": 73.71,
+      "electorate": 12128,
+      "validVotes": 8813,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "RUZAINI BIN RAIS",
+          "party": "UMNO",
+          "votes": 2993,
+          "coalition": "BN",
+          "sourcePartyLabel": "UMNO"
+        },
+        {
+          "name": "CIKGU MAT SAFAR",
+          "party": "AMANAH",
+          "votes": 1684,
+          "coalition": "PH",
+          "sourcePartyLabel": "AMANAH"
+        },
+        {
+          "name": "HAZIQ ASYRAF DUN",
+          "party": "PAS",
+          "votes": 4040,
+          "coalition": "PN",
+          "sourcePartyLabel": "PAS"
+        },
+        {
+          "name": "SHAMIM NORDIN",
+          "party": "WARISAN",
+          "votes": 96,
+          "sourcePartyLabel": "WARISAN"
+        }
+      ],
+      "year": 2022,
+      "auditFlags": []
+    },
+    {
+      "id": "N. 03",
+      "code": "N. 03",
+      "name": "CHUPING",
+      "state": "PERLIS",
+      "parentCode": "P. 001",
+      "parentName": "PADANG BESAR",
+      "winner": "PN - PAS",
+      "group": "PN",
+      "winnerCandidate": "HJ SAAD BIN SEMAN",
+      "winnerParty": "PAS",
+      "majority": 2420,
+      "turnout": 77.98,
+      "electorate": 14248,
+      "validVotes": 10928,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "ASMAIZA BINTI AHMAD",
+          "party": "UMNO",
+          "votes": 3453,
+          "coalition": "BN",
+          "sourcePartyLabel": "UMNO"
+        },
+        {
+          "name": "NATTHAVUTH SENG",
+          "party": "PKR",
+          "votes": 1602,
+          "coalition": "PH",
+          "sourcePartyLabel": "PKR"
+        },
+        {
+          "name": "HJ SAAD BIN SEMAN",
+          "party": "PAS",
+          "votes": 5873,
+          "coalition": "PN",
+          "sourcePartyLabel": "PAS"
+        }
+      ],
+      "year": 2022,
+      "auditFlags": []
+    },
+    {
+      "id": "N. 04",
+      "code": "N. 04",
+      "name": "MATA AYER",
+      "state": "PERLIS",
+      "parentCode": "P. 001",
+      "parentName": "PADANG BESAR",
+      "winner": "PN - PAS",
+      "group": "PN",
+      "winnerCandidate": "WAN BADARIAH BINTI WAN SAAD",
+      "winnerParty": "PAS",
+      "majority": 2021,
+      "turnout": 80.21,
+      "electorate": 9662,
+      "validVotes": 7611,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "SITI BERENEE",
+          "party": "UMNO",
+          "votes": 2398,
+          "coalition": "BN",
+          "sourcePartyLabel": "UMNO"
+        },
+        {
+          "name": "AMRAN BIN KAMARUDIN",
+          "party": "PKR",
+          "votes": 794,
+          "coalition": "PH",
+          "sourcePartyLabel": "PKR"
+        },
+        {
+          "name": "WAN BADARIAH BINTI WAN SAAD",
+          "party": "PAS",
+          "votes": 4419,
+          "coalition": "PN",
+          "sourcePartyLabel": "PAS"
+        }
+      ],
+      "year": 2022,
+      "auditFlags": []
+    },
+    {
+      "id": "N. 05",
+      "code": "N. 05",
+      "name": "SANTAN",
+      "state": "PERLIS",
+      "parentCode": "P. 001",
+      "parentName": "PADANG BESAR",
+      "winner": "PN - PAS",
+      "group": "PN",
+      "winnerCandidate": "USTAZ AZMIR",
+      "winnerParty": "PAS",
+      "majority": 2108,
+      "turnout": 79.16,
+      "electorate": 10751,
+      "validVotes": 8426,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "AZIZAN SULAIMAN",
+          "party": "UMNO",
+          "votes": 2644,
+          "coalition": "BN",
+          "sourcePartyLabel": "UMNO"
+        },
+        {
+          "name": "CIKGU MAZLINA",
+          "party": "AMANAH",
+          "votes": 1030,
+          "coalition": "PH",
+          "sourcePartyLabel": "AMANAH"
+        },
+        {
+          "name": "USTAZ AZMIR",
+          "party": "PAS",
+          "votes": 4752,
+          "coalition": "PN",
+          "sourcePartyLabel": "PAS"
+        }
+      ],
+      "year": 2022,
+      "auditFlags": []
+    },
+    {
+      "id": "N. 06",
+      "code": "N. 06",
+      "name": "BINTONG",
+      "state": "PERLIS",
+      "parentCode": "P. 002",
+      "parentName": "KANGAR",
+      "winner": "PN - PAS",
+      "group": "PN",
+      "winnerCandidate": "FAKHRUL ANWAR BIN ISMAIL",
+      "winnerParty": "PAS",
+      "majority": 4329,
+      "turnout": 78.98,
+      "electorate": 16366,
+      "validVotes": 12721,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "AZLAN MAN",
+          "party": "UMNO",
+          "votes": 2996,
+          "coalition": "BN",
+          "sourcePartyLabel": "UMNO"
+        },
+        {
+          "name": "CIKGU AZHARI",
+          "party": "AMANAH",
+          "votes": 2029,
+          "coalition": "PH",
+          "sourcePartyLabel": "AMANAH"
+        },
+        {
+          "name": "FAKHRUL ANWAR BIN ISMAIL",
+          "party": "PAS",
+          "votes": 7325,
+          "coalition": "PN",
+          "sourcePartyLabel": "PAS"
+        },
+        {
+          "name": "SHAZWAN BIN SUBAN",
+          "party": "PEJUANG",
+          "votes": 157,
+          "sourcePartyLabel": "PEJUANG"
+        },
+        {
+          "name": "MOHAMAD KHAIR BIN MOHD NOOR",
+          "party": "WARISAN",
+          "votes": 57,
+          "sourcePartyLabel": "WARISAN"
+        },
+        {
+          "name": "DATUK HASHIM SUBOH",
+          "party": "Independent",
+          "votes": 157,
+          "sourcePartyLabel": "INDEPENDENT - KEY"
+        }
+      ],
+      "year": 2022,
+      "auditFlags": []
+    },
+    {
+      "id": "N. 07",
+      "code": "N. 07",
+      "name": "SENA",
+      "state": "PERLIS",
+      "parentCode": "P. 002",
+      "parentName": "KANGAR",
+      "winner": "PN - PPBM",
+      "group": "PN",
+      "winnerCandidate": "MARZITA BINTI MANSOR",
+      "winnerParty": "PPBM",
+      "majority": 2200,
+      "turnout": 75.17,
+      "electorate": 15870,
+      "validVotes": 11753,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "SAIFUL DANIEL MOHD YUSOF",
+          "party": "UMNO",
+          "votes": 2619,
+          "coalition": "BN",
+          "sourcePartyLabel": "UMNO"
+        },
+        {
+          "name": "ASRUL NIZAN HJ ABD JALIL",
+          "party": "PKR",
+          "votes": 3356,
+          "coalition": "PH",
+          "sourcePartyLabel": "PKR"
+        },
+        {
+          "name": "MARZITA BINTI MANSOR",
+          "party": "PPBM",
+          "votes": 5556,
+          "coalition": "PN",
+          "sourcePartyLabel": "PPBM"
+        },
+        {
+          "name": "MOHD FAIZAL BIN YUNUS",
+          "party": "PEJUANG",
+          "votes": 222,
+          "sourcePartyLabel": "PEJUANG"
+        }
+      ],
+      "year": 2022,
+      "auditFlags": []
+    },
+    {
+      "id": "N. 08",
+      "code": "N. 08",
+      "name": "INDERA KAYANGAN",
+      "state": "PERLIS",
+      "parentCode": "P. 002",
+      "parentName": "KANGAR",
+      "winner": "PH - PKR",
+      "group": "PH",
+      "winnerCandidate": "GAN AY LING",
+      "winnerParty": "PKR",
+      "majority": 1873,
+      "turnout": 72.93,
+      "electorate": 14465,
+      "validVotes": 10405,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "LIM WENG KHEE",
+          "party": "MCA",
+          "votes": 1882,
+          "coalition": "BN",
+          "sourcePartyLabel": "MCA"
+        },
+        {
+          "name": "GAN AY LING",
+          "party": "PKR",
+          "votes": 4830,
+          "coalition": "PH",
+          "sourcePartyLabel": "PKR"
+        },
+        {
+          "name": "PRAMOOT A/L PUAN",
+          "party": "PPBM",
+          "votes": 2957,
+          "coalition": "PN",
+          "sourcePartyLabel": "PPBM"
+        },
+        {
+          "name": "ATAN BIN JASIN",
+          "party": "WARISAN",
+          "votes": 736,
+          "sourcePartyLabel": "WARISAN"
+        }
+      ],
+      "year": 2022,
+      "auditFlags": []
+    },
+    {
+      "id": "N. 09",
+      "code": "N. 09",
+      "name": "KUALA PERLIS",
+      "state": "PERLIS",
+      "parentCode": "P. 002",
+      "parentName": "KANGAR",
+      "winner": "PN - PPBM",
+      "group": "PN",
+      "winnerCandidate": "ABU BAKAR BIN HAMZAH",
+      "winnerParty": "PPBM",
+      "majority": 154,
+      "turnout": 73.66,
+      "electorate": 14717,
+      "validVotes": 10670,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "KAMARUDIN BIN MALEK",
+          "party": "UMNO",
+          "votes": 2145,
+          "coalition": "BN",
+          "sourcePartyLabel": "UMNO"
+        },
+        {
+          "name": "AZAM KARAP",
+          "party": "PKR",
+          "votes": 3053,
+          "coalition": "PH",
+          "sourcePartyLabel": "PKR"
+        },
+        {
+          "name": "ABU BAKAR BIN HAMZAH",
+          "party": "PPBM",
+          "votes": 3207,
+          "coalition": "PN",
+          "sourcePartyLabel": "PPBM"
+        },
+        {
+          "name": "MUHAMAD HAIRI BIN NOORDIN",
+          "party": "WARISAN",
+          "votes": 68,
+          "sourcePartyLabel": "WARISAN"
+        },
+        {
+          "name": "AZAHAR BIN AHMAD",
+          "party": "Independent",
+          "votes": 2197,
+          "sourcePartyLabel": "INDEPENDENT - KEY"
+        }
+      ],
+      "year": 2022,
+      "auditFlags": []
+    },
+    {
+      "id": "N. 10",
+      "code": "N. 10",
+      "name": "KAYANG",
+      "state": "PERLIS",
+      "parentCode": "P. 002",
+      "parentName": "KANGAR",
+      "winner": "PN - PAS",
+      "group": "PN",
+      "winnerCandidate": "USTAZ ASRUL AIMRAN",
+      "winnerParty": "PAS",
+      "majority": 3261,
+      "turnout": 79.93,
+      "electorate": 13441,
+      "validVotes": 10596,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "HAMIZAN BIN HASSAN",
+          "party": "UMNO",
+          "votes": 2917,
+          "coalition": "BN",
+          "sourcePartyLabel": "UMNO"
+        },
+        {
+          "name": "WAN KHARIZAL",
+          "party": "AMANAH",
+          "votes": 1400,
+          "coalition": "PH",
+          "sourcePartyLabel": "AMANAH"
+        },
+        {
+          "name": "USTAZ ASRUL AIMRAN",
+          "party": "PAS",
+          "votes": 6178,
+          "coalition": "PN",
+          "sourcePartyLabel": "PAS"
+        },
+        {
+          "name": "KHAIRUDDIN BIN ABDULLAH",
+          "party": "WARISAN",
+          "votes": 101,
+          "sourcePartyLabel": "WARISAN"
+        }
+      ],
+      "year": 2022,
+      "auditFlags": []
+    },
+    {
+      "id": "N. 11",
+      "code": "N. 11",
+      "name": "PAUH",
+      "state": "PERLIS",
+      "parentCode": "P. 003",
+      "parentName": "ARAU",
+      "winner": "PN - PPBM",
+      "group": "PN",
+      "winnerCandidate": "CIKGU MEGAT HASHIRAT",
+      "winnerParty": "PPBM",
+      "majority": 2229,
+      "turnout": 76.6,
+      "electorate": 14797,
+      "validVotes": 11145,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "SYED ATIF",
+          "party": "UMNO",
+          "votes": 2695,
+          "coalition": "BN",
+          "sourcePartyLabel": "UMNO"
+        },
+        {
+          "name": "AZHAR BIN AMEIR",
+          "party": "PKR",
+          "votes": 2369,
+          "coalition": "PH",
+          "sourcePartyLabel": "PKR"
+        },
+        {
+          "name": "CIKGU MEGAT HASHIRAT",
+          "party": "PPBM",
+          "votes": 4924,
+          "coalition": "PN",
+          "sourcePartyLabel": "PPBM"
+        },
+        {
+          "name": "MOHD KHALID AHMAD",
+          "party": "WARISAN",
+          "votes": 1157,
+          "sourcePartyLabel": "WARISAN"
+        }
+      ],
+      "year": 2022,
+      "auditFlags": []
+    },
+    {
+      "id": "N. 12",
+      "code": "N. 12",
+      "name": "TAMBUN TULANG",
+      "state": "PERLIS",
+      "parentCode": "P. 003",
+      "parentName": "ARAU",
+      "winner": "PN - PPBM",
+      "group": "PN",
+      "winnerCandidate": "ZIKRI",
+      "winnerParty": "PPBM",
+      "majority": 2485,
+      "turnout": 77.34,
+      "electorate": 13451,
+      "validVotes": 10163,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "ISMAIL BIN KASIM (CHU)",
+          "party": "UMNO",
+          "votes": 2971,
+          "coalition": "BN",
+          "sourcePartyLabel": "UMNO"
+        },
+        {
+          "name": "SYAHMI SUHAIMI",
+          "party": "PKR",
+          "votes": 1554,
+          "coalition": "PH",
+          "sourcePartyLabel": "PKR"
+        },
+        {
+          "name": "ZIKRI",
+          "party": "PPBM",
+          "votes": 5456,
+          "coalition": "PN",
+          "sourcePartyLabel": "PPBM"
+        },
+        {
+          "name": "MATON BIN DIN",
+          "party": "PEJUANG",
+          "votes": 182,
+          "sourcePartyLabel": "PEJUANG"
+        }
+      ],
+      "year": 2022,
+      "auditFlags": []
+    },
+    {
+      "id": "N. 13",
+      "code": "N. 13",
+      "name": "GUAR SANJI",
+      "state": "PERLIS",
+      "parentCode": "P. 003",
+      "parentName": "ARAU",
+      "winner": "PN - PAS",
+      "group": "PN",
+      "winnerCandidate": "USTAZ RIDZUAN BIN HASHIM",
+      "winnerParty": "PAS",
+      "majority": 5101,
+      "turnout": 80.02,
+      "electorate": 11510,
+      "validVotes": 9053,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "ROZIEANA BINTI AHMAD",
+          "party": "UMNO",
+          "votes": 1616,
+          "coalition": "BN",
+          "sourcePartyLabel": "UMNO"
+        },
+        {
+          "name": "HASPARIZAL BIN HASSAN",
+          "party": "PKR",
+          "votes": 601,
+          "coalition": "PH",
+          "sourcePartyLabel": "PKR"
+        },
+        {
+          "name": "USTAZ RIDZUAN BIN HASHIM",
+          "party": "PAS",
+          "votes": 6717,
+          "coalition": "PN",
+          "sourcePartyLabel": "PAS"
+        },
+        {
+          "name": "ABDUL MALIK BIN ABDULLAH",
+          "party": "PEJUANG",
+          "votes": 119,
+          "sourcePartyLabel": "PEJUANG"
+        }
+      ],
+      "year": 2022,
+      "auditFlags": []
+    },
+    {
+      "id": "N. 14",
+      "code": "N. 14",
+      "name": "SIMPANG EMPAT",
+      "state": "PERLIS",
+      "parentCode": "P. 003",
+      "parentName": "ARAU",
+      "winner": "PN - PAS",
+      "group": "PN",
+      "winnerCandidate": "HAJI RAZALI SAAD",
+      "winnerParty": "PAS",
+      "majority": 4008,
+      "turnout": 77.4,
+      "electorate": 10697,
+      "validVotes": 8115,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "NURULHISHAM",
+          "party": "UMNO",
+          "votes": 1380,
+          "coalition": "BN",
+          "sourcePartyLabel": "UMNO"
+        },
+        {
+          "name": "AMRAN BIN DARUS",
+          "party": "PKR",
+          "votes": 1111,
+          "coalition": "PH",
+          "sourcePartyLabel": "PKR"
+        },
+        {
+          "name": "HAJI RAZALI SAAD",
+          "party": "PAS",
+          "votes": 5388,
+          "coalition": "PN",
+          "sourcePartyLabel": "PAS"
+        },
+        {
+          "name": "IZHAR SUDIN",
+          "party": "PEJUANG",
+          "votes": 73,
+          "sourcePartyLabel": "PEJUANG"
+        },
+        {
+          "name": "DR. HAKIM SAAD",
+          "party": "WARISAN",
+          "votes": 35,
+          "sourcePartyLabel": "WARISAN"
+        },
+        {
+          "name": "AMMAR BIN HASSAN",
+          "party": "Independent",
+          "votes": 128,
+          "sourcePartyLabel": "INDEPENDENT - BOOK"
+        }
+      ],
+      "year": 2022,
+      "auditFlags": []
+    },
+    {
+      "id": "N. 15",
+      "code": "N. 15",
+      "name": "SANGLANG",
+      "state": "PERLIS",
+      "parentCode": "P. 003",
+      "parentName": "ARAU",
+      "winner": "PN - PAS",
+      "group": "PN",
+      "winnerCandidate": "CIKGU SHUKRI",
+      "winnerParty": "PAS",
+      "majority": 3335,
+      "turnout": 80.4,
+      "electorate": 10421,
+      "validVotes": 8226,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "BUDIN",
+          "party": "UMNO",
+          "votes": 1776,
+          "coalition": "BN",
+          "sourcePartyLabel": "UMNO"
+        },
+        {
+          "name": "DR. AHMAD FADHZIL MOHAMAD",
+          "party": "AMANAH",
+          "votes": 931,
+          "coalition": "PH",
+          "sourcePartyLabel": "AMANAH"
+        },
+        {
+          "name": "CIKGU SHUKRI",
+          "party": "PAS",
+          "votes": 5111,
+          "coalition": "PN",
+          "sourcePartyLabel": "PAS"
+        },
+        {
+          "name": "ZAINUDIN BIN YOM",
+          "party": "WARISAN",
+          "votes": 408,
+          "sourcePartyLabel": "WARISAN"
+        }
+      ],
+      "year": 2022,
+      "auditFlags": []
+    }
+  ]
+}

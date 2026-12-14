@@ -1,0 +1,993 @@
+{
+  "schemaVersion": 1,
+  "level": "state",
+  "state": "Kedah",
+  "year": 1986,
+  "source": "Tindak Malaysia — HISTORICAL-ELECTION-RESULTS",
+  "sourceFile": "source/1986.csv",
+  "sourceUrl": null,
+  "rows": [
+    {
+      "id": "N. 1",
+      "code": "N. 1",
+      "name": "LANGKAWI",
+      "state": "KEDAH",
+      "parentCode": "P. 3",
+      "parentName": "JERLUN-LANGKAWI",
+      "winner": "BN - UMNO",
+      "group": "BN",
+      "winnerCandidate": "ISMAIL BIN YAA'COB",
+      "winnerParty": "UMNO",
+      "majority": 5323,
+      "turnout": 77.91,
+      "electorate": 15890,
+      "validVotes": 11925,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "ISMAIL BIN YAA'COB",
+          "party": "UMNO",
+          "votes": 8624,
+          "coalition": "BN",
+          "sourcePartyLabel": "UMNO"
+        },
+        {
+          "name": "MD. JAMIL BIN CHE DAN",
+          "party": "PAS",
+          "votes": 3301,
+          "sourcePartyLabel": "PAS"
+        }
+      ],
+      "year": 1986,
+      "auditFlags": []
+    },
+    {
+      "id": "N. 2",
+      "code": "N. 2",
+      "name": "JERLUN",
+      "state": "KEDAH",
+      "parentCode": "P. 3",
+      "parentName": "JERLUN-LANGKAWI",
+      "winner": "BN - UMNO",
+      "group": "BN",
+      "winnerCandidate": "YUSUF BIN ABD. RAHMAN",
+      "winnerParty": "UMNO",
+      "majority": 1600,
+      "turnout": 73.55,
+      "electorate": 26707,
+      "validVotes": 19138,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "YUSUF BIN ABD. RAHMAN",
+          "party": "UMNO",
+          "votes": 10369,
+          "coalition": "BN",
+          "sourcePartyLabel": "UMNO"
+        },
+        {
+          "name": "MOHD. TAIB BIN AHMAD",
+          "party": "PAS",
+          "votes": 8769,
+          "sourcePartyLabel": "PAS"
+        }
+      ],
+      "year": 1986,
+      "auditFlags": []
+    },
+    {
+      "id": "N. 3",
+      "code": "N. 3",
+      "name": "TUNJANG",
+      "state": "KEDAH",
+      "parentCode": "P. 4",
+      "parentName": "KUBANG PASU",
+      "winner": "BN - UMNO",
+      "group": "BN",
+      "winnerCandidate": "HANAFI BIN RAMLI",
+      "winnerParty": "UMNO",
+      "majority": 6180,
+      "turnout": 75.65,
+      "electorate": 24367,
+      "validVotes": 17872,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "HANAFI BIN RAMLI",
+          "party": "UMNO",
+          "votes": 12026,
+          "coalition": "BN",
+          "sourcePartyLabel": "UMNO"
+        },
+        {
+          "name": "AHMAD BIN YUSOF",
+          "party": "PAS",
+          "votes": 5846,
+          "sourcePartyLabel": "PAS"
+        }
+      ],
+      "year": 1986,
+      "auditFlags": []
+    },
+    {
+      "id": "N. 4",
+      "code": "N. 4",
+      "name": "JITRA",
+      "state": "KEDAH",
+      "parentCode": "P. 4",
+      "parentName": "KUBANG PASU",
+      "winner": "BN - UMNO",
+      "group": "BN",
+      "winnerCandidate": "OSMAN BIN AROFF",
+      "winnerParty": "UMNO",
+      "majority": 8299,
+      "turnout": 72.84,
+      "electorate": 24692,
+      "validVotes": 17453,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "OSMAN BIN AROFF",
+          "party": "UMNO",
+          "votes": 12876,
+          "coalition": "BN",
+          "sourcePartyLabel": "UMNO"
+        },
+        {
+          "name": "MD KAMAL BIN HAJI ISMAIL",
+          "party": "PAS",
+          "votes": 4577,
+          "sourcePartyLabel": "PAS"
+        }
+      ],
+      "year": 1986,
+      "auditFlags": []
+    },
+    {
+      "id": "N. 5",
+      "code": "N. 5",
+      "name": "KUALA NERANG",
+      "state": "KEDAH",
+      "parentCode": "P. 5",
+      "parentName": "PADANG TERAP",
+      "winner": "BN - UMNO",
+      "group": "BN",
+      "winnerCandidate": "HAJI AWANG AHMAD @ ABDUL RASHID BIN SULAIMAN",
+      "winnerParty": "UMNO",
+      "majority": 3197,
+      "turnout": 78.83,
+      "electorate": 22029,
+      "validVotes": 16799,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "HAJI AWANG AHMAD @ ABDUL RASHID BIN SULAIMAN",
+          "party": "UMNO",
+          "votes": 9998,
+          "coalition": "BN",
+          "sourcePartyLabel": "UMNO"
+        },
+        {
+          "name": "ABU KASSIM BIN L. ABDULLAH",
+          "party": "PAS",
+          "votes": 6801,
+          "sourcePartyLabel": "PAS"
+        }
+      ],
+      "year": 1986,
+      "auditFlags": []
+    },
+    {
+      "id": "N. 6",
+      "code": "N. 6",
+      "name": "POKOK SENA",
+      "state": "KEDAH",
+      "parentCode": "P. 5",
+      "parentName": "PADANG TERAP",
+      "winner": "BN - UMNO",
+      "group": "BN",
+      "winnerCandidate": "GHAZALI BIN IBRAHIM",
+      "winnerParty": "UMNO",
+      "majority": 2299,
+      "turnout": 78.65,
+      "electorate": 18855,
+      "validVotes": 14441,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "GHAZALI BIN IBRAHIM",
+          "party": "UMNO",
+          "votes": 8370,
+          "coalition": "BN",
+          "sourcePartyLabel": "UMNO"
+        },
+        {
+          "name": "HAJI OTHMAN BIN HAJI MOHD MARZUKI",
+          "party": "PAS",
+          "votes": 6071,
+          "sourcePartyLabel": "PAS"
+        }
+      ],
+      "year": 1986,
+      "auditFlags": []
+    },
+    {
+      "id": "N. 7",
+      "code": "N. 7",
+      "name": "LANGGAR",
+      "state": "KEDAH",
+      "parentCode": "P. 6",
+      "parentName": "KOTA SETAR",
+      "winner": "PAS",
+      "group": "PAS",
+      "winnerCandidate": "MOHAMAD BIN ABDULLAH",
+      "winnerParty": "PAS",
+      "majority": 325,
+      "turnout": 75.18,
+      "electorate": 20294,
+      "validVotes": 14869,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "SAID BIN YASIN",
+          "party": "UMNO",
+          "votes": 7272,
+          "coalition": "BN",
+          "sourcePartyLabel": "UMNO"
+        },
+        {
+          "name": "MOHAMAD BIN ABDULLAH",
+          "party": "PAS",
+          "votes": 7597,
+          "sourcePartyLabel": "PAS"
+        }
+      ],
+      "year": 1986,
+      "auditFlags": []
+    },
+    {
+      "id": "N. 8",
+      "code": "N. 8",
+      "name": "DERGA",
+      "state": "KEDAH",
+      "parentCode": "P. 6",
+      "parentName": "KOTA SETAR",
+      "winner": "BN - UMNO",
+      "group": "BN",
+      "winnerCandidate": "ABDUL RAHMAN BIN IBRAHIM",
+      "winnerParty": "UMNO",
+      "majority": 1998,
+      "turnout": 69.17,
+      "electorate": 19481,
+      "validVotes": 13088,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "ABDUL RAHMAN BIN IBRAHIM",
+          "party": "UMNO",
+          "votes": 5762,
+          "coalition": "BN",
+          "sourcePartyLabel": "UMNO"
+        },
+        {
+          "name": "MOHAMAD SHAUKI BIN HJ. IBRAHIM",
+          "party": "PAS",
+          "votes": 3562,
+          "sourcePartyLabel": "PAS"
+        },
+        {
+          "name": "NGOOI AH FART",
+          "party": "DAP",
+          "votes": 3764,
+          "sourcePartyLabel": "DAP"
+        }
+      ],
+      "year": 1986,
+      "auditFlags": []
+    },
+    {
+      "id": "N. 9",
+      "code": "N. 9",
+      "name": "ALOR MERAH",
+      "state": "KEDAH",
+      "parentCode": "P. 7",
+      "parentName": "ALOR SETAR",
+      "winner": "BN - UMNO",
+      "group": "BN",
+      "winnerCandidate": "AZIZAN BIN TAIB",
+      "winnerParty": "UMNO",
+      "majority": 4949,
+      "turnout": 66.42,
+      "electorate": 27497,
+      "validVotes": 17819,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "AZIZAN BIN TAIB",
+          "party": "UMNO",
+          "votes": 11384,
+          "coalition": "BN",
+          "sourcePartyLabel": "UMNO"
+        },
+        {
+          "name": "SUHAIMI BIN HJ. AHMAD",
+          "party": "PAS",
+          "votes": 6435,
+          "sourcePartyLabel": "PAS"
+        }
+      ],
+      "year": 1986,
+      "auditFlags": []
+    },
+    {
+      "id": "N. 10",
+      "code": "N. 10",
+      "name": "KOTA DARULAMAN",
+      "state": "KEDAH",
+      "parentCode": "P. 7",
+      "parentName": "ALOR SETAR",
+      "winner": "BN - MCA",
+      "group": "BN",
+      "winnerCandidate": "CHEA KIM HOE @ CHEAH CHONG CHIEW",
+      "winnerParty": "MCA",
+      "majority": 670,
+      "turnout": 64.2,
+      "electorate": 27306,
+      "validVotes": 17216,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "CHEA KIM HOE @ CHEAH CHONG CHIEW",
+          "party": "MCA",
+          "votes": 7689,
+          "coalition": "BN",
+          "sourcePartyLabel": "MCA"
+        },
+        {
+          "name": "HAJI CHE HASAN BIN ISHAK",
+          "party": "PAS",
+          "votes": 2374,
+          "sourcePartyLabel": "PAS"
+        },
+        {
+          "name": "GEORGE JOHN A/L K. M. GEORGE",
+          "party": "DAP",
+          "votes": 7019,
+          "sourcePartyLabel": "DAP"
+        },
+        {
+          "name": "MOHD NOORIK BIN ABD. RAHMAN",
+          "party": "SDP",
+          "votes": 134,
+          "sourcePartyLabel": "SDP"
+        }
+      ],
+      "year": 1986,
+      "auditFlags": []
+    },
+    {
+      "id": "N. 11",
+      "code": "N. 11",
+      "name": "ALOR JANGGUS",
+      "state": "KEDAH",
+      "parentCode": "P. 8",
+      "parentName": "KUALA KEDAH",
+      "winner": "BN - UMNO",
+      "group": "BN",
+      "winnerCandidate": "KARIA @ ZAKARIA BIN SAID @ MOHD. SAID",
+      "winnerParty": "UMNO",
+      "majority": 1941,
+      "turnout": 72.75,
+      "electorate": 21349,
+      "validVotes": 14991,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "KARIA @ ZAKARIA BIN SAID @ MOHD. SAID",
+          "party": "UMNO",
+          "votes": 8466,
+          "coalition": "BN",
+          "sourcePartyLabel": "UMNO"
+        },
+        {
+          "name": "HAJI ABDUL RAHMAN BIN LIN @ HALIM",
+          "party": "PAS",
+          "votes": 6525,
+          "sourcePartyLabel": "PAS"
+        }
+      ],
+      "year": 1986,
+      "auditFlags": []
+    },
+    {
+      "id": "N. 12",
+      "code": "N. 12",
+      "name": "PENGKALAN KUNDOR",
+      "state": "KEDAH",
+      "parentCode": "P. 8",
+      "parentName": "KUALA KEDAH",
+      "winner": "BN - UMNO",
+      "group": "BN",
+      "winnerCandidate": "SYED RAZAK BIN S. ZAIN",
+      "winnerParty": "UMNO",
+      "majority": 1894,
+      "turnout": 71.42,
+      "electorate": 21316,
+      "validVotes": 14764,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "SYED RAZAK BIN S. ZAIN",
+          "party": "UMNO",
+          "votes": 8329,
+          "coalition": "BN",
+          "sourcePartyLabel": "UMNO"
+        },
+        {
+          "name": "HALIM BIN ARSHAT",
+          "party": "PAS",
+          "votes": 6435,
+          "sourcePartyLabel": "PAS"
+        }
+      ],
+      "year": 1986,
+      "auditFlags": []
+    },
+    {
+      "id": "N. 13",
+      "code": "N. 13",
+      "name": "BUKIT RAYA",
+      "state": "KEDAH",
+      "parentCode": "P. 9",
+      "parentName": "PENDANG",
+      "winner": "PAS",
+      "group": "PAS",
+      "winnerCandidate": "ALI @ FADZIL B MD NOOR",
+      "winnerParty": "PAS",
+      "majority": 2215,
+      "turnout": 80,
+      "electorate": 23531,
+      "validVotes": 18439,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "AHMAD ZAKUAN BIN HAJI AHMAD",
+          "party": "UMNO",
+          "votes": 8112,
+          "coalition": "BN",
+          "sourcePartyLabel": "UMNO"
+        },
+        {
+          "name": "ALI @ FADZIL B MD NOOR",
+          "party": "PAS",
+          "votes": 10327,
+          "sourcePartyLabel": "PAS"
+        }
+      ],
+      "year": 1986,
+      "auditFlags": []
+    },
+    {
+      "id": "N. 14",
+      "code": "N. 14",
+      "name": "AYER PUTEH",
+      "state": "KEDAH",
+      "parentCode": "P. 9",
+      "parentName": "PENDANG",
+      "winner": "BN - UMNO",
+      "group": "BN",
+      "winnerCandidate": "FATIMAH BT. HAJI ISMAIL",
+      "winnerParty": "UMNO",
+      "majority": 3336,
+      "turnout": 75.3,
+      "electorate": 19399,
+      "validVotes": 14124,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "FATIMAH BT. HAJI ISMAIL",
+          "party": "UMNO",
+          "votes": 8730,
+          "coalition": "BN",
+          "sourcePartyLabel": "UMNO"
+        },
+        {
+          "name": "HAJI ABDULLAH BIN HAJI ABDUL RAHMAN @ HAJI ABDUL RAHIM BIN HAJI ABDUL RAHMAN",
+          "party": "PAS",
+          "votes": 5394,
+          "sourcePartyLabel": "PAS"
+        }
+      ],
+      "year": 1986,
+      "auditFlags": []
+    },
+    {
+      "id": "N. 15",
+      "code": "N. 15",
+      "name": "SALA",
+      "state": "KEDAH",
+      "parentCode": "P. 10",
+      "parentName": "JERAI",
+      "winner": "PAS",
+      "group": "PAS",
+      "winnerCandidate": "HAJI AZAHARI BIN RAZAK",
+      "winnerParty": "PAS",
+      "majority": 153,
+      "turnout": 73.17,
+      "electorate": 18233,
+      "validVotes": 12947,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "ABD. RAZAK BIN HASHIM",
+          "party": "UMNO",
+          "votes": 6397,
+          "coalition": "BN",
+          "sourcePartyLabel": "UMNO"
+        },
+        {
+          "name": "HAJI AZAHARI BIN RAZAK",
+          "party": "PAS",
+          "votes": 6550,
+          "sourcePartyLabel": "PAS"
+        }
+      ],
+      "year": 1986,
+      "auditFlags": []
+    },
+    {
+      "id": "N. 16",
+      "code": "N. 16",
+      "name": "YAN",
+      "state": "KEDAH",
+      "parentCode": "P. 10",
+      "parentName": "JERAI",
+      "winner": "BN - UMNO",
+      "group": "BN",
+      "winnerCandidate": "ABDULLAH BIN HJ. ISMAIL",
+      "winnerParty": "UMNO",
+      "majority": 3516,
+      "turnout": 69.97,
+      "electorate": 16508,
+      "validVotes": 11206,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "ABDULLAH BIN HJ. ISMAIL",
+          "party": "UMNO",
+          "votes": 7361,
+          "coalition": "BN",
+          "sourcePartyLabel": "UMNO"
+        },
+        {
+          "name": "FAKHRURAZI BIN SALEH",
+          "party": "PAS",
+          "votes": 3845,
+          "sourcePartyLabel": "PAS"
+        }
+      ],
+      "year": 1986,
+      "auditFlags": []
+    },
+    {
+      "id": "N. 17",
+      "code": "N. 17",
+      "name": "GURUN",
+      "state": "KEDAH",
+      "parentCode": "P. 11",
+      "parentName": "MERBOK",
+      "winner": "BN - MCA",
+      "group": "BN",
+      "winnerCandidate": "HONG TOK HIANG @ FANG CHOK SEONG",
+      "winnerParty": "MCA",
+      "majority": 6428,
+      "turnout": 71.62,
+      "electorate": 19066,
+      "validVotes": 13084,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "HONG TOK HIANG @ FANG CHOK SEONG",
+          "party": "MCA",
+          "votes": 8656,
+          "coalition": "BN",
+          "sourcePartyLabel": "MCA"
+        },
+        {
+          "name": "ABDULLAH YAMMAN BIN IDRIS",
+          "party": "PAS",
+          "votes": 2228,
+          "sourcePartyLabel": "PAS"
+        },
+        {
+          "name": "LEE CHUAN SAM @ LEE CHUAN SUN",
+          "party": "DAP",
+          "votes": 2200,
+          "sourcePartyLabel": "DAP"
+        }
+      ],
+      "year": 1986,
+      "auditFlags": []
+    },
+    {
+      "id": "N. 18",
+      "code": "N. 18",
+      "name": "TANJONG DAWAI",
+      "state": "KEDAH",
+      "parentCode": "P. 11",
+      "parentName": "MERBOK",
+      "winner": "BN - UMNO",
+      "group": "BN",
+      "winnerCandidate": "ROKIAH BT. HAJI HASHIM",
+      "winnerParty": "UMNO",
+      "majority": 5816,
+      "turnout": 70.69,
+      "electorate": 21570,
+      "validVotes": 14826,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "ROKIAH BT. HAJI HASHIM",
+          "party": "UMNO",
+          "votes": 10321,
+          "coalition": "BN",
+          "sourcePartyLabel": "UMNO"
+        },
+        {
+          "name": "MAT AKHIR BIN THALIB",
+          "party": "PAS",
+          "votes": 4505,
+          "sourcePartyLabel": "PAS"
+        }
+      ],
+      "year": 1986,
+      "auditFlags": []
+    },
+    {
+      "id": "N. 19",
+      "code": "N. 19",
+      "name": "JENERI",
+      "state": "KEDAH",
+      "parentCode": "P. 12",
+      "parentName": "SIK",
+      "winner": "BN - UMNO",
+      "group": "BN",
+      "winnerCandidate": "WAN AZMI BIN ARIFFIN",
+      "winnerParty": "UMNO",
+      "majority": 2168,
+      "turnout": 78.67,
+      "electorate": 23385,
+      "validVotes": 17778,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "WAN AZMI BIN ARIFFIN",
+          "party": "UMNO",
+          "votes": 9973,
+          "coalition": "BN",
+          "sourcePartyLabel": "UMNO"
+        },
+        {
+          "name": "HAMZAH BIN ABDUL LATIF",
+          "party": "PAS",
+          "votes": 7805,
+          "sourcePartyLabel": "PAS"
+        }
+      ],
+      "year": 1986,
+      "auditFlags": []
+    },
+    {
+      "id": "N. 20",
+      "code": "N. 20",
+      "name": "BUKIT SELAMBAU",
+      "state": "KEDAH",
+      "parentCode": "P. 12",
+      "parentName": "SIK",
+      "winner": "BN - UMNO",
+      "group": "BN",
+      "winnerCandidate": "BADRI BIN HJ. YUNUS",
+      "winnerParty": "UMNO",
+      "majority": 5194,
+      "turnout": 71.69,
+      "electorate": 17421,
+      "validVotes": 11956,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "BADRI BIN HJ. YUNUS",
+          "party": "UMNO",
+          "votes": 8575,
+          "coalition": "BN",
+          "sourcePartyLabel": "UMNO"
+        },
+        {
+          "name": "AHMAD B. AWANG",
+          "party": "PAS",
+          "votes": 3381,
+          "sourcePartyLabel": "PAS"
+        }
+      ],
+      "year": 1986,
+      "auditFlags": []
+    },
+    {
+      "id": "N. 21",
+      "code": "N. 21",
+      "name": "BAYU",
+      "state": "KEDAH",
+      "parentCode": "P. 13",
+      "parentName": "BALING",
+      "winner": "BN - UMNO",
+      "group": "BN",
+      "winnerCandidate": "HAJI SEROJI BIN HAJI HARON",
+      "winnerParty": "UMNO",
+      "majority": 4448,
+      "turnout": 76.27,
+      "electorate": 19380,
+      "validVotes": 14344,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "HAJI SEROJI BIN HAJI HARON",
+          "party": "UMNO",
+          "votes": 9396,
+          "coalition": "BN",
+          "sourcePartyLabel": "UMNO"
+        },
+        {
+          "name": "MOHAMAD BIN AWANG JUNUS",
+          "party": "PAS",
+          "votes": 4948,
+          "sourcePartyLabel": "PAS"
+        }
+      ],
+      "year": 1986,
+      "auditFlags": []
+    },
+    {
+      "id": "N. 22",
+      "code": "N. 22",
+      "name": "KUPANG",
+      "state": "KEDAH",
+      "parentCode": "P. 13",
+      "parentName": "BALING",
+      "winner": "BN - UMNO",
+      "group": "BN",
+      "winnerCandidate": "ZAINOL BIN MD. ISA",
+      "winnerParty": "UMNO",
+      "majority": 1991,
+      "turnout": 75.91,
+      "electorate": 20628,
+      "validVotes": 15107,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "ZAINOL BIN MD. ISA",
+          "party": "UMNO",
+          "votes": 8549,
+          "coalition": "BN",
+          "sourcePartyLabel": "UMNO"
+        },
+        {
+          "name": "WAHAB BIN MD HASAN @ AWANG BIN MD HASAN",
+          "party": "PAS",
+          "votes": 6558,
+          "sourcePartyLabel": "PAS"
+        }
+      ],
+      "year": 1986,
+      "auditFlags": []
+    },
+    {
+      "id": "N. 23",
+      "code": "N. 23",
+      "name": "PANTAI MERDEKA",
+      "state": "KEDAH",
+      "parentCode": "P. 14",
+      "parentName": "SUNGAI PETANI",
+      "winner": "BN - UMNO",
+      "group": "BN",
+      "winnerCandidate": "GHAZALI BIN HAJI BAKAR",
+      "winnerParty": "UMNO",
+      "majority": 5166,
+      "turnout": 73.42,
+      "electorate": 24808,
+      "validVotes": 17750,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "GHAZALI BIN HAJI BAKAR",
+          "party": "UMNO",
+          "votes": 11458,
+          "coalition": "BN",
+          "sourcePartyLabel": "UMNO"
+        },
+        {
+          "name": "SHUIB BIN TALIB",
+          "party": "PAS",
+          "votes": 6292,
+          "sourcePartyLabel": "PAS"
+        }
+      ],
+      "year": 1986,
+      "auditFlags": []
+    },
+    {
+      "id": "N. 24",
+      "code": "N. 24",
+      "name": "TIKAM BATU",
+      "state": "KEDAH",
+      "parentCode": "P. 14",
+      "parentName": "SUNGAI PETANI",
+      "winner": "BN - GERAKAN",
+      "group": "BN",
+      "winnerCandidate": "ONG AH YONG @ ONG CHOW SONG",
+      "winnerParty": "GERAKAN",
+      "majority": 4553,
+      "turnout": 70.27,
+      "electorate": 23670,
+      "validVotes": 16076,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "ONG AH YONG @ ONG CHOW SONG",
+          "party": "GERAKAN",
+          "votes": 8605,
+          "coalition": "BN",
+          "sourcePartyLabel": "GERAKAN"
+        },
+        {
+          "name": "HAJI AHMAD BIN ABDUL WAHAB",
+          "party": "PAS",
+          "votes": 3419,
+          "sourcePartyLabel": "PAS"
+        },
+        {
+          "name": "ONG AUN BOON",
+          "party": "DAP",
+          "votes": 4052,
+          "sourcePartyLabel": "DAP"
+        }
+      ],
+      "year": 1986,
+      "auditFlags": []
+    },
+    {
+      "id": "N. 25",
+      "code": "N. 25",
+      "name": "LUNAS",
+      "state": "KEDAH",
+      "parentCode": "P. 15",
+      "parentName": "PADANG SERAI",
+      "winner": "BN - MIC",
+      "group": "BN",
+      "winnerCandidate": "SUBRAMANIAM A/L SUNDRAM",
+      "winnerParty": "MIC",
+      "majority": 4710,
+      "turnout": 73.11,
+      "electorate": 21713,
+      "validVotes": 15330,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "SUBRAMANIAM A/L SUNDRAM",
+          "party": "MIC",
+          "votes": 10020,
+          "coalition": "BN",
+          "sourcePartyLabel": "MIC"
+        },
+        {
+          "name": "HAJI ISMAIL BIN MOHAMED",
+          "party": "PAS",
+          "votes": 5310,
+          "sourcePartyLabel": "PAS"
+        }
+      ],
+      "year": 1986,
+      "auditFlags": []
+    },
+    {
+      "id": "N. 26",
+      "code": "N. 26",
+      "name": "MERBAU PULAS",
+      "state": "KEDAH",
+      "parentCode": "P. 15",
+      "parentName": "PADANG SERAI",
+      "winner": "BN - UMNO",
+      "group": "BN",
+      "winnerCandidate": "MAHMUD BIN MD. ZAIN",
+      "winnerParty": "UMNO",
+      "majority": 5326,
+      "turnout": 71.99,
+      "electorate": 17415,
+      "validVotes": 11828,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "MAHMUD BIN MD. ZAIN",
+          "party": "UMNO",
+          "votes": 8577,
+          "coalition": "BN",
+          "sourcePartyLabel": "UMNO"
+        },
+        {
+          "name": "ABDUL WAHAB BIN AWANG JUNUS",
+          "party": "PAS",
+          "votes": 3251,
+          "sourcePartyLabel": "PAS"
+        }
+      ],
+      "year": 1986,
+      "auditFlags": []
+    },
+    {
+      "id": "N. 27",
+      "code": "N. 27",
+      "name": "KULIM",
+      "state": "KEDAH",
+      "parentCode": "P. 16",
+      "parentName": "KULIM-BANDAR BAHARU",
+      "winner": "BN - MCA",
+      "group": "BN",
+      "winnerCandidate": "YONG PAU CHAK",
+      "winnerParty": "MCA",
+      "majority": 9377,
+      "turnout": 67.9,
+      "electorate": 23680,
+      "validVotes": 15535,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "YONG PAU CHAK",
+          "party": "MCA",
+          "votes": 12456,
+          "coalition": "BN",
+          "sourcePartyLabel": "MCA"
+        },
+        {
+          "name": "ZAKARIA B. ABDULLAH",
+          "party": "PAS",
+          "votes": 3079,
+          "sourcePartyLabel": "PAS"
+        }
+      ],
+      "year": 1986,
+      "auditFlags": []
+    },
+    {
+      "id": "N. 28",
+      "code": "N. 28",
+      "name": "BANDAR BAHARU",
+      "state": "KEDAH",
+      "parentCode": "P. 16",
+      "parentName": "KULIM-BANDAR BAHARU",
+      "winner": "BN - UMNO",
+      "group": "BN",
+      "winnerCandidate": "ABDUL MAJID BIN ITAM",
+      "winnerParty": "UMNO",
+      "majority": 3987,
+      "turnout": 71.86,
+      "electorate": 18404,
+      "validVotes": 12709,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "ABDUL MAJID BIN ITAM",
+          "party": "UMNO",
+          "votes": 8348,
+          "coalition": "BN",
+          "sourcePartyLabel": "UMNO"
+        },
+        {
+          "name": "OTHMAN BIN ABDUL RAZAK",
+          "party": "PAS",
+          "votes": 4361,
+          "sourcePartyLabel": "PAS"
+        }
+      ],
+      "year": 1986,
+      "auditFlags": []
+    }
+  ]
+}

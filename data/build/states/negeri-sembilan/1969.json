@@ -1,0 +1,971 @@
+{
+  "schemaVersion": 1,
+  "level": "state",
+  "state": "Negeri Sembilan",
+  "year": 1969,
+  "source": "Tindak Malaysia — HISTORICAL-ELECTION-RESULTS",
+  "sourceFile": "source/1969.csv",
+  "sourceUrl": null,
+  "rows": [
+    {
+      "id": "S. 1",
+      "code": "S. 1",
+      "name": "SRI MENANTI",
+      "state": "NEGRI SEMBILAN",
+      "parentCode": "P. 79",
+      "parentName": "KUALA PILAH",
+      "winner": "ALLIANCE - UMNO",
+      "group": "ALLIANCE",
+      "winnerCandidate": "MANSOR BIN OTHMAN",
+      "winnerParty": "UMNO",
+      "majority": 1786,
+      "turnout": 76.7,
+      "electorate": 7145,
+      "validVotes": 5114,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "MANSOR BIN OTHMAN",
+          "party": "UMNO",
+          "votes": 3450,
+          "coalition": "ALLIANCE",
+          "sourcePartyLabel": "UMNO"
+        },
+        {
+          "name": "TUNKU ABDUL RAHIM BIN TUNKU MUDA CHIK",
+          "party": "PMIP",
+          "votes": 1664,
+          "sourcePartyLabel": "PMIP"
+        }
+      ],
+      "year": 1969,
+      "auditFlags": []
+    },
+    {
+      "id": "S. 2",
+      "code": "S. 2",
+      "name": "JOHOL",
+      "state": "NEGRI SEMBILAN",
+      "parentCode": "P. 79",
+      "parentName": "KUALA PILAH",
+      "winner": "ALLIANCE - UMNO",
+      "group": "ALLIANCE",
+      "winnerCandidate": "SAPIAH BINTI TALIB",
+      "winnerParty": "UMNO",
+      "majority": 1228,
+      "turnout": 77.44,
+      "electorate": 6165,
+      "validVotes": 4372,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "SAPIAH BINTI TALIB",
+          "party": "UMNO",
+          "votes": 2800,
+          "coalition": "ALLIANCE",
+          "sourcePartyLabel": "UMNO"
+        },
+        {
+          "name": "ISMAIL ABDUL TAHAT @ ISMAIL BIN TAHAR",
+          "party": "PMIP",
+          "votes": 1572,
+          "sourcePartyLabel": "PMIP"
+        }
+      ],
+      "year": 1969,
+      "auditFlags": []
+    },
+    {
+      "id": "S. 3",
+      "code": "S. 3",
+      "name": "ULU MUAR",
+      "state": "NEGRI SEMBILAN",
+      "parentCode": "P. 79",
+      "parentName": "KUALA PILAH",
+      "winner": "ALLIANCE - UMNO",
+      "group": "ALLIANCE",
+      "winnerCandidate": "ABD. KADIR BIN ABDULLAH",
+      "winnerParty": "UMNO",
+      "majority": 1826,
+      "turnout": 80.52,
+      "electorate": 6792,
+      "validVotes": 5022,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "ABD. KADIR BIN ABDULLAH",
+          "party": "UMNO",
+          "votes": 3232,
+          "coalition": "ALLIANCE",
+          "sourcePartyLabel": "UMNO"
+        },
+        {
+          "name": "ABDUL AZIZ BIN HAJI MOHD. YUNUS",
+          "party": "PMIP",
+          "votes": 1406,
+          "sourcePartyLabel": "PMIP"
+        },
+        {
+          "name": "MOHAMAD BIN ZAINALABIDIN",
+          "party": "Independent",
+          "votes": 384,
+          "sourcePartyLabel": "INDEPENDENT"
+        }
+      ],
+      "year": 1969,
+      "auditFlags": []
+    },
+    {
+      "id": "S. 4",
+      "code": "S. 4",
+      "name": "PILAH",
+      "state": "NEGRI SEMBILAN",
+      "parentCode": "P. 79",
+      "parentName": "KUALA PILAH",
+      "winner": "ALLIANCE - UMNO",
+      "group": "ALLIANCE",
+      "winnerCandidate": "M. IDRIS BIN MATSIL",
+      "winnerParty": "UMNO",
+      "majority": 6,
+      "turnout": 77.74,
+      "electorate": 7016,
+      "validVotes": 5096,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "M. IDRIS BIN MATSIL",
+          "party": "UMNO",
+          "votes": 1912,
+          "coalition": "ALLIANCE",
+          "sourcePartyLabel": "UMNO"
+        },
+        {
+          "name": "MUSTAPHA BIN MOHAMAD",
+          "party": "PMIP",
+          "votes": 460,
+          "sourcePartyLabel": "PMIP"
+        },
+        {
+          "name": "CHAI TAK HAM @ CHAI TAK HAN",
+          "party": "DAP",
+          "votes": 1906,
+          "sourcePartyLabel": "DAP"
+        },
+        {
+          "name": "MD. ZAINOL BIN YATIM",
+          "party": "Independent",
+          "votes": 818,
+          "sourcePartyLabel": "INDEPENDENT"
+        }
+      ],
+      "year": 1969,
+      "auditFlags": []
+    },
+    {
+      "id": "S. 5",
+      "code": "S. 5",
+      "name": "RANTAU",
+      "state": "NEGRI SEMBILAN",
+      "parentCode": "P. 80",
+      "parentName": "SEREMBAN TIMOR",
+      "winner": "ALLIANCE - MIC",
+      "group": "ALLIANCE",
+      "winnerCandidate": "S. V. VELOO (VELOO A/L SAMINATHAN)",
+      "winnerParty": "MIC",
+      "majority": 609,
+      "turnout": 76.29,
+      "electorate": 6622,
+      "validVotes": 4796,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "S. V. VELOO (VELOO A/L SAMINATHAN)",
+          "party": "MIC",
+          "votes": 2651,
+          "coalition": "ALLIANCE",
+          "sourcePartyLabel": "MIC"
+        },
+        {
+          "name": "MOHD. SHARIFF BIN HAJI HARUN",
+          "party": "DAP",
+          "votes": 2042,
+          "sourcePartyLabel": "DAP"
+        },
+        {
+          "name": "CHAN AH SUI",
+          "party": "UMCO",
+          "votes": 103,
+          "sourcePartyLabel": "UMCO"
+        }
+      ],
+      "year": 1969,
+      "auditFlags": []
+    },
+    {
+      "id": "S. 6",
+      "code": "S. 6",
+      "name": "SUNGEI UJONG",
+      "state": "NEGRI SEMBILAN",
+      "parentCode": "P. 80",
+      "parentName": "SEREMBAN TIMOR",
+      "winner": "DAP",
+      "group": "DAP",
+      "winnerCandidate": "LIEW AH KIM",
+      "winnerParty": "DAP",
+      "majority": 2830,
+      "turnout": 69.12,
+      "electorate": 15934,
+      "validVotes": 10471,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "LEE BOON PENG",
+          "party": "MCA",
+          "votes": 3116,
+          "coalition": "ALLIANCE",
+          "sourcePartyLabel": "MCA"
+        },
+        {
+          "name": "MOHD. TAHIR BIN ABU",
+          "party": "PMIP",
+          "votes": 1007,
+          "sourcePartyLabel": "PMIP"
+        },
+        {
+          "name": "LIEW AH KIM",
+          "party": "DAP",
+          "votes": 5946,
+          "sourcePartyLabel": "DAP"
+        },
+        {
+          "name": "CHIN SEE YIN",
+          "party": "UMCO",
+          "votes": 402,
+          "sourcePartyLabel": "UMCO"
+        }
+      ],
+      "year": 1969,
+      "auditFlags": []
+    },
+    {
+      "id": "S. 7",
+      "code": "S. 7",
+      "name": "RAHANG",
+      "state": "NEGRI SEMBILAN",
+      "parentCode": "P. 80",
+      "parentName": "SEREMBAN TIMOR",
+      "winner": "DAP",
+      "group": "DAP",
+      "winnerCandidate": "CHEN MAN HIN",
+      "winnerParty": "DAP",
+      "majority": 3145,
+      "turnout": 73.88,
+      "electorate": 9666,
+      "validVotes": 6889,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "LOW LOO TOH @ LAU OH TOH",
+          "party": "MCA",
+          "votes": 1705,
+          "coalition": "ALLIANCE",
+          "sourcePartyLabel": "MCA"
+        },
+        {
+          "name": "CHEN MAN HIN",
+          "party": "DAP",
+          "votes": 4850,
+          "sourcePartyLabel": "DAP"
+        },
+        {
+          "name": "TAN KEE JON",
+          "party": "UMCO",
+          "votes": 334,
+          "sourcePartyLabel": "UMCO"
+        }
+      ],
+      "year": 1969,
+      "auditFlags": []
+    },
+    {
+      "id": "S. 8",
+      "code": "S. 8",
+      "name": "TERENTANG",
+      "state": "NEGRI SEMBILAN",
+      "parentCode": "P. 81",
+      "parentName": "REMBAU - TAMPIN",
+      "winner": "ALLIANCE - UMNO",
+      "group": "ALLIANCE",
+      "winnerCandidate": "HAJI REDZA BIN HAJI MOHD. SAID",
+      "winnerParty": "UMNO",
+      "majority": 1608,
+      "turnout": 73.07,
+      "electorate": 5777,
+      "validVotes": 4052,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "HAJI REDZA BIN HAJI MOHD. SAID",
+          "party": "UMNO",
+          "votes": 2830,
+          "coalition": "ALLIANCE",
+          "sourcePartyLabel": "UMNO"
+        },
+        {
+          "name": "MOHD. YUSOF BIN HAJI IBRAHIM",
+          "party": "PMIP",
+          "votes": 1222,
+          "sourcePartyLabel": "PMIP"
+        }
+      ],
+      "year": 1969,
+      "auditFlags": []
+    },
+    {
+      "id": "S. 9",
+      "code": "S. 9",
+      "name": "KOTA",
+      "state": "NEGRI SEMBILAN",
+      "parentCode": "P. 81",
+      "parentName": "REMBAU - TAMPIN",
+      "winner": "ALLIANCE - UMNO",
+      "group": "ALLIANCE",
+      "winnerCandidate": "DAHALAN BIN AMAN",
+      "winnerParty": "UMNO",
+      "majority": 1625,
+      "turnout": 81.34,
+      "electorate": 6234,
+      "validVotes": 4957,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "DAHALAN BIN AMAN",
+          "party": "UMNO",
+          "votes": 3291,
+          "coalition": "ALLIANCE",
+          "sourcePartyLabel": "UMNO"
+        },
+        {
+          "name": "MAHAT BIN HAJI ISHAK",
+          "party": "PMIP",
+          "votes": 1666,
+          "sourcePartyLabel": "PMIP"
+        }
+      ],
+      "year": 1969,
+      "auditFlags": []
+    },
+    {
+      "id": "S. 10",
+      "code": "S. 10",
+      "name": "TAMPIN",
+      "state": "NEGRI SEMBILAN",
+      "parentCode": "P. 81",
+      "parentName": "REMBAU - TAMPIN",
+      "winner": "ALLIANCE - UMNO",
+      "group": "ALLIANCE",
+      "winnerCandidate": "MD. TAHA BIN ABD. TALIB",
+      "winnerParty": "UMNO",
+      "majority": null,
+      "turnout": null,
+      "electorate": 8022,
+      "validVotes": null,
+      "uncontested": true,
+      "candidates": [
+        {
+          "name": "MD. TAHA BIN ABD. TALIB",
+          "party": "UMNO",
+          "votes": null,
+          "coalition": "ALLIANCE",
+          "sourcePartyLabel": "UMNO"
+        }
+      ],
+      "year": 1969,
+      "auditFlags": []
+    },
+    {
+      "id": "S. 11",
+      "code": "S. 11",
+      "name": "GEMAS",
+      "state": "NEGRI SEMBILAN",
+      "parentCode": "P. 81",
+      "parentName": "REMBAU - TAMPIN",
+      "winner": "ALLIANCE - MCA",
+      "group": "ALLIANCE",
+      "winnerCandidate": "LIM HENG SENG",
+      "winnerParty": "MCA",
+      "majority": 2173,
+      "turnout": 74.04,
+      "electorate": 7112,
+      "validVotes": 5191,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "LIM HENG SENG",
+          "party": "MCA",
+          "votes": 3682,
+          "coalition": "ALLIANCE",
+          "sourcePartyLabel": "MCA"
+        },
+        {
+          "name": "TAN AH KAU",
+          "party": "DAP",
+          "votes": 1509,
+          "sourcePartyLabel": "DAP"
+        }
+      ],
+      "year": 1969,
+      "auditFlags": []
+    },
+    {
+      "id": "S. 12",
+      "code": "S. 12",
+      "name": "JIMAH",
+      "state": "NEGRI SEMBILAN",
+      "parentCode": "P. 82",
+      "parentName": "PORT DICKSON",
+      "winner": "DAP",
+      "group": "DAP",
+      "winnerCandidate": "OH KENG SENG",
+      "winnerParty": "DAP",
+      "majority": 897,
+      "turnout": 73.8,
+      "electorate": 5874,
+      "validVotes": 4137,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "CHEAH YEN KWEE",
+          "party": "MCA",
+          "votes": 1442,
+          "coalition": "ALLIANCE",
+          "sourcePartyLabel": "MCA"
+        },
+        {
+          "name": "BAWON BIN WONGSOAJO",
+          "party": "PMIP",
+          "votes": 304,
+          "sourcePartyLabel": "PMIP"
+        },
+        {
+          "name": "OH KENG SENG",
+          "party": "DAP",
+          "votes": 2339,
+          "sourcePartyLabel": "DAP"
+        },
+        {
+          "name": "CHAN MOON THONG",
+          "party": "UMCO",
+          "votes": 52,
+          "sourcePartyLabel": "UMCO"
+        }
+      ],
+      "year": 1969,
+      "auditFlags": []
+    },
+    {
+      "id": "S. 13",
+      "code": "S. 13",
+      "name": "LUKUT",
+      "state": "NEGRI SEMBILAN",
+      "parentCode": "P. 82",
+      "parentName": "PORT DICKSON",
+      "winner": "DAP",
+      "group": "DAP",
+      "winnerCandidate": "CHIN CHAN SUNG",
+      "winnerParty": "DAP",
+      "majority": 448,
+      "turnout": 69.94,
+      "electorate": 3556,
+      "validVotes": 2379,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "LEE TEE SIONG",
+          "party": "MCA",
+          "votes": 892,
+          "coalition": "ALLIANCE",
+          "sourcePartyLabel": "MCA"
+        },
+        {
+          "name": "CHIN CHAN SUNG",
+          "party": "DAP",
+          "votes": 1340,
+          "sourcePartyLabel": "DAP"
+        },
+        {
+          "name": "LEE KE KIONG",
+          "party": "UMCO",
+          "votes": 37,
+          "sourcePartyLabel": "UMCO"
+        },
+        {
+          "name": "RAJARATNAM A/L CHELLAPAH",
+          "party": "Independent",
+          "votes": 110,
+          "sourcePartyLabel": "INDEPENDENT"
+        }
+      ],
+      "year": 1969,
+      "auditFlags": []
+    },
+    {
+      "id": "S. 14",
+      "code": "S. 14",
+      "name": "SI - RUSA",
+      "state": "NEGRI SEMBILAN",
+      "parentCode": "P. 82",
+      "parentName": "PORT DICKSON",
+      "winner": "DAP",
+      "group": "DAP",
+      "winnerCandidate": "HAJI HASSAN BIN HAJI AHMAD",
+      "winnerParty": "DAP",
+      "majority": 230,
+      "turnout": 68.95,
+      "electorate": 7987,
+      "validVotes": 5298,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "SAMAD BIN SAID",
+          "party": "UMNO",
+          "votes": 2256,
+          "coalition": "ALLIANCE",
+          "sourcePartyLabel": "UMNO"
+        },
+        {
+          "name": "ISHAK BIN MAT BAKI",
+          "party": "PMIP",
+          "votes": 480,
+          "sourcePartyLabel": "PMIP"
+        },
+        {
+          "name": "HAJI HASSAN BIN HAJI AHMAD",
+          "party": "DAP",
+          "votes": 2486,
+          "sourcePartyLabel": "DAP"
+        },
+        {
+          "name": "WONG TAI OON",
+          "party": "UMCO",
+          "votes": 76,
+          "sourcePartyLabel": "UMCO"
+        }
+      ],
+      "year": 1969,
+      "auditFlags": []
+    },
+    {
+      "id": "S. 15",
+      "code": "S. 15",
+      "name": "PASIR PANJANG",
+      "state": "NEGRI SEMBILAN",
+      "parentCode": "P. 82",
+      "parentName": "PORT DICKSON",
+      "winner": "DAP",
+      "group": "DAP",
+      "winnerCandidate": "LEE GEOK SHEN",
+      "winnerParty": "DAP",
+      "majority": 135,
+      "turnout": 78.83,
+      "electorate": 5258,
+      "validVotes": 3963,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "HAJI SULEIMAN BIN JAALAM",
+          "party": "UMNO",
+          "votes": 1493,
+          "coalition": "ALLIANCE",
+          "sourcePartyLabel": "UMNO"
+        },
+        {
+          "name": "IBRAHIM BIN AHMAD",
+          "party": "PMIP",
+          "votes": 771,
+          "sourcePartyLabel": "PMIP"
+        },
+        {
+          "name": "LEE GEOK SHEN",
+          "party": "DAP",
+          "votes": 1628,
+          "sourcePartyLabel": "DAP"
+        },
+        {
+          "name": "TEH THEAN CHOH",
+          "party": "UMCO",
+          "votes": 71,
+          "sourcePartyLabel": "UMCO"
+        }
+      ],
+      "year": 1969,
+      "auditFlags": []
+    },
+    {
+      "id": "S. 16",
+      "code": "S. 16",
+      "name": "LINGGI",
+      "state": "NEGRI SEMBILAN",
+      "parentCode": "P. 82",
+      "parentName": "PORT DICKSON",
+      "winner": "DAP",
+      "group": "DAP",
+      "winnerCandidate": "SOORIAN ARJUNAN",
+      "winnerParty": "DAP",
+      "majority": 245,
+      "turnout": 83.03,
+      "electorate": 3948,
+      "validVotes": 3144,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "ABDUL RASHID BIN MOHAMAD",
+          "party": "UMNO",
+          "votes": 1427,
+          "coalition": "ALLIANCE",
+          "sourcePartyLabel": "UMNO"
+        },
+        {
+          "name": "SOORIAN ARJUNAN",
+          "party": "DAP",
+          "votes": 1672,
+          "sourcePartyLabel": "DAP"
+        },
+        {
+          "name": "LOW YEH HONG",
+          "party": "UMCO",
+          "votes": 45,
+          "sourcePartyLabel": "UMCO"
+        }
+      ],
+      "year": 1969,
+      "auditFlags": []
+    },
+    {
+      "id": "S. 17",
+      "code": "S. 17",
+      "name": "KUALA KLAWANG",
+      "state": "NEGRI SEMBILAN",
+      "parentCode": "P. 83",
+      "parentName": "JELEBU - JEMPOL",
+      "winner": "ALLIANCE - MCA",
+      "group": "ALLIANCE",
+      "winnerCandidate": "LIM KIM KEE",
+      "winnerParty": "MCA",
+      "majority": 640,
+      "turnout": 76.82,
+      "electorate": 7566,
+      "validVotes": 5455,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "LIM KIM KEE",
+          "party": "MCA",
+          "votes": 2666,
+          "coalition": "ALLIANCE",
+          "sourcePartyLabel": "MCA"
+        },
+        {
+          "name": "DAUD BIN HAJI AHMAD",
+          "party": "DAP",
+          "votes": 2026,
+          "sourcePartyLabel": "DAP"
+        },
+        {
+          "name": "SHI CHIN HUA",
+          "party": "UMCO",
+          "votes": 326,
+          "sourcePartyLabel": "UMCO"
+        },
+        {
+          "name": "NASIR BIN AKI",
+          "party": "Independent",
+          "votes": 437,
+          "sourcePartyLabel": "INDEPENDENT"
+        }
+      ],
+      "year": 1969,
+      "auditFlags": []
+    },
+    {
+      "id": "S. 18",
+      "code": "S. 18",
+      "name": "PERTANG",
+      "state": "NEGRI SEMBILAN",
+      "parentCode": "P. 83",
+      "parentName": "JELEBU - JEMPOL",
+      "winner": "ALLIANCE - UMNO",
+      "group": "ALLIANCE",
+      "winnerCandidate": "AMINUDDIN BIN ABD. MANAF",
+      "winnerParty": "UMNO",
+      "majority": 380,
+      "turnout": 82.65,
+      "electorate": 4520,
+      "validVotes": 3504,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "AMINUDDIN BIN ABD. MANAF",
+          "party": "UMNO",
+          "votes": 1321,
+          "coalition": "ALLIANCE",
+          "sourcePartyLabel": "UMNO"
+        },
+        {
+          "name": "POH LONG NG @ WU PAU LU",
+          "party": "DAP",
+          "votes": 539,
+          "sourcePartyLabel": "DAP"
+        },
+        {
+          "name": "SAAT BIN JIDIN",
+          "party": "Independent",
+          "votes": 941,
+          "sourcePartyLabel": "INDEPENDENT"
+        },
+        {
+          "name": "MD. BAKI BIN MAAKIN",
+          "party": "Independent",
+          "votes": 703,
+          "sourcePartyLabel": "INDEPENDENT"
+        }
+      ],
+      "year": 1969,
+      "auditFlags": []
+    },
+    {
+      "id": "S. 19",
+      "code": "S. 19",
+      "name": "BAHAU",
+      "state": "NEGRI SEMBILAN",
+      "parentCode": "P. 83",
+      "parentName": "JELEBU - JEMPOL",
+      "winner": "ALLIANCE - MCA",
+      "group": "ALLIANCE",
+      "winnerCandidate": "THONG HIANG KIM",
+      "winnerParty": "MCA",
+      "majority": null,
+      "turnout": null,
+      "electorate": 7086,
+      "validVotes": null,
+      "uncontested": true,
+      "candidates": [
+        {
+          "name": "THONG HIANG KIM",
+          "party": "MCA",
+          "votes": null,
+          "coalition": "ALLIANCE",
+          "sourcePartyLabel": "MCA"
+        }
+      ],
+      "year": 1969,
+      "auditFlags": []
+    },
+    {
+      "id": "S. 20",
+      "code": "S. 20",
+      "name": "ROMPIN",
+      "state": "NEGRI SEMBILAN",
+      "parentCode": "P. 83",
+      "parentName": "JELEBU - JEMPOL",
+      "winner": "ALLIANCE - MCA",
+      "group": "ALLIANCE",
+      "winnerCandidate": "YEE KOK CHING",
+      "winnerParty": "MCA",
+      "majority": 275,
+      "turnout": 68.04,
+      "electorate": 5453,
+      "validVotes": 3451,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "YEE KOK CHING",
+          "party": "MCA",
+          "votes": 1409,
+          "coalition": "ALLIANCE",
+          "sourcePartyLabel": "MCA"
+        },
+        {
+          "name": "FONG LEE CHIEN",
+          "party": "DAP",
+          "votes": 908,
+          "sourcePartyLabel": "DAP"
+        },
+        {
+          "name": "THAM KIN SUNG",
+          "party": "Independent",
+          "votes": 1134,
+          "sourcePartyLabel": "INDEPENDENT"
+        }
+      ],
+      "year": 1969,
+      "auditFlags": []
+    },
+    {
+      "id": "S. 21",
+      "code": "S. 21",
+      "name": "JEMPOL",
+      "state": "NEGRI SEMBILAN",
+      "parentCode": "P. 83",
+      "parentName": "JELEBU - JEMPOL",
+      "winner": "ALLIANCE - UMNO",
+      "group": "ALLIANCE",
+      "winnerCandidate": "HAJI MOHD. KHATIB BIN MOHD. NOOR",
+      "winnerParty": "UMNO",
+      "majority": 1492,
+      "turnout": 82.2,
+      "electorate": 5095,
+      "validVotes": 3758,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "HAJI MOHD. KHATIB BIN MOHD. NOOR",
+          "party": "UMNO",
+          "votes": 2625,
+          "coalition": "ALLIANCE",
+          "sourcePartyLabel": "UMNO"
+        },
+        {
+          "name": "HASSAN BIN ABDUL KARIM",
+          "party": "PMIP",
+          "votes": 1133,
+          "sourcePartyLabel": "PMIP"
+        }
+      ],
+      "year": 1969,
+      "auditFlags": []
+    },
+    {
+      "id": "S. 22",
+      "code": "S. 22",
+      "name": "LENGGENG",
+      "state": "NEGRI SEMBILAN",
+      "parentCode": "P. 84",
+      "parentName": "SEREMBAN BARAT",
+      "winner": "ALLIANCE - UMNO",
+      "group": "ALLIANCE",
+      "winnerCandidate": "ZAINALABIDIN BIN MOHD. LATI",
+      "winnerParty": "UMNO",
+      "majority": 41,
+      "turnout": 76.17,
+      "electorate": 8684,
+      "validVotes": 6153,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "ZAINALABIDIN BIN MOHD. LATI",
+          "party": "UMNO",
+          "votes": 2970,
+          "coalition": "ALLIANCE",
+          "sourcePartyLabel": "UMNO"
+        },
+        {
+          "name": "LIM CHENG HOE",
+          "party": "DAP",
+          "votes": 2929,
+          "sourcePartyLabel": "DAP"
+        },
+        {
+          "name": "TAI @ TOH ANTEK @ LIAT @ ANDREW",
+          "party": "UMCO",
+          "votes": 254,
+          "sourcePartyLabel": "UMCO"
+        }
+      ],
+      "year": 1969,
+      "auditFlags": []
+    },
+    {
+      "id": "S. 23",
+      "code": "S. 23",
+      "name": "LABU",
+      "state": "NEGRI SEMBILAN",
+      "parentCode": "P. 84",
+      "parentName": "SEREMBAN BARAT",
+      "winner": "ALLIANCE - UMNO",
+      "group": "ALLIANCE",
+      "winnerCandidate": "AHMAD BIN ABDUL MANAF",
+      "winnerParty": "UMNO",
+      "majority": 364,
+      "turnout": 75.65,
+      "electorate": 6993,
+      "validVotes": 4762,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "AHMAD BIN ABDUL MANAF",
+          "party": "UMNO",
+          "votes": 2093,
+          "coalition": "ALLIANCE",
+          "sourcePartyLabel": "UMNO"
+        },
+        {
+          "name": "HAJI SALLEH BIN KASSIM",
+          "party": "PRM",
+          "votes": 586,
+          "sourcePartyLabel": "PRM"
+        },
+        {
+          "name": "PONNUSAMY RAMAKRISHNAN",
+          "party": "DAP",
+          "votes": 1729,
+          "sourcePartyLabel": "DAP"
+        },
+        {
+          "name": "CHEAH AH LEK",
+          "party": "UMCO",
+          "votes": 128,
+          "sourcePartyLabel": "UMCO"
+        },
+        {
+          "name": "PARMESWARAN",
+          "party": "Independent",
+          "votes": 226,
+          "sourcePartyLabel": "INDEPENDENT"
+        }
+      ],
+      "year": 1969,
+      "auditFlags": []
+    },
+    {
+      "id": "S. 24",
+      "code": "S. 24",
+      "name": "BUKIT NANAS",
+      "state": "NEGRI SEMBILAN",
+      "parentCode": "P. 84",
+      "parentName": "SEREMBAN BARAT",
+      "winner": "DAP",
+      "group": "DAP",
+      "winnerCandidate": "SINNATHAMBY SEEVERATNAM",
+      "winnerParty": "DAP",
+      "majority": 4624,
+      "turnout": 71.55,
+      "electorate": 12223,
+      "validVotes": 8351,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "KAN KOK KWAN",
+          "party": "MCA",
+          "votes": 1712,
+          "coalition": "ALLIANCE",
+          "sourcePartyLabel": "MCA"
+        },
+        {
+          "name": "SINNATHAMBY SEEVERATNAM",
+          "party": "DAP",
+          "votes": 6336,
+          "sourcePartyLabel": "DAP"
+        },
+        {
+          "name": "CHAN KAI SANG",
+          "party": "UMCO",
+          "votes": 303,
+          "sourcePartyLabel": "UMCO"
+        }
+      ],
+      "year": 1969,
+      "auditFlags": []
+    }
+  ]
+}

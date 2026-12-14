@@ -1,0 +1,12 @@
+{
+  "name": "malaysia-elections",
+  "private": true,
+  "type": "module",
+  "description": "Static site for Malaysian federal and state election history. No runtime dependencies and no build step for the site itself.",
+  "scripts": {
+    "data": "python3 scripts/build_data.py && python3 scripts/build_index.py",
+    "boundaries": "python3 scripts/build_boundaries.py",
+    "test": "python3 -B -m unittest discover -s scripts -p \"test_*.py\" && node --test test/*.test.mjs",
+    "serve": "python3 -m http.server 8000"
+  }
+}

@@ -1,0 +1,733 @@
+{
+  "schemaVersion": 1,
+  "level": "state",
+  "state": "Melaka",
+  "year": 1959,
+  "source": "Tindak Malaysia — HISTORICAL-ELECTION-RESULTS",
+  "sourceFile": "source/1959.csv",
+  "sourceUrl": null,
+  "rows": [
+    {
+      "id": "NO. 1",
+      "code": "NO. 1",
+      "name": "KOTA SELATAN",
+      "state": "MALACCA",
+      "parentCode": "P.9",
+      "parentName": "BANDAR MALACCA",
+      "winner": "ALLIANCE - MCA",
+      "group": "ALLIANCE",
+      "winnerCandidate": "GOH JOON HOE",
+      "winnerParty": "MCA",
+      "majority": 255,
+      "turnout": 69.62,
+      "electorate": 6316,
+      "validVotes": 4354,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "GOH JOON HOE",
+          "party": "MCA",
+          "votes": 2001,
+          "coalition": "ALLIANCE",
+          "sourcePartyLabel": "MCA"
+        },
+        {
+          "name": "LIEW SIAT YEE (MISS)",
+          "party": "LPM",
+          "votes": 607,
+          "sourcePartyLabel": "LPM"
+        },
+        {
+          "name": "TAN KEE GAK",
+          "party": "M.P.",
+          "votes": 1746,
+          "sourcePartyLabel": "M.P."
+        }
+      ],
+      "year": 1959,
+      "auditFlags": []
+    },
+    {
+      "id": "NO. 2",
+      "code": "NO. 2",
+      "name": "KOTA TENGAH",
+      "state": "MALACCA",
+      "parentCode": "P.9",
+      "parentName": "BANDAR MALACCA",
+      "winner": "ALLIANCE - MCA",
+      "group": "ALLIANCE",
+      "winnerCandidate": "GOH CHEE YAN",
+      "winnerParty": "MCA",
+      "majority": 268,
+      "turnout": 76.52,
+      "electorate": 3688,
+      "validVotes": 2793,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "GOH CHEE YAN",
+          "party": "MCA",
+          "votes": 1268,
+          "coalition": "ALLIANCE",
+          "sourcePartyLabel": "MCA"
+        },
+        {
+          "name": "CHUNG CHENG WAN",
+          "party": "LPM",
+          "votes": 1000,
+          "sourcePartyLabel": "LPM"
+        },
+        {
+          "name": "HASHIM BIN HAJI ABDUL GHANI",
+          "party": "M.P.",
+          "votes": 525,
+          "sourcePartyLabel": "M.P."
+        }
+      ],
+      "year": 1959,
+      "auditFlags": []
+    },
+    {
+      "id": "NO. 3",
+      "code": "NO. 3",
+      "name": "KOTA BARAT",
+      "state": "MALACCA",
+      "parentCode": "P.9",
+      "parentName": "BANDAR MALACCA",
+      "winner": "ALLIANCE - MCA",
+      "group": "ALLIANCE",
+      "winnerCandidate": "GOH KAY SENG",
+      "winnerParty": "MCA",
+      "majority": 832,
+      "turnout": 73.24,
+      "electorate": 4238,
+      "validVotes": 3053,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "GOH KAY SENG",
+          "party": "MCA",
+          "votes": 1589,
+          "coalition": "ALLIANCE",
+          "sourcePartyLabel": "MCA"
+        },
+        {
+          "name": "TEOH THIAM HOCK",
+          "party": "LPM",
+          "votes": 529,
+          "sourcePartyLabel": "LPM"
+        },
+        {
+          "name": "SIEW MUN FOOK",
+          "party": "M.P.",
+          "votes": 757,
+          "sourcePartyLabel": "M.P."
+        },
+        {
+          "name": "TAMBY KADIR BIN ABU BAKAR",
+          "party": "Independent",
+          "votes": 178,
+          "sourcePartyLabel": "INDEPENDENT"
+        }
+      ],
+      "year": 1959,
+      "auditFlags": []
+    },
+    {
+      "id": "NO. 4",
+      "code": "NO. 4",
+      "name": "KOTA UTARA",
+      "state": "MALACCA",
+      "parentCode": "P.9",
+      "parentName": "BANDAR MALACCA",
+      "winner": "ALLIANCE - MCA",
+      "group": "ALLIANCE",
+      "winnerCandidate": "TAN CHENG SWEE",
+      "winnerParty": "MCA",
+      "majority": 1050,
+      "turnout": 69.46,
+      "electorate": 3775,
+      "validVotes": 2588,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "TAN CHENG SWEE",
+          "party": "MCA",
+          "votes": 1645,
+          "coalition": "ALLIANCE",
+          "sourcePartyLabel": "MCA"
+        },
+        {
+          "name": "KARIM BAKAR",
+          "party": "PRM",
+          "votes": 348,
+          "sourcePartyLabel": "PRM"
+        },
+        {
+          "name": "DOSSAN FRANK CHRISTA",
+          "party": "M.P.",
+          "votes": 595,
+          "sourcePartyLabel": "M.P."
+        }
+      ],
+      "year": 1959,
+      "auditFlags": []
+    },
+    {
+      "id": "NO. 5",
+      "code": "NO. 5",
+      "name": "KOTA TIMOR",
+      "state": "MALACCA",
+      "parentCode": "P.9",
+      "parentName": "BANDAR MALACCA",
+      "winner": "ALLIANCE - MCA",
+      "group": "ALLIANCE",
+      "winnerCandidate": "LIM YEOW KOON",
+      "winnerParty": "MCA",
+      "majority": 24,
+      "turnout": 73.44,
+      "electorate": 4323,
+      "validVotes": 3139,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "LIM YEOW KOON",
+          "party": "MCA",
+          "votes": 1394,
+          "coalition": "ALLIANCE",
+          "sourcePartyLabel": "MCA"
+        },
+        {
+          "name": "TOO YENG JONG",
+          "party": "LPM",
+          "votes": 315,
+          "sourcePartyLabel": "LPM"
+        },
+        {
+          "name": "DE CRUZ JOHN LEON",
+          "party": "M.P.",
+          "votes": 1370,
+          "sourcePartyLabel": "M.P."
+        },
+        {
+          "name": "AH JIOK",
+          "party": "Independent",
+          "votes": 60,
+          "sourcePartyLabel": "INDEPENDENT"
+        }
+      ],
+      "year": 1959,
+      "auditFlags": []
+    },
+    {
+      "id": "NO. 6",
+      "code": "NO. 6",
+      "name": "TANJONG KLING",
+      "state": "MALACCA",
+      "parentCode": "P.10",
+      "parentName": "MALACCA TENGAH",
+      "winner": "ALLIANCE - UMNO",
+      "group": "ALLIANCE",
+      "winnerCandidate": "ABDUL GHAFFAR BIN BABA",
+      "winnerParty": "UMNO",
+      "majority": 2742,
+      "turnout": 79.99,
+      "electorate": 4748,
+      "validVotes": 3752,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "ABDUL GHAFFAR BIN BABA",
+          "party": "UMNO",
+          "votes": 3247,
+          "coalition": "ALLIANCE",
+          "sourcePartyLabel": "UMNO"
+        },
+        {
+          "name": "MOHD. NOR BIN NOORDIN",
+          "party": "PMIP",
+          "votes": 505,
+          "sourcePartyLabel": "PMIP"
+        }
+      ],
+      "year": 1959,
+      "auditFlags": []
+    },
+    {
+      "id": "NO. 7",
+      "code": "NO. 7",
+      "name": "BUKIT RAMBAI",
+      "state": "MALACCA",
+      "parentCode": "P.10",
+      "parentName": "MALACCA TENGAH",
+      "winner": "ALLIANCE - UMNO",
+      "group": "ALLIANCE",
+      "winnerCandidate": "HASSAN BIN MANSOR",
+      "winnerParty": "UMNO",
+      "majority": 1654,
+      "turnout": 73.19,
+      "electorate": 4091,
+      "validVotes": 2936,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "HASSAN BIN MANSOR",
+          "party": "UMNO",
+          "votes": 2295,
+          "coalition": "ALLIANCE",
+          "sourcePartyLabel": "UMNO"
+        },
+        {
+          "name": "AZHARI BIN YUSOFF",
+          "party": "PMIP",
+          "votes": 641,
+          "sourcePartyLabel": "PMIP"
+        }
+      ],
+      "year": 1959,
+      "auditFlags": []
+    },
+    {
+      "id": "NO. 8",
+      "code": "NO. 8",
+      "name": "BATU BERENDAM",
+      "state": "MALACCA",
+      "parentCode": "P.10",
+      "parentName": "MALACCA TENGAH",
+      "winner": "ALLIANCE - UMNO",
+      "group": "ALLIANCE",
+      "winnerCandidate": "MOHD. BIN H. ABD. RAHMAN",
+      "winnerParty": "UMNO",
+      "majority": 815,
+      "turnout": 85.08,
+      "electorate": 4771,
+      "validVotes": 3999,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "MOHD. BIN H. ABD. RAHMAN",
+          "party": "UMNO",
+          "votes": 2407,
+          "coalition": "ALLIANCE",
+          "sourcePartyLabel": "UMNO"
+        },
+        {
+          "name": "HASNUL BIN ABDUL HADI",
+          "party": "PRM",
+          "votes": 1592,
+          "sourcePartyLabel": "PRM"
+        }
+      ],
+      "year": 1959,
+      "auditFlags": []
+    },
+    {
+      "id": "NO. 9",
+      "code": "NO. 9",
+      "name": "SEMABOK",
+      "state": "MALACCA",
+      "parentCode": "P.10",
+      "parentName": "MALACCA TENGAH",
+      "winner": "ALLIANCE - UMNO",
+      "group": "ALLIANCE",
+      "winnerCandidate": "BULAT BIN MOHAMED",
+      "winnerParty": "UMNO",
+      "majority": 1777,
+      "turnout": 76.78,
+      "electorate": 5009,
+      "validVotes": 3787,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "BULAT BIN MOHAMED",
+          "party": "UMNO",
+          "votes": 2782,
+          "coalition": "ALLIANCE",
+          "sourcePartyLabel": "UMNO"
+        },
+        {
+          "name": "OTHMAN BIN BUJANG",
+          "party": "PMIP",
+          "votes": 1005,
+          "sourcePartyLabel": "PMIP"
+        }
+      ],
+      "year": 1959,
+      "auditFlags": []
+    },
+    {
+      "id": "NO. 10",
+      "code": "NO. 10",
+      "name": "KANDANG",
+      "state": "MALACCA",
+      "parentCode": "P.10",
+      "parentName": "MALACCA TENGAH",
+      "winner": "ALLIANCE - UMNO",
+      "group": "ALLIANCE",
+      "winnerCandidate": "TAWY BIN HJ. ABD. HAMID",
+      "winnerParty": "UMNO",
+      "majority": 1709,
+      "turnout": 82.88,
+      "electorate": 4876,
+      "validVotes": 3985,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "TAWY BIN HJ. ABD. HAMID",
+          "party": "UMNO",
+          "votes": 2847,
+          "coalition": "ALLIANCE",
+          "sourcePartyLabel": "UMNO"
+        },
+        {
+          "name": "HAJI MD. NOR BIN HJ. HASAN",
+          "party": "PMIP",
+          "votes": 1138,
+          "sourcePartyLabel": "PMIP"
+        }
+      ],
+      "year": 1959,
+      "auditFlags": []
+    },
+    {
+      "id": "NO. 11",
+      "code": "NO. 11",
+      "name": "SUNGEI BHARU",
+      "state": "MALACCA",
+      "parentCode": "P.11",
+      "parentName": "MALACCA UTARA",
+      "winner": "ALLIANCE - UMNO",
+      "group": "ALLIANCE",
+      "winnerCandidate": "TAMBY CHIK BIN ABD. KARIM",
+      "winnerParty": "UMNO",
+      "majority": 1213,
+      "turnout": 83.02,
+      "electorate": 6002,
+      "validVotes": 4921,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "TAMBY CHIK BIN ABD. KARIM",
+          "party": "UMNO",
+          "votes": 3067,
+          "coalition": "ALLIANCE",
+          "sourcePartyLabel": "UMNO"
+        },
+        {
+          "name": "H. KARIM BIN H. DALIB",
+          "party": "PMIP",
+          "votes": 1854,
+          "sourcePartyLabel": "PMIP"
+        }
+      ],
+      "year": 1959,
+      "auditFlags": []
+    },
+    {
+      "id": "NO. 12",
+      "code": "NO. 12",
+      "name": "RAMUAN CHINA",
+      "state": "MALACCA",
+      "parentCode": "P.11",
+      "parentName": "MALACCA UTARA",
+      "winner": "ALLIANCE - UMNO",
+      "group": "ALLIANCE",
+      "winnerCandidate": "MOHD. SUDIN BIN ABD. RAHMAN",
+      "winnerParty": "UMNO",
+      "majority": 955,
+      "turnout": 85.06,
+      "electorate": 3982,
+      "validVotes": 3337,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "MOHD. SUDIN BIN ABD. RAHMAN",
+          "party": "UMNO",
+          "votes": 2146,
+          "coalition": "ALLIANCE",
+          "sourcePartyLabel": "UMNO"
+        },
+        {
+          "name": "ABD. KARIM BIN YUSOF",
+          "party": "PMIP",
+          "votes": 1191,
+          "sourcePartyLabel": "PMIP"
+        }
+      ],
+      "year": 1959,
+      "auditFlags": []
+    },
+    {
+      "id": "NO. 13",
+      "code": "NO. 13",
+      "name": "MASJID TANAH",
+      "state": "MALACCA",
+      "parentCode": "P.11",
+      "parentName": "MALACCA UTARA",
+      "winner": "ALLIANCE - UMNO",
+      "group": "ALLIANCE",
+      "winnerCandidate": "H. HASSAN BIN H. YA'AKUB",
+      "winnerParty": "UMNO",
+      "majority": 1611,
+      "turnout": 78.23,
+      "electorate": 4484,
+      "validVotes": 3409,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "H. HASSAN BIN H. YA'AKUB",
+          "party": "UMNO",
+          "votes": 2510,
+          "coalition": "ALLIANCE",
+          "sourcePartyLabel": "UMNO"
+        },
+        {
+          "name": "MOHD. YUSOF BIN ENJAH",
+          "party": "PMIP",
+          "votes": 899,
+          "sourcePartyLabel": "PMIP"
+        }
+      ],
+      "year": 1959,
+      "auditFlags": []
+    },
+    {
+      "id": "NO. 14",
+      "code": "NO. 14",
+      "name": "ALOR GAJAH",
+      "state": "MALACCA",
+      "parentCode": "P.11",
+      "parentName": "MALACCA UTARA",
+      "winner": "ALLIANCE - UMNO",
+      "group": "ALLIANCE",
+      "winnerCandidate": "HAJI TALIB KARIM",
+      "winnerParty": "UMNO",
+      "majority": 2547,
+      "turnout": 82.01,
+      "electorate": 4487,
+      "validVotes": 3603,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "HAJI TALIB KARIM",
+          "party": "UMNO",
+          "votes": 3075,
+          "coalition": "ALLIANCE",
+          "sourcePartyLabel": "UMNO"
+        },
+        {
+          "name": "NAAM BIN MUID",
+          "party": "PMIP",
+          "votes": 528,
+          "sourcePartyLabel": "PMIP"
+        }
+      ],
+      "year": 1959,
+      "auditFlags": []
+    },
+    {
+      "id": "NO. 15",
+      "code": "NO. 15",
+      "name": "PULAU SEBANG",
+      "state": "MALACCA",
+      "parentCode": "P.11",
+      "parentName": "MALACCA UTARA",
+      "winner": "ALLIANCE - MCA",
+      "group": "ALLIANCE",
+      "winnerCandidate": "YEOW KAY",
+      "winnerParty": "MCA",
+      "majority": 1231,
+      "turnout": 78.24,
+      "electorate": 3975,
+      "validVotes": 3067,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "YEOW KAY",
+          "party": "MCA",
+          "votes": 2149,
+          "coalition": "ALLIANCE",
+          "sourcePartyLabel": "MCA"
+        },
+        {
+          "name": "LAW HENG CHOI",
+          "party": "LPM",
+          "votes": 918,
+          "sourcePartyLabel": "LPM"
+        }
+      ],
+      "year": 1959,
+      "auditFlags": []
+    },
+    {
+      "id": "NO. 16",
+      "code": "NO. 16",
+      "name": "BATANG MALAKA",
+      "state": "MALACCA",
+      "parentCode": "P.12",
+      "parentName": "MALACCA SELATAN",
+      "winner": "ALLIANCE - UMNO",
+      "group": "ALLIANCE",
+      "winnerCandidate": "H. AB. MALEK BIN H. NONG",
+      "winnerParty": "UMNO",
+      "majority": 911,
+      "turnout": 79.81,
+      "electorate": 5840,
+      "validVotes": 4513,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "H. AB. MALEK BIN H. NONG",
+          "party": "UMNO",
+          "votes": 2712,
+          "coalition": "ALLIANCE",
+          "sourcePartyLabel": "UMNO"
+        },
+        {
+          "name": "MAMAT BIN BINTONG",
+          "party": "PRM",
+          "votes": 1801,
+          "sourcePartyLabel": "PRM"
+        }
+      ],
+      "year": 1959,
+      "auditFlags": []
+    },
+    {
+      "id": "NO. 17",
+      "code": "NO. 17",
+      "name": "RIM",
+      "state": "MALACCA",
+      "parentCode": "P.12",
+      "parentName": "MALACCA SELATAN",
+      "winner": "ALLIANCE - MCA",
+      "group": "ALLIANCE",
+      "winnerCandidate": "TAN NAI KWI",
+      "winnerParty": "MCA",
+      "majority": 2875,
+      "turnout": 84.52,
+      "electorate": 5104,
+      "validVotes": 4197,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "TAN NAI KWI",
+          "party": "MCA",
+          "votes": 3536,
+          "coalition": "ALLIANCE",
+          "sourcePartyLabel": "MCA"
+        },
+        {
+          "name": "H. MD. NOR BIN H. A. LATIF",
+          "party": "PMIP",
+          "votes": 661,
+          "sourcePartyLabel": "PMIP"
+        }
+      ],
+      "year": 1959,
+      "auditFlags": []
+    },
+    {
+      "id": "NO. 18",
+      "code": "NO. 18",
+      "name": "JASIN",
+      "state": "MALACCA",
+      "parentCode": "P.12",
+      "parentName": "MALACCA SELATAN",
+      "winner": "ALLIANCE - UMNO",
+      "group": "ALLIANCE",
+      "winnerCandidate": "NOORDIN BIN SA'AD",
+      "winnerParty": "UMNO",
+      "majority": 2138,
+      "turnout": 76.95,
+      "electorate": 5202,
+      "validVotes": 3896,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "NOORDIN BIN SA'AD",
+          "party": "UMNO",
+          "votes": 3017,
+          "coalition": "ALLIANCE",
+          "sourcePartyLabel": "UMNO"
+        },
+        {
+          "name": "ABDUL LATIF BIN IDRIS",
+          "party": "PMIP",
+          "votes": 879,
+          "sourcePartyLabel": "PMIP"
+        }
+      ],
+      "year": 1959,
+      "auditFlags": []
+    },
+    {
+      "id": "NO. 19",
+      "code": "NO. 19",
+      "name": "SERKAM",
+      "state": "MALACCA",
+      "parentCode": "P.12",
+      "parentName": "MALACCA SELATAN",
+      "winner": "ALLIANCE - UMNO",
+      "group": "ALLIANCE",
+      "winnerCandidate": "ABDUL BIN CHUNDANG",
+      "winnerParty": "UMNO",
+      "majority": 1194,
+      "turnout": 82.42,
+      "electorate": 4329,
+      "validVotes": 3520,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "ABDUL BIN CHUNDANG",
+          "party": "UMNO",
+          "votes": 2357,
+          "coalition": "ALLIANCE",
+          "sourcePartyLabel": "UMNO"
+        },
+        {
+          "name": "MOHD. TAHA BIN KALLU",
+          "party": "PMIP",
+          "votes": 1163,
+          "sourcePartyLabel": "PMIP"
+        }
+      ],
+      "year": 1959,
+      "auditFlags": []
+    },
+    {
+      "id": "NO. 20",
+      "code": "NO. 20",
+      "name": "SUNGEI RAMBAI",
+      "state": "MALACCA",
+      "parentCode": "P.12",
+      "parentName": "MALACCA SELATAN",
+      "winner": "ALLIANCE - UMNO",
+      "group": "ALLIANCE",
+      "winnerCandidate": "IBRAHIM BIN ABDUL HAMID",
+      "winnerParty": "UMNO",
+      "majority": 1241,
+      "turnout": 78.58,
+      "electorate": 4500,
+      "validVotes": 3451,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "IBRAHIM BIN ABDUL HAMID",
+          "party": "UMNO",
+          "votes": 2346,
+          "coalition": "ALLIANCE",
+          "sourcePartyLabel": "UMNO"
+        },
+        {
+          "name": "OTHMAN BIN HUSSIN",
+          "party": "PRM",
+          "votes": 1105,
+          "sourcePartyLabel": "PRM"
+        }
+      ],
+      "year": 1959,
+      "auditFlags": []
+    }
+  ]
+}

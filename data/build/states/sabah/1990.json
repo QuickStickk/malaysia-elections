@@ -1,0 +1,2585 @@
+{
+  "schemaVersion": 1,
+  "level": "state",
+  "state": "Sabah",
+  "year": 1990,
+  "source": "SRonaldooo/sabah-election-atlas (migrated source data)",
+  "sourceFile": "history/sabah.json",
+  "sourceUrl": null,
+  "rows": [
+    {
+      "code": "N. 1",
+      "name": "BANGGI",
+      "state": "Sabah",
+      "parentCode": "P. 134",
+      "parentName": "MARUDU",
+      "winner": "BN - USNO",
+      "group": "BN",
+      "winnerCandidate": "DATU AMIR KAHAR BIN TUN DATU HJ. MUSTAPHA",
+      "winnerParty": "USNO",
+      "majority": 1200,
+      "turnout": 66.58,
+      "electorate": 6104,
+      "validVotes": 3962,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "DATU AMIR KAHAR BIN TUN DATU HJ. MUSTAPHA",
+          "party": "USNO",
+          "coalition": "BN",
+          "votes": 2284
+        },
+        {
+          "name": "ABIDULA BIN AMSANA",
+          "party": "PBS",
+          "coalition": "BN",
+          "votes": 1084
+        },
+        {
+          "name": "HJ SALUDIN BIN HAJI ALI BESAR",
+          "party": "BERJAYA",
+          "coalition": "BERJAYA",
+          "votes": 251
+        },
+        {
+          "name": "EYON BIN ANGIS",
+          "party": "AKAR",
+          "coalition": "AKAR",
+          "votes": 175
+        },
+        {
+          "name": "MOTIMBUN BIN STUJONGKOK",
+          "party": "PRS",
+          "coalition": "PRS",
+          "votes": 168
+        }
+      ],
+      "year": 1990,
+      "originalId": "P.134_N.1",
+      "mappedCodes": [],
+      "auditFlags": []
+    },
+    {
+      "code": "N. 2",
+      "name": "KUDAT",
+      "state": "Sabah",
+      "parentCode": "P. 134",
+      "parentName": "MARUDU",
+      "winner": "BN - PBS",
+      "group": "BN",
+      "winnerCandidate": "WONG PHIN CHUNG",
+      "winnerParty": "PBS",
+      "majority": 624,
+      "turnout": 75.05,
+      "electorate": 12610,
+      "validVotes": 9348,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "WONG PHIN CHUNG",
+          "party": "PBS",
+          "coalition": "BN",
+          "votes": 4667
+        },
+        {
+          "name": "CHONG KAH KIAT",
+          "party": "LDP",
+          "coalition": "LDP",
+          "votes": 4043
+        },
+        {
+          "name": "YONG SZE KIUN",
+          "party": "BERJAYA",
+          "coalition": "BERJAYA",
+          "votes": 309
+        },
+        {
+          "name": "LEE TAIN SOONG",
+          "party": "PRS",
+          "coalition": "PRS",
+          "votes": 127
+        },
+        {
+          "name": "CHONG JAN FAH",
+          "party": "DAP",
+          "coalition": "DAP",
+          "votes": 94
+        },
+        {
+          "name": "GURAHMAN B. HJ. LOLONG",
+          "party": "Independent",
+          "coalition": "INDEPENDENT - FISH",
+          "votes": 60
+        },
+        {
+          "name": "WILLIE CHONG KUI SHEN",
+          "party": "AKAR",
+          "coalition": "AKAR",
+          "votes": 48
+        }
+      ],
+      "year": 1990,
+      "originalId": "P.134_N.2",
+      "mappedCodes": [],
+      "auditFlags": []
+    },
+    {
+      "code": "N. 3",
+      "name": "BENGKOKA",
+      "state": "Sabah",
+      "parentCode": "P. 134",
+      "parentName": "MARUDU",
+      "winner": "BN - PBS",
+      "group": "BN",
+      "winnerCandidate": "PAUL TOM IMBAYAN",
+      "winnerParty": "PBS",
+      "majority": 357,
+      "turnout": 71.21,
+      "electorate": 7328,
+      "validVotes": 5153,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "PAUL TOM IMBAYAN",
+          "party": "PBS",
+          "coalition": "BN",
+          "votes": 2492
+        },
+        {
+          "name": "MASRANI BIN PARMAN",
+          "party": "USNO",
+          "coalition": "BN",
+          "votes": 2135
+        },
+        {
+          "name": "TUAN HAJI JASNI PIUT",
+          "party": "PRS",
+          "coalition": "PRS",
+          "votes": 261
+        },
+        {
+          "name": "ALIN BIN DOLONG",
+          "party": "BERJAYA",
+          "coalition": "BERJAYA",
+          "votes": 161
+        },
+        {
+          "name": "MOLUPIN BIN MOJULUO",
+          "party": "AKAR",
+          "coalition": "AKAR",
+          "votes": 71
+        },
+        {
+          "name": "PADDIN BIN HJ. PAITU",
+          "party": "Independent",
+          "coalition": "INDEPENDENT - UMBRELLA",
+          "votes": 33
+        }
+      ],
+      "year": 1990,
+      "originalId": "P.134_N.3",
+      "mappedCodes": [],
+      "auditFlags": []
+    },
+    {
+      "code": "N. 4",
+      "name": "MATUNGGONG",
+      "state": "Sabah",
+      "parentCode": "P. 135",
+      "parentName": "BANDAU",
+      "winner": "BN - PBS",
+      "group": "BN",
+      "winnerCandidate": "MATHIUS MAJIHI",
+      "winnerParty": "PBS",
+      "majority": 2396,
+      "turnout": 75.96,
+      "electorate": 7421,
+      "validVotes": 5504,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "MATHIUS MAJIHI",
+          "party": "PBS",
+          "coalition": "BN",
+          "votes": 3411
+        },
+        {
+          "name": "ROSLEY ASANTIE",
+          "party": "AKAR",
+          "coalition": "AKAR",
+          "votes": 1015
+        },
+        {
+          "name": "JOHNNY KOLOLONG SOKUROH",
+          "party": "PRS",
+          "coalition": "PRS",
+          "votes": 753
+        },
+        {
+          "name": "ABAH BIN MENGIMPAL @ GEORGE ABAH",
+          "party": "BERJAYA",
+          "coalition": "BERJAYA",
+          "votes": 325
+        }
+      ],
+      "year": 1990,
+      "originalId": "P.135_N.4",
+      "mappedCodes": [],
+      "auditFlags": []
+    },
+    {
+      "code": "N. 5",
+      "name": "TANDEK",
+      "state": "Sabah",
+      "parentCode": "P. 135",
+      "parentName": "BANDAU",
+      "winner": "BN - PBS",
+      "group": "BN",
+      "winnerCandidate": "SAIBUL BIN SUPU",
+      "winnerParty": "PBS",
+      "majority": 1136,
+      "turnout": 74.57,
+      "electorate": 6676,
+      "validVotes": 4759,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "SAIBUL BIN SUPU",
+          "party": "PBS",
+          "coalition": "BN",
+          "votes": 2449
+        },
+        {
+          "name": "SAIDI BIN SUARI",
+          "party": "USNO",
+          "coalition": "BN",
+          "votes": 1313
+        },
+        {
+          "name": "HEROWAN V MALINGKA",
+          "party": "PRS",
+          "coalition": "PRS",
+          "votes": 372
+        },
+        {
+          "name": "SAIBON BIN PAPALAN",
+          "party": "AKAR",
+          "coalition": "AKAR",
+          "votes": 354
+        },
+        {
+          "name": "DASON GABAN",
+          "party": "BERJAYA",
+          "coalition": "BERJAYA",
+          "votes": 271
+        }
+      ],
+      "year": 1990,
+      "originalId": "P.135_N.5",
+      "mappedCodes": [],
+      "auditFlags": []
+    },
+    {
+      "code": "N. 6",
+      "name": "LANGKON",
+      "state": "Sabah",
+      "parentCode": "P. 135",
+      "parentName": "BANDAU",
+      "winner": "BN - PBS",
+      "group": "BN",
+      "winnerCandidate": "BUGIE GALADAM",
+      "winnerParty": "PBS",
+      "majority": 1756,
+      "turnout": 72.53,
+      "electorate": 6943,
+      "validVotes": 4952,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "BUGIE GALADAM",
+          "party": "PBS",
+          "coalition": "BN",
+          "votes": 2804
+        },
+        {
+          "name": "SAMPALADON BIN SODIKI",
+          "party": "AKAR",
+          "coalition": "AKAR",
+          "votes": 1048
+        },
+        {
+          "name": "MICHAEL MADINAL",
+          "party": "PRS",
+          "coalition": "PRS",
+          "votes": 537
+        },
+        {
+          "name": "NEWMAN GABAN",
+          "party": "Independent",
+          "coalition": "INDEPENDENT - UMBRELLA",
+          "votes": 311
+        },
+        {
+          "name": "KAMEDIS BIN MALINTAN",
+          "party": "BERJAYA",
+          "coalition": "BERJAYA",
+          "votes": 252
+        }
+      ],
+      "year": 1990,
+      "originalId": "P.135_N.6",
+      "mappedCodes": [],
+      "auditFlags": []
+    },
+    {
+      "code": "N. 7",
+      "name": "TEMPASUK",
+      "state": "Sabah",
+      "parentCode": "P. 136",
+      "parentName": "KOTA BELUD",
+      "winner": "BN - PBS",
+      "group": "BN",
+      "winnerCandidate": "ROBERT RIPIN MINGGIR",
+      "winnerParty": "PBS",
+      "majority": 343,
+      "turnout": 83.97,
+      "electorate": 9655,
+      "validVotes": 7835,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "ROBERT RIPIN MINGGIR",
+          "party": "PBS",
+          "coalition": "BN",
+          "votes": 2915
+        },
+        {
+          "name": "HJ. MUSBAH B. HJ. JAMLI",
+          "party": "USNO",
+          "coalition": "BN",
+          "votes": 2572
+        },
+        {
+          "name": "PENDIKAR AMIN",
+          "party": "AKAR",
+          "coalition": "AKAR",
+          "votes": 1139
+        },
+        {
+          "name": "HJ. MOHAMMAD NOOR MANSOOR",
+          "party": "BERJAYA",
+          "coalition": "BERJAYA",
+          "votes": 1089
+        },
+        {
+          "name": "JUMIT B. PANAU",
+          "party": "PRS",
+          "coalition": "PRS",
+          "votes": 105
+        },
+        {
+          "name": "MUKAMMAD B. ABDULLAH",
+          "party": "Independent",
+          "coalition": "INDEPENDENT - KEY",
+          "votes": 15
+        }
+      ],
+      "year": 1990,
+      "originalId": "P.136_N.7",
+      "mappedCodes": [],
+      "auditFlags": []
+    },
+    {
+      "code": "N. 8",
+      "name": "USUKAN",
+      "state": "Sabah",
+      "parentCode": "P. 136",
+      "parentName": "KOTA BELUD",
+      "winner": "BN - USNO",
+      "group": "BN",
+      "winnerCandidate": "TUN DATU HAJI MUSTAPHA DATU HARUN",
+      "winnerParty": "USNO",
+      "majority": 2657,
+      "turnout": 78.77,
+      "electorate": 10710,
+      "validVotes": 8332,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "TUN DATU HAJI MUSTAPHA DATU HARUN",
+          "party": "USNO",
+          "coalition": "BN",
+          "votes": 4805
+        },
+        {
+          "name": "PINJAMAN BIN HASSIN",
+          "party": "PBS",
+          "coalition": "BN",
+          "votes": 2148
+        },
+        {
+          "name": "RASKAN BIN ASING",
+          "party": "BERJAYA",
+          "coalition": "BERJAYA",
+          "votes": 583
+        },
+        {
+          "name": "EDHAM BIN SAKMAD",
+          "party": "AKAR",
+          "coalition": "AKAR",
+          "votes": 407
+        },
+        {
+          "name": "MELIN BIN LAUT",
+          "party": "PRS",
+          "coalition": "PRS",
+          "votes": 208
+        },
+        {
+          "name": "CHING ING HING",
+          "party": "Independent",
+          "coalition": "INDEPENDENT - KEY",
+          "votes": 106
+        },
+        {
+          "name": "JAMRAH BIN KANTOH",
+          "party": "Independent",
+          "coalition": "INDEPENDENT - TRACTOR",
+          "votes": 75
+        }
+      ],
+      "year": 1990,
+      "originalId": "P.136_N.8",
+      "mappedCodes": [],
+      "auditFlags": []
+    },
+    {
+      "code": "N. 9",
+      "name": "KADAMAIAN",
+      "state": "Sabah",
+      "parentCode": "P. 136",
+      "parentName": "KOTA BELUD",
+      "winner": "BN - PBS",
+      "group": "BN",
+      "winnerCandidate": "BAGGAI BIN BASIRUN",
+      "winnerParty": "PBS",
+      "majority": 3289,
+      "turnout": 86,
+      "electorate": 7977,
+      "validVotes": 6748,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "BAGGAI BIN BASIRUN",
+          "party": "PBS",
+          "coalition": "BN",
+          "votes": 4419
+        },
+        {
+          "name": "AWADNIR BIN MATANGGAL",
+          "party": "USNO",
+          "coalition": "BN",
+          "votes": 1130
+        },
+        {
+          "name": "YAPIN GIMPOTON",
+          "party": "PRS",
+          "coalition": "PRS",
+          "votes": 935
+        },
+        {
+          "name": "MEISIN SENDELUN @ ROBERT",
+          "party": "AKAR",
+          "coalition": "AKAR",
+          "votes": 204
+        },
+        {
+          "name": "MANIK BTE TANGGAU",
+          "party": "BERJAYA",
+          "coalition": "BERJAYA",
+          "votes": 60
+        }
+      ],
+      "year": 1990,
+      "originalId": "P.136_N.9",
+      "mappedCodes": [],
+      "auditFlags": []
+    },
+    {
+      "code": "N. 10",
+      "name": "TAMPARULI",
+      "state": "Sabah",
+      "parentCode": "P. 137",
+      "parentName": "TUARAN",
+      "winner": "BN - PBS",
+      "group": "BN",
+      "winnerCandidate": "WILFRED MOJILIP BUMBURING",
+      "winnerParty": "PBS",
+      "majority": 4223,
+      "turnout": 82.04,
+      "electorate": 8114,
+      "validVotes": 6581,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "WILFRED MOJILIP BUMBURING",
+          "party": "PBS",
+          "coalition": "BN",
+          "votes": 4971
+        },
+        {
+          "name": "DATUK DR. JAMES ONGKILI",
+          "party": "PRS",
+          "coalition": "PRS",
+          "votes": 748
+        },
+        {
+          "name": "NORI BINTI LUMPISAU",
+          "party": "USNO",
+          "coalition": "BN",
+          "votes": 638
+        },
+        {
+          "name": "RAJI BIN MANDAILI",
+          "party": "AKAR",
+          "coalition": "AKAR",
+          "votes": 144
+        },
+        {
+          "name": "JOHNNY TANGGAR",
+          "party": "BERJAYA",
+          "coalition": "BERJAYA",
+          "votes": 80
+        }
+      ],
+      "year": 1990,
+      "originalId": "P.137_N.10",
+      "mappedCodes": [],
+      "auditFlags": []
+    },
+    {
+      "code": "N. 11",
+      "name": "SULAMAN",
+      "state": "Sabah",
+      "parentCode": "P. 137",
+      "parentName": "TUARAN",
+      "winner": "BN - USNO",
+      "group": "BN",
+      "winnerCandidate": "HAJIJI BIN HAJI NOOR",
+      "winnerParty": "USNO",
+      "majority": 281,
+      "turnout": 80.17,
+      "electorate": 10250,
+      "validVotes": 8141,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "HAJIJI BIN HAJI NOOR",
+          "party": "USNO",
+          "coalition": "BN",
+          "votes": 3575
+        },
+        {
+          "name": "JAHID BIN JAHIM",
+          "party": "PBS",
+          "coalition": "BN",
+          "votes": 3294
+        },
+        {
+          "name": "KALAKAU BIN UNTOL",
+          "party": "AKAR",
+          "coalition": "AKAR",
+          "votes": 565
+        },
+        {
+          "name": "ALIASGAR BIN HAJI BASRI",
+          "party": "BERJAYA",
+          "coalition": "BERJAYA",
+          "votes": 538
+        },
+        {
+          "name": "SHAFIE BIN ANTERAK",
+          "party": "PRS",
+          "coalition": "PRS",
+          "votes": 120
+        },
+        {
+          "name": "YUSOF BIN AWANG LUDIN",
+          "party": "Independent",
+          "coalition": "INDEPENDENT - OIL PALM",
+          "votes": 38
+        },
+        {
+          "name": "HJ. LAUGAN TARKI BIN HJ. NOOR",
+          "party": "Independent",
+          "coalition": "INDEPENDENT - KEY",
+          "votes": 11
+        }
+      ],
+      "year": 1990,
+      "originalId": "P.137_N.11",
+      "mappedCodes": [],
+      "auditFlags": []
+    },
+    {
+      "code": "N. 12",
+      "name": "KIULU",
+      "state": "Sabah",
+      "parentCode": "P. 137",
+      "parentName": "TUARAN",
+      "winner": "BN - PBS",
+      "group": "BN",
+      "winnerCandidate": "GISIN LOMBUT",
+      "winnerParty": "PBS",
+      "majority": 2816,
+      "turnout": 78.09,
+      "electorate": 7144,
+      "validVotes": 5499,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "GISIN LOMBUT",
+          "party": "PBS",
+          "coalition": "BN",
+          "votes": 3709
+        },
+        {
+          "name": "GAIBIN BIN RANSOI",
+          "party": "USNO",
+          "coalition": "BN",
+          "votes": 893
+        },
+        {
+          "name": "PATRICK GODOMON",
+          "party": "BERJAYA",
+          "coalition": "BERJAYA",
+          "votes": 552
+        },
+        {
+          "name": "LAKUMAN BI GISUG",
+          "party": "PRS",
+          "coalition": "PRS",
+          "votes": 255
+        },
+        {
+          "name": "MICKEY B. SALLEH",
+          "party": "AKAR",
+          "coalition": "AKAR",
+          "votes": 90
+        }
+      ],
+      "year": 1990,
+      "originalId": "P.137_N.12",
+      "mappedCodes": [],
+      "auditFlags": []
+    },
+    {
+      "code": "N. 13",
+      "name": "KUNDASANG",
+      "state": "Sabah",
+      "parentCode": "P. 138",
+      "parentName": "KINABALU",
+      "winner": "BN - PBS",
+      "group": "BN",
+      "winnerCandidate": "EWON EBIN",
+      "winnerParty": "PBS",
+      "majority": 1955,
+      "turnout": 79.09,
+      "electorate": 10016,
+      "validVotes": 7737,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "EWON EBIN",
+          "party": "PBS",
+          "coalition": "BN",
+          "votes": 4009
+        },
+        {
+          "name": "MASIDI MANJUN",
+          "party": "USNO",
+          "coalition": "BN",
+          "votes": 2054
+        },
+        {
+          "name": "MYNOOR GINGGOR",
+          "party": "PRS",
+          "coalition": "PRS",
+          "votes": 1269
+        },
+        {
+          "name": "SAMAT DIMOK",
+          "party": "AKAR",
+          "coalition": "AKAR",
+          "votes": 212
+        },
+        {
+          "name": "JAPIRIL BIN SUHAIMIN",
+          "party": "BERJAYA",
+          "coalition": "BERJAYA",
+          "votes": 193
+        }
+      ],
+      "year": 1990,
+      "originalId": "P.138_N.13",
+      "mappedCodes": [],
+      "auditFlags": []
+    },
+    {
+      "code": "N. 14",
+      "name": "RANAU",
+      "state": "Sabah",
+      "parentCode": "P. 138",
+      "parentName": "KINABALU",
+      "winner": "BN - PBS",
+      "group": "BN",
+      "winnerCandidate": "SIRINGAN GUBAT @ ALIANCE",
+      "winnerParty": "PBS",
+      "majority": 1232,
+      "turnout": 80.88,
+      "electorate": 8356,
+      "validVotes": 6679,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "SIRINGAN GUBAT @ ALIANCE",
+          "party": "PBS",
+          "coalition": "BN",
+          "votes": 3790
+        },
+        {
+          "name": "DATUK MARK KODING",
+          "party": "AKAR",
+          "coalition": "AKAR",
+          "votes": 2558
+        },
+        {
+          "name": "MINSUAN BIN PATOH @ WASNIN",
+          "party": "BERJAYA",
+          "coalition": "BERJAYA",
+          "votes": 177
+        },
+        {
+          "name": "BENEDICT YASIN",
+          "party": "PRS",
+          "coalition": "PRS",
+          "votes": 154
+        }
+      ],
+      "year": 1990,
+      "originalId": "P.138_N.14",
+      "mappedCodes": [],
+      "auditFlags": []
+    },
+    {
+      "code": "N. 15",
+      "name": "SUGUT",
+      "state": "Sabah",
+      "parentCode": "P. 139",
+      "parentName": "JAMBONGAN",
+      "winner": "BN - PBS",
+      "group": "BN",
+      "winnerCandidate": "JUBLEE BIN ZEN",
+      "winnerParty": "PBS",
+      "majority": 459,
+      "turnout": 69.7,
+      "electorate": 4878,
+      "validVotes": 3289,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "JUBLEE BIN ZEN",
+          "party": "PBS",
+          "coalition": "BN",
+          "votes": 1666
+        },
+        {
+          "name": "MUSA BIN AMAN",
+          "party": "USNO",
+          "coalition": "BN",
+          "votes": 1207
+        },
+        {
+          "name": "RONALD KIANDEE",
+          "party": "AKAR",
+          "coalition": "AKAR",
+          "votes": 231
+        },
+        {
+          "name": "ABDUL RAHMAN BIN ATANG",
+          "party": "BERJAYA",
+          "coalition": "BERJAYA",
+          "votes": 114
+        },
+        {
+          "name": "JULIUS NIYO",
+          "party": "PRS",
+          "coalition": "PRS",
+          "votes": 71
+        }
+      ],
+      "year": 1990,
+      "originalId": "P.139_N.15",
+      "mappedCodes": [],
+      "auditFlags": []
+    },
+    {
+      "code": "N. 16",
+      "name": "LABUK",
+      "state": "Sabah",
+      "parentCode": "P. 139",
+      "parentName": "JAMBONGAN",
+      "winner": "BN - PBS",
+      "group": "BN",
+      "winnerCandidate": "TANG YONG GEE",
+      "winnerParty": "PBS",
+      "majority": 1665,
+      "turnout": 75.86,
+      "electorate": 7987,
+      "validVotes": 5965,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "TANG YONG GEE",
+          "party": "PBS",
+          "coalition": "BN",
+          "votes": 3167
+        },
+        {
+          "name": "HAMZA BIN A. ABDULLAH",
+          "party": "USNO",
+          "coalition": "BN",
+          "votes": 1502
+        },
+        {
+          "name": "PAUL BAKLIN GURANDI",
+          "party": "PRS",
+          "coalition": "PRS",
+          "votes": 811
+        },
+        {
+          "name": "HAJI SALLEH O.T. OTIK",
+          "party": "BERJAYA",
+          "coalition": "BERJAYA",
+          "votes": 345
+        },
+        {
+          "name": "THAMRIN HAJI MOHD. ZAINI",
+          "party": "AKAR",
+          "coalition": "AKAR",
+          "votes": 140
+        }
+      ],
+      "year": 1990,
+      "originalId": "P.139_N.16",
+      "mappedCodes": [],
+      "auditFlags": []
+    },
+    {
+      "code": "N. 17",
+      "name": "SUNGAI SIBUGA",
+      "state": "Sabah",
+      "parentCode": "P. 139",
+      "parentName": "JAMBONGAN",
+      "winner": "BN - PBS",
+      "group": "BN",
+      "winnerCandidate": "THIEN FUI YUN",
+      "winnerParty": "PBS",
+      "majority": 85,
+      "turnout": 65.9,
+      "electorate": 13494,
+      "validVotes": 8772,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "THIEN FUI YUN",
+          "party": "PBS",
+          "coalition": "BN",
+          "votes": 3908
+        },
+        {
+          "name": "JUSLIE BIN AJIROL",
+          "party": "USNO",
+          "coalition": "BN",
+          "votes": 3823
+        },
+        {
+          "name": "MUKRI BIN TAIPSAPARA",
+          "party": "BERJAYA",
+          "coalition": "BERJAYA",
+          "votes": 457
+        },
+        {
+          "name": "SAMAN BIN HJ. GULAM",
+          "party": "AKAR",
+          "coalition": "AKAR",
+          "votes": 260
+        },
+        {
+          "name": "DATUK JAMES B. WILLIE",
+          "party": "PRS",
+          "coalition": "PRS",
+          "votes": 197
+        },
+        {
+          "name": "LAI VAI MING",
+          "party": "LDP",
+          "coalition": "LDP",
+          "votes": 127
+        }
+      ],
+      "year": 1990,
+      "originalId": "P.139_N.17",
+      "mappedCodes": [],
+      "auditFlags": []
+    },
+    {
+      "code": "N. 18",
+      "name": "ELOPURA",
+      "state": "Sabah",
+      "parentCode": "P. 140",
+      "parentName": "SANDAKAN",
+      "winner": "BN - PBS",
+      "group": "BN",
+      "winnerCandidate": "THAM NYIP SHEN",
+      "winnerParty": "PBS",
+      "majority": 3959,
+      "turnout": 71.06,
+      "electorate": 12942,
+      "validVotes": 8972,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "THAM NYIP SHEN",
+          "party": "PBS",
+          "coalition": "BN",
+          "votes": 5543
+        },
+        {
+          "name": "CHU YIN FOH",
+          "party": "LDP",
+          "coalition": "LDP",
+          "votes": 1584
+        },
+        {
+          "name": "DATUK YAP PAK LEONG",
+          "party": "BERJAYA",
+          "coalition": "BERJAYA",
+          "votes": 937
+        },
+        {
+          "name": "ANG LIAN HAI",
+          "party": "DAP",
+          "coalition": "DAP",
+          "votes": 908
+        }
+      ],
+      "year": 1990,
+      "originalId": "P.140_N.18",
+      "mappedCodes": [],
+      "auditFlags": []
+    },
+    {
+      "code": "N. 19",
+      "name": "TANJONG PAPAT",
+      "state": "Sabah",
+      "parentCode": "P. 140",
+      "parentName": "SANDAKAN",
+      "winner": "BN - PBS",
+      "group": "BN",
+      "winnerCandidate": "TAN KIT SHER",
+      "winnerParty": "PBS",
+      "majority": 2748,
+      "turnout": 70.91,
+      "electorate": 11776,
+      "validVotes": 8283,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "TAN KIT SHER",
+          "party": "PBS",
+          "coalition": "BN",
+          "votes": 4630
+        },
+        {
+          "name": "FUNG KET WING",
+          "party": "DAP",
+          "coalition": "DAP",
+          "votes": 1882
+        },
+        {
+          "name": "LAU NGAN SIEW",
+          "party": "LDP",
+          "coalition": "LDP",
+          "votes": 1302
+        },
+        {
+          "name": "DR. YAP PAK CHAU",
+          "party": "BERJAYA",
+          "coalition": "BERJAYA",
+          "votes": 469
+        }
+      ],
+      "year": 1990,
+      "originalId": "P.140_N.19",
+      "mappedCodes": [],
+      "auditFlags": []
+    },
+    {
+      "code": "N. 20",
+      "name": "KARAMUNTING",
+      "state": "Sabah",
+      "parentCode": "P. 140",
+      "parentName": "SANDAKAN",
+      "winner": "BN - PBS",
+      "group": "BN",
+      "winnerCandidate": "DATUK LAU PUI KEONG",
+      "winnerParty": "PBS",
+      "majority": 2714,
+      "turnout": 73.23,
+      "electorate": 11219,
+      "validVotes": 8160,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "DATUK LAU PUI KEONG",
+          "party": "PBS",
+          "coalition": "BN",
+          "votes": 4879
+        },
+        {
+          "name": "DATUK NGUI TET SHIUNG",
+          "party": "LDP",
+          "coalition": "LDP",
+          "votes": 2165
+        },
+        {
+          "name": "PHANG YAU WING",
+          "party": "DAP",
+          "coalition": "DAP",
+          "votes": 692
+        },
+        {
+          "name": "WONG TIEN FATT",
+          "party": "BERJAYA",
+          "coalition": "BERJAYA",
+          "votes": 424
+        }
+      ],
+      "year": 1990,
+      "originalId": "P.140_N.20",
+      "mappedCodes": [],
+      "auditFlags": []
+    },
+    {
+      "code": "N. 21",
+      "name": "SEKONG",
+      "state": "Sabah",
+      "parentCode": "P. 141",
+      "parentName": "KINABATANGAN",
+      "winner": "BN - USNO",
+      "group": "BN",
+      "winnerCandidate": "PITING BIN HAJI MOHD. ALI",
+      "winnerParty": "USNO",
+      "majority": 521,
+      "turnout": 61.31,
+      "electorate": 11197,
+      "validVotes": 6739,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "PITING BIN HAJI MOHD. ALI",
+          "party": "USNO",
+          "coalition": "BN",
+          "votes": 3240
+        },
+        {
+          "name": "NAHALAN BIN OKK DAMSAL",
+          "party": "PBS",
+          "coalition": "BN",
+          "votes": 2719
+        },
+        {
+          "name": "HAJI ALIONG BIN HAJI HASSAN",
+          "party": "BERJAYA",
+          "coalition": "BERJAYA",
+          "votes": 482
+        },
+        {
+          "name": "MOHAMMAD BIN HAJI JIFLI",
+          "party": "PRS",
+          "coalition": "PRS",
+          "votes": 174
+        },
+        {
+          "name": "ABDULLAH BIN IBRAHIM",
+          "party": "Independent",
+          "coalition": "INDEPENDENT - SHOE",
+          "votes": 66
+        },
+        {
+          "name": "HASSNAR B. EBRAHIM",
+          "party": "Independent",
+          "coalition": "INDEPENDENT - KEY",
+          "votes": 58
+        }
+      ],
+      "year": 1990,
+      "originalId": "P.141_N.21",
+      "mappedCodes": [],
+      "auditFlags": []
+    },
+    {
+      "code": "N. 22",
+      "name": "SUKAU",
+      "state": "Sabah",
+      "parentCode": "P. 141",
+      "parentName": "KINABATANGAN",
+      "winner": "BN - USNO",
+      "group": "BN",
+      "winnerCandidate": "AKLEE BIN ABASS",
+      "winnerParty": "USNO",
+      "majority": 93,
+      "turnout": 57.16,
+      "electorate": 7269,
+      "validVotes": 4093,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "AKLEE BIN ABASS",
+          "party": "USNO",
+          "coalition": "BN",
+          "votes": 1897
+        },
+        {
+          "name": "ZAKI B. HAJI GUSMIAH",
+          "party": "PBS",
+          "coalition": "BN",
+          "votes": 1804
+        },
+        {
+          "name": "DR. ADININ BIN BACHU",
+          "party": "BERJAYA",
+          "coalition": "BERJAYA",
+          "votes": 305
+        },
+        {
+          "name": "MOHAMAD ALIMIN BIN MOHD. AMIN",
+          "party": "PRS",
+          "coalition": "PRS",
+          "votes": 87
+        }
+      ],
+      "year": 1990,
+      "originalId": "P.141_N.22",
+      "mappedCodes": [],
+      "auditFlags": []
+    },
+    {
+      "code": "N. 23",
+      "name": "KUAMUT",
+      "state": "Sabah",
+      "parentCode": "P. 141",
+      "parentName": "KINABATANGAN",
+      "winner": "BN - PBS",
+      "group": "BN",
+      "winnerCandidate": "JOSEPH SITIN BIN SAANG",
+      "winnerParty": "PBS",
+      "majority": 1053,
+      "turnout": 69.64,
+      "electorate": 4710,
+      "validVotes": 3220,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "JOSEPH SITIN BIN SAANG",
+          "party": "PBS",
+          "coalition": "BN",
+          "votes": 1762
+        },
+        {
+          "name": "HAJJAH MARHUMAH HJ. BASRAH",
+          "party": "BERJAYA",
+          "coalition": "BERJAYA",
+          "votes": 709
+        },
+        {
+          "name": "ALI LATIP BIN TAHA",
+          "party": "USNO",
+          "coalition": "BN",
+          "votes": 459
+        },
+        {
+          "name": "ATIONG BIN TITUH",
+          "party": "AKAR",
+          "coalition": "AKAR",
+          "votes": 148
+        },
+        {
+          "name": "ABDUL MAIT BIN AKMAD @ HALIM",
+          "party": "PRS",
+          "coalition": "PRS",
+          "votes": 142
+        }
+      ],
+      "year": 1990,
+      "originalId": "P.141_N.23",
+      "mappedCodes": [],
+      "auditFlags": []
+    },
+    {
+      "code": "N. 24",
+      "name": "TAMBUNAN",
+      "state": "Sabah",
+      "parentCode": "P. 142",
+      "parentName": "KENINGAU",
+      "winner": "BN - PBS",
+      "group": "BN",
+      "winnerCandidate": "JOSEPH PAIRIN KITINGAN",
+      "winnerParty": "PBS",
+      "majority": 5277,
+      "turnout": 84.73,
+      "electorate": 7237,
+      "validVotes": 6064,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "JOSEPH PAIRIN KITINGAN",
+          "party": "PBS",
+          "coalition": "BN",
+          "votes": 5516
+        },
+        {
+          "name": "ALING BIN AMON",
+          "party": "USNO",
+          "coalition": "BN",
+          "votes": 239
+        },
+        {
+          "name": "JUANIS YAJUNI @ JOANNES BIN AJUNI",
+          "party": "AKAR",
+          "coalition": "AKAR",
+          "votes": 145
+        },
+        {
+          "name": "JOSEPH JOUTI AJUN",
+          "party": "PRS",
+          "coalition": "PRS",
+          "votes": 96
+        },
+        {
+          "name": "NORBERT ANKANGON @ ZAKARIA ANKANGON",
+          "party": "BERJAYA",
+          "coalition": "BERJAYA",
+          "votes": 62
+        },
+        {
+          "name": "EDMUND OTIGIL",
+          "party": "Independent",
+          "coalition": "INDEPENDENT - KEY",
+          "votes": 6
+        }
+      ],
+      "year": 1990,
+      "originalId": "P.142_N.24",
+      "mappedCodes": [],
+      "auditFlags": []
+    },
+    {
+      "code": "N. 25",
+      "name": "BINGKOR",
+      "state": "Sabah",
+      "parentCode": "P. 142",
+      "parentName": "KENINGAU",
+      "winner": "BN - PBS",
+      "group": "BN",
+      "winnerCandidate": "DATUK LAWRENCE GIMBANG",
+      "winnerParty": "PBS",
+      "majority": 2730,
+      "turnout": 81.68,
+      "electorate": 11007,
+      "validVotes": 8909,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "DATUK LAWRENCE GIMBANG",
+          "party": "PBS",
+          "coalition": "BN",
+          "votes": 5223
+        },
+        {
+          "name": "SAIRIN KARNO",
+          "party": "USNO",
+          "coalition": "BN",
+          "votes": 2493
+        },
+        {
+          "name": "AYUB AMAN",
+          "party": "PRS",
+          "coalition": "PRS",
+          "votes": 950
+        },
+        {
+          "name": "JOHN INJON SEDOMON",
+          "party": "AKAR",
+          "coalition": "AKAR",
+          "votes": 117
+        },
+        {
+          "name": "AIRIN BTE SEDOMON @ IRENE",
+          "party": "BERJAYA",
+          "coalition": "BERJAYA",
+          "votes": 71
+        },
+        {
+          "name": "PAUL KADAU",
+          "party": "Independent",
+          "coalition": "INDEPENDENT - TELEPHONE",
+          "votes": 55
+        }
+      ],
+      "year": 1990,
+      "originalId": "P.142_N.25",
+      "mappedCodes": [],
+      "auditFlags": []
+    },
+    {
+      "code": "N. 26",
+      "name": "MOYOG",
+      "state": "Sabah",
+      "parentCode": "P. 143",
+      "parentName": "PENAMPANG",
+      "winner": "BN - PBS",
+      "group": "BN",
+      "winnerCandidate": "BERNARD GILUK DOMPOK",
+      "winnerParty": "PBS",
+      "majority": 7113,
+      "turnout": 82.27,
+      "electorate": 12427,
+      "validVotes": 9665,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "BERNARD GILUK DOMPOK",
+          "party": "PBS",
+          "coalition": "BN",
+          "votes": 7846
+        },
+        {
+          "name": "BRYAN MATASIM LOJINGON",
+          "party": "BERJAYA",
+          "coalition": "BERJAYA",
+          "votes": 733
+        },
+        {
+          "name": "LAWRENCE SINSUA",
+          "party": "AKAR",
+          "coalition": "AKAR",
+          "votes": 589
+        },
+        {
+          "name": "PETER MARTIN TOJIPUN",
+          "party": "Independent",
+          "coalition": "INDEPENDENT - UMBRELLA",
+          "votes": 365
+        },
+        {
+          "name": "BERNARD JOSEPH BAI",
+          "party": "PRS",
+          "coalition": "PRS",
+          "votes": 132
+        }
+      ],
+      "year": 1990,
+      "originalId": "P.143_N.26",
+      "mappedCodes": [],
+      "auditFlags": []
+    },
+    {
+      "code": "N. 27",
+      "name": "INANAM",
+      "state": "Sabah",
+      "parentCode": "P. 143",
+      "parentName": "PENAMPANG",
+      "winner": "BN - PBS",
+      "group": "BN",
+      "winnerCandidate": "STEVEN K. KUTAI",
+      "winnerParty": "PBS",
+      "majority": 4580,
+      "turnout": 78.26,
+      "electorate": 13078,
+      "validVotes": 10128,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "STEVEN K. KUTAI",
+          "party": "PBS",
+          "coalition": "BN",
+          "votes": 6758
+        },
+        {
+          "name": "LASSIM ABDUL RAHMAN",
+          "party": "USNO",
+          "coalition": "BN",
+          "votes": 2178
+        },
+        {
+          "name": "FRED SOLIBUN",
+          "party": "BERJAYA",
+          "coalition": "BERJAYA",
+          "votes": 658
+        },
+        {
+          "name": "FELIX K.F. GUSTI",
+          "party": "PRS",
+          "coalition": "PRS",
+          "votes": 241
+        },
+        {
+          "name": "YUNGUT KIMSANG B. TALIBAN",
+          "party": "AKAR",
+          "coalition": "AKAR",
+          "votes": 153
+        },
+        {
+          "name": "HENRY LIEW YUN KUI",
+          "party": "LDP",
+          "coalition": "LDP",
+          "votes": 140
+        }
+      ],
+      "year": 1990,
+      "originalId": "P.143_N.27",
+      "mappedCodes": [],
+      "auditFlags": []
+    },
+    {
+      "code": "N. 28",
+      "name": "LIKAS",
+      "state": "Sabah",
+      "parentCode": "P. 144",
+      "parentName": "GAYA",
+      "winner": "BN - PBS",
+      "group": "BN",
+      "winnerCandidate": "YONG TECK LEE",
+      "winnerParty": "PBS",
+      "majority": 5128,
+      "turnout": 71.59,
+      "electorate": 15453,
+      "validVotes": 10960,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "YONG TECK LEE",
+          "party": "PBS",
+          "coalition": "BN",
+          "votes": 7347
+        },
+        {
+          "name": "HUSSIN WAHID DALLY",
+          "party": "USNO",
+          "coalition": "BN",
+          "votes": 2219
+        },
+        {
+          "name": "YAN NGAI NEN",
+          "party": "BERJAYA",
+          "coalition": "BERJAYA",
+          "votes": 626
+        },
+        {
+          "name": "QUEK YI THAN",
+          "party": "DAP",
+          "coalition": "DAP",
+          "votes": 416
+        },
+        {
+          "name": "FRANKIE YAPP LAI SING",
+          "party": "PRS",
+          "coalition": "PRS",
+          "votes": 176
+        },
+        {
+          "name": "CHIN NYUK FATT",
+          "party": "LDP",
+          "coalition": "LDP",
+          "votes": 176
+        }
+      ],
+      "year": 1990,
+      "originalId": "P.144_N.28",
+      "mappedCodes": [],
+      "auditFlags": []
+    },
+    {
+      "code": "N. 29",
+      "name": "API - API",
+      "state": "Sabah",
+      "parentCode": "P. 144",
+      "parentName": "GAYA",
+      "winner": "BN - PBS",
+      "group": "BN",
+      "winnerCandidate": "CHAU TET ON",
+      "winnerParty": "PBS",
+      "majority": 8537,
+      "turnout": 72.77,
+      "electorate": 17894,
+      "validVotes": 12920,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "CHAU TET ON",
+          "party": "PBS",
+          "coalition": "BN",
+          "votes": 9949
+        },
+        {
+          "name": "DATUK LIM GUAN SING",
+          "party": "BERJAYA",
+          "coalition": "BERJAYA",
+          "votes": 1412
+        },
+        {
+          "name": "HIEW KING CHEU",
+          "party": "DAP",
+          "coalition": "DAP",
+          "votes": 1039
+        },
+        {
+          "name": "WONG ING HUONG",
+          "party": "LDP",
+          "coalition": "LDP",
+          "votes": 385
+        },
+        {
+          "name": "CHANG KOK FAH",
+          "party": "PRS",
+          "coalition": "PRS",
+          "votes": 109
+        },
+        {
+          "name": "HWA KING RYH FRANCIS",
+          "party": "Independent",
+          "coalition": "INDEPENDENT - TIGER",
+          "votes": 26
+        }
+      ],
+      "year": 1990,
+      "originalId": "P.144_N.29",
+      "mappedCodes": [],
+      "auditFlags": []
+    },
+    {
+      "code": "N. 30",
+      "name": "SEMBULAN",
+      "state": "Sabah",
+      "parentCode": "P. 145",
+      "parentName": "TANJONG ARU",
+      "winner": "BN - PBS",
+      "group": "BN",
+      "winnerCandidate": "PETER CHONG ON TET",
+      "winnerParty": "PBS",
+      "majority": 3328,
+      "turnout": 69.04,
+      "electorate": 12209,
+      "validVotes": 8298,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "PETER CHONG ON TET",
+          "party": "PBS",
+          "coalition": "BN",
+          "votes": 5267
+        },
+        {
+          "name": "Y.C. LAU",
+          "party": "LDP",
+          "coalition": "LDP",
+          "votes": 1939
+        },
+        {
+          "name": "CHONG JOCK CHIN",
+          "party": "BERJAYA",
+          "coalition": "BERJAYA",
+          "votes": 845
+        },
+        {
+          "name": "LIM NYUK CHAN",
+          "party": "PRS",
+          "coalition": "PRS",
+          "votes": 130
+        },
+        {
+          "name": "FILINO HEE CHEE MIAN",
+          "party": "AKAR",
+          "coalition": "AKAR",
+          "votes": 117
+        }
+      ],
+      "year": 1990,
+      "originalId": "P.145_N.30",
+      "mappedCodes": [],
+      "auditFlags": []
+    },
+    {
+      "code": "N. 31",
+      "name": "PETAGAS",
+      "state": "Sabah",
+      "parentCode": "P. 145",
+      "parentName": "TANJONG ARU",
+      "winner": "BN - PBS",
+      "group": "BN",
+      "winnerCandidate": "JAMES LIGUNJANG",
+      "winnerParty": "PBS",
+      "majority": 2658,
+      "turnout": 75.5,
+      "electorate": 14500,
+      "validVotes": 10662,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "JAMES LIGUNJANG",
+          "party": "PBS",
+          "coalition": "BN",
+          "votes": 6108
+        },
+        {
+          "name": "YAHYAH BIN HUSSIN",
+          "party": "USNO",
+          "coalition": "BN",
+          "votes": 3450
+        },
+        {
+          "name": "ABDUL WAHAB PATAIL",
+          "party": "BERJAYA",
+          "coalition": "BERJAYA",
+          "votes": 472
+        },
+        {
+          "name": "ARIF BIN ZAMAN",
+          "party": "Independent",
+          "coalition": "INDEPENDENT - UMBRELLA",
+          "votes": 282
+        },
+        {
+          "name": "THOMAS FUNG CHIK TONG",
+          "party": "LDP",
+          "coalition": "LDP",
+          "votes": 220
+        },
+        {
+          "name": "ALBERT TOKUZIP",
+          "party": "PRS",
+          "coalition": "PRS",
+          "votes": 105
+        },
+        {
+          "name": "OOI KONG EOW",
+          "party": "AKAR",
+          "coalition": "AKAR",
+          "votes": 25
+        }
+      ],
+      "year": 1990,
+      "originalId": "P.145_N.31",
+      "mappedCodes": [],
+      "auditFlags": []
+    },
+    {
+      "code": "N. 32",
+      "name": "KAWANG",
+      "state": "Sabah",
+      "parentCode": "P. 146",
+      "parentName": "PAPAR",
+      "winner": "BN - PBS",
+      "group": "BN",
+      "winnerCandidate": "DATUK ARIAH TENGKU AHMAD",
+      "winnerParty": "PBS",
+      "majority": 687,
+      "turnout": 79.78,
+      "electorate": 10100,
+      "validVotes": 7940,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "DATUK ARIAH TENGKU AHMAD",
+          "party": "PBS",
+          "coalition": "BN",
+          "votes": 3956
+        },
+        {
+          "name": "JAMES HJ. GHANI",
+          "party": "USNO",
+          "coalition": "BN",
+          "votes": 3269
+        },
+        {
+          "name": "WENCHES LAJINGAH",
+          "party": "Independent",
+          "coalition": "INDEPENDENT - UMBRELLA",
+          "votes": 383
+        },
+        {
+          "name": "KASIM SALLEH",
+          "party": "BERJAYA",
+          "coalition": "BERJAYA",
+          "votes": 209
+        },
+        {
+          "name": "DZULKEFLI B. SHAFAR",
+          "party": "PRS",
+          "coalition": "PRS",
+          "votes": 65
+        },
+        {
+          "name": "GEORGE MIKIL",
+          "party": "AKAR",
+          "coalition": "AKAR",
+          "votes": 58
+        }
+      ],
+      "year": 1990,
+      "originalId": "P.146_N.32",
+      "mappedCodes": [],
+      "auditFlags": []
+    },
+    {
+      "code": "N. 33",
+      "name": "BUANG SAYANG",
+      "state": "Sabah",
+      "parentCode": "P. 146",
+      "parentName": "PAPAR",
+      "winner": "BN - PBS",
+      "group": "BN",
+      "winnerCandidate": "CLADIUS SUNDANG @ CLADIUS SUNDANG ALEX",
+      "winnerParty": "PBS",
+      "majority": 421,
+      "turnout": 79.86,
+      "electorate": 11726,
+      "validVotes": 9305,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "CLADIUS SUNDANG @ CLADIUS SUNDANG ALEX",
+          "party": "PBS",
+          "coalition": "BN",
+          "votes": 4382
+        },
+        {
+          "name": "ABDUL RAHIM BIN ISMAIL",
+          "party": "USNO",
+          "coalition": "BN",
+          "votes": 3961
+        },
+        {
+          "name": "HJ AHMAD NUNSI BIN HJ. MAHALI",
+          "party": "BERJAYA",
+          "coalition": "BERJAYA",
+          "votes": 852
+        },
+        {
+          "name": "MIT DAHLAN JOHARI",
+          "party": "PRS",
+          "coalition": "PRS",
+          "votes": 78
+        },
+        {
+          "name": "AMATUS BERNADUS ANJUN",
+          "party": "AKAR",
+          "coalition": "AKAR",
+          "votes": 32
+        }
+      ],
+      "year": 1990,
+      "originalId": "P.146_N.33",
+      "mappedCodes": [],
+      "auditFlags": []
+    },
+    {
+      "code": "N. 34",
+      "name": "BONGAWAN",
+      "state": "Sabah",
+      "parentCode": "P. 147",
+      "parentName": "KIMANIS",
+      "winner": "BN - USNO",
+      "group": "BN",
+      "winnerCandidate": "KARIM BIN BUJANG",
+      "winnerParty": "USNO",
+      "majority": 127,
+      "turnout": 80.15,
+      "electorate": 9882,
+      "validVotes": 7826,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "KARIM BIN BUJANG",
+          "party": "USNO",
+          "coalition": "BN",
+          "votes": 3631
+        },
+        {
+          "name": "AB. GHANI BIDIN",
+          "party": "PBS",
+          "coalition": "BN",
+          "votes": 3504
+        },
+        {
+          "name": "IBRAHIM BIN KALALI",
+          "party": "BERJAYA",
+          "coalition": "BERJAYA",
+          "votes": 328
+        },
+        {
+          "name": "SUKAIMI B. SURADI",
+          "party": "PRS",
+          "coalition": "PRS",
+          "votes": 194
+        },
+        {
+          "name": "YUSOFF BIN MOHD. SAID",
+          "party": "AKAR",
+          "coalition": "AKAR",
+          "votes": 169
+        }
+      ],
+      "year": 1990,
+      "originalId": "P.147_N.34",
+      "mappedCodes": [],
+      "auditFlags": []
+    },
+    {
+      "code": "N. 35",
+      "name": "KUALA PENYU",
+      "state": "Sabah",
+      "parentCode": "P. 147",
+      "parentName": "KIMANIS",
+      "winner": "BN - PBS",
+      "group": "BN",
+      "winnerCandidate": "WENCES ANGANG",
+      "winnerParty": "PBS",
+      "majority": 993,
+      "turnout": 84.89,
+      "electorate": 8444,
+      "validVotes": 7070,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "WENCES ANGANG",
+          "party": "PBS",
+          "coalition": "BN",
+          "votes": 3730
+        },
+        {
+          "name": "JOHN B. O.T. GHANI",
+          "party": "USNO",
+          "coalition": "BN",
+          "votes": 2737
+        },
+        {
+          "name": "HJ. AWANG DAMIT BIN HJ. AWANG OTHMAN",
+          "party": "BERJAYA",
+          "coalition": "BERJAYA",
+          "votes": 311
+        },
+        {
+          "name": "AWG MASLIN HAJI MOHD HASHIM",
+          "party": "PRS",
+          "coalition": "PRS",
+          "votes": 163
+        },
+        {
+          "name": "ENGKUAN BIN EYONG",
+          "party": "AKAR",
+          "coalition": "AKAR",
+          "votes": 129
+        }
+      ],
+      "year": 1990,
+      "originalId": "P.147_N.35",
+      "mappedCodes": [],
+      "auditFlags": []
+    },
+    {
+      "code": "N. 36",
+      "name": "KLIAS",
+      "state": "Sabah",
+      "parentCode": "P. 148",
+      "parentName": "LIMBAWANG",
+      "winner": "BN - PBS",
+      "group": "BN",
+      "winnerCandidate": "DATUK LAJIM BIN HJ UKIN",
+      "winnerParty": "PBS",
+      "majority": 791,
+      "turnout": 78.75,
+      "electorate": 9048,
+      "validVotes": 7026,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "DATUK LAJIM BIN HJ UKIN",
+          "party": "PBS",
+          "coalition": "BN",
+          "votes": 3679
+        },
+        {
+          "name": "HJH AZIZAH BTE DATUK HJ. MOHD. DUN",
+          "party": "USNO",
+          "coalition": "BN",
+          "votes": 2888
+        },
+        {
+          "name": "LOI SIANG TONG @ CHRISTOPHER LAI",
+          "party": "BERJAYA",
+          "coalition": "BERJAYA",
+          "votes": 348
+        },
+        {
+          "name": "DUIN BANANG",
+          "party": "AKAR",
+          "coalition": "AKAR",
+          "votes": 111
+        }
+      ],
+      "year": 1990,
+      "originalId": "P.148_N.36",
+      "mappedCodes": [],
+      "auditFlags": []
+    },
+    {
+      "code": "N. 37",
+      "name": "LUMADAN",
+      "state": "Sabah",
+      "parentCode": "P. 148",
+      "parentName": "LIMBAWANG",
+      "winner": "BN - USNO",
+      "group": "BN",
+      "winnerCandidate": "DAYANG MAHANI BINTE PENGIRAN HAJI AHMAD RAFFAE",
+      "winnerParty": "USNO",
+      "majority": 910,
+      "turnout": 78.57,
+      "electorate": 7910,
+      "validVotes": 6097,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "DAYANG MAHANI BINTE PENGIRAN HAJI AHMAD RAFFAE",
+          "party": "USNO",
+          "coalition": "BN",
+          "votes": 2916
+        },
+        {
+          "name": "MOKTANI BIN HJ LAWI",
+          "party": "PBS",
+          "coalition": "BN",
+          "votes": 2006
+        },
+        {
+          "name": "EDIN BIN HAJI ANSIM",
+          "party": "BERJAYA",
+          "coalition": "BERJAYA",
+          "votes": 1083
+        },
+        {
+          "name": "MATHEW BADONG",
+          "party": "PRS",
+          "coalition": "PRS",
+          "votes": 92
+        }
+      ],
+      "year": 1990,
+      "originalId": "P.148_N.37",
+      "mappedCodes": [],
+      "auditFlags": []
+    },
+    {
+      "code": "N. 38",
+      "name": "SIPITANG",
+      "state": "Sabah",
+      "parentCode": "P. 149",
+      "parentName": "PADAS",
+      "winner": "BN - PBS",
+      "group": "BN",
+      "winnerCandidate": "HJ. JAWAWI BIN HJ ISA",
+      "winnerParty": "PBS",
+      "majority": 276,
+      "turnout": 82.24,
+      "electorate": 7741,
+      "validVotes": 6285,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "HJ. JAWAWI BIN HJ ISA",
+          "party": "PBS",
+          "coalition": "BN",
+          "votes": 2437
+        },
+        {
+          "name": "DR. HJ. YUSOF B. YACOB",
+          "party": "USNO",
+          "coalition": "BN",
+          "votes": 2161
+        },
+        {
+          "name": "HARRIS BIN MOHD. SALLEH",
+          "party": "BERJAYA",
+          "coalition": "BERJAYA",
+          "votes": 969
+        },
+        {
+          "name": "HJ OTHMAN DATUK HAJI MOHAMAD YASSIN",
+          "party": "Independent",
+          "coalition": "INDEPENDENT - UMBRELLA",
+          "votes": 597
+        },
+        {
+          "name": "PIUS BIN GANANG",
+          "party": "AKAR",
+          "coalition": "AKAR",
+          "votes": 86
+        },
+        {
+          "name": "RAMLAH BTE RAMMELAN",
+          "party": "PRS",
+          "coalition": "PRS",
+          "votes": 35
+        }
+      ],
+      "year": 1990,
+      "originalId": "P.149_N.38",
+      "mappedCodes": [],
+      "auditFlags": []
+    },
+    {
+      "code": "N. 39",
+      "name": "TENOM",
+      "state": "Sabah",
+      "parentCode": "P. 149",
+      "parentName": "PADAS",
+      "winner": "BN - PBS",
+      "group": "BN",
+      "winnerCandidate": "DATUK KADOH AGUNDONG",
+      "winnerParty": "PBS",
+      "majority": 3124,
+      "turnout": 77.29,
+      "electorate": 8044,
+      "validVotes": 6148,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "DATUK KADOH AGUNDONG",
+          "party": "PBS",
+          "coalition": "BN",
+          "votes": 3924
+        },
+        {
+          "name": "JINUIN BIN JIMIN",
+          "party": "PRS",
+          "coalition": "PRS",
+          "votes": 800
+        },
+        {
+          "name": "WONG YIT MING",
+          "party": "LDP",
+          "coalition": "LDP",
+          "votes": 590
+        },
+        {
+          "name": "LEONG CHAN CHU",
+          "party": "USNO",
+          "coalition": "BN",
+          "votes": 473
+        },
+        {
+          "name": "PETER YEE FONG SU",
+          "party": "BERJAYA",
+          "coalition": "BERJAYA",
+          "votes": 206
+        },
+        {
+          "name": "GAMPAROH B. LAJAH @ MOHAMAD ZULKIFLI LAJAH",
+          "party": "Independent",
+          "coalition": "INDEPENDENT - KEY",
+          "votes": 101
+        },
+        {
+          "name": "RAMLI B. KUMBANG",
+          "party": "AKAR",
+          "coalition": "AKAR",
+          "votes": 54
+        }
+      ],
+      "year": 1990,
+      "originalId": "P.149_N.39",
+      "mappedCodes": [],
+      "auditFlags": []
+    },
+    {
+      "code": "N. 40",
+      "name": "KEMABONG",
+      "state": "Sabah",
+      "parentCode": "P. 149",
+      "parentName": "PADAS",
+      "winner": "BN - PBS",
+      "group": "BN",
+      "winnerCandidate": "ESAR BIN ANDAMAS",
+      "winnerParty": "PBS",
+      "majority": 2824,
+      "turnout": 81.24,
+      "electorate": 6694,
+      "validVotes": 5349,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "ESAR BIN ANDAMAS",
+          "party": "PBS",
+          "coalition": "BN",
+          "votes": 3636
+        },
+        {
+          "name": "BERNARD WONG CHUNG NGIN",
+          "party": "USNO",
+          "coalition": "BN",
+          "votes": 812
+        },
+        {
+          "name": "ANDAYOL BIN AMPULI",
+          "party": "BERJAYA",
+          "coalition": "BERJAYA",
+          "votes": 585
+        },
+        {
+          "name": "ENGGAU BIN GARINANG",
+          "party": "AKAR",
+          "coalition": "AKAR",
+          "votes": 163
+        },
+        {
+          "name": "MUTANG BIN DAWAT",
+          "party": "PRS",
+          "coalition": "PRS",
+          "votes": 153
+        }
+      ],
+      "year": 1990,
+      "originalId": "P.149_N.40",
+      "mappedCodes": [],
+      "auditFlags": []
+    },
+    {
+      "code": "N. 41",
+      "name": "SOOK",
+      "state": "Sabah",
+      "parentCode": "P. 150",
+      "parentName": "PENSIANGAN",
+      "winner": "BN - PBS",
+      "group": "BN",
+      "winnerCandidate": "DATUK JOSEPH KURUP",
+      "winnerParty": "PBS",
+      "majority": 5212,
+      "turnout": 79.63,
+      "electorate": 12172,
+      "validVotes": 9593,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "DATUK JOSEPH KURUP",
+          "party": "PBS",
+          "coalition": "BN",
+          "votes": 7026
+        },
+        {
+          "name": "RIZALMAN B. ABDULLAH",
+          "party": "USNO",
+          "coalition": "BN",
+          "votes": 1814
+        },
+        {
+          "name": "DEMSON TOM",
+          "party": "PRS",
+          "coalition": "PRS",
+          "votes": 497
+        },
+        {
+          "name": "TUN ADNAN ROBERT",
+          "party": "BERJAYA",
+          "coalition": "BERJAYA",
+          "votes": 256
+        }
+      ],
+      "year": 1990,
+      "originalId": "P.150_N.41",
+      "mappedCodes": [],
+      "auditFlags": []
+    },
+    {
+      "code": "N. 42",
+      "name": "NABAWAN",
+      "state": "Sabah",
+      "parentCode": "P. 150",
+      "parentName": "PENSIANGAN",
+      "winner": "BN - PBS",
+      "group": "BN",
+      "winnerCandidate": "ADUT SIGOH",
+      "winnerParty": "PBS",
+      "majority": 1851,
+      "turnout": 77.17,
+      "electorate": 4771,
+      "validVotes": 3616,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "ADUT SIGOH",
+          "party": "PBS",
+          "coalition": "BN",
+          "votes": 2673
+        },
+        {
+          "name": "ZAITON BINTI ANEK",
+          "party": "USNO",
+          "coalition": "BN",
+          "votes": 822
+        },
+        {
+          "name": "JAMES ROBERT",
+          "party": "BERJAYA",
+          "coalition": "BERJAYA",
+          "votes": 121
+        }
+      ],
+      "year": 1990,
+      "originalId": "P.150_N.42",
+      "mappedCodes": [],
+      "auditFlags": []
+    },
+    {
+      "code": "N. 43",
+      "name": "MEROTAI",
+      "state": "Sabah",
+      "parentCode": "P. 151",
+      "parentName": "TAWAU",
+      "winner": "BN - USNO",
+      "group": "BN",
+      "winnerCandidate": "MOHD SAID BIN SENANG",
+      "winnerParty": "USNO",
+      "majority": 1432,
+      "turnout": 72.78,
+      "electorate": 15197,
+      "validVotes": 10678,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "MOHD SAID BIN SENANG",
+          "party": "USNO",
+          "coalition": "BN",
+          "votes": 5372
+        },
+        {
+          "name": "S. ABAS B. S. ALI",
+          "party": "PBS",
+          "coalition": "BN",
+          "votes": 3940
+        },
+        {
+          "name": "RAMLEE HJ. RASHIDA",
+          "party": "BERJAYA",
+          "coalition": "BERJAYA",
+          "votes": 1202
+        },
+        {
+          "name": "ROSAIDY LANDANG",
+          "party": "PRS",
+          "coalition": "PRS",
+          "votes": 164
+        }
+      ],
+      "year": 1990,
+      "originalId": "P.151_N.43",
+      "mappedCodes": [],
+      "auditFlags": []
+    },
+    {
+      "code": "N. 44",
+      "name": "SRI TANJUNG",
+      "state": "Sabah",
+      "parentCode": "P. 151",
+      "parentName": "TAWAU",
+      "winner": "BN - PBS",
+      "group": "BN",
+      "winnerCandidate": "LIM YUN SANG @ MICHAEL LIM",
+      "winnerParty": "PBS",
+      "majority": 5208,
+      "turnout": 74.3,
+      "electorate": 18752,
+      "validVotes": 13798,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "LIM YUN SANG @ MICHAEL LIM",
+          "party": "PBS",
+          "coalition": "BN",
+          "votes": 7875
+        },
+        {
+          "name": "AZIZ ABDULLAH WONG",
+          "party": "USNO",
+          "coalition": "BN",
+          "votes": 2667
+        },
+        {
+          "name": "HIEW MIN KONG",
+          "party": "LDP",
+          "coalition": "LDP",
+          "votes": 1251
+        },
+        {
+          "name": "LEE SHOW FUI @ JOHN",
+          "party": "DAP",
+          "coalition": "DAP",
+          "votes": 848
+        },
+        {
+          "name": "DR. CHARLIE CHANG CHAU LAP",
+          "party": "BERJAYA",
+          "coalition": "BERJAYA",
+          "votes": 805
+        },
+        {
+          "name": "JACK CHEAH NGET MIN",
+          "party": "Independent",
+          "coalition": "INDEPENDENT - ROOSTER",
+          "votes": 166
+        },
+        {
+          "name": "JIMMY WONG SZE TUIN",
+          "party": "Independent",
+          "coalition": "INDEPENDENT - TIGER",
+          "votes": 122
+        },
+        {
+          "name": "HENRY LAI MAN YEUNG",
+          "party": "PRS",
+          "coalition": "PRS",
+          "votes": 64
+        }
+      ],
+      "year": 1990,
+      "originalId": "P.151_N.44",
+      "mappedCodes": [],
+      "auditFlags": []
+    },
+    {
+      "code": "N. 45",
+      "name": "LAHAD DATU",
+      "state": "Sabah",
+      "parentCode": "P. 152",
+      "parentName": "SILAM",
+      "winner": "BN - USNO",
+      "group": "BN",
+      "winnerCandidate": "ASKALANI BIN ABDUL RAHIM",
+      "winnerParty": "USNO",
+      "majority": 273,
+      "turnout": 69.77,
+      "electorate": 16799,
+      "validVotes": 11547,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "ASKALANI BIN ABDUL RAHIM",
+          "party": "USNO",
+          "coalition": "BN",
+          "votes": 5054
+        },
+        {
+          "name": "MOHAMMADDIN BIN KETAPI",
+          "party": "PBS",
+          "coalition": "BN",
+          "votes": 4781
+        },
+        {
+          "name": "TUTIK BIN GARUDA",
+          "party": "Independent",
+          "coalition": "INDEPENDENT - KEY",
+          "votes": 831
+        },
+        {
+          "name": "FRANCIS CHIN VUN SIEW",
+          "party": "BERJAYA",
+          "coalition": "BERJAYA",
+          "votes": 694
+        },
+        {
+          "name": "PANG YEE VUN",
+          "party": "LDP",
+          "coalition": "LDP",
+          "votes": 187
+        }
+      ],
+      "year": 1990,
+      "originalId": "P.152_N.45",
+      "mappedCodes": [],
+      "auditFlags": []
+    },
+    {
+      "code": "N. 46",
+      "name": "KUNAK",
+      "state": "Sabah",
+      "parentCode": "P. 152",
+      "parentName": "SILAM",
+      "winner": "BN - USNO",
+      "group": "BN",
+      "winnerCandidate": "SALIM BIN BACHU",
+      "winnerParty": "USNO",
+      "majority": 901,
+      "turnout": 69.7,
+      "electorate": 10976,
+      "validVotes": 7470,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "SALIM BIN BACHU",
+          "party": "USNO",
+          "coalition": "BN",
+          "votes": 3305
+        },
+        {
+          "name": "WILLIAM CHIUH",
+          "party": "PBS",
+          "coalition": "BN",
+          "votes": 2404
+        },
+        {
+          "name": "MAHMUD B. HJ MANSOR",
+          "party": "BERJAYA",
+          "coalition": "BERJAYA",
+          "votes": 1435
+        },
+        {
+          "name": "MOHD SAIP BIN ABDUL GARANG",
+          "party": "Independent",
+          "coalition": "INDEPENDENT - KEY",
+          "votes": 153
+        },
+        {
+          "name": "MUSA HAJI NASIR",
+          "party": "PRS",
+          "coalition": "PRS",
+          "votes": 130
+        },
+        {
+          "name": "TAASIM BIN SALASA",
+          "party": "Independent",
+          "coalition": "INDEPENDENT - BUS",
+          "votes": 43
+        }
+      ],
+      "year": 1990,
+      "originalId": "P.152_N.46",
+      "mappedCodes": [],
+      "auditFlags": []
+    },
+    {
+      "code": "N. 47",
+      "name": "BALUNG",
+      "state": "Sabah",
+      "parentCode": "P. 153",
+      "parentName": "SEMPORNA",
+      "winner": "BN - USNO",
+      "group": "BN",
+      "winnerCandidate": "DATU ISMAIL BIN DATU JOOK",
+      "winnerParty": "USNO",
+      "majority": 51,
+      "turnout": 73.25,
+      "electorate": 15276,
+      "validVotes": 10849,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "DATU ISMAIL BIN DATU JOOK",
+          "party": "USNO",
+          "coalition": "BN",
+          "votes": 4892
+        },
+        {
+          "name": "AHMAD BAHROM BIN DATUK HJ ABU BAKAR TITINGAN",
+          "party": "PBS",
+          "coalition": "BN",
+          "votes": 4841
+        },
+        {
+          "name": "HJ. LIGHT HJ. NANIS",
+          "party": "BERJAYA",
+          "coalition": "BERJAYA",
+          "votes": 807
+        },
+        {
+          "name": "LIEW THIEW CHAI",
+          "party": "LDP",
+          "coalition": "LDP",
+          "votes": 214
+        },
+        {
+          "name": "TANDEK SEDAH",
+          "party": "PRS",
+          "coalition": "PRS",
+          "votes": 95
+        }
+      ],
+      "year": 1990,
+      "originalId": "P.153_N.47",
+      "mappedCodes": [],
+      "auditFlags": []
+    },
+    {
+      "code": "N. 48",
+      "name": "SULABAYAN",
+      "state": "Sabah",
+      "parentCode": "P. 153",
+      "parentName": "SEMPORNA",
+      "winner": "BN - USNO",
+      "group": "BN",
+      "winnerCandidate": "TAN SRI DATUK HJ. SAKARAN BIN DANDAI",
+      "winnerParty": "USNO",
+      "majority": 2317,
+      "turnout": 70.18,
+      "electorate": 14240,
+      "validVotes": 9730,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "TAN SRI DATUK HJ. SAKARAN BIN DANDAI",
+          "party": "USNO",
+          "coalition": "BN",
+          "votes": 4977
+        },
+        {
+          "name": "N.C. DATU ERANZA BIN DATU HAJI SARIBU",
+          "party": "PBS",
+          "coalition": "BN",
+          "votes": 2660
+        },
+        {
+          "name": "BASALI BIN HAJI TARIREH",
+          "party": "BERJAYA",
+          "coalition": "BERJAYA",
+          "votes": 1820
+        },
+        {
+          "name": "HJ. ABDUL RAJAK BIN HJ PALAH",
+          "party": "PRS",
+          "coalition": "PRS",
+          "votes": 170
+        },
+        {
+          "name": "BAKAL BIN MINDUAN",
+          "party": "Independent",
+          "coalition": "INDEPENDENT - OIL PALM",
+          "votes": 103
+        }
+      ],
+      "year": 1990,
+      "originalId": "P.153_N.48",
+      "mappedCodes": [],
+      "auditFlags": []
+    }
+  ]
+}

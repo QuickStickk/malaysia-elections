@@ -1,0 +1,1823 @@
+{
+  "schemaVersion": 1,
+  "level": "state",
+  "state": "Sabah",
+  "year": 1976,
+  "source": "SRonaldooo/sabah-election-atlas (migrated source data)",
+  "sourceFile": "history/sabah.json",
+  "sourceUrl": null,
+  "rows": [
+    {
+      "code": "N.1",
+      "name": "BANGGI",
+      "state": "Sabah",
+      "parentCode": "P.115",
+      "parentName": "MARUDU",
+      "winner": "SABAH ALLIANCE - USNO",
+      "group": "SABAH ALLIANCE - USNO",
+      "winnerCandidate": "TUN DATU HAJI MUSTAPHA BIN DATU HARUN",
+      "winnerParty": "USNO",
+      "majority": 1617,
+      "turnout": 83.05,
+      "electorate": 4266,
+      "validVotes": 3495,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "TUN DATU HAJI MUSTAPHA BIN DATU HARUN",
+          "party": "USNO",
+          "coalition": "SABAH ALLIANCE",
+          "votes": 2556
+        },
+        {
+          "name": "A. HAMID BIN AHMAD",
+          "party": "BERJAYA",
+          "coalition": "BERJAYA",
+          "votes": 939
+        }
+      ],
+      "year": 1976,
+      "originalId": "P.115_N.1",
+      "mappedCodes": [],
+      "auditFlags": []
+    },
+    {
+      "code": "N.2",
+      "name": "KUDAT",
+      "state": "Sabah",
+      "parentCode": "P.115",
+      "parentName": "MARUDU",
+      "winner": "BERJAYA",
+      "group": "BERJAYA",
+      "winnerCandidate": "YONG SZE KIUN",
+      "winnerParty": "BERJAYA",
+      "majority": 1143,
+      "turnout": 81.96,
+      "electorate": 5837,
+      "validVotes": 4697,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "YONG SZE KIUN",
+          "party": "BERJAYA",
+          "coalition": "BERJAYA",
+          "votes": 2920
+        },
+        {
+          "name": "DATUK HONG KEE SUI",
+          "party": "SCA",
+          "coalition": "SABAH ALLIANCE",
+          "votes": 1777
+        }
+      ],
+      "year": 1976,
+      "originalId": "P.115_N.2",
+      "mappedCodes": [],
+      "auditFlags": []
+    },
+    {
+      "code": "N.3",
+      "name": "BENGKOKA",
+      "state": "Sabah",
+      "parentCode": "P.115",
+      "parentName": "MARUDU",
+      "winner": "SABAH ALLIANCE - USNO",
+      "group": "SABAH ALLIANCE - USNO",
+      "winnerCandidate": "DATU ABDUL SALAM BIN DATU HARUN",
+      "winnerParty": "USNO",
+      "majority": 617,
+      "turnout": 75.97,
+      "electorate": 4478,
+      "validVotes": 3314,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "DATU ABDUL SALAM BIN DATU HARUN",
+          "party": "USNO",
+          "coalition": "SABAH ALLIANCE",
+          "votes": 1959
+        },
+        {
+          "name": "MANJIL MADALAG",
+          "party": "BERJAYA",
+          "coalition": "BERJAYA",
+          "votes": 1342
+        },
+        {
+          "name": "OSMAN BIN HJ. ABDUL RAHMAN",
+          "party": "Independent",
+          "coalition": "INDEPENDENT - KEY",
+          "votes": 13
+        }
+      ],
+      "year": 1976,
+      "originalId": "P.115_N.3",
+      "mappedCodes": [],
+      "auditFlags": []
+    },
+    {
+      "code": "N.4",
+      "name": "MATUNGGONG",
+      "state": "Sabah",
+      "parentCode": "P.116",
+      "parentName": "BANDAU",
+      "winner": "BERJAYA",
+      "group": "BERJAYA",
+      "winnerCandidate": "MICHAEL WONG",
+      "winnerParty": "BERJAYA",
+      "majority": 993,
+      "turnout": 87.35,
+      "electorate": 4205,
+      "validVotes": 3581,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "MICHAEL WONG",
+          "party": "BERJAYA",
+          "coalition": "BERJAYA",
+          "votes": 2207
+        },
+        {
+          "name": "PETER BIN HAJI SAMSUDDIN",
+          "party": "USNO",
+          "coalition": "SABAH ALLIANCE",
+          "votes": 1214
+        },
+        {
+          "name": "TAM AH KEN",
+          "party": "Independent",
+          "coalition": "INDEPENDENT - KEY",
+          "votes": 160
+        }
+      ],
+      "year": 1976,
+      "originalId": "P.116_N.4",
+      "mappedCodes": [],
+      "auditFlags": []
+    },
+    {
+      "code": "N.5",
+      "name": "LANGKON",
+      "state": "Sabah",
+      "parentCode": "P.116",
+      "parentName": "BANDAU",
+      "winner": "BERJAYA",
+      "group": "BERJAYA",
+      "winnerCandidate": "MICHAEL MADINAL",
+      "winnerParty": "BERJAYA",
+      "majority": 467,
+      "turnout": 80.34,
+      "electorate": 4095,
+      "validVotes": 3219,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "MICHAEL MADINAL",
+          "party": "BERJAYA",
+          "coalition": "BERJAYA",
+          "votes": 1735
+        },
+        {
+          "name": "DATUK HAJI IDRUS MATAKIM",
+          "party": "USNO",
+          "coalition": "SABAH ALLIANCE",
+          "votes": 1268
+        },
+        {
+          "name": "EDMUNS GOMBOH",
+          "party": "PEKEMAS",
+          "coalition": "PEKEMAS",
+          "votes": 216
+        }
+      ],
+      "year": 1976,
+      "originalId": "P.116_N.5",
+      "mappedCodes": [],
+      "auditFlags": []
+    },
+    {
+      "code": "N.6",
+      "name": "TANDEK",
+      "state": "Sabah",
+      "parentCode": "P.116",
+      "parentName": "BANDAU",
+      "winner": "BERJAYA",
+      "group": "BERJAYA",
+      "winnerCandidate": "VILLSON U. MALINGKA",
+      "winnerParty": "BERJAYA",
+      "majority": 334,
+      "turnout": 72.03,
+      "electorate": 3997,
+      "validVotes": 2764,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "VILLSON U. MALINGKA",
+          "party": "BERJAYA",
+          "coalition": "BERJAYA",
+          "votes": 1437
+        },
+        {
+          "name": "HAJI OMAR MAJUN",
+          "party": "USNO",
+          "coalition": "SABAH ALLIANCE",
+          "votes": 1103
+        },
+        {
+          "name": "BAUDI BIN UNGGUT",
+          "party": "Independent",
+          "coalition": "INDEPENDENT - KEY",
+          "votes": 159
+        },
+        {
+          "name": "ALBERT SURUBI BIN ADUN",
+          "party": "PEKEMAS",
+          "coalition": "PEKEMAS",
+          "votes": 65
+        }
+      ],
+      "year": 1976,
+      "originalId": "P.116_N.6",
+      "mappedCodes": [],
+      "auditFlags": []
+    },
+    {
+      "code": "N.7",
+      "name": "USUKAN",
+      "state": "Sabah",
+      "parentCode": "P.117",
+      "parentName": "KOTA BELUD",
+      "winner": "SABAH ALLIANCE - USNO",
+      "group": "SABAH ALLIANCE - USNO",
+      "winnerCandidate": "TAN SRI HAJI MOHAMMAD SAID BIN KERUAK",
+      "winnerParty": "USNO",
+      "majority": 2490,
+      "turnout": 88.31,
+      "electorate": 5928,
+      "validVotes": 5091,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "TAN SRI HAJI MOHAMMAD SAID BIN KERUAK",
+          "party": "USNO",
+          "coalition": "SABAH ALLIANCE",
+          "votes": 3451
+        },
+        {
+          "name": "MOHD. YAKIN BIN ABD. MUMIN",
+          "party": "BERJAYA",
+          "coalition": "BERJAYA",
+          "votes": 961
+        },
+        {
+          "name": "SHARIF KUARIS",
+          "party": "PEKEMAS",
+          "coalition": "PEKEMAS",
+          "votes": 679
+        }
+      ],
+      "year": 1976,
+      "originalId": "P.117_N.7",
+      "mappedCodes": [],
+      "auditFlags": []
+    },
+    {
+      "code": "N.8",
+      "name": "TEMPASUK",
+      "state": "Sabah",
+      "parentCode": "P.117",
+      "parentName": "KOTA BELUD",
+      "winner": "SABAH ALLIANCE - USNO",
+      "group": "SABAH ALLIANCE - USNO",
+      "winnerCandidate": "DATUK HAJI ASHKAR BIN HASBOLLAH",
+      "winnerParty": "USNO",
+      "majority": 288,
+      "turnout": 86.33,
+      "electorate": 4639,
+      "validVotes": 3923,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "DATUK HAJI ASHKAR BIN HASBOLLAH",
+          "party": "USNO",
+          "coalition": "SABAH ALLIANCE",
+          "votes": 1853
+        },
+        {
+          "name": "HAJI MOHD. MANSOOR BIN SANI",
+          "party": "BERJAYA",
+          "coalition": "BERJAYA",
+          "votes": 1565
+        },
+        {
+          "name": "PINJAMAN HASSIN",
+          "party": "PEKEMAS",
+          "coalition": "PEKEMAS",
+          "votes": 434
+        },
+        {
+          "name": "MOHAMED GELUNGAN BIN OMAR @ ROSMAN",
+          "party": "Independent",
+          "coalition": "INDEPENDENT - TRACTOR",
+          "votes": 71
+        }
+      ],
+      "year": 1976,
+      "originalId": "P.117_N.8",
+      "mappedCodes": [],
+      "auditFlags": []
+    },
+    {
+      "code": "N.9",
+      "name": "KEBAYAU",
+      "state": "Sabah",
+      "parentCode": "P.117",
+      "parentName": "KOTA BELUD",
+      "winner": "BERJAYA",
+      "group": "BERJAYA",
+      "winnerCandidate": "YAPIN GIMPOTON",
+      "winnerParty": "BERJAYA",
+      "majority": 1315,
+      "turnout": 90.84,
+      "electorate": 4575,
+      "validVotes": 4019,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "YAPIN GIMPOTON",
+          "party": "BERJAYA",
+          "coalition": "BERJAYA",
+          "votes": 2667
+        },
+        {
+          "name": "DATUK ISMAIL BIN GIMBAD",
+          "party": "USNO",
+          "coalition": "SABAH ALLIANCE",
+          "votes": 1352
+        }
+      ],
+      "year": 1976,
+      "originalId": "P.117_N.9",
+      "mappedCodes": [],
+      "auditFlags": []
+    },
+    {
+      "code": "N.10",
+      "name": "SUGUT",
+      "state": "Sabah",
+      "parentCode": "P.118",
+      "parentName": "LABUK SUGUT",
+      "winner": "SABAH ALLIANCE - USNO",
+      "group": "SABAH ALLIANCE - USNO",
+      "winnerCandidate": "BATUA BIN HAJI ABBAH",
+      "winnerParty": "USNO",
+      "majority": 988,
+      "turnout": 71.14,
+      "electorate": 3884,
+      "validVotes": 2686,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "BATUA BIN HAJI ABBAH",
+          "party": "USNO",
+          "coalition": "SABAH ALLIANCE",
+          "votes": 1837
+        },
+        {
+          "name": "PENGIRAN ABDUL KHAFID",
+          "party": "BERJAYA",
+          "coalition": "BERJAYA",
+          "votes": 849
+        }
+      ],
+      "year": 1976,
+      "originalId": "P.118_N.10",
+      "mappedCodes": [],
+      "auditFlags": []
+    },
+    {
+      "code": "N.11",
+      "name": "SEMAWANG",
+      "state": "Sabah",
+      "parentCode": "P.118",
+      "parentName": "LABUK SUGUT",
+      "winner": "SABAH ALLIANCE - USNO",
+      "group": "SABAH ALLIANCE - USNO",
+      "winnerCandidate": "HAJI SALLEH HJ. O.T. OTIK",
+      "winnerParty": "USNO",
+      "majority": 855,
+      "turnout": 79.61,
+      "electorate": 4321,
+      "validVotes": 3357,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "HAJI SALLEH HJ. O.T. OTIK",
+          "party": "USNO",
+          "coalition": "SABAH ALLIANCE",
+          "votes": 2081
+        },
+        {
+          "name": "MD. DAUD STEVENS SHILDLOVESKY",
+          "party": "BERJAYA",
+          "coalition": "BERJAYA",
+          "votes": 1226
+        },
+        {
+          "name": "JURAGAN BIN SAMAMIN",
+          "party": "Independent",
+          "coalition": "INDEPENDENT - TRACTOR",
+          "votes": 50
+        }
+      ],
+      "year": 1976,
+      "originalId": "P.118_N.11",
+      "mappedCodes": [],
+      "auditFlags": []
+    },
+    {
+      "code": "N.12",
+      "name": "LABUK",
+      "state": "Sabah",
+      "parentCode": "P.118",
+      "parentName": "LABUK SUGUT",
+      "winner": "BERJAYA",
+      "group": "BERJAYA",
+      "winnerCandidate": "BAKLIN B. O.T. GURANDI @ PAUL",
+      "winnerParty": "BERJAYA",
+      "majority": 446,
+      "turnout": 78.24,
+      "electorate": 2890,
+      "validVotes": 2162,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "BAKLIN B. O.T. GURANDI @ PAUL",
+          "party": "BERJAYA",
+          "coalition": "BERJAYA",
+          "votes": 1304
+        },
+        {
+          "name": "HAJI ABD. MAJID ENTI @ JOSEPH ENTI",
+          "party": "USNO",
+          "coalition": "SABAH ALLIANCE",
+          "votes": 858
+        }
+      ],
+      "year": 1976,
+      "originalId": "P.118_N.12",
+      "mappedCodes": [],
+      "auditFlags": []
+    },
+    {
+      "code": "N.13",
+      "name": "SULAMAN",
+      "state": "Sabah",
+      "parentCode": "P.119",
+      "parentName": "TUARAN",
+      "winner": "SABAH ALLIANCE - USNO",
+      "group": "SABAH ALLIANCE - USNO",
+      "winnerCandidate": "JUMAH BIN SALLIM",
+      "winnerParty": "USNO",
+      "majority": 1099,
+      "turnout": 81.77,
+      "electorate": 6139,
+      "validVotes": 4928,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "JUMAH BIN SALLIM",
+          "party": "USNO",
+          "coalition": "SABAH ALLIANCE",
+          "votes": 2925
+        },
+        {
+          "name": "NAWAWI BIN BUDIN",
+          "party": "BERJAYA",
+          "coalition": "BERJAYA",
+          "votes": 1826
+        },
+        {
+          "name": "M.A. RAHMAN",
+          "party": "PEKEMAS",
+          "coalition": "PEKEMAS",
+          "votes": 177
+        }
+      ],
+      "year": 1976,
+      "originalId": "P.119_N.13",
+      "mappedCodes": [],
+      "auditFlags": []
+    },
+    {
+      "code": "N.14",
+      "name": "TAMPARULI",
+      "state": "Sabah",
+      "parentCode": "P.119",
+      "parentName": "TUARAN",
+      "winner": "BERJAYA",
+      "group": "BERJAYA",
+      "winnerCandidate": "JAMES ONGKILILI",
+      "winnerParty": "BERJAYA",
+      "majority": 1595,
+      "turnout": 83.73,
+      "electorate": 4998,
+      "validVotes": 4131,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "JAMES ONGKILILI",
+          "party": "BERJAYA",
+          "coalition": "BERJAYA",
+          "votes": 2775
+        },
+        {
+          "name": "HAJI JASNIE GINDUNG",
+          "party": "USNO",
+          "coalition": "SABAH ALLIANCE",
+          "votes": 1180
+        },
+        {
+          "name": "MARIA ANAH GONTUONG",
+          "party": "Independent",
+          "coalition": "INDEPENDENT - WAU",
+          "votes": 151
+        },
+        {
+          "name": "JEMIS BIN ARAB",
+          "party": "BERSATU",
+          "coalition": "BERSATU",
+          "votes": 25
+        }
+      ],
+      "year": 1976,
+      "originalId": "P.119_N.14",
+      "mappedCodes": [],
+      "auditFlags": []
+    },
+    {
+      "code": "N.15",
+      "name": "KIULU",
+      "state": "Sabah",
+      "parentCode": "P.119",
+      "parentName": "TUARAN",
+      "winner": "BERJAYA",
+      "group": "BERJAYA",
+      "winnerCandidate": "TUN HAJI MOHD. FUAD STEPHENS",
+      "winnerParty": "BERJAYA",
+      "majority": 1111,
+      "turnout": 83.04,
+      "electorate": 4262,
+      "validVotes": 3447,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "TUN HAJI MOHD. FUAD STEPHENS",
+          "party": "BERJAYA",
+          "coalition": "BERJAYA",
+          "votes": 2137
+        },
+        {
+          "name": "PATRICK GODOMON",
+          "party": "PEKEMAS",
+          "coalition": "PEKEMAS",
+          "votes": 1026
+        },
+        {
+          "name": "DATUK PAYAR JUMAN",
+          "party": "USNO",
+          "coalition": "SABAH ALLIANCE",
+          "votes": 284
+        }
+      ],
+      "year": 1976,
+      "originalId": "P.119_N.15",
+      "mappedCodes": [],
+      "auditFlags": []
+    },
+    {
+      "code": "N.16",
+      "name": "KUNDASANG",
+      "state": "Sabah",
+      "parentCode": "P.120",
+      "parentName": "KINABALU",
+      "winner": "BERJAYA",
+      "group": "BERJAYA",
+      "winnerCandidate": "MYNOOR GINGGOR",
+      "winnerParty": "BERJAYA",
+      "majority": 165,
+      "turnout": 86.6,
+      "electorate": 4217,
+      "validVotes": 3575,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "MYNOOR GINGGOR",
+          "party": "BERJAYA",
+          "coalition": "BERJAYA",
+          "votes": 1861
+        },
+        {
+          "name": "KASITAH BIN GADDAM",
+          "party": "USNO",
+          "coalition": "SABAH ALLIANCE",
+          "votes": 1696
+        },
+        {
+          "name": "FRANCIS SIAM B. MARADAN",
+          "party": "PEKEMAS",
+          "coalition": "PEKEMAS",
+          "votes": 18
+        }
+      ],
+      "year": 1976,
+      "originalId": "P.120_N.16",
+      "mappedCodes": [],
+      "auditFlags": []
+    },
+    {
+      "code": "N.17",
+      "name": "RANAU",
+      "state": "Sabah",
+      "parentCode": "P.120",
+      "parentName": "KINABALU",
+      "winner": "SABAH ALLIANCE - USNO",
+      "group": "SABAH ALLIANCE - USNO",
+      "winnerCandidate": "AMIN BIN JAHALI",
+      "winnerParty": "USNO",
+      "majority": 74,
+      "turnout": 85.04,
+      "electorate": 4767,
+      "validVotes": 3965,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "AMIN BIN JAHALI",
+          "party": "USNO",
+          "coalition": "SABAH ALLIANCE",
+          "votes": 1995
+        },
+        {
+          "name": "SEPIKIT BIN KABINDONG",
+          "party": "BERJAYA",
+          "coalition": "BERJAYA",
+          "votes": 1921
+        },
+        {
+          "name": "MANSAI BIN BIMBILANG",
+          "party": "Independent",
+          "coalition": "INDEPENDENT - CANDLE",
+          "votes": 49
+        }
+      ],
+      "year": 1976,
+      "originalId": "P.120_N.17",
+      "mappedCodes": [],
+      "auditFlags": []
+    },
+    {
+      "code": "N.18",
+      "name": "TAMBUNAN",
+      "state": "Sabah",
+      "parentCode": "P.120",
+      "parentName": "KINABALU",
+      "winner": "BERJAYA",
+      "group": "BERJAYA",
+      "winnerCandidate": "JOSEPH PAIRIN KITINGAN",
+      "winnerParty": "BERJAYA",
+      "majority": 1113,
+      "turnout": 85.39,
+      "electorate": 4332,
+      "validVotes": 3507,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "JOSEPH PAIRIN KITINGAN",
+          "party": "BERJAYA",
+          "coalition": "BERJAYA",
+          "votes": 2310
+        },
+        {
+          "name": "AMBROSE ANGKANGON",
+          "party": "USNO",
+          "coalition": "SABAH ALLIANCE",
+          "votes": 1197
+        }
+      ],
+      "year": 1976,
+      "originalId": "P.120_N.18",
+      "mappedCodes": [],
+      "auditFlags": []
+    },
+    {
+      "code": "N.19",
+      "name": "LIKAS",
+      "state": "Sabah",
+      "parentCode": "P.121",
+      "parentName": "GAYA",
+      "winner": "BERJAYA",
+      "group": "BERJAYA",
+      "winnerCandidate": "WONG YAU KET",
+      "winnerParty": "BERJAYA",
+      "majority": 2846,
+      "turnout": 75.8,
+      "electorate": 7335,
+      "validVotes": 5489,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "WONG YAU KET",
+          "party": "BERJAYA",
+          "coalition": "BERJAYA",
+          "votes": 4119
+        },
+        {
+          "name": "CHAU TET ON",
+          "party": "SCA",
+          "coalition": "SABAH ALLIANCE",
+          "votes": 1273
+        },
+        {
+          "name": "KOK FUNG CHONG",
+          "party": "PEKEMAS",
+          "coalition": "PEKEMAS",
+          "votes": 97
+        }
+      ],
+      "year": 1976,
+      "originalId": "P.121_N.19",
+      "mappedCodes": [],
+      "auditFlags": []
+    },
+    {
+      "code": "N.20",
+      "name": "KOTA KINABALU",
+      "state": "Sabah",
+      "parentCode": "P.121",
+      "parentName": "GAYA",
+      "winner": "BERJAYA",
+      "group": "BERJAYA",
+      "winnerCandidate": "CHONG THAIN VUN",
+      "winnerParty": "BERJAYA",
+      "majority": 2798,
+      "turnout": 75.75,
+      "electorate": 7521,
+      "validVotes": 5608,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "CHONG THAIN VUN",
+          "party": "BERJAYA",
+          "coalition": "BERJAYA",
+          "votes": 4203
+        },
+        {
+          "name": "TENG SONG CHENG",
+          "party": "SCA",
+          "coalition": "SABAH ALLIANCE",
+          "votes": 1405
+        }
+      ],
+      "year": 1976,
+      "originalId": "P.121_N.20",
+      "mappedCodes": [],
+      "auditFlags": []
+    },
+    {
+      "code": "N.21",
+      "name": "TANJONG ARU",
+      "state": "Sabah",
+      "parentCode": "P.121",
+      "parentName": "GAYA",
+      "winner": "BERJAYA",
+      "group": "BERJAYA",
+      "winnerCandidate": "DARIUS BANIL BINION",
+      "winnerParty": "BERJAYA",
+      "majority": 2011,
+      "turnout": 77.77,
+      "electorate": 7715,
+      "validVotes": 5917,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "DARIUS BANIL BINION",
+          "party": "BERJAYA",
+          "coalition": "BERJAYA",
+          "votes": 3964
+        },
+        {
+          "name": "DATUK HAJI MOHAMED SHARIFF MANJAJI",
+          "party": "USNO",
+          "coalition": "SABAH ALLIANCE",
+          "votes": 1953
+        }
+      ],
+      "year": 1976,
+      "originalId": "P.121_N.21",
+      "mappedCodes": [],
+      "auditFlags": []
+    },
+    {
+      "code": "N.22",
+      "name": "INANAM",
+      "state": "Sabah",
+      "parentCode": "P.122",
+      "parentName": "PENAMPANG",
+      "winner": "BERJAYA",
+      "group": "BERJAYA",
+      "winnerCandidate": "CLARENCE E. MANSUL",
+      "winnerParty": "BERJAYA",
+      "majority": 1275,
+      "turnout": 83.92,
+      "electorate": 5865,
+      "validVotes": 4729,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "CLARENCE E. MANSUL",
+          "party": "BERJAYA",
+          "coalition": "BERJAYA",
+          "votes": 3002
+        },
+        {
+          "name": "DATUK HERMAN LUPING",
+          "party": "USNO",
+          "coalition": "SABAH ALLIANCE",
+          "votes": 1727
+        }
+      ],
+      "year": 1976,
+      "originalId": "P.122_N.22",
+      "mappedCodes": [],
+      "auditFlags": []
+    },
+    {
+      "code": "N.23",
+      "name": "MOYOG",
+      "state": "Sabah",
+      "parentCode": "P.122",
+      "parentName": "PENAMPANG",
+      "winner": "BERJAYA",
+      "group": "BERJAYA",
+      "winnerCandidate": "DATUK PETER MOJUNTIN",
+      "winnerParty": "BERJAYA",
+      "majority": 3412,
+      "turnout": 84.91,
+      "electorate": 5601,
+      "validVotes": 4628,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "DATUK PETER MOJUNTIN",
+          "party": "BERJAYA",
+          "coalition": "BERJAYA",
+          "votes": 4020
+        },
+        {
+          "name": "JOSEPH LANJUAT",
+          "party": "USNO",
+          "coalition": "SABAH ALLIANCE",
+          "votes": 608
+        }
+      ],
+      "year": 1976,
+      "originalId": "P.122_N.23",
+      "mappedCodes": [],
+      "auditFlags": []
+    },
+    {
+      "code": "N.24",
+      "name": "KAWANG",
+      "state": "Sabah",
+      "parentCode": "P.122",
+      "parentName": "PENAMPANG",
+      "winner": "BERJAYA",
+      "group": "BERJAYA",
+      "winnerCandidate": "DATUK FRED SINIDOL",
+      "winnerParty": "BERJAYA",
+      "majority": 16,
+      "turnout": 88.59,
+      "electorate": 5204,
+      "validVotes": 4528,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "DATUK FRED SINIDOL",
+          "party": "BERJAYA",
+          "coalition": "BERJAYA",
+          "votes": 2260
+        },
+        {
+          "name": "HAJI KARIM GHANI",
+          "party": "USNO",
+          "coalition": "SABAH ALLIANCE",
+          "votes": 2244
+        },
+        {
+          "name": "GEORGE WONG @ GEORGE GONTUNI",
+          "party": "BERSATU",
+          "coalition": "BERSATU",
+          "votes": 24
+        }
+      ],
+      "year": 1976,
+      "originalId": "P.122_N.24",
+      "mappedCodes": [],
+      "auditFlags": []
+    },
+    {
+      "code": "N.25",
+      "name": "ELOPURA",
+      "state": "Sabah",
+      "parentCode": "P.123",
+      "parentName": "SANDAKAN",
+      "winner": "BERJAYA",
+      "group": "BERJAYA",
+      "winnerCandidate": "YAP PAK LEONG",
+      "winnerParty": "BERJAYA",
+      "majority": 3196,
+      "turnout": 76.01,
+      "electorate": 7586,
+      "validVotes": 5704,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "YAP PAK LEONG",
+          "party": "BERJAYA",
+          "coalition": "BERJAYA",
+          "votes": 4450
+        },
+        {
+          "name": "CHONG FOOK TAIN @ CHONG FOOK TIEH",
+          "party": "SCA",
+          "coalition": "SABAH ALLIANCE",
+          "votes": 1254
+        }
+      ],
+      "year": 1976,
+      "originalId": "P.123_N.25",
+      "mappedCodes": [],
+      "auditFlags": []
+    },
+    {
+      "code": "N.26",
+      "name": "BANDAR SANDAKAN",
+      "state": "Sabah",
+      "parentCode": "P.123",
+      "parentName": "SANDAKAN",
+      "winner": "BERJAYA",
+      "group": "BERJAYA",
+      "winnerCandidate": "WONG SOON YU",
+      "winnerParty": "BERJAYA",
+      "majority": 1286,
+      "turnout": 73.95,
+      "electorate": 6472,
+      "validVotes": 4750,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "WONG SOON YU",
+          "party": "BERJAYA",
+          "coalition": "BERJAYA",
+          "votes": 3018
+        },
+        {
+          "name": "LIM PUI HO",
+          "party": "SCA",
+          "coalition": "SABAH ALLIANCE",
+          "votes": 1732
+        }
+      ],
+      "year": 1976,
+      "originalId": "P.123_N.26",
+      "mappedCodes": [],
+      "auditFlags": []
+    },
+    {
+      "code": "N.27",
+      "name": "KARAMUNTING",
+      "state": "Sabah",
+      "parentCode": "P.123",
+      "parentName": "SANDAKAN",
+      "winner": "BERJAYA",
+      "group": "BERJAYA",
+      "winnerCandidate": "LAU PUI KEONG",
+      "winnerParty": "BERJAYA",
+      "majority": 1865,
+      "turnout": 75.88,
+      "electorate": 7143,
+      "validVotes": 5367,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "LAU PUI KEONG",
+          "party": "BERJAYA",
+          "coalition": "BERJAYA",
+          "votes": 3616
+        },
+        {
+          "name": "NGUI TET YIN",
+          "party": "SCA",
+          "coalition": "SABAH ALLIANCE",
+          "votes": 1751
+        }
+      ],
+      "year": 1976,
+      "originalId": "P.123_N.27",
+      "mappedCodes": [],
+      "auditFlags": []
+    },
+    {
+      "code": "N.28",
+      "name": "SEKONG",
+      "state": "Sabah",
+      "parentCode": "P.124",
+      "parentName": "KINABATANGAN",
+      "winner": "SABAH ALLIANCE - USNO",
+      "group": "SABAH ALLIANCE - USNO",
+      "winnerCandidate": "PENGIRAN AHMAD BIN PENGIRAN INDAR",
+      "winnerParty": "USNO",
+      "majority": 330,
+      "turnout": 78.92,
+      "electorate": 4085,
+      "validVotes": 3176,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "PENGIRAN AHMAD BIN PENGIRAN INDAR",
+          "party": "USNO",
+          "coalition": "SABAH ALLIANCE",
+          "votes": 1753
+        },
+        {
+          "name": "MOHAMMAD BIN JIFLI",
+          "party": "BERJAYA",
+          "coalition": "BERJAYA",
+          "votes": 1423
+        }
+      ],
+      "year": 1976,
+      "originalId": "P.124_N.28",
+      "mappedCodes": [],
+      "auditFlags": []
+    },
+    {
+      "code": "N.29",
+      "name": "KUALA KINABATANGAN",
+      "state": "Sabah",
+      "parentCode": "P.124",
+      "parentName": "KINABATANGAN",
+      "winner": "SABAH ALLIANCE - USNO",
+      "group": "SABAH ALLIANCE - USNO",
+      "winnerCandidate": "DATUK HAJI PENGIRAN GALPAM BIN PENGIRAN INDAR",
+      "winnerParty": "USNO",
+      "majority": 731,
+      "turnout": 64.92,
+      "electorate": 2905,
+      "validVotes": 1851,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "DATUK HAJI PENGIRAN GALPAM BIN PENGIRAN INDAR",
+          "party": "USNO",
+          "coalition": "SABAH ALLIANCE",
+          "votes": 1291
+        },
+        {
+          "name": "KOLNAH BINTI SAHIH",
+          "party": "BERJAYA",
+          "coalition": "BERJAYA",
+          "votes": 560
+        }
+      ],
+      "year": 1976,
+      "originalId": "P.124_N.29",
+      "mappedCodes": [],
+      "auditFlags": []
+    },
+    {
+      "code": "N.30",
+      "name": "KUAMUT",
+      "state": "Sabah",
+      "parentCode": "P.124",
+      "parentName": "KINABATANGAN",
+      "winner": "BERJAYA",
+      "group": "BERJAYA",
+      "winnerCandidate": "ABDUL MALEK CHUA",
+      "winnerParty": "BERJAYA",
+      "majority": 458,
+      "turnout": 67.95,
+      "electorate": 3466,
+      "validVotes": 2220,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "ABDUL MALEK CHUA",
+          "party": "BERJAYA",
+          "coalition": "BERJAYA",
+          "votes": 1339
+        },
+        {
+          "name": "PANGLIMA ALI BIN O.K.K. HARUN",
+          "party": "USNO",
+          "coalition": "SABAH ALLIANCE",
+          "votes": 881
+        }
+      ],
+      "year": 1976,
+      "originalId": "P.124_N.30",
+      "mappedCodes": [],
+      "auditFlags": []
+    },
+    {
+      "code": "N.31",
+      "name": "PAPAR",
+      "state": "Sabah",
+      "parentCode": "P.125",
+      "parentName": "KIMANIS",
+      "winner": "BERJAYA",
+      "group": "BERJAYA",
+      "winnerCandidate": "DATUK SALLEH SULONG",
+      "winnerParty": "BERJAYA",
+      "majority": 344,
+      "turnout": 82.57,
+      "electorate": 5570,
+      "validVotes": 4526,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "DATUK SALLEH SULONG",
+          "party": "BERJAYA",
+          "coalition": "BERJAYA",
+          "votes": 2404
+        },
+        {
+          "name": "PENGIRAN TAHIR PATERA",
+          "party": "USNO",
+          "coalition": "SABAH ALLIANCE",
+          "votes": 2060
+        },
+        {
+          "name": "WEE ENG LEONG",
+          "party": "PEKEMAS",
+          "coalition": "PEKEMAS",
+          "votes": 62
+        }
+      ],
+      "year": 1976,
+      "originalId": "P.125_N.31",
+      "mappedCodes": [],
+      "auditFlags": []
+    },
+    {
+      "code": "N.32",
+      "name": "BONGAWAN",
+      "state": "Sabah",
+      "parentCode": "P.125",
+      "parentName": "KIMANIS",
+      "winner": "SABAH ALLIANCE - USNO",
+      "group": "SABAH ALLIANCE - USNO",
+      "winnerCandidate": "DATUK HAJI DZULKIFLI BIN DATUK HAJI ABDUL HAMID",
+      "winnerParty": "USNO",
+      "majority": 694,
+      "turnout": 84.41,
+      "electorate": 4934,
+      "validVotes": 4030,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "DATUK HAJI DZULKIFLI BIN DATUK HAJI ABDUL HAMID",
+          "party": "USNO",
+          "coalition": "SABAH ALLIANCE",
+          "votes": 2362
+        },
+        {
+          "name": "PENGIRAN HJ. ABU BAKAR BIN PENGIRAN HJ. AHMAD",
+          "party": "BERJAYA",
+          "coalition": "BERJAYA",
+          "votes": 1668
+        }
+      ],
+      "year": 1976,
+      "originalId": "P.125_N.32",
+      "mappedCodes": [],
+      "auditFlags": []
+    },
+    {
+      "code": "N.33",
+      "name": "KUALA PENYU",
+      "state": "Sabah",
+      "parentCode": "P.125",
+      "parentName": "KIMANIS",
+      "winner": "SABAH ALLIANCE - USNO",
+      "group": "SABAH ALLIANCE - USNO",
+      "winnerCandidate": "DATUK HAJI FADZIL WONG",
+      "winnerParty": "USNO",
+      "majority": 212,
+      "turnout": 90.61,
+      "electorate": 3665,
+      "validVotes": 3230,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "DATUK HAJI FADZIL WONG",
+          "party": "USNO",
+          "coalition": "SABAH ALLIANCE",
+          "votes": 1568
+        },
+        {
+          "name": "SUMI BHATT",
+          "party": "BERJAYA",
+          "coalition": "BERJAYA",
+          "votes": 1356
+        },
+        {
+          "name": "DIRIH @ SEBASTIAN ANJIM",
+          "party": "Independent",
+          "coalition": "INDEPENDENT - KEY",
+          "votes": 306
+        }
+      ],
+      "year": 1976,
+      "originalId": "P.125_N.33",
+      "mappedCodes": [],
+      "auditFlags": []
+    },
+    {
+      "code": "N.34",
+      "name": "LABUAN",
+      "state": "Sabah",
+      "parentCode": "P.126",
+      "parentName": "HILIR PADAS",
+      "winner": "SABAH ALLIANCE - USNO",
+      "group": "SABAH ALLIANCE - USNO",
+      "winnerCandidate": "MOHAMED BIN OMAR BLEDRAM",
+      "winnerParty": "USNO",
+      "majority": 812,
+      "turnout": 84.65,
+      "electorate": 6111,
+      "validVotes": 5144,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "MOHAMED BIN OMAR BLEDRAM",
+          "party": "USNO",
+          "coalition": "SABAH ALLIANCE",
+          "votes": 2978
+        },
+        {
+          "name": "ISLI BIN HAJI SIPUT",
+          "party": "BERJAYA",
+          "coalition": "BERJAYA",
+          "votes": 2166
+        }
+      ],
+      "year": 1976,
+      "originalId": "P.126_N.34",
+      "mappedCodes": [],
+      "auditFlags": []
+    },
+    {
+      "code": "N.35",
+      "name": "KLIAS",
+      "state": "Sabah",
+      "parentCode": "P.126",
+      "parentName": "HILIR PADAS",
+      "winner": "SABAH ALLIANCE - USNO",
+      "group": "SABAH ALLIANCE - USNO",
+      "winnerCandidate": "HAJI TAUFECK BIN HAJI ASNEH",
+      "winnerParty": "USNO",
+      "majority": 319,
+      "turnout": 80.68,
+      "electorate": 5187,
+      "validVotes": 4013,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "HAJI TAUFECK BIN HAJI ASNEH",
+          "party": "USNO",
+          "coalition": "SABAH ALLIANCE",
+          "votes": 2166
+        },
+        {
+          "name": "LAJIM BIN MD. YUSOF",
+          "party": "BERJAYA",
+          "coalition": "BERJAYA",
+          "votes": 1847
+        }
+      ],
+      "year": 1976,
+      "originalId": "P.126_N.35",
+      "mappedCodes": [],
+      "auditFlags": []
+    },
+    {
+      "code": "N.36",
+      "name": "LUMADAN",
+      "state": "Sabah",
+      "parentCode": "P.126",
+      "parentName": "HILIR PADAS",
+      "winner": "SABAH ALLIANCE - USNO",
+      "group": "SABAH ALLIANCE - USNO",
+      "winnerCandidate": "DATUK HAJI MOHD. DUN BIN BANIR",
+      "winnerParty": "USNO",
+      "majority": 1217,
+      "turnout": 86.05,
+      "electorate": 4696,
+      "validVotes": 3934,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "DATUK HAJI MOHD. DUN BIN BANIR",
+          "party": "USNO",
+          "coalition": "SABAH ALLIANCE",
+          "votes": 2568
+        },
+        {
+          "name": "J. ABDULLAH BIN LAWASAH",
+          "party": "BERJAYA",
+          "coalition": "BERJAYA",
+          "votes": 1351
+        },
+        {
+          "name": "HJ. MOKTAR BIN HJ. AHMAD",
+          "party": "Independent",
+          "coalition": "INDEPENDENT - CANDLE",
+          "votes": 15
+        }
+      ],
+      "year": 1976,
+      "originalId": "P.126_N.36",
+      "mappedCodes": [],
+      "auditFlags": []
+    },
+    {
+      "code": "N.37",
+      "name": "BINGKOR",
+      "state": "Sabah",
+      "parentCode": "P.127",
+      "parentName": "KENINGAU",
+      "winner": "BERJAYA",
+      "group": "BERJAYA",
+      "winnerCandidate": "AYUB BIN AMAN",
+      "winnerParty": "BERJAYA",
+      "majority": 1000,
+      "turnout": 84.74,
+      "electorate": 4804,
+      "validVotes": 3963,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "AYUB BIN AMAN",
+          "party": "BERJAYA",
+          "coalition": "BERJAYA",
+          "votes": 2450
+        },
+        {
+          "name": "JUSTINE R. SEDOMON",
+          "party": "USNO",
+          "coalition": "SABAH ALLIANCE",
+          "votes": 1450
+        },
+        {
+          "name": "JURI BIN GAHUN",
+          "party": "Independent",
+          "coalition": "INDEPENDENT - TRACTOR",
+          "votes": 63
+        }
+      ],
+      "year": 1976,
+      "originalId": "P.127_N.37",
+      "mappedCodes": [],
+      "auditFlags": []
+    },
+    {
+      "code": "N.38",
+      "name": "SOOK",
+      "state": "Sabah",
+      "parentCode": "P.127",
+      "parentName": "KENINGAU",
+      "winner": "BERJAYA",
+      "group": "BERJAYA",
+      "winnerCandidate": "DATUK HJ. SUFFIAN KOROH",
+      "winnerParty": "BERJAYA",
+      "majority": 1538,
+      "turnout": 80.25,
+      "electorate": 5265,
+      "validVotes": 4120,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "DATUK HJ. SUFFIAN KOROH",
+          "party": "BERJAYA",
+          "coalition": "BERJAYA",
+          "votes": 2813
+        },
+        {
+          "name": "R.M. JASNI",
+          "party": "USNO",
+          "coalition": "SABAH ALLIANCE",
+          "votes": 1275
+        },
+        {
+          "name": "ANJIK",
+          "party": "Independent",
+          "coalition": "INDEPENDENT - CANDLE",
+          "votes": 32
+        }
+      ],
+      "year": 1976,
+      "originalId": "P.127_N.38",
+      "mappedCodes": [],
+      "auditFlags": []
+    },
+    {
+      "code": "N.39",
+      "name": "PENSIANGAN",
+      "state": "Sabah",
+      "parentCode": "P.127",
+      "parentName": "KENINGAU",
+      "winner": "BERJAYA",
+      "group": "BERJAYA",
+      "winnerCandidate": "ABU BAKAR BIN O.K.K. ANIK",
+      "winnerParty": "BERJAYA",
+      "majority": 605,
+      "turnout": 72.66,
+      "electorate": 3446,
+      "validVotes": 2299,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "ABU BAKAR BIN O.K.K. ANIK",
+          "party": "BERJAYA",
+          "coalition": "BERJAYA",
+          "votes": 1435
+        },
+        {
+          "name": "ROBERT SIGOH",
+          "party": "USNO",
+          "coalition": "SABAH ALLIANCE",
+          "votes": 830
+        },
+        {
+          "name": "SIRUT DAWAI @ SARDON DAWAI",
+          "party": "BERSATU",
+          "coalition": "BERSATU",
+          "votes": 34
+        }
+      ],
+      "year": 1976,
+      "originalId": "P.127_N.39",
+      "mappedCodes": [],
+      "auditFlags": []
+    },
+    {
+      "code": "N.40",
+      "name": "LAHAD DATU",
+      "state": "Sabah",
+      "parentCode": "P.128",
+      "parentName": "SILAM",
+      "winner": "BERJAYA",
+      "group": "BERJAYA",
+      "winnerCandidate": "MOHAMAD SUNOH MARSO",
+      "winnerParty": "BERJAYA",
+      "majority": 590,
+      "turnout": 77.12,
+      "electorate": 5888,
+      "validVotes": 4336,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "MOHAMAD SUNOH MARSO",
+          "party": "BERJAYA",
+          "coalition": "BERJAYA",
+          "votes": 2442
+        },
+        {
+          "name": "JOHARI ARIFF",
+          "party": "USNO",
+          "coalition": "SABAH ALLIANCE",
+          "votes": 1852
+        },
+        {
+          "name": "AB. WAHID KHAD",
+          "party": "PEKEMAS",
+          "coalition": "PEKEMAS",
+          "votes": 22
+        },
+        {
+          "name": "HAJI MUHAMMAD YUSOFF TAN",
+          "party": "Independent",
+          "coalition": "INDEPENDENT - CANDLE",
+          "votes": 20
+        }
+      ],
+      "year": 1976,
+      "originalId": "P.128_N.40",
+      "mappedCodes": [],
+      "auditFlags": []
+    },
+    {
+      "code": "N.41",
+      "name": "KUNAK",
+      "state": "Sabah",
+      "parentCode": "P.128",
+      "parentName": "SILAM",
+      "winner": "SABAH ALLIANCE - USNO",
+      "group": "SABAH ALLIANCE - USNO",
+      "winnerCandidate": "SALIM BIN BACHU @ SALIM BIN BACHO",
+      "winnerParty": "USNO",
+      "majority": 1398,
+      "turnout": 83.48,
+      "electorate": 3656,
+      "validVotes": 2891,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "SALIM BIN BACHU @ SALIM BIN BACHO",
+          "party": "USNO",
+          "coalition": "SABAH ALLIANCE",
+          "votes": 1960
+        },
+        {
+          "name": "HAJI SALLEH BIN HAJI ABDUL KAHAR",
+          "party": "BERJAYA",
+          "coalition": "BERJAYA",
+          "votes": 562
+        },
+        {
+          "name": "WAHAD BIN HAJI IBNO SAID",
+          "party": "Independent",
+          "coalition": "INDEPENDENT - KEY",
+          "votes": 301
+        },
+        {
+          "name": "TADUS BIN UDIN",
+          "party": "PEKEMAS",
+          "coalition": "PEKEMAS",
+          "votes": 68
+        }
+      ],
+      "year": 1976,
+      "originalId": "P.128_N.41",
+      "mappedCodes": [],
+      "auditFlags": []
+    },
+    {
+      "code": "N.42",
+      "name": "SEMPORNA",
+      "state": "Sabah",
+      "parentCode": "P.128",
+      "parentName": "SILAM",
+      "winner": "SABAH ALLIANCE - USNO",
+      "group": "SABAH ALLIANCE - USNO",
+      "winnerCandidate": "DATUK HAJI SAKARAN BIN DANDAI",
+      "winnerParty": "USNO",
+      "majority": 2701,
+      "turnout": 82.45,
+      "electorate": 5921,
+      "validVotes": 4655,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "DATUK HAJI SAKARAN BIN DANDAI",
+          "party": "USNO",
+          "coalition": "SABAH ALLIANCE",
+          "votes": 3662
+        },
+        {
+          "name": "ABDUL GAFAR BIN HAMULAWAN",
+          "party": "BERJAYA",
+          "coalition": "BERJAYA",
+          "votes": 961
+        },
+        {
+          "name": "AMIL HASSAN BIN HJ. USMAN",
+          "party": "Independent",
+          "coalition": "INDEPENDENT - WAU",
+          "votes": 32
+        }
+      ],
+      "year": 1976,
+      "originalId": "P.128_N.42",
+      "mappedCodes": [],
+      "auditFlags": []
+    },
+    {
+      "code": "N.43",
+      "name": "TENOM",
+      "state": "Sabah",
+      "parentCode": "P.129",
+      "parentName": "ULU PADAS",
+      "winner": "BERJAYA",
+      "group": "BERJAYA",
+      "winnerCandidate": "HARRIS BIN MOHD. SALLEH",
+      "winnerParty": "BERJAYA",
+      "majority": 1529,
+      "turnout": 82.67,
+      "electorate": 3842,
+      "validVotes": 3095,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "HARRIS BIN MOHD. SALLEH",
+          "party": "BERJAYA",
+          "coalition": "BERJAYA",
+          "votes": 2292
+        },
+        {
+          "name": "YONG PECK FONG",
+          "party": "SCA",
+          "coalition": "SABAH ALLIANCE",
+          "votes": 763
+        },
+        {
+          "name": "BIJUN BIN GINANDAH",
+          "party": "Independent",
+          "coalition": "INDEPENDENT - AEROPLANE",
+          "votes": 40
+        }
+      ],
+      "year": 1976,
+      "originalId": "P.129_N.43",
+      "mappedCodes": [],
+      "auditFlags": []
+    },
+    {
+      "code": "N.44",
+      "name": "SIPITANG",
+      "state": "Sabah",
+      "parentCode": "P.129",
+      "parentName": "ULU PADAS",
+      "winner": "SABAH ALLIANCE - USNO",
+      "group": "SABAH ALLIANCE - USNO",
+      "winnerCandidate": "HAJI MAIDAN BIN HAJI JAIS",
+      "winnerParty": "USNO",
+      "majority": 20,
+      "turnout": 81.51,
+      "electorate": 3873,
+      "validVotes": 3050,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "HAJI MAIDAN BIN HAJI JAIS",
+          "party": "USNO",
+          "coalition": "SABAH ALLIANCE",
+          "votes": 1535
+        },
+        {
+          "name": "MIFLI BIN MOHD. NOH",
+          "party": "BERJAYA",
+          "coalition": "BERJAYA",
+          "votes": 1515
+        }
+      ],
+      "year": 1976,
+      "originalId": "P.129_N.44",
+      "mappedCodes": [],
+      "auditFlags": []
+    },
+    {
+      "code": "N.45",
+      "name": "KEMABONG",
+      "state": "Sabah",
+      "parentCode": "P.129",
+      "parentName": "ULU PADAS",
+      "winner": "BERJAYA",
+      "group": "BERJAYA",
+      "winnerCandidate": "ALBERT CHEW AH NYUK",
+      "winnerParty": "BERJAYA",
+      "majority": 615,
+      "turnout": 83.39,
+      "electorate": 3366,
+      "validVotes": 2646,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "ALBERT CHEW AH NYUK",
+          "party": "BERJAYA",
+          "coalition": "BERJAYA",
+          "votes": 1598
+        },
+        {
+          "name": "DATUK YAAKUB TINGKALOR BIN LAMPAG",
+          "party": "USNO",
+          "coalition": "SABAH ALLIANCE",
+          "votes": 983
+        },
+        {
+          "name": "PANGAL BIN ENGOH",
+          "party": "Independent",
+          "coalition": "INDEPENDENT - KEY",
+          "votes": 65
+        }
+      ],
+      "year": 1976,
+      "originalId": "P.129_N.45",
+      "mappedCodes": [],
+      "auditFlags": []
+    },
+    {
+      "code": "N.46",
+      "name": "MEROTAI",
+      "state": "Sabah",
+      "parentCode": "P.130",
+      "parentName": "TAWAU",
+      "winner": "SABAH ALLIANCE - USNO",
+      "group": "SABAH ALLIANCE - USNO",
+      "winnerCandidate": "HAJI MOHAMED BIN TAMBI",
+      "winnerParty": "USNO",
+      "majority": 593,
+      "turnout": 73.76,
+      "electorate": 4817,
+      "validVotes": 3439,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "HAJI MOHAMED BIN TAMBI",
+          "party": "USNO",
+          "coalition": "SABAH ALLIANCE",
+          "votes": 2016
+        },
+        {
+          "name": "ABDUL GHAPUR BIN HAJI SALLEH",
+          "party": "BERJAYA",
+          "coalition": "BERJAYA",
+          "votes": 1423
+        }
+      ],
+      "year": 1976,
+      "originalId": "P.130_N.46",
+      "mappedCodes": [],
+      "auditFlags": []
+    },
+    {
+      "code": "N.47",
+      "name": "BALUNG",
+      "state": "Sabah",
+      "parentCode": "P.130",
+      "parentName": "TAWAU",
+      "winner": "SABAH ALLIANCE - USNO",
+      "group": "SABAH ALLIANCE - USNO",
+      "winnerCandidate": "DATUK HAJI ABU BAKAR TITINGAN",
+      "winnerParty": "USNO",
+      "majority": 97,
+      "turnout": 81.07,
+      "electorate": 3972,
+      "validVotes": 3155,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "DATUK HAJI ABU BAKAR TITINGAN",
+          "party": "USNO",
+          "coalition": "SABAH ALLIANCE",
+          "votes": 1626
+        },
+        {
+          "name": "STEPHEN CHAN",
+          "party": "BERJAYA",
+          "coalition": "BERJAYA",
+          "votes": 1529
+        }
+      ],
+      "year": 1976,
+      "originalId": "P.130_N.47",
+      "mappedCodes": [],
+      "auditFlags": []
+    },
+    {
+      "code": "N.48",
+      "name": "BANDAR TAWAU",
+      "state": "Sabah",
+      "parentCode": "P.130",
+      "parentName": "TAWAU",
+      "winner": "BERJAYA",
+      "group": "BERJAYA",
+      "winnerCandidate": "HIEW NYUK YIN",
+      "winnerParty": "BERJAYA",
+      "majority": 1325,
+      "turnout": 78,
+      "electorate": 7267,
+      "validVotes": 5565,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "HIEW NYUK YIN",
+          "party": "BERJAYA",
+          "coalition": "BERJAYA",
+          "votes": 3445
+        },
+        {
+          "name": "KA MING TING",
+          "party": "SCA",
+          "coalition": "SABAH ALLIANCE",
+          "votes": 2120
+        }
+      ],
+      "year": 1976,
+      "originalId": "P.130_N.48",
+      "mappedCodes": [],
+      "auditFlags": []
+    }
+  ]
+}
