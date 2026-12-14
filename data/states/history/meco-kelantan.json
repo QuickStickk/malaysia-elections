@@ -1,0 +1,2899 @@
+{
+  "schemaVersion": 1,
+  "state": "Kelantan",
+  "source": "ElectionData.MY MECo headline_ballots / headline_stats (CC0), derived from Election Commission returns; not independently verified against the SPR gazette",
+  "sourceMethod": "scripts/import_meco_state_gaps.py build from data/states/source/meco-state-gaps-ballots.csv and meco-state-gaps-stats.csv",
+  "elections": {
+    "2004": [
+      {
+        "code": "N.01",
+        "name": "PENGKALAN KUBOR",
+        "state": "Kelantan",
+        "winner": "BN - UMNO",
+        "group": "BN",
+        "winnerCandidate": "DATUK HAJI DI",
+        "winnerParty": "UMNO",
+        "electorate": 17750,
+        "uncontested": false,
+        "candidates": [
+          {
+            "name": "DATUK HAJI DI",
+            "party": "UMNO",
+            "coalition": "BN",
+            "votes": 6638,
+            "lostDeposit": false
+          },
+          {
+            "name": "TOK IMAM WAN HUSAIN",
+            "party": "PAS",
+            "coalition": "BA",
+            "votes": 5924,
+            "lostDeposit": false
+          }
+        ],
+        "year": 2004,
+        "sourceSeat": "N.01 Pengkalan Kubor",
+        "majority": 714,
+        "turnout": 71.98,
+        "validVotes": 12562
+      },
+      {
+        "code": "N.02",
+        "name": "KELABORAN",
+        "state": "Kelantan",
+        "winner": "BA - PAS",
+        "group": "BA",
+        "winnerCandidate": "ZAKI HAJI IBRAHIM",
+        "winnerParty": "PAS",
+        "electorate": 17052,
+        "uncontested": false,
+        "candidates": [
+          {
+            "name": "DATUK WAN JOHANI",
+            "party": "UMNO",
+            "coalition": "BN",
+            "votes": 6220,
+            "lostDeposit": false
+          },
+          {
+            "name": "ZAKI HAJI IBRAHIM",
+            "party": "PAS",
+            "coalition": "BA",
+            "votes": 6911,
+            "lostDeposit": false
+          }
+        ],
+        "year": 2004,
+        "sourceSeat": "N.02 Kelaboran",
+        "majority": 691,
+        "turnout": 78.0,
+        "validVotes": 13131
+      },
+      {
+        "code": "N.03",
+        "name": "PASIR PEKAN",
+        "state": "Kelantan",
+        "winner": "BA - PAS",
+        "group": "BA",
+        "winnerCandidate": "USTAZ MAT",
+        "winnerParty": "PAS",
+        "electorate": 19550,
+        "uncontested": false,
+        "candidates": [
+          {
+            "name": "USTAZ MAT",
+            "party": "PAS",
+            "coalition": "BA",
+            "votes": 8855,
+            "lostDeposit": false
+          },
+          {
+            "name": "HJ NOOR TOK GAWA",
+            "party": "UMNO",
+            "coalition": "BN",
+            "votes": 6584,
+            "lostDeposit": false
+          }
+        ],
+        "year": 2004,
+        "sourceSeat": "N.03 Pasir Pekan",
+        "majority": 2271,
+        "turnout": 80.24,
+        "validVotes": 15439
+      },
+      {
+        "code": "N.04",
+        "name": "WAKAF BHARU",
+        "state": "Kelantan",
+        "winner": "BN - UMNO",
+        "group": "BN",
+        "winnerCandidate": "ROSDI AZIZ",
+        "winnerParty": "UMNO",
+        "electorate": 16458,
+        "uncontested": false,
+        "candidates": [
+          {
+            "name": "HJ RAMLI ABU BAKAR",
+            "party": "PAS",
+            "coalition": "BA",
+            "votes": 5874,
+            "lostDeposit": false
+          },
+          {
+            "name": "ROSDI AZIZ",
+            "party": "UMNO",
+            "coalition": "BN",
+            "votes": 7280,
+            "lostDeposit": false
+          }
+        ],
+        "year": 2004,
+        "sourceSeat": "N.04 Wakaf Bharu",
+        "majority": 1406,
+        "turnout": 81.05,
+        "validVotes": 13154
+      },
+      {
+        "code": "N.05",
+        "name": "KIJANG",
+        "state": "Kelantan",
+        "winner": "BA - PAS",
+        "group": "BA",
+        "winnerCandidate": "HUSAM MUSA",
+        "winnerParty": "PAS",
+        "electorate": 14022,
+        "uncontested": false,
+        "candidates": [
+          {
+            "name": "CHE ROSLI BIN HASSAN",
+            "party": "UMNO",
+            "coalition": "BN",
+            "votes": 4034,
+            "lostDeposit": false
+          },
+          {
+            "name": "HUSAM MUSA",
+            "party": "PAS",
+            "coalition": "BA",
+            "votes": 6916,
+            "lostDeposit": false
+          }
+        ],
+        "year": 2004,
+        "sourceSeat": "N.05 Kijang",
+        "majority": 2882,
+        "turnout": 79.35,
+        "validVotes": 10950
+      },
+      {
+        "code": "N.06",
+        "name": "CHEMPAKA",
+        "state": "Kelantan",
+        "winner": "BA - PAS",
+        "group": "BA",
+        "winnerCandidate": "TUAN GURU DATO' HAJI NIK AZIZ",
+        "winnerParty": "PAS",
+        "electorate": 15229,
+        "uncontested": false,
+        "candidates": [
+          {
+            "name": "TUAN GURU DATO' HAJI NIK AZIZ",
+            "party": "PAS",
+            "coalition": "BA",
+            "votes": 7889,
+            "lostDeposit": false
+          },
+          {
+            "name": "HAJJAH RUHANI BINTI MAMAT",
+            "party": "UMNO",
+            "coalition": "BN",
+            "votes": 4195,
+            "lostDeposit": false
+          }
+        ],
+        "year": 2004,
+        "sourceSeat": "N.06 Chempaka",
+        "majority": 3694,
+        "turnout": 81.47,
+        "validVotes": 12084
+      },
+      {
+        "code": "N.07",
+        "name": "PANCHOR",
+        "state": "Kelantan",
+        "winner": "BA - PAS",
+        "group": "BA",
+        "winnerCandidate": "NIK AMAR NIK ABDULLAH",
+        "winnerParty": "PAS",
+        "electorate": 15593,
+        "uncontested": false,
+        "candidates": [
+          {
+            "name": "NIK AMAR NIK ABDULLAH",
+            "party": "PAS",
+            "coalition": "BA",
+            "votes": 7123,
+            "lostDeposit": false
+          },
+          {
+            "name": "HJ. ZULKIFLI BIN HJ. DOLLAH",
+            "party": "UMNO",
+            "coalition": "BN",
+            "votes": 5038,
+            "lostDeposit": false
+          }
+        ],
+        "year": 2004,
+        "sourceSeat": "N.07 Panchor",
+        "majority": 2085,
+        "turnout": 80.11,
+        "validVotes": 12161
+      },
+      {
+        "code": "N.08",
+        "name": "TANJONG MAS",
+        "state": "Kelantan",
+        "winner": "BA - PKR",
+        "group": "BA",
+        "winnerCandidate": "ROHANI BINTI IBRAHIM",
+        "winnerParty": "PKR",
+        "electorate": 17273,
+        "uncontested": false,
+        "candidates": [
+          {
+            "name": "ROHANI BINTI IBRAHIM",
+            "party": "PKR",
+            "coalition": "BA",
+            "votes": 8015,
+            "lostDeposit": false
+          },
+          {
+            "name": "MANSOR ADABI HASSAN",
+            "party": "UMNO",
+            "coalition": "BN",
+            "votes": 5226,
+            "lostDeposit": false
+          }
+        ],
+        "year": 2004,
+        "sourceSeat": "N.08 Tanjong Mas",
+        "majority": 2789,
+        "turnout": 77.43,
+        "validVotes": 13241
+      },
+      {
+        "code": "N.09",
+        "name": "KOTA LAMA",
+        "state": "Kelantan",
+        "winner": "BA - PAS",
+        "group": "BA",
+        "winnerCandidate": "DATO ANUAR TAN",
+        "winnerParty": "PAS",
+        "electorate": 24787,
+        "uncontested": false,
+        "candidates": [
+          {
+            "name": "LEONG SU SIANG",
+            "party": "MCA",
+            "coalition": "BN",
+            "votes": 9120,
+            "lostDeposit": false
+          },
+          {
+            "name": "DATO ANUAR TAN",
+            "party": "PAS",
+            "coalition": "BA",
+            "votes": 9154,
+            "lostDeposit": false
+          }
+        ],
+        "year": 2004,
+        "sourceSeat": "N.09 Kota Lama",
+        "majority": 34,
+        "turnout": 74.81,
+        "validVotes": 18274
+      },
+      {
+        "code": "N.10",
+        "name": "BUNUT PAYONG",
+        "state": "Kelantan",
+        "winner": "BA - PAS",
+        "group": "BA",
+        "winnerCandidate": "TAKIYUDDIN HASSAN",
+        "winnerParty": "PAS",
+        "electorate": 19349,
+        "uncontested": false,
+        "candidates": [
+          {
+            "name": "TAKIYUDDIN HASSAN",
+            "party": "PAS",
+            "coalition": "BA",
+            "votes": 8340,
+            "lostDeposit": false
+          },
+          {
+            "name": "SEKH RUZI",
+            "party": "UMNO",
+            "coalition": "BN",
+            "votes": 6409,
+            "lostDeposit": false
+          }
+        ],
+        "year": 2004,
+        "sourceSeat": "N.10 Bunut Payong",
+        "majority": 1931,
+        "turnout": 77.61,
+        "validVotes": 14749
+      },
+      {
+        "code": "N.11",
+        "name": "TENDONG",
+        "state": "Kelantan",
+        "winner": "BN - UMNO",
+        "group": "BN",
+        "winnerCandidate": "HAJI FAUZI",
+        "winnerParty": "UMNO",
+        "electorate": 16525,
+        "uncontested": false,
+        "candidates": [
+          {
+            "name": "HAJI FAUZI",
+            "party": "UMNO",
+            "coalition": "BN",
+            "votes": 6852,
+            "lostDeposit": false
+          },
+          {
+            "name": "CIK GU HJ WAN OTHMAN",
+            "party": "PAS",
+            "coalition": "BA",
+            "votes": 6063,
+            "lostDeposit": false
+          }
+        ],
+        "year": 2004,
+        "sourceSeat": "N.11 Tendong",
+        "majority": 789,
+        "turnout": 79.78,
+        "validVotes": 12915
+      },
+      {
+        "code": "N.12",
+        "name": "PENGKALAN PASIR",
+        "state": "Kelantan",
+        "winner": "BA - PAS",
+        "group": "BA",
+        "winnerCandidate": "HJ WAN AZIZ",
+        "winnerParty": "PAS",
+        "electorate": 18646,
+        "uncontested": false,
+        "candidates": [
+          {
+            "name": "HJ WAN AZIZ",
+            "party": "PAS",
+            "coalition": "BA",
+            "votes": 7168,
+            "lostDeposit": false
+          },
+          {
+            "name": "HJ. HANAFI BIN HJ. MAMAT",
+            "party": "UMNO",
+            "coalition": "BN",
+            "votes": 7112,
+            "lostDeposit": false
+          }
+        ],
+        "year": 2004,
+        "sourceSeat": "N.12 Pengkalan Pasir",
+        "majority": 56,
+        "turnout": 77.64,
+        "validVotes": 14280
+      },
+      {
+        "code": "N.13",
+        "name": "CHETOK",
+        "state": "Kelantan",
+        "winner": "BA - PAS",
+        "group": "BA",
+        "winnerCandidate": "HJ. HALIM",
+        "winnerParty": "PAS",
+        "electorate": 17600,
+        "uncontested": false,
+        "candidates": [
+          {
+            "name": "USTAZ MUSTAPHA TAIB",
+            "party": "UMNO",
+            "coalition": "BN",
+            "votes": 6458,
+            "lostDeposit": false
+          },
+          {
+            "name": "HJ. HALIM",
+            "party": "PAS",
+            "coalition": "BA",
+            "votes": 6970,
+            "lostDeposit": false
+          }
+        ],
+        "year": 2004,
+        "sourceSeat": "N.13 Chetok",
+        "majority": 512,
+        "turnout": 77.76,
+        "validVotes": 13428
+      },
+      {
+        "code": "N.14",
+        "name": "MERANTI",
+        "state": "Kelantan",
+        "winner": "BA - PAS",
+        "group": "BA",
+        "winnerCandidate": "UST. HJ. NASSURUDDIN HJ. DAUD",
+        "winnerParty": "PAS",
+        "electorate": 13695,
+        "uncontested": false,
+        "candidates": [
+          {
+            "name": "AB HALIM",
+            "party": "UMNO",
+            "coalition": "BN",
+            "votes": 3990,
+            "lostDeposit": false
+          },
+          {
+            "name": "UST. HJ. NASSURUDDIN HJ. DAUD",
+            "party": "PAS",
+            "coalition": "BA",
+            "votes": 6095,
+            "lostDeposit": false
+          }
+        ],
+        "year": 2004,
+        "sourceSeat": "N.14 Meranti",
+        "majority": 2105,
+        "turnout": 75.01,
+        "validVotes": 10085
+      },
+      {
+        "code": "N.15",
+        "name": "GUAL PERIOK",
+        "state": "Kelantan",
+        "winner": "BN - UMNO",
+        "group": "BN",
+        "winnerCandidate": "DATO SHAARI MAT HUSSAIN",
+        "winnerParty": "UMNO",
+        "electorate": 16577,
+        "uncontested": false,
+        "candidates": [
+          {
+            "name": "DATO SHAARI MAT HUSSAIN",
+            "party": "UMNO",
+            "coalition": "BN",
+            "votes": 6275,
+            "lostDeposit": false
+          },
+          {
+            "name": "USTAZ LAH RAZAK",
+            "party": "PAS",
+            "coalition": "BA",
+            "votes": 5083,
+            "lostDeposit": false
+          }
+        ],
+        "year": 2004,
+        "sourceSeat": "N.15 Gual Periok",
+        "majority": 1192,
+        "turnout": 69.66,
+        "validVotes": 11358
+      },
+      {
+        "code": "N.16",
+        "name": "BUKIT TUKU",
+        "state": "Kelantan",
+        "winner": "BN - UMNO",
+        "group": "BN",
+        "winnerCandidate": "MOHD ZAIN",
+        "winnerParty": "UMNO",
+        "electorate": 10684,
+        "uncontested": false,
+        "candidates": [
+          {
+            "name": "HUSSIN BIN IBRAHIM (USTAZ TAPAH) HAJI HUSSIN LUBOK",
+            "party": "PAS",
+            "coalition": "BA",
+            "votes": 3625,
+            "lostDeposit": false
+          },
+          {
+            "name": "MOHD ZAIN",
+            "party": "UMNO",
+            "coalition": "BN",
+            "votes": 4493,
+            "lostDeposit": false
+          }
+        ],
+        "year": 2004,
+        "sourceSeat": "N.16 Bukit Tuku",
+        "majority": 868,
+        "turnout": 77.92,
+        "validVotes": 8118
+      },
+      {
+        "code": "N.17",
+        "name": "SALOR",
+        "state": "Kelantan",
+        "winner": "BA - PAS",
+        "group": "BA",
+        "winnerCandidate": "HJ BUNI AMIN HAMZAH",
+        "winnerParty": "PAS",
+        "electorate": 15340,
+        "uncontested": false,
+        "candidates": [
+          {
+            "name": "USTAZAH ZALEHA",
+            "party": "UMNO",
+            "coalition": "BN",
+            "votes": 5508,
+            "lostDeposit": false
+          },
+          {
+            "name": "HJ BUNI AMIN HAMZAH",
+            "party": "PAS",
+            "coalition": "BA",
+            "votes": 6641,
+            "lostDeposit": false
+          }
+        ],
+        "year": 2004,
+        "sourceSeat": "N.17 Salor",
+        "majority": 1133,
+        "turnout": 81.9,
+        "validVotes": 12149
+      },
+      {
+        "code": "N.18",
+        "name": "PASIR TUMBOH",
+        "state": "Kelantan",
+        "winner": "BA - PAS",
+        "group": "BA",
+        "winnerCandidate": "UST. BAIHAKI",
+        "winnerParty": "PAS",
+        "electorate": 13734,
+        "uncontested": false,
+        "candidates": [
+          {
+            "name": "UST. BAIHAKI",
+            "party": "PAS",
+            "coalition": "BA",
+            "votes": 6332,
+            "lostDeposit": false
+          },
+          {
+            "name": "NIK AB. RAHMAN BIN NIK TAIB",
+            "party": "UMNO",
+            "coalition": "BN",
+            "votes": 4547,
+            "lostDeposit": false
+          }
+        ],
+        "year": 2004,
+        "sourceSeat": "N.18 Pasir Tumboh",
+        "majority": 1785,
+        "turnout": 81.78,
+        "validVotes": 10879
+      },
+      {
+        "code": "N.19",
+        "name": "DEMIT",
+        "state": "Kelantan",
+        "winner": "BA - PAS",
+        "group": "BA",
+        "winnerCandidate": "MOHAMED DAUD IRAQI",
+        "winnerParty": "PAS",
+        "electorate": 18074,
+        "uncontested": false,
+        "candidates": [
+          {
+            "name": "DATO' MUHAMMAD BIN ABDUL GHANI",
+            "party": "UMNO",
+            "coalition": "BN",
+            "votes": 5551,
+            "lostDeposit": false
+          },
+          {
+            "name": "MOHAMED DAUD IRAQI",
+            "party": "PAS",
+            "coalition": "BA",
+            "votes": 8807,
+            "lostDeposit": false
+          }
+        ],
+        "year": 2004,
+        "sourceSeat": "N.19 Demit",
+        "majority": 3256,
+        "turnout": 81.97,
+        "validVotes": 14358
+      },
+      {
+        "code": "N.20",
+        "name": "TAWANG",
+        "state": "Kelantan",
+        "winner": "BA - PAS",
+        "group": "BA",
+        "winnerCandidate": "USTAZ HASSAN",
+        "winnerParty": "PAS",
+        "electorate": 18382,
+        "uncontested": false,
+        "candidates": [
+          {
+            "name": "USTAZ HASSAN",
+            "party": "PAS",
+            "coalition": "BA",
+            "votes": 8478,
+            "lostDeposit": false
+          },
+          {
+            "name": "MOHD ZULKIFLI BIN HAJI ZAKARIA",
+            "party": "UMNO",
+            "coalition": "BN",
+            "votes": 6780,
+            "lostDeposit": false
+          }
+        ],
+        "year": 2004,
+        "sourceSeat": "N.20 Tawang",
+        "majority": 1698,
+        "turnout": 84.77,
+        "validVotes": 15258
+      },
+      {
+        "code": "N.21",
+        "name": "PERUPOK",
+        "state": "Kelantan",
+        "winner": "BA - PAS",
+        "group": "BA",
+        "winnerCandidate": "DATO' HAJI OMAR",
+        "winnerParty": "PAS",
+        "electorate": 18264,
+        "uncontested": false,
+        "candidates": [
+          {
+            "name": "DATO' HAJI OMAR",
+            "party": "PAS",
+            "coalition": "BA",
+            "votes": 7958,
+            "lostDeposit": false
+          },
+          {
+            "name": "MUHAMAD BIN AB. RAHMAN",
+            "party": "UMNO",
+            "coalition": "BN",
+            "votes": 6914,
+            "lostDeposit": false
+          }
+        ],
+        "year": 2004,
+        "sourceSeat": "N.21 Perupok",
+        "majority": 1044,
+        "turnout": 82.91,
+        "validVotes": 14872
+      },
+      {
+        "code": "N.22",
+        "name": "JELAWAT",
+        "state": "Kelantan",
+        "winner": "BN - UMNO",
+        "group": "BN",
+        "winnerCandidate": "DATO' ILIAS",
+        "winnerParty": "UMNO",
+        "electorate": 18673,
+        "uncontested": false,
+        "candidates": [
+          {
+            "name": "DATO' ILIAS",
+            "party": "UMNO",
+            "coalition": "BN",
+            "votes": 8212,
+            "lostDeposit": false
+          },
+          {
+            "name": "IMAM SHAARY",
+            "party": "PAS",
+            "coalition": "BA",
+            "votes": 7099,
+            "lostDeposit": false
+          }
+        ],
+        "year": 2004,
+        "sourceSeat": "N.22 Jelawat",
+        "majority": 1113,
+        "turnout": 83.7,
+        "validVotes": 15311
+      },
+      {
+        "code": "N.23",
+        "name": "MELOR",
+        "state": "Kelantan",
+        "winner": "BN - UMNO",
+        "group": "BN",
+        "winnerCandidate": "CIKGU AZMI ISHAK",
+        "winnerParty": "UMNO",
+        "electorate": 16789,
+        "uncontested": false,
+        "candidates": [
+          {
+            "name": "TOK WAN ISMAIL",
+            "party": "PAS",
+            "coalition": "BA",
+            "votes": 6563,
+            "lostDeposit": false
+          },
+          {
+            "name": "CIKGU AZMI ISHAK",
+            "party": "UMNO",
+            "coalition": "BN",
+            "votes": 6775,
+            "lostDeposit": false
+          }
+        ],
+        "year": 2004,
+        "sourceSeat": "N.23 Melor",
+        "majority": 212,
+        "turnout": 80.68,
+        "validVotes": 13338
+      },
+      {
+        "code": "N.24",
+        "name": "KADOK",
+        "state": "Kelantan",
+        "winner": "BA - PAS",
+        "group": "BA",
+        "winnerCandidate": "IMAM SHUKRI",
+        "winnerParty": "PAS",
+        "electorate": 12435,
+        "uncontested": false,
+        "candidates": [
+          {
+            "name": "CIKGU HJ. SHARIFUDDIN",
+            "party": "UMNO",
+            "coalition": "BN",
+            "votes": 4590,
+            "lostDeposit": false
+          },
+          {
+            "name": "IMAM SHUKRI",
+            "party": "PAS",
+            "coalition": "BA",
+            "votes": 5301,
+            "lostDeposit": false
+          }
+        ],
+        "year": 2004,
+        "sourceSeat": "N.24 Kadok",
+        "majority": 711,
+        "turnout": 80.54,
+        "validVotes": 9891
+      },
+      {
+        "code": "N.25",
+        "name": "KOK LANAS",
+        "state": "Kelantan",
+        "winner": "BN - UMNO",
+        "group": "BN",
+        "winnerCandidate": "DATO' HAJI ANNUAR B. HJ. MUSA",
+        "winnerParty": "UMNO",
+        "electorate": 17269,
+        "uncontested": false,
+        "candidates": [
+          {
+            "name": "HJ. SHAARI",
+            "party": "PAS",
+            "coalition": "BA",
+            "votes": 5663,
+            "lostDeposit": false
+          },
+          {
+            "name": "DATO' HAJI ANNUAR B. HJ. MUSA",
+            "party": "UMNO",
+            "coalition": "BN",
+            "votes": 8509,
+            "lostDeposit": false
+          }
+        ],
+        "year": 2004,
+        "sourceSeat": "N.25 Kok Lanas",
+        "majority": 2846,
+        "turnout": 85.16,
+        "validVotes": 14172
+      },
+      {
+        "code": "N.26",
+        "name": "BUKIT PANAU",
+        "state": "Kelantan",
+        "winner": "BA - PAS",
+        "group": "BA",
+        "winnerCandidate": "ABDUL FATAH BIN HAJI MAHMOOD",
+        "winnerParty": "PAS",
+        "electorate": 17018,
+        "uncontested": false,
+        "candidates": [
+          {
+            "name": "ABDUL FATAH BIN HAJI MAHMOOD",
+            "party": "PAS",
+            "coalition": "BA",
+            "votes": 6926,
+            "lostDeposit": false
+          },
+          {
+            "name": "USTAZ BAHARUDIN",
+            "party": "UMNO",
+            "coalition": "BN",
+            "votes": 6500,
+            "lostDeposit": false
+          }
+        ],
+        "year": 2004,
+        "sourceSeat": "N.26 Bukit Panau",
+        "majority": 426,
+        "turnout": 81.45,
+        "validVotes": 13426
+      },
+      {
+        "code": "N.27",
+        "name": "GUAL IPOH",
+        "state": "Kelantan",
+        "winner": "BN - UMNO",
+        "group": "BN",
+        "winnerCandidate": "DATUK HJ HASHIM SAFIN",
+        "winnerParty": "UMNO",
+        "electorate": 11563,
+        "uncontested": false,
+        "candidates": [
+          {
+            "name": "CIKGU WAN YUSOFF",
+            "party": "PAS",
+            "coalition": "BA",
+            "votes": 4033,
+            "lostDeposit": false
+          },
+          {
+            "name": "DATUK HJ HASHIM SAFIN",
+            "party": "UMNO",
+            "coalition": "BN",
+            "votes": 5149,
+            "lostDeposit": false
+          }
+        ],
+        "year": 2004,
+        "sourceSeat": "N.27 Gual Ipoh",
+        "majority": 1116,
+        "turnout": 80.82,
+        "validVotes": 9182
+      },
+      {
+        "code": "N.28",
+        "name": "KEMAHANG",
+        "state": "Kelantan",
+        "winner": "BA - PAS",
+        "group": "BA",
+        "winnerCandidate": "MEJ (B) NIZAM",
+        "winnerParty": "PAS",
+        "electorate": 9084,
+        "uncontested": false,
+        "candidates": [
+          {
+            "name": "MEJ (B) NIZAM",
+            "party": "PAS",
+            "coalition": "BA",
+            "votes": 3901,
+            "lostDeposit": false
+          },
+          {
+            "name": "NUAINUN @ SHUHAINIE BINTI DERAMAN",
+            "party": "UMNO",
+            "coalition": "BN",
+            "votes": 3549,
+            "lostDeposit": false
+          }
+        ],
+        "year": 2004,
+        "sourceSeat": "N.28 Kemahang",
+        "majority": 352,
+        "turnout": 83.58,
+        "validVotes": 7450
+      },
+      {
+        "code": "N.29",
+        "name": "SELISING",
+        "state": "Kelantan",
+        "winner": "BN - UMNO",
+        "group": "BN",
+        "winnerCandidate": "AMRAN MAT NOR",
+        "winnerParty": "UMNO",
+        "electorate": 13993,
+        "uncontested": false,
+        "candidates": [
+          {
+            "name": "UST. SAIPUL BAHRIN",
+            "party": "PAS",
+            "coalition": "BA",
+            "votes": 5492,
+            "lostDeposit": false
+          },
+          {
+            "name": "AMRAN MAT NOR",
+            "party": "UMNO",
+            "coalition": "BN",
+            "votes": 5679,
+            "lostDeposit": false
+          }
+        ],
+        "year": 2004,
+        "sourceSeat": "N.29 Selising",
+        "majority": 187,
+        "turnout": 81.1,
+        "validVotes": 11171
+      },
+      {
+        "code": "N.30",
+        "name": "LIMBONGAN",
+        "state": "Kelantan",
+        "winner": "BA - PAS",
+        "group": "BA",
+        "winnerCandidate": "ZAINUDDIN BIN AG. HAMAT",
+        "winnerParty": "PAS",
+        "electorate": 17251,
+        "uncontested": false,
+        "candidates": [
+          {
+            "name": "HJ. ZAINAL ABEDIN MOHAMAD",
+            "party": "UMNO",
+            "coalition": "BN",
+            "votes": 6444,
+            "lostDeposit": false
+          },
+          {
+            "name": "ZAINUDDIN BIN AG. HAMAT",
+            "party": "PAS",
+            "coalition": "BA",
+            "votes": 7090,
+            "lostDeposit": false
+          }
+        ],
+        "year": 2004,
+        "sourceSeat": "N.30 Limbongan",
+        "majority": 646,
+        "turnout": 79.67,
+        "validVotes": 13534
+      },
+      {
+        "code": "N.31",
+        "name": "SEMERAK",
+        "state": "Kelantan",
+        "winner": "BN - UMNO",
+        "group": "BN",
+        "winnerCandidate": "KAMARUDIN MD NOR",
+        "winnerParty": "UMNO",
+        "electorate": 13993,
+        "uncontested": false,
+        "candidates": [
+          {
+            "name": "KAMARUDIN MD NOR",
+            "party": "UMNO",
+            "coalition": "BN",
+            "votes": 6095,
+            "lostDeposit": false
+          },
+          {
+            "name": "CIKGU HAJI HUSSIN",
+            "party": "PAS",
+            "coalition": "BA",
+            "votes": 5396,
+            "lostDeposit": false
+          }
+        ],
+        "year": 2004,
+        "sourceSeat": "N.31 Semerak",
+        "majority": 699,
+        "turnout": 83.41,
+        "validVotes": 11491
+      },
+      {
+        "code": "N.32",
+        "name": "GAAL",
+        "state": "Kelantan",
+        "winner": "BA - PAS",
+        "group": "BA",
+        "winnerCandidate": "DR. NIK MAZIAN",
+        "winnerParty": "PAS",
+        "electorate": 12071,
+        "uncontested": false,
+        "candidates": [
+          {
+            "name": "TUAN MUSTAFFA BIN TUAN MAT",
+            "party": "UMNO",
+            "coalition": "BN",
+            "votes": 4926,
+            "lostDeposit": false
+          },
+          {
+            "name": "DR. NIK MAZIAN",
+            "party": "PAS",
+            "coalition": "BA",
+            "votes": 4969,
+            "lostDeposit": false
+          }
+        ],
+        "year": 2004,
+        "sourceSeat": "N.32 Gaal",
+        "majority": 43,
+        "turnout": 83.41,
+        "validVotes": 9895
+      },
+      {
+        "code": "N.33",
+        "name": "PULAI CHONDONG",
+        "state": "Kelantan",
+        "winner": "BA - PAS",
+        "group": "BA",
+        "winnerCandidate": "ZULKIFLI BIN MAMAT",
+        "winnerParty": "PAS",
+        "electorate": 14312,
+        "uncontested": false,
+        "candidates": [
+          {
+            "name": "USTAZ HALIM ISMAIL",
+            "party": "UMNO",
+            "coalition": "BN",
+            "votes": 5761,
+            "lostDeposit": false
+          },
+          {
+            "name": "ZULKIFLI BIN MAMAT",
+            "party": "PAS",
+            "coalition": "BA",
+            "votes": 5866,
+            "lostDeposit": false
+          }
+        ],
+        "year": 2004,
+        "sourceSeat": "N.33 Pulai Chondong",
+        "majority": 105,
+        "turnout": 82.15,
+        "validVotes": 11627
+      },
+      {
+        "code": "N.34",
+        "name": "TEMANGAN",
+        "state": "Kelantan",
+        "winner": "BA - PAS",
+        "group": "BA",
+        "winnerCandidate": "HJ HASSAN MUHAMAD",
+        "winnerParty": "PAS",
+        "electorate": 13728,
+        "uncontested": false,
+        "candidates": [
+          {
+            "name": "DATUK ISMAIL MAMAT",
+            "party": "UMNO",
+            "coalition": "BN",
+            "votes": 5525,
+            "lostDeposit": false
+          },
+          {
+            "name": "HJ HASSAN MUHAMAD",
+            "party": "PAS",
+            "coalition": "BA",
+            "votes": 5600,
+            "lostDeposit": false
+          }
+        ],
+        "year": 2004,
+        "sourceSeat": "N.34 Temangan",
+        "majority": 75,
+        "turnout": 82.1,
+        "validVotes": 11125
+      },
+      {
+        "code": "N.35",
+        "name": "KEMUNING",
+        "state": "Kelantan",
+        "winner": "BA - PAS",
+        "group": "BA",
+        "winnerCandidate": "ZAKARIA BIN YAACOB",
+        "winnerParty": "PAS",
+        "electorate": 15834,
+        "uncontested": false,
+        "candidates": [
+          {
+            "name": "DATO' WAN MOHAMAD ZIN BIN MAT AMIN",
+            "party": "UMNO",
+            "coalition": "BN",
+            "votes": 6076,
+            "lostDeposit": false
+          },
+          {
+            "name": "ZAKARIA BIN YAACOB",
+            "party": "PAS",
+            "coalition": "BA",
+            "votes": 6078,
+            "lostDeposit": false
+          }
+        ],
+        "year": 2004,
+        "sourceSeat": "N.35 Kemuning",
+        "majority": 2,
+        "turnout": 77.96,
+        "validVotes": 12154
+      },
+      {
+        "code": "N.36",
+        "name": "BUKIT BUNGA",
+        "state": "Kelantan",
+        "winner": "BN - UMNO",
+        "group": "BN",
+        "winnerCandidate": "MOHD ADHAN BIN KECHIK",
+        "winnerParty": "UMNO",
+        "electorate": 12666,
+        "uncontested": false,
+        "candidates": [
+          {
+            "name": "MOHD ADHAN BIN KECHIK",
+            "party": "UMNO",
+            "coalition": "BN",
+            "votes": 6397,
+            "lostDeposit": false
+          },
+          {
+            "name": "HAJI SUFELY",
+            "party": "PAS",
+            "coalition": "BA",
+            "votes": 3531,
+            "lostDeposit": false
+          }
+        ],
+        "year": 2004,
+        "sourceSeat": "N.36 Bukit Bunga",
+        "majority": 2866,
+        "turnout": 79.63,
+        "validVotes": 9928
+      },
+      {
+        "code": "N.37",
+        "name": "AIR LANAS",
+        "state": "Kelantan",
+        "winner": "BN - UMNO",
+        "group": "BN",
+        "winnerCandidate": "MUSTAPA BIN MUHAMED",
+        "winnerParty": "UMNO",
+        "electorate": 11347,
+        "uncontested": false,
+        "candidates": [
+          {
+            "name": "MUSTAPA BIN MUHAMED",
+            "party": "UMNO",
+            "coalition": "BN",
+            "votes": 5118,
+            "lostDeposit": false
+          },
+          {
+            "name": "ABDULLAH BIN YA'KUB",
+            "party": "PAS",
+            "coalition": "BA",
+            "votes": 4319,
+            "lostDeposit": false
+          }
+        ],
+        "year": 2004,
+        "sourceSeat": "N.37 Air Lanas",
+        "majority": 799,
+        "turnout": 83.92,
+        "validVotes": 9437
+      },
+      {
+        "code": "N.38",
+        "name": "KUALA BALAH",
+        "state": "Kelantan",
+        "winner": "BN - UMNO",
+        "group": "BN",
+        "winnerCandidate": "ABDUL AZIZ BIN DERASHID",
+        "winnerParty": "UMNO",
+        "electorate": 8716,
+        "uncontested": false,
+        "candidates": [
+          {
+            "name": "HJ ABDUL RASHID JAIS",
+            "party": "PAS",
+            "coalition": "BA",
+            "votes": 2726,
+            "lostDeposit": false
+          },
+          {
+            "name": "ABDUL AZIZ BIN DERASHID",
+            "party": "UMNO",
+            "coalition": "BN",
+            "votes": 4515,
+            "lostDeposit": false
+          }
+        ],
+        "year": 2004,
+        "sourceSeat": "N.38 Kuala Balah",
+        "majority": 1789,
+        "turnout": 84.33,
+        "validVotes": 7241
+      },
+      {
+        "code": "N.39",
+        "name": "MENGKEBANG",
+        "state": "Kelantan",
+        "winner": "BN - UMNO",
+        "group": "BN",
+        "winnerCandidate": "HAJI AZIZZUDDIN",
+        "winnerParty": "UMNO",
+        "electorate": 12566,
+        "uncontested": false,
+        "candidates": [
+          {
+            "name": "HAJI AZIZZUDDIN",
+            "party": "UMNO",
+            "coalition": "BN",
+            "votes": 5315,
+            "lostDeposit": false
+          },
+          {
+            "name": "USTAZ ABDUL LATIFF",
+            "party": "PAS",
+            "coalition": "BA",
+            "votes": 4999,
+            "lostDeposit": false
+          }
+        ],
+        "year": 2004,
+        "sourceSeat": "N.39 Mengkebang",
+        "majority": 316,
+        "turnout": 83.22,
+        "validVotes": 10314
+      },
+      {
+        "code": "N.40",
+        "name": "GUCHIL",
+        "state": "Kelantan",
+        "winner": "BN - UMNO",
+        "group": "BN",
+        "winnerCandidate": "SHAMSHUL IKHWAN BIN ASHARI AZMI",
+        "winnerParty": "UMNO",
+        "electorate": 14875,
+        "uncontested": false,
+        "candidates": [
+          {
+            "name": "MOHD ZAKI BIN HAJI KASSIM",
+            "party": "INDEPENDENT",
+            "coalition": null,
+            "votes": 51,
+            "lostDeposit": true
+          },
+          {
+            "name": "ZULKAFLI BIN YACOB",
+            "party": "PAS",
+            "coalition": "BA",
+            "votes": 5136,
+            "lostDeposit": false
+          },
+          {
+            "name": "SHAMSHUL IKHWAN BIN ASHARI AZMI",
+            "party": "UMNO",
+            "coalition": "BN",
+            "votes": 6146,
+            "lostDeposit": false
+          }
+        ],
+        "year": 2004,
+        "sourceSeat": "N.40 Guchil",
+        "majority": 1010,
+        "turnout": 77.57,
+        "validVotes": 11333
+      },
+      {
+        "code": "N.41",
+        "name": "MANEK URAI",
+        "state": "Kelantan",
+        "winner": "BN - UMNO",
+        "group": "BN",
+        "winnerCandidate": "MOHAMED ZULKEPLI BIN OMAR",
+        "winnerParty": "UMNO",
+        "electorate": 10705,
+        "uncontested": false,
+        "candidates": [
+          {
+            "name": "ZAMZURI MAT LAZIM",
+            "party": "PAS",
+            "coalition": "BA",
+            "votes": 4309,
+            "lostDeposit": false
+          },
+          {
+            "name": "MOHAMED ZULKEPLI BIN OMAR",
+            "party": "UMNO",
+            "coalition": "BN",
+            "votes": 4362,
+            "lostDeposit": false
+          }
+        ],
+        "year": 2004,
+        "sourceSeat": "N.41 Manek Urai",
+        "majority": 53,
+        "turnout": 82.09,
+        "validVotes": 8671
+      },
+      {
+        "code": "N.42",
+        "name": "DABONG",
+        "state": "Kelantan",
+        "winner": "BN - UMNO",
+        "group": "BN",
+        "winnerCandidate": "DATO RAMZI BIN AB RAHMAN",
+        "winnerParty": "UMNO",
+        "electorate": 7113,
+        "uncontested": false,
+        "candidates": [
+          {
+            "name": "DATO RAMZI BIN AB RAHMAN",
+            "party": "UMNO",
+            "coalition": "BN",
+            "votes": 3466,
+            "lostDeposit": false
+          },
+          {
+            "name": "CIK GU ABDUL GHAFAR",
+            "party": "PAS",
+            "coalition": "BA",
+            "votes": 2372,
+            "lostDeposit": false
+          }
+        ],
+        "year": 2004,
+        "sourceSeat": "N.42 Dabong",
+        "majority": 1094,
+        "turnout": 83.31,
+        "validVotes": 5838
+      },
+      {
+        "code": "N.43",
+        "name": "NENGGIRI",
+        "state": "Kelantan",
+        "winner": "BN - UMNO",
+        "group": "BN",
+        "winnerCandidate": "MAT YUSOFF BIN ABDUL GHANI",
+        "winnerParty": "UMNO",
+        "electorate": 8073,
+        "uncontested": false,
+        "candidates": [
+          {
+            "name": "MAT YUSOFF BIN ABDUL GHANI",
+            "party": "UMNO",
+            "coalition": "BN",
+            "votes": 4516,
+            "lostDeposit": false
+          },
+          {
+            "name": "CIKGU HJ. ZAIN",
+            "party": "PKR",
+            "coalition": "BA",
+            "votes": 1831,
+            "lostDeposit": false
+          }
+        ],
+        "year": 2004,
+        "sourceSeat": "N.43 Nenggiri",
+        "majority": 2685,
+        "turnout": 81.1,
+        "validVotes": 6347
+      },
+      {
+        "code": "N.44",
+        "name": "PALOH",
+        "state": "Kelantan",
+        "winner": "BN - UMNO",
+        "group": "BN",
+        "winnerCandidate": "NOZULA",
+        "winnerParty": "UMNO",
+        "electorate": 9092,
+        "uncontested": false,
+        "candidates": [
+          {
+            "name": "NORAZMAN MAT AMIN",
+            "party": "PKR",
+            "coalition": "BA",
+            "votes": 2364,
+            "lostDeposit": false
+          },
+          {
+            "name": "NOZULA",
+            "party": "UMNO",
+            "coalition": "BN",
+            "votes": 5244,
+            "lostDeposit": false
+          }
+        ],
+        "year": 2004,
+        "sourceSeat": "N.44 Paloh",
+        "majority": 2880,
+        "turnout": 85.26,
+        "validVotes": 7608
+      },
+      {
+        "code": "N.45",
+        "name": "GALAS",
+        "state": "Kelantan",
+        "winner": "BN - UMNO",
+        "group": "BN",
+        "winnerCandidate": "MOHAMAD SAUFI HJ DERAMAN",
+        "winnerParty": "UMNO",
+        "electorate": 8972,
+        "uncontested": false,
+        "candidates": [
+          {
+            "name": "MOHAMAD SAUFI HJ DERAMAN",
+            "party": "UMNO",
+            "coalition": "BN",
+            "votes": 4184,
+            "lostDeposit": false
+          },
+          {
+            "name": "CHEK HASHIM",
+            "party": "PAS",
+            "coalition": "BA",
+            "votes": 2455,
+            "lostDeposit": false
+          }
+        ],
+        "year": 2004,
+        "sourceSeat": "N.45 Galas",
+        "majority": 1729,
+        "turnout": 75.85,
+        "validVotes": 6639
+      }
+    ],
+    "2008": [
+      {
+        "code": "N.01",
+        "name": "PENGKALAN KUBOR",
+        "state": "Kelantan",
+        "winner": "BN - UMNO",
+        "group": "BN",
+        "winnerCandidate": "NOOR ZAHID BIN OMAR (DATUK HAJI DI)",
+        "winnerParty": "UMNO",
+        "electorate": 20311,
+        "uncontested": false,
+        "candidates": [
+          {
+            "name": "HASSAN BIN BERAHIM",
+            "party": "PKR",
+            "coalition": "PR",
+            "votes": 7543,
+            "lostDeposit": false
+          },
+          {
+            "name": "NOOR ZAHID BIN OMAR (DATUK HAJI DI)",
+            "party": "UMNO",
+            "coalition": "BN",
+            "votes": 7643,
+            "lostDeposit": false
+          }
+        ],
+        "year": 2008,
+        "sourceSeat": "N.01 Pengkalan Kubor",
+        "majority": 100,
+        "turnout": 76.25,
+        "validVotes": 15186
+      },
+      {
+        "code": "N.02",
+        "name": "KELABORAN",
+        "state": "Kelantan",
+        "winner": "PR - PAS",
+        "group": "PR",
+        "winnerCandidate": "ZAKI HAJI IBRAHIM",
+        "winnerParty": "PAS",
+        "electorate": 18990,
+        "uncontested": false,
+        "candidates": [
+          {
+            "name": "WAN HANAPI BIN WAN YAACOB (WAN NAPI)",
+            "party": "UMNO",
+            "coalition": "BN",
+            "votes": 6444,
+            "lostDeposit": false
+          },
+          {
+            "name": "ZAKI HAJI IBRAHIM",
+            "party": "PAS",
+            "coalition": "PR",
+            "votes": 8656,
+            "lostDeposit": false
+          }
+        ],
+        "year": 2008,
+        "sourceSeat": "N.02 Kelaboran",
+        "majority": 2212,
+        "turnout": 80.91,
+        "validVotes": 15100
+      },
+      {
+        "code": "N.03",
+        "name": "PASIR PEKAN",
+        "state": "Kelantan",
+        "winner": "PR - PAS",
+        "group": "PR",
+        "winnerCandidate": "AHMAD BIN YAKOB (USTAZ MAT)",
+        "winnerParty": "PAS",
+        "electorate": 21462,
+        "uncontested": false,
+        "candidates": [
+          {
+            "name": "AHMAD BIN YAKOB (USTAZ MAT)",
+            "party": "PAS",
+            "coalition": "PR",
+            "votes": 11106,
+            "lostDeposit": false
+          },
+          {
+            "name": "HAJI NOOR",
+            "party": "UMNO",
+            "coalition": "BN",
+            "votes": 6590,
+            "lostDeposit": false
+          }
+        ],
+        "year": 2008,
+        "sourceSeat": "N.03 Pasir Pekan",
+        "majority": 4516,
+        "turnout": 83.83,
+        "validVotes": 17696
+      },
+      {
+        "code": "N.04",
+        "name": "WAKAF BHARU",
+        "state": "Kelantan",
+        "winner": "PR - PAS",
+        "group": "PR",
+        "winnerCandidate": "CHE ABDULLAH BIN MAT NAWI (HJ CHE LAH)",
+        "winnerParty": "PAS",
+        "electorate": 19309,
+        "uncontested": false,
+        "candidates": [
+          {
+            "name": "HJ MOHD ROSDI",
+            "party": "UMNO",
+            "coalition": "BN",
+            "votes": 7745,
+            "lostDeposit": false
+          },
+          {
+            "name": "CHE ABDULLAH BIN MAT NAWI (HJ CHE LAH)",
+            "party": "PAS",
+            "coalition": "PR",
+            "votes": 8405,
+            "lostDeposit": false
+          }
+        ],
+        "year": 2008,
+        "sourceSeat": "N.04 Wakaf Bharu",
+        "majority": 660,
+        "turnout": 85.02,
+        "validVotes": 16150
+      },
+      {
+        "code": "N.05",
+        "name": "KIJANG",
+        "state": "Kelantan",
+        "winner": "PR - PAS",
+        "group": "PR",
+        "winnerCandidate": "WAN UBAIDAH BINTI OMAR",
+        "winnerParty": "PAS",
+        "electorate": 16265,
+        "uncontested": true,
+        "candidates": [
+          {
+            "name": "WAN UBAIDAH BINTI OMAR",
+            "party": "PAS",
+            "coalition": "PR",
+            "votes": null,
+            "lostDeposit": false
+          }
+        ],
+        "year": 2008,
+        "sourceSeat": "N.05 Kijang",
+        "majority": null,
+        "turnout": null,
+        "validVotes": null
+      },
+      {
+        "code": "N.06",
+        "name": "CHEMPAKA",
+        "state": "Kelantan",
+        "winner": "PR - PAS",
+        "group": "PR",
+        "winnerCandidate": "TUAN GURU DATO' HAJI NIK ABDUL AZIZ",
+        "winnerParty": "PAS",
+        "electorate": 17818,
+        "uncontested": false,
+        "candidates": [
+          {
+            "name": "DATUK DR. NIK MOHD ZAIN",
+            "party": "UMNO",
+            "coalition": "BN",
+            "votes": 5265,
+            "lostDeposit": false
+          },
+          {
+            "name": "TUAN GURU DATO' HAJI NIK ABDUL AZIZ",
+            "party": "PAS",
+            "coalition": "PR",
+            "votes": 9514,
+            "lostDeposit": false
+          }
+        ],
+        "year": 2008,
+        "sourceSeat": "N.06 Chempaka",
+        "majority": 4249,
+        "turnout": 84.62,
+        "validVotes": 14779
+      },
+      {
+        "code": "N.07",
+        "name": "PANCHOR",
+        "state": "Kelantan",
+        "winner": "PR - PAS",
+        "group": "PR",
+        "winnerCandidate": "MOHD AMAR BIN ABDULLAH (NIK AMAR)",
+        "winnerParty": "PAS",
+        "electorate": 18267,
+        "uncontested": false,
+        "candidates": [
+          {
+            "name": "MOHD AMAR BIN ABDULLAH (NIK AMAR)",
+            "party": "PAS",
+            "coalition": "PR",
+            "votes": 9148,
+            "lostDeposit": false
+          },
+          {
+            "name": "DALI BIN HUSIN",
+            "party": "UMNO",
+            "coalition": "BN",
+            "votes": 5711,
+            "lostDeposit": false
+          }
+        ],
+        "year": 2008,
+        "sourceSeat": "N.07 Panchor",
+        "majority": 3437,
+        "turnout": 83.18,
+        "validVotes": 14859
+      },
+      {
+        "code": "N.08",
+        "name": "TANJONG MAS",
+        "state": "Kelantan",
+        "winner": "PR - PAS",
+        "group": "PR",
+        "winnerCandidate": "ROHANI BINTI IBRAHIM (KAK ANI)",
+        "winnerParty": "PAS",
+        "electorate": 20537,
+        "uncontested": false,
+        "candidates": [
+          {
+            "name": "ROHANI BINTI IBRAHIM (KAK ANI)",
+            "party": "PAS",
+            "coalition": "PR",
+            "votes": 11095,
+            "lostDeposit": false
+          },
+          {
+            "name": "KHAZUNI",
+            "party": "UMNO",
+            "coalition": "BN",
+            "votes": 4983,
+            "lostDeposit": false
+          }
+        ],
+        "year": 2008,
+        "sourceSeat": "N.08 Tanjong Mas",
+        "majority": 6112,
+        "turnout": 79.24,
+        "validVotes": 16078
+      },
+      {
+        "code": "N.09",
+        "name": "KOTA LAMA",
+        "state": "Kelantan",
+        "winner": "PR - PAS",
+        "group": "PR",
+        "winnerCandidate": "DATO' ANUAR TAN",
+        "winnerParty": "PAS",
+        "electorate": 27038,
+        "uncontested": false,
+        "candidates": [
+          {
+            "name": "DATO' ANUAR TAN",
+            "party": "PAS",
+            "coalition": "PR",
+            "votes": 12867,
+            "lostDeposit": false
+          },
+          {
+            "name": "TAN KEN TEN",
+            "party": "MCA",
+            "coalition": "BN",
+            "votes": 7661,
+            "lostDeposit": false
+          }
+        ],
+        "year": 2008,
+        "sourceSeat": "N.09 Kota Lama",
+        "majority": 5206,
+        "turnout": 76.94,
+        "validVotes": 20528
+      },
+      {
+        "code": "N.10",
+        "name": "BUNUT PAYONG",
+        "state": "Kelantan",
+        "winner": "PR - PAS",
+        "group": "PR",
+        "winnerCandidate": "DATO' HAJI TAKIYUDDIN",
+        "winnerParty": "PAS",
+        "electorate": 20686,
+        "uncontested": false,
+        "candidates": [
+          {
+            "name": "DATO' HAJI TAKIYUDDIN",
+            "party": "PAS",
+            "coalition": "PR",
+            "votes": 10360,
+            "lostDeposit": false
+          },
+          {
+            "name": "HJ ROSMADI",
+            "party": "UMNO",
+            "coalition": "BN",
+            "votes": 6019,
+            "lostDeposit": false
+          }
+        ],
+        "year": 2008,
+        "sourceSeat": "N.10 Bunut Payong",
+        "majority": 4341,
+        "turnout": 79.88,
+        "validVotes": 16379
+      },
+      {
+        "code": "N.11",
+        "name": "TENDONG",
+        "state": "Kelantan",
+        "winner": "PR - PAS",
+        "group": "PR",
+        "winnerCandidate": "USTAZ HAJI MUHAMMAD",
+        "winnerParty": "PAS",
+        "electorate": 17741,
+        "uncontested": false,
+        "candidates": [
+          {
+            "name": "HAJI FAUZI",
+            "party": "UMNO",
+            "coalition": "BN",
+            "votes": 6448,
+            "lostDeposit": false
+          },
+          {
+            "name": "USTAZ HAJI MUHAMMAD",
+            "party": "PAS",
+            "coalition": "PR",
+            "votes": 8105,
+            "lostDeposit": false
+          }
+        ],
+        "year": 2008,
+        "sourceSeat": "N.11 Tendong",
+        "majority": 1657,
+        "turnout": 83.38,
+        "validVotes": 14553
+      },
+      {
+        "code": "N.12",
+        "name": "PENGKALAN PASIR",
+        "state": "Kelantan",
+        "winner": "PR - PAS",
+        "group": "PR",
+        "winnerCandidate": "HJ. HANIFA AHMAD",
+        "winnerParty": "PAS",
+        "electorate": 22582,
+        "uncontested": false,
+        "candidates": [
+          {
+            "name": "HAJI HANAFI BIN MAMAT",
+            "party": "UMNO",
+            "coalition": "BN",
+            "votes": 8029,
+            "lostDeposit": false
+          },
+          {
+            "name": "HJ. HANIFA AHMAD",
+            "party": "PAS",
+            "coalition": "PR",
+            "votes": 10377,
+            "lostDeposit": false
+          }
+        ],
+        "year": 2008,
+        "sourceSeat": "N.12 Pengkalan Pasir",
+        "majority": 2348,
+        "turnout": 82.99,
+        "validVotes": 18406
+      },
+      {
+        "code": "N.13",
+        "name": "CHETOK",
+        "state": "Kelantan",
+        "winner": "PR - PAS",
+        "group": "PR",
+        "winnerCandidate": "USTAZ ABDUL HALIM",
+        "winnerParty": "PAS",
+        "electorate": 19317,
+        "uncontested": false,
+        "candidates": [
+          {
+            "name": "USTAZ ABDUL HALIM",
+            "party": "PAS",
+            "coalition": "PR",
+            "votes": 9107,
+            "lostDeposit": false
+          },
+          {
+            "name": "DATO' HJ ABDUL RAHIM BIN HJ ABDUL RAHMAN",
+            "party": "UMNO",
+            "coalition": "BN",
+            "votes": 6437,
+            "lostDeposit": false
+          }
+        ],
+        "year": 2008,
+        "sourceSeat": "N.13 Chetok",
+        "majority": 2670,
+        "turnout": 81.87,
+        "validVotes": 15544
+      },
+      {
+        "code": "N.14",
+        "name": "MERANTI",
+        "state": "Kelantan",
+        "winner": "PR - PAS",
+        "group": "PR",
+        "winnerCandidate": "USTAZ HJ. NASSURUDDIN HJ. DAUD",
+        "winnerParty": "PAS",
+        "electorate": 14534,
+        "uncontested": false,
+        "candidates": [
+          {
+            "name": "ABE LAH MAT YASIM",
+            "party": "UMNO",
+            "coalition": "BN",
+            "votes": 4102,
+            "lostDeposit": false
+          },
+          {
+            "name": "USTAZ HJ. NASSURUDDIN HJ. DAUD",
+            "party": "PAS",
+            "coalition": "PR",
+            "votes": 7237,
+            "lostDeposit": false
+          }
+        ],
+        "year": 2008,
+        "sourceSeat": "N.14 Meranti",
+        "majority": 3135,
+        "turnout": 79.19,
+        "validVotes": 11339
+      },
+      {
+        "code": "N.15",
+        "name": "GUAL PERIOK",
+        "state": "Kelantan",
+        "winner": "PR - PAS",
+        "group": "PR",
+        "winnerCandidate": "USTAZ MAT CIKGU AWANG",
+        "winnerParty": "PAS",
+        "electorate": 18162,
+        "uncontested": false,
+        "candidates": [
+          {
+            "name": "DATO' SHAARI BIN MAT HUSSAIN",
+            "party": "UMNO",
+            "coalition": "BN",
+            "votes": 6182,
+            "lostDeposit": false
+          },
+          {
+            "name": "USTAZ MAT CIKGU AWANG",
+            "party": "PAS",
+            "coalition": "PR",
+            "votes": 6915,
+            "lostDeposit": false
+          },
+          {
+            "name": "MOHAMMAD ZULKIFLI BIN ABD. RASHID (CHE BOB)",
+            "party": "INDEPENDENT",
+            "coalition": null,
+            "votes": 147,
+            "lostDeposit": true
+          }
+        ],
+        "year": 2008,
+        "sourceSeat": "N.15 Gual Periok",
+        "majority": 733,
+        "turnout": 74.41,
+        "validVotes": 13244
+      },
+      {
+        "code": "N.16",
+        "name": "BUKIT TUKU",
+        "state": "Kelantan",
+        "winner": "PR - PAS",
+        "group": "PR",
+        "winnerCandidate": "ABDUL FATAH BIN HARON (ABE TAH)",
+        "winnerParty": "PAS",
+        "electorate": 12688,
+        "uncontested": false,
+        "candidates": [
+          {
+            "name": "MOHD ZAIN",
+            "party": "UMNO",
+            "coalition": "BN",
+            "votes": 4884,
+            "lostDeposit": false
+          },
+          {
+            "name": "ABDUL FATAH BIN HARON (ABE TAH)",
+            "party": "PAS",
+            "coalition": "PR",
+            "votes": 5340,
+            "lostDeposit": false
+          }
+        ],
+        "year": 2008,
+        "sourceSeat": "N.16 Bukit Tuku",
+        "majority": 456,
+        "turnout": 82.19,
+        "validVotes": 10224
+      },
+      {
+        "code": "N.17",
+        "name": "SALOR",
+        "state": "Kelantan",
+        "winner": "PR - PAS",
+        "group": "PR",
+        "winnerCandidate": "DATO' HUSAM",
+        "winnerParty": "PAS",
+        "electorate": 16528,
+        "uncontested": false,
+        "candidates": [
+          {
+            "name": "ISMAIL BIN MAMAT (CIKGU WIL)",
+            "party": "UMNO",
+            "coalition": "BN",
+            "votes": 5097,
+            "lostDeposit": false
+          },
+          {
+            "name": "DATO' HUSAM",
+            "party": "PAS",
+            "coalition": "PR",
+            "votes": 8329,
+            "lostDeposit": false
+          }
+        ],
+        "year": 2008,
+        "sourceSeat": "N.17 Salor",
+        "majority": 3232,
+        "turnout": 82.66,
+        "validVotes": 13426
+      },
+      {
+        "code": "N.18",
+        "name": "PASIR TUMBOH",
+        "state": "Kelantan",
+        "winner": "PR - PAS",
+        "group": "PR",
+        "winnerCandidate": "UST. BAIHAKI",
+        "winnerParty": "PAS",
+        "electorate": 14827,
+        "uncontested": false,
+        "candidates": [
+          {
+            "name": "UST. BAIHAKI",
+            "party": "PAS",
+            "coalition": "PR",
+            "votes": 7779,
+            "lostDeposit": false
+          },
+          {
+            "name": "ANUAR HJ SAFIAN",
+            "party": "UMNO",
+            "coalition": "BN",
+            "votes": 4376,
+            "lostDeposit": false
+          }
+        ],
+        "year": 2008,
+        "sourceSeat": "N.18 Pasir Tumboh",
+        "majority": 3403,
+        "turnout": 82.9,
+        "validVotes": 12155
+      },
+      {
+        "code": "N.19",
+        "name": "DEMIT",
+        "state": "Kelantan",
+        "winner": "PR - PAS",
+        "group": "PR",
+        "winnerCandidate": "USTAZ MAD MUSTAFA",
+        "winnerParty": "PAS",
+        "electorate": 22141,
+        "uncontested": false,
+        "candidates": [
+          {
+            "name": "USTAZ MAD MUSTAFA",
+            "party": "PAS",
+            "coalition": "PR",
+            "votes": 11547,
+            "lostDeposit": false
+          },
+          {
+            "name": "MUHAMMAD BIN ABDUL GHANI",
+            "party": "UMNO",
+            "coalition": "BN",
+            "votes": 6748,
+            "lostDeposit": false
+          }
+        ],
+        "year": 2008,
+        "sourceSeat": "N.19 Demit",
+        "majority": 4799,
+        "turnout": 83.61,
+        "validVotes": 18295
+      },
+      {
+        "code": "N.20",
+        "name": "TAWANG",
+        "state": "Kelantan",
+        "winner": "PR - PAS",
+        "group": "PR",
+        "winnerCandidate": "UST HJ HASSAN",
+        "winnerParty": "PAS",
+        "electorate": 22167,
+        "uncontested": false,
+        "candidates": [
+          {
+            "name": "UST HJ HASSAN",
+            "party": "PAS",
+            "coalition": "PR",
+            "votes": 11068,
+            "lostDeposit": false
+          },
+          {
+            "name": "IBRAHIM BIN MAT DIN (DATO' HIM)",
+            "party": "UMNO",
+            "coalition": "BN",
+            "votes": 7790,
+            "lostDeposit": false
+          }
+        ],
+        "year": 2008,
+        "sourceSeat": "N.20 Tawang",
+        "majority": 3278,
+        "turnout": 86.29,
+        "validVotes": 18858
+      },
+      {
+        "code": "N.21",
+        "name": "PERUPOK",
+        "state": "Kelantan",
+        "winner": "PR - PAS",
+        "group": "PR",
+        "winnerCandidate": "DATO' HJ. OMAR MOHAMMED",
+        "winnerParty": "PAS",
+        "electorate": 21017,
+        "uncontested": false,
+        "candidates": [
+          {
+            "name": "DATO' AWANG ADEK HUSSIN",
+            "party": "UMNO",
+            "coalition": "BN",
+            "votes": 8235,
+            "lostDeposit": false
+          },
+          {
+            "name": "DATO' HJ. OMAR MOHAMMED",
+            "party": "PAS",
+            "coalition": "PR",
+            "votes": 9505,
+            "lostDeposit": false
+          }
+        ],
+        "year": 2008,
+        "sourceSeat": "N.21 Perupok",
+        "majority": 1270,
+        "turnout": 85.76,
+        "validVotes": 17740
+      },
+      {
+        "code": "N.22",
+        "name": "JELAWAT",
+        "state": "Kelantan",
+        "winner": "PR - PAS",
+        "group": "PR",
+        "winnerCandidate": "ABDUL AZZIZ BIN KADIR (CIKGU AZIZ)",
+        "winnerParty": "PAS",
+        "electorate": 21624,
+        "uncontested": false,
+        "candidates": [
+          {
+            "name": "DATO' DR . ILIAS BIN HUSAIN",
+            "party": "UMNO",
+            "coalition": "BN",
+            "votes": 8505,
+            "lostDeposit": false
+          },
+          {
+            "name": "ABDUL AZZIZ BIN KADIR (CIKGU AZIZ)",
+            "party": "PAS",
+            "coalition": "PR",
+            "votes": 9729,
+            "lostDeposit": false
+          }
+        ],
+        "year": 2008,
+        "sourceSeat": "N.22 Jelawat",
+        "majority": 1224,
+        "turnout": 85.71,
+        "validVotes": 18234
+      },
+      {
+        "code": "N.23",
+        "name": "MELOR",
+        "state": "Kelantan",
+        "winner": "PR - PAS",
+        "group": "PR",
+        "winnerCandidate": "USTAZ WAN ISMAIL",
+        "winnerParty": "PAS",
+        "electorate": 18607,
+        "uncontested": false,
+        "candidates": [
+          {
+            "name": "USTAZ WAN ISMAIL",
+            "party": "PAS",
+            "coalition": "PR",
+            "votes": 8390,
+            "lostDeposit": false
+          },
+          {
+            "name": "CIKGU AZMI ISHAK",
+            "party": "UMNO",
+            "coalition": "BN",
+            "votes": 6774,
+            "lostDeposit": false
+          }
+        ],
+        "year": 2008,
+        "sourceSeat": "N.23 Melor",
+        "majority": 1616,
+        "turnout": 82.79,
+        "validVotes": 15164
+      },
+      {
+        "code": "N.24",
+        "name": "KADOK",
+        "state": "Kelantan",
+        "winner": "PR - PAS",
+        "group": "PR",
+        "winnerCandidate": "HJ AZAMI",
+        "winnerParty": "PAS",
+        "electorate": 14436,
+        "uncontested": false,
+        "candidates": [
+          {
+            "name": "HJ AZAMI",
+            "party": "PAS",
+            "coalition": "PR",
+            "votes": 6972,
+            "lostDeposit": false
+          },
+          {
+            "name": "ROSLAN BIN AB HAMID (ABE LAN)",
+            "party": "UMNO",
+            "coalition": "BN",
+            "votes": 5169,
+            "lostDeposit": false
+          }
+        ],
+        "year": 2008,
+        "sourceSeat": "N.24 Kadok",
+        "majority": 1803,
+        "turnout": 85.26,
+        "validVotes": 12141
+      },
+      {
+        "code": "N.25",
+        "name": "KOK LANAS",
+        "state": "Kelantan",
+        "winner": "BN - UMNO",
+        "group": "BN",
+        "winnerCandidate": "MD ALWI BIN CHE AHMAD (DATUK HJ ALWI)",
+        "winnerParty": "UMNO",
+        "electorate": 19197,
+        "uncontested": false,
+        "candidates": [
+          {
+            "name": "MD ALWI BIN CHE AHMAD (DATUK HJ ALWI)",
+            "party": "UMNO",
+            "coalition": "BN",
+            "votes": 8319,
+            "lostDeposit": false
+          },
+          {
+            "name": "AHMAD RUSLI BIN IBRAHIM (DATO' LI)",
+            "party": "PAS",
+            "coalition": "PR",
+            "votes": 7739,
+            "lostDeposit": false
+          }
+        ],
+        "year": 2008,
+        "sourceSeat": "N.25 Kok Lanas",
+        "majority": 580,
+        "turnout": 86.74,
+        "validVotes": 16058
+      },
+      {
+        "code": "N.26",
+        "name": "BUKIT PANAU",
+        "state": "Kelantan",
+        "winner": "PR - PAS",
+        "group": "PR",
+        "winnerCandidate": "ABDUL FATTAH",
+        "winnerParty": "PAS",
+        "electorate": 20442,
+        "uncontested": false,
+        "candidates": [
+          {
+            "name": "ABDUL FATTAH",
+            "party": "PAS",
+            "coalition": "PR",
+            "votes": 10129,
+            "lostDeposit": false
+          },
+          {
+            "name": "CIKGU NIK KEMARUZAMAN",
+            "party": "UMNO",
+            "coalition": "BN",
+            "votes": 5946,
+            "lostDeposit": false
+          }
+        ],
+        "year": 2008,
+        "sourceSeat": "N.26 Bukit Panau",
+        "majority": 4183,
+        "turnout": 79.92,
+        "validVotes": 16075
+      },
+      {
+        "code": "N.27",
+        "name": "GUAL IPOH",
+        "state": "Kelantan",
+        "winner": "PR - PAS",
+        "group": "PR",
+        "winnerCandidate": "WAN YUSOFF BIN W MUSTAFA (CIKGU WAN)",
+        "winnerParty": "PAS",
+        "electorate": 12955,
+        "uncontested": false,
+        "candidates": [
+          {
+            "name": "WAN YUSOFF BIN W MUSTAFA (CIKGU WAN)",
+            "party": "PAS",
+            "coalition": "PR",
+            "votes": 6073,
+            "lostDeposit": false
+          },
+          {
+            "name": "DATUK HASHIM SAFIN",
+            "party": "UMNO",
+            "coalition": "BN",
+            "votes": 4410,
+            "lostDeposit": false
+          }
+        ],
+        "year": 2008,
+        "sourceSeat": "N.27 Gual Ipoh",
+        "majority": 1663,
+        "turnout": 82.13,
+        "validVotes": 10483
+      },
+      {
+        "code": "N.28",
+        "name": "KEMAHANG",
+        "state": "Kelantan",
+        "winner": "PR - PAS",
+        "group": "PR",
+        "winnerCandidate": "MD ANIZAM BIN AB RAHMAN (MEJ (B) NIZAM)",
+        "winnerParty": "PAS",
+        "electorate": 10950,
+        "uncontested": false,
+        "candidates": [
+          {
+            "name": "ZAINON ABDIN BIN ALI (ZAINON)",
+            "party": "UMNO",
+            "coalition": "BN",
+            "votes": 3549,
+            "lostDeposit": false
+          },
+          {
+            "name": "MD ANIZAM BIN AB RAHMAN (MEJ (B) NIZAM)",
+            "party": "PAS",
+            "coalition": "PR",
+            "votes": 5481,
+            "lostDeposit": false
+          }
+        ],
+        "year": 2008,
+        "sourceSeat": "N.28 Kemahang",
+        "majority": 1932,
+        "turnout": 83.55,
+        "validVotes": 9030
+      },
+      {
+        "code": "N.29",
+        "name": "SELISING",
+        "state": "Kelantan",
+        "winner": "PR - PAS",
+        "group": "PR",
+        "winnerCandidate": "SAIPUL BAHRIN BIN MOHAMAD (USTAZ SAIFUL)",
+        "winnerParty": "PAS",
+        "electorate": 15458,
+        "uncontested": false,
+        "candidates": [
+          {
+            "name": "SAIPUL BAHRIN BIN MOHAMAD (USTAZ SAIFUL)",
+            "party": "PAS",
+            "coalition": "PR",
+            "votes": 6737,
+            "lostDeposit": false
+          },
+          {
+            "name": "CIKGU HAJI HASHIM",
+            "party": "UMNO",
+            "coalition": "BN",
+            "votes": 5954,
+            "lostDeposit": false
+          }
+        ],
+        "year": 2008,
+        "sourceSeat": "N.29 Selising",
+        "majority": 783,
+        "turnout": 83.4,
+        "validVotes": 12691
+      },
+      {
+        "code": "N.30",
+        "name": "LIMBONGAN",
+        "state": "Kelantan",
+        "winner": "PR - PAS",
+        "group": "PR",
+        "winnerCandidate": "ZAINUDDIN BIN AG HAMAT (CIK GU DIN)",
+        "winnerParty": "PAS",
+        "electorate": 19519,
+        "uncontested": false,
+        "candidates": [
+          {
+            "name": "USTAZ CHE MIN",
+            "party": "UMNO",
+            "coalition": "BN",
+            "votes": 6989,
+            "lostDeposit": false
+          },
+          {
+            "name": "ZAINUDDIN BIN AG HAMAT (CIK GU DIN)",
+            "party": "PAS",
+            "coalition": "PR",
+            "votes": 8622,
+            "lostDeposit": false
+          }
+        ],
+        "year": 2008,
+        "sourceSeat": "N.30 Limbongan",
+        "majority": 1633,
+        "turnout": 81.48,
+        "validVotes": 15611
+      },
+      {
+        "code": "N.31",
+        "name": "SEMERAK",
+        "state": "Kelantan",
+        "winner": "PR - PAS",
+        "group": "PR",
+        "winnerCandidate": "WAN HASSAN",
+        "winnerParty": "PAS",
+        "electorate": 15584,
+        "uncontested": false,
+        "candidates": [
+          {
+            "name": "DATUK KAMARUDIN BIN MD NOR",
+            "party": "UMNO",
+            "coalition": "BN",
+            "votes": 6112,
+            "lostDeposit": false
+          },
+          {
+            "name": "WAN HASSAN",
+            "party": "PAS",
+            "coalition": "PR",
+            "votes": 6943,
+            "lostDeposit": false
+          }
+        ],
+        "year": 2008,
+        "sourceSeat": "N.31 Semerak",
+        "majority": 831,
+        "turnout": 84.99,
+        "validVotes": 13055
+      },
+      {
+        "code": "N.32",
+        "name": "GAAL",
+        "state": "Kelantan",
+        "winner": "PR - PAS",
+        "group": "PR",
+        "winnerCandidate": "DR NIK MAZIAN",
+        "winnerParty": "PAS",
+        "electorate": 13832,
+        "uncontested": false,
+        "candidates": [
+          {
+            "name": "TUAN MUSTAFFA TUAN MAT",
+            "party": "UMNO",
+            "coalition": "BN",
+            "votes": 5618,
+            "lostDeposit": false
+          },
+          {
+            "name": "DR NIK MAZIAN",
+            "party": "PAS",
+            "coalition": "PR",
+            "votes": 5941,
+            "lostDeposit": false
+          }
+        ],
+        "year": 2008,
+        "sourceSeat": "N.32 Gaal",
+        "majority": 323,
+        "turnout": 84.82,
+        "validVotes": 11559
+      },
+      {
+        "code": "N.33",
+        "name": "PULAI CHONDONG",
+        "state": "Kelantan",
+        "winner": "PR - PAS",
+        "group": "PR",
+        "winnerCandidate": "ZULKIFLI MAMAT",
+        "winnerParty": "PAS",
+        "electorate": 15425,
+        "uncontested": false,
+        "candidates": [
+          {
+            "name": "ZULKIFLI MAMAT",
+            "party": "PAS",
+            "coalition": "PR",
+            "votes": 7205,
+            "lostDeposit": false
+          },
+          {
+            "name": "MOHD ASRI BIN MEJAH (DR. ASRI)",
+            "party": "UMNO",
+            "coalition": "BN",
+            "votes": 5670,
+            "lostDeposit": false
+          }
+        ],
+        "year": 2008,
+        "sourceSeat": "N.33 Pulai Chondong",
+        "majority": 1535,
+        "turnout": 84.58,
+        "validVotes": 12875
+      },
+      {
+        "code": "N.34",
+        "name": "TEMANGAN",
+        "state": "Kelantan",
+        "winner": "PR - PAS",
+        "group": "PR",
+        "winnerCandidate": "DR. FADZLI DATO' HASSAN",
+        "winnerParty": "PAS",
+        "electorate": 15474,
+        "uncontested": false,
+        "candidates": [
+          {
+            "name": "DR. FADZLI DATO' HASSAN",
+            "party": "PAS",
+            "coalition": "PR",
+            "votes": 7120,
+            "lostDeposit": false
+          },
+          {
+            "name": "RAHIMAH BINTI HJ MAHAMAD (KAK MAH)",
+            "party": "UMNO",
+            "coalition": "BN",
+            "votes": 5881,
+            "lostDeposit": false
+          }
+        ],
+        "year": 2008,
+        "sourceSeat": "N.34 Temangan",
+        "majority": 1239,
+        "turnout": 84.96,
+        "validVotes": 13001
+      },
+      {
+        "code": "N.35",
+        "name": "KEMUNING",
+        "state": "Kelantan",
+        "winner": "PR - PAS",
+        "group": "PR",
+        "winnerCandidate": "WAN AHMAD LUTFI BIN HJ W SULAIMAN (USTAZ PI)",
+        "winnerParty": "PAS",
+        "electorate": 18258,
+        "uncontested": false,
+        "candidates": [
+          {
+            "name": "AHMAD JAZLAN BIN YAAKUB (HAJI LAN)",
+            "party": "UMNO",
+            "coalition": "BN",
+            "votes": 7087,
+            "lostDeposit": false
+          },
+          {
+            "name": "WAN AHMAD LUTFI BIN HJ W SULAIMAN (USTAZ PI)",
+            "party": "PAS",
+            "coalition": "PR",
+            "votes": 8003,
+            "lostDeposit": false
+          }
+        ],
+        "year": 2008,
+        "sourceSeat": "N.35 Kemuning",
+        "majority": 916,
+        "turnout": 83.69,
+        "validVotes": 15090
+      },
+      {
+        "code": "N.36",
+        "name": "BUKIT BUNGA",
+        "state": "Kelantan",
+        "winner": "BN - UMNO",
+        "group": "BN",
+        "winnerCandidate": "MOHD ADHAN BIN KECHIK",
+        "winnerParty": "UMNO",
+        "electorate": 13935,
+        "uncontested": false,
+        "candidates": [
+          {
+            "name": "HAJI SUFELY ABD RAZAK",
+            "party": "PAS",
+            "coalition": "PR",
+            "votes": 5383,
+            "lostDeposit": false
+          },
+          {
+            "name": "MOHD ADHAN BIN KECHIK",
+            "party": "UMNO",
+            "coalition": "BN",
+            "votes": 5731,
+            "lostDeposit": false
+          }
+        ],
+        "year": 2008,
+        "sourceSeat": "N.36 Bukit Bunga",
+        "majority": 348,
+        "turnout": 81.85,
+        "validVotes": 11114
+      },
+      {
+        "code": "N.37",
+        "name": "AIR LANAS",
+        "state": "Kelantan",
+        "winner": "PR - PAS",
+        "group": "PR",
+        "winnerCandidate": "ABDULLAH BIN YA'KUB (UST LAH)",
+        "winnerParty": "PAS",
+        "electorate": 12607,
+        "uncontested": false,
+        "candidates": [
+          {
+            "name": "DR. AZMI",
+            "party": "UMNO",
+            "coalition": "BN",
+            "votes": 4895,
+            "lostDeposit": false
+          },
+          {
+            "name": "ABDULLAH BIN YA'KUB (UST LAH)",
+            "party": "PAS",
+            "coalition": "PR",
+            "votes": 5690,
+            "lostDeposit": false
+          }
+        ],
+        "year": 2008,
+        "sourceSeat": "N.37 Air Lanas",
+        "majority": 795,
+        "turnout": 85.34,
+        "validVotes": 10585
+      },
+      {
+        "code": "N.38",
+        "name": "KUALA BALAH",
+        "state": "Kelantan",
+        "winner": "BN - UMNO",
+        "group": "BN",
+        "winnerCandidate": "ABDUL AZIZ BIN DERASHID (ABE JIT)",
+        "winnerParty": "UMNO",
+        "electorate": 9756,
+        "uncontested": false,
+        "candidates": [
+          {
+            "name": "ABDUL AZIZ BIN DERASHID (ABE JIT)",
+            "party": "UMNO",
+            "coalition": "BN",
+            "votes": 4772,
+            "lostDeposit": false
+          },
+          {
+            "name": "MAT SULAIMAN",
+            "party": "PKR",
+            "coalition": "PR",
+            "votes": 3391,
+            "lostDeposit": false
+          }
+        ],
+        "year": 2008,
+        "sourceSeat": "N.38 Kuala Balah",
+        "majority": 1381,
+        "turnout": 86.0,
+        "validVotes": 8163
+      },
+      {
+        "code": "N.39",
+        "name": "MENGKEBANG",
+        "state": "Kelantan",
+        "winner": "PR - PAS",
+        "group": "PR",
+        "winnerCandidate": "ABDUL LATIF BIN ABDUL RAHMAN (USTAZ LATIFF)",
+        "winnerParty": "PAS",
+        "electorate": 14422,
+        "uncontested": false,
+        "candidates": [
+          {
+            "name": "HAJI AZIZZUDDIN",
+            "party": "UMNO",
+            "coalition": "BN",
+            "votes": 5104,
+            "lostDeposit": false
+          },
+          {
+            "name": "ABDUL LATIF BIN ABDUL RAHMAN (USTAZ LATIFF)",
+            "party": "PAS",
+            "coalition": "PR",
+            "votes": 7007,
+            "lostDeposit": false
+          }
+        ],
+        "year": 2008,
+        "sourceSeat": "N.39 Mengkebang",
+        "majority": 1903,
+        "turnout": 85.39,
+        "validVotes": 12111
+      },
+      {
+        "code": "N.40",
+        "name": "GUCHIL",
+        "state": "Kelantan",
+        "winner": "PR - PKR",
+        "group": "PR",
+        "winnerCandidate": "TUAN ZAMRI ARIFF",
+        "winnerParty": "PKR",
+        "electorate": 16829,
+        "uncontested": false,
+        "candidates": [
+          {
+            "name": "SHAMSHUL IKHWAN BIN ASHARI AZMI (DR SHAM)",
+            "party": "UMNO",
+            "coalition": "BN",
+            "votes": 5784,
+            "lostDeposit": false
+          },
+          {
+            "name": "TUAN ZAMRI ARIFF",
+            "party": "PKR",
+            "coalition": "PR",
+            "votes": 6784,
+            "lostDeposit": false
+          }
+        ],
+        "year": 2008,
+        "sourceSeat": "N.40 Guchil",
+        "majority": 1000,
+        "turnout": 76.8,
+        "validVotes": 12568
+      },
+      {
+        "code": "N.41",
+        "name": "MANEK URAI",
+        "state": "Kelantan",
+        "winner": "PR - PAS",
+        "group": "PR",
+        "winnerCandidate": "ISMAIL BIN YAACOB (PAK SU WIL)",
+        "winnerParty": "PAS",
+        "electorate": 12292,
+        "uncontested": false,
+        "candidates": [
+          {
+            "name": "MOHAMED ZULKEPLI BIN OMAR (ZUKI)",
+            "party": "UMNO",
+            "coalition": "BN",
+            "votes": 4394,
+            "lostDeposit": false
+          },
+          {
+            "name": "ISMAIL BIN YAACOB (PAK SU WIL)",
+            "party": "PAS",
+            "coalition": "PR",
+            "votes": 5746,
+            "lostDeposit": false
+          }
+        ],
+        "year": 2008,
+        "sourceSeat": "N.41 Manek Urai",
+        "majority": 1352,
+        "turnout": 84.23,
+        "validVotes": 10140
+      },
+      {
+        "code": "N.42",
+        "name": "DABONG",
+        "state": "Kelantan",
+        "winner": "PR - PAS",
+        "group": "PR",
+        "winnerCandidate": "ARIFABILLAH @ MOHD ASRI BIN IBRAHIM (ABE ARIF)",
+        "winnerParty": "PAS",
+        "electorate": 8707,
+        "uncontested": false,
+        "candidates": [
+          {
+            "name": "DATO' RAMZI BIN AB RAHMAN",
+            "party": "UMNO",
+            "coalition": "BN",
+            "votes": 3354,
+            "lostDeposit": false
+          },
+          {
+            "name": "ARIFABILLAH @ MOHD ASRI BIN IBRAHIM (ABE ARIF)",
+            "party": "PAS",
+            "coalition": "PR",
+            "votes": 3906,
+            "lostDeposit": false
+          }
+        ],
+        "year": 2008,
+        "sourceSeat": "N.42 Dabong",
+        "majority": 552,
+        "turnout": 85.21,
+        "validVotes": 7260
+      },
+      {
+        "code": "N.43",
+        "name": "NENGGIRI",
+        "state": "Kelantan",
+        "winner": "BN - UMNO",
+        "group": "BN",
+        "winnerCandidate": "MAT YUSOFF BIN ABDUL GHANI (YUSOF)",
+        "winnerParty": "UMNO",
+        "electorate": 8611,
+        "uncontested": false,
+        "candidates": [
+          {
+            "name": "MAT YUSOFF BIN ABDUL GHANI (YUSOF)",
+            "party": "UMNO",
+            "coalition": "BN",
+            "votes": 4543,
+            "lostDeposit": false
+          },
+          {
+            "name": "MOHD ZUKI BIN IBRAHIM (PAK KI)",
+            "party": "PKR",
+            "coalition": "PR",
+            "votes": 2453,
+            "lostDeposit": false
+          }
+        ],
+        "year": 2008,
+        "sourceSeat": "N.43 Nenggiri",
+        "majority": 2090,
+        "turnout": 83.78,
+        "validVotes": 6996
+      },
+      {
+        "code": "N.44",
+        "name": "PALOH",
+        "state": "Kelantan",
+        "winner": "BN - UMNO",
+        "group": "BN",
+        "winnerCandidate": "DATO' NOZULA",
+        "winnerParty": "UMNO",
+        "electorate": 10045,
+        "uncontested": false,
+        "candidates": [
+          {
+            "name": "DATO' NOZULA",
+            "party": "UMNO",
+            "coalition": "BN",
+            "votes": 5697,
+            "lostDeposit": false
+          },
+          {
+            "name": "REIZAL",
+            "party": "PKR",
+            "coalition": "PR",
+            "votes": 2864,
+            "lostDeposit": false
+          }
+        ],
+        "year": 2008,
+        "sourceSeat": "N.44 Paloh",
+        "majority": 2833,
+        "turnout": 86.74,
+        "validVotes": 8561
+      },
+      {
+        "code": "N.45",
+        "name": "GALAS",
+        "state": "Kelantan",
+        "winner": "PR - PAS",
+        "group": "PR",
+        "winnerCandidate": "CHEK HASHIM",
+        "winnerParty": "PAS",
+        "electorate": 10330,
+        "uncontested": false,
+        "candidates": [
+          {
+            "name": "CHEK HASHIM",
+            "party": "PAS",
+            "coalition": "PR",
+            "votes": 4399,
+            "lostDeposit": false
+          },
+          {
+            "name": "MOHAMAD SAUFI BIN DERAMAN (ABE P)",
+            "party": "UMNO",
+            "coalition": "BN",
+            "votes": 3753,
+            "lostDeposit": false
+          }
+        ],
+        "year": 2008,
+        "sourceSeat": "N.45 Galas",
+        "majority": 646,
+        "turnout": 80.89,
+        "validVotes": 8152
+      }
+    ]
+  }
+}

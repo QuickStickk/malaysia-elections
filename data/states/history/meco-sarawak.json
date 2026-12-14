@@ -1,0 +1,1623 @@
+{
+  "schemaVersion": 1,
+  "state": "Sarawak",
+  "source": "ElectionData.MY MECo headline_ballots / headline_stats (CC0), derived from Election Commission returns; not independently verified against the SPR gazette",
+  "sourceMethod": "scripts/import_meco_state_gaps.py build from data/states/source/meco-state-gaps-ballots.csv and meco-state-gaps-stats.csv",
+  "elections": {
+    "1974": [
+      {
+        "code": "N.01",
+        "name": "LUNDU",
+        "state": "Sarawak",
+        "winner": "BN - SUPP",
+        "group": "BN",
+        "winnerCandidate": "CHONG KIM MOOK",
+        "winnerParty": "SUPP",
+        "electorate": 6899,
+        "uncontested": false,
+        "candidates": [
+          {
+            "name": "CHONG KIM MOOK",
+            "party": "SUPP",
+            "coalition": "BN",
+            "votes": 3150,
+            "lostDeposit": false
+          },
+          {
+            "name": "MICHAEL BONG THIAM JOON",
+            "party": "SNAP",
+            "coalition": null,
+            "votes": 2159,
+            "lostDeposit": false
+          }
+        ],
+        "year": 1974,
+        "sourceSeat": "N.01 Lundu",
+        "majority": 991,
+        "turnout": 82.74,
+        "validVotes": 5309
+      },
+      {
+        "code": "N.02",
+        "name": "BAU",
+        "state": "Sarawak",
+        "winner": "SNAP",
+        "group": "SNAP",
+        "winnerCandidate": "LEE BYAN CHOI",
+        "winnerParty": "SNAP",
+        "electorate": 10601,
+        "uncontested": false,
+        "candidates": [
+          {
+            "name": "LEE BYAN CHOI",
+            "party": "SNAP",
+            "coalition": null,
+            "votes": 4301,
+            "lostDeposit": false
+          },
+          {
+            "name": "ONG AH KIM",
+            "party": "SUPP",
+            "coalition": "BN",
+            "votes": 3392,
+            "lostDeposit": false
+          }
+        ],
+        "year": 1974,
+        "sourceSeat": "N.02 Bau",
+        "majority": 909,
+        "turnout": 81.32,
+        "validVotes": 7693
+      },
+      {
+        "code": "N.03",
+        "name": "KUCHING BARAT",
+        "state": "Sarawak",
+        "winner": "BN - PBB",
+        "group": "BN",
+        "winnerCandidate": "ABANG ABU BAKAR BIN DATUK BANDAR ABANG HAJI MUSTAPHA",
+        "winnerParty": "PBB",
+        "electorate": 14287,
+        "uncontested": false,
+        "candidates": [
+          {
+            "name": "ABANG ABU BAKAR BIN DATUK BANDAR ABANG HAJI MUSTAPHA",
+            "party": "PBB",
+            "coalition": "BN",
+            "votes": 6637,
+            "lostDeposit": false
+          },
+          {
+            "name": "HAJI DAWI BIN ABDUL RAHMAN",
+            "party": "SNAP",
+            "coalition": null,
+            "votes": 4034,
+            "lostDeposit": false
+          }
+        ],
+        "year": 1974,
+        "sourceSeat": "N.03 Kuching Barat",
+        "majority": 2603,
+        "turnout": 78.36,
+        "validVotes": 10671
+      },
+      {
+        "code": "N.04",
+        "name": "KUCHING TIMOR",
+        "state": "Sarawak",
+        "winner": "SNAP",
+        "group": "SNAP",
+        "winnerCandidate": "LO FOOT KEE",
+        "winnerParty": "SNAP",
+        "electorate": 13888,
+        "uncontested": false,
+        "candidates": [
+          {
+            "name": "LO FOOT KEE",
+            "party": "SNAP",
+            "coalition": null,
+            "votes": 5663,
+            "lostDeposit": false
+          },
+          {
+            "name": "STEPHEN YONG",
+            "party": "SUPP",
+            "coalition": "BN",
+            "votes": 4228,
+            "lostDeposit": false
+          }
+        ],
+        "year": 1974,
+        "sourceSeat": "N.04 Kuching Timor",
+        "majority": 1435,
+        "turnout": 73.98,
+        "validVotes": 9891
+      },
+      {
+        "code": "N.05",
+        "name": "SEMARIANG",
+        "state": "Sarawak",
+        "winner": "BN - PBB",
+        "group": "BN",
+        "winnerCandidate": "ABIJAH ABOL",
+        "winnerParty": "PBB",
+        "electorate": 8558,
+        "uncontested": false,
+        "candidates": [
+          {
+            "name": "ABIJAH ABOL",
+            "party": "PBB",
+            "coalition": "BN",
+            "votes": 4921,
+            "lostDeposit": false
+          },
+          {
+            "name": "ABANG ABD. RAHIM BIN TUN ABANG HJAI OPENG",
+            "party": "SNAP",
+            "coalition": null,
+            "votes": 1147,
+            "lostDeposit": false
+          },
+          {
+            "name": "ABANG WAL BIN AWANG ABU",
+            "party": "INDEPENDENT",
+            "coalition": null,
+            "votes": 175,
+            "lostDeposit": true
+          }
+        ],
+        "year": 1974,
+        "sourceSeat": "N.05 Semariang",
+        "majority": 3774,
+        "turnout": 78.35,
+        "validVotes": 6243
+      },
+      {
+        "code": "N.06",
+        "name": "SEKAMA",
+        "state": "Sarawak",
+        "winner": "BN - SUPP",
+        "group": "BN",
+        "winnerCandidate": "SIM KHENG HONG",
+        "winnerParty": "SUPP",
+        "electorate": 11591,
+        "uncontested": false,
+        "candidates": [
+          {
+            "name": "SIM KHENG HONG",
+            "party": "SUPP",
+            "coalition": "BN",
+            "votes": 4728,
+            "lostDeposit": false
+          },
+          {
+            "name": "SHIM PAN CHI",
+            "party": "SNAP",
+            "coalition": null,
+            "votes": 3575,
+            "lostDeposit": false
+          }
+        ],
+        "year": 1974,
+        "sourceSeat": "N.06 Sekama",
+        "majority": 1153,
+        "turnout": 75.81,
+        "validVotes": 8303
+      },
+      {
+        "code": "N.07",
+        "name": "SEBANDI",
+        "state": "Sarawak",
+        "winner": "BN - PBB",
+        "group": "BN",
+        "winnerCandidate": "ABDUL RAHMAN HAMZAH",
+        "winnerParty": "PBB",
+        "electorate": 8496,
+        "uncontested": false,
+        "candidates": [
+          {
+            "name": "ABDUL RAHMAN HAMZAH",
+            "party": "PBB",
+            "coalition": "BN",
+            "votes": 4778,
+            "lostDeposit": false
+          },
+          {
+            "name": "BUJANG BIN PULO",
+            "party": "SNAP",
+            "coalition": null,
+            "votes": 1355,
+            "lostDeposit": false
+          }
+        ],
+        "year": 1974,
+        "sourceSeat": "N.07 Sebandi",
+        "majority": 3423,
+        "turnout": 77.94,
+        "validVotes": 6133
+      },
+      {
+        "code": "N.08",
+        "name": "MUARA TUANG",
+        "state": "Sarawak",
+        "winner": "BN - PBB",
+        "group": "BN",
+        "winnerCandidate": "MOHAMAD MUSA",
+        "winnerParty": "PBB",
+        "electorate": 5092,
+        "uncontested": false,
+        "candidates": [
+          {
+            "name": "MOHAMAD MUSA",
+            "party": "PBB",
+            "coalition": "BN",
+            "votes": 2468,
+            "lostDeposit": false
+          },
+          {
+            "name": "MOHD. TAHIR BIN SHAM",
+            "party": "SNAP",
+            "coalition": null,
+            "votes": 1147,
+            "lostDeposit": false
+          },
+          {
+            "name": "FRANK DUSTINE SIRAU",
+            "party": "INDEPENDENT",
+            "coalition": null,
+            "votes": 71,
+            "lostDeposit": true
+          }
+        ],
+        "year": 1974,
+        "sourceSeat": "N.08 Muara Tuang",
+        "majority": 1321,
+        "turnout": 80.58,
+        "validVotes": 3686
+      },
+      {
+        "code": "N.09",
+        "name": "BATU KAWAH",
+        "state": "Sarawak",
+        "winner": "BN - SUPP",
+        "group": "BN",
+        "winnerCandidate": "CHONG KIUN KONG",
+        "winnerParty": "SUPP",
+        "electorate": 9740,
+        "uncontested": false,
+        "candidates": [
+          {
+            "name": "CHONG KIUN KONG",
+            "party": "SUPP",
+            "coalition": "BN",
+            "votes": 4287,
+            "lostDeposit": false
+          },
+          {
+            "name": "PAUL CHIN PHOH LUKE",
+            "party": "SNAP",
+            "coalition": null,
+            "votes": 2784,
+            "lostDeposit": false
+          },
+          {
+            "name": "AUGUSTINE SIRAU",
+            "party": "INDEPENDENT",
+            "coalition": null,
+            "votes": 147,
+            "lostDeposit": true
+          }
+        ],
+        "year": 1974,
+        "sourceSeat": "N.09 Batu Kawah",
+        "majority": 1503,
+        "turnout": 80.84,
+        "validVotes": 7218
+      },
+      {
+        "code": "N.10",
+        "name": "BENGOH",
+        "state": "Sarawak",
+        "winner": "BN - SUPP",
+        "group": "BN",
+        "winnerCandidate": "SEGUS ANAK GINYAI",
+        "winnerParty": "SUPP",
+        "electorate": 5578,
+        "uncontested": false,
+        "candidates": [
+          {
+            "name": "SEGUS ANAK GINYAI",
+            "party": "SUPP",
+            "coalition": "BN",
+            "votes": 2286,
+            "lostDeposit": false
+          },
+          {
+            "name": "BERNABAS KULOR A/K KAOS",
+            "party": "SNAP",
+            "coalition": null,
+            "votes": 1869,
+            "lostDeposit": false
+          },
+          {
+            "name": "WILLIAM NAIS",
+            "party": "INDEPENDENT",
+            "coalition": null,
+            "votes": 203,
+            "lostDeposit": true
+          }
+        ],
+        "year": 1974,
+        "sourceSeat": "N.10 Bengoh",
+        "majority": 417,
+        "turnout": 87.15,
+        "validVotes": 4358
+      },
+      {
+        "code": "N.11",
+        "name": "TARAT",
+        "state": "Sarawak",
+        "winner": "BN - PBB",
+        "group": "BN",
+        "winnerCandidate": "ARTHUR MADING",
+        "winnerParty": "PBB",
+        "electorate": 9812,
+        "uncontested": false,
+        "candidates": [
+          {
+            "name": "ARTHUR MADING",
+            "party": "PBB",
+            "coalition": "BN",
+            "votes": 3421,
+            "lostDeposit": false
+          },
+          {
+            "name": "ROBERT KANDONG",
+            "party": "SNAP",
+            "coalition": null,
+            "votes": 2751,
+            "lostDeposit": false
+          },
+          {
+            "name": "LAWRENCE POHAN",
+            "party": "INDEPENDENT",
+            "coalition": null,
+            "votes": 716,
+            "lostDeposit": true
+          }
+        ],
+        "year": 1974,
+        "sourceSeat": "N.11 Tarat",
+        "majority": 670,
+        "turnout": 80.2,
+        "validVotes": 6888
+      },
+      {
+        "code": "N.12",
+        "name": "TEBAKANG",
+        "state": "Sarawak",
+        "winner": "SNAP",
+        "group": "SNAP",
+        "winnerCandidate": "MICHAEL BEN",
+        "winnerParty": "SNAP",
+        "electorate": 9093,
+        "uncontested": false,
+        "candidates": [
+          {
+            "name": "MICHAEL BEN",
+            "party": "SNAP",
+            "coalition": null,
+            "votes": 3256,
+            "lostDeposit": false
+          },
+          {
+            "name": "DATUK DOMINIC DAGO RANDAN",
+            "party": "PBB",
+            "coalition": "BN",
+            "votes": 3025,
+            "lostDeposit": false
+          },
+          {
+            "name": "BONG KIM YUH @ AH YAK",
+            "party": "INDEPENDENT",
+            "coalition": null,
+            "votes": 288,
+            "lostDeposit": true
+          },
+          {
+            "name": "BANGGEH ANAK JENTA",
+            "party": "INDEPENDENT",
+            "coalition": null,
+            "votes": 257,
+            "lostDeposit": true
+          }
+        ],
+        "year": 1974,
+        "sourceSeat": "N.12 Tebakang",
+        "majority": 231,
+        "turnout": 82.25,
+        "validVotes": 6826
+      },
+      {
+        "code": "N.13",
+        "name": "SEMERA",
+        "state": "Sarawak",
+        "winner": "BN - PBB",
+        "group": "BN",
+        "winnerCandidate": "MOHD. PUTEH (LEE THIAN KEE)",
+        "winnerParty": "PBB",
+        "electorate": 6590,
+        "uncontested": false,
+        "candidates": [
+          {
+            "name": "MOHD. PUTEH (LEE THIAN KEE)",
+            "party": "PBB",
+            "coalition": "BN",
+            "votes": 3337,
+            "lostDeposit": false
+          },
+          {
+            "name": "WAN ALKAP BIN IKU ESIM",
+            "party": "SNAP",
+            "coalition": null,
+            "votes": 1563,
+            "lostDeposit": false
+          }
+        ],
+        "year": 1974,
+        "sourceSeat": "N.13 Semera",
+        "majority": 1774,
+        "turnout": 82.58,
+        "validVotes": 4900
+      },
+      {
+        "code": "N.14",
+        "name": "GEDONG",
+        "state": "Sarawak",
+        "winner": "BN - PBB",
+        "group": "BN",
+        "winnerCandidate": "HILARY TAWAN A/K MASAN",
+        "winnerParty": "PBB",
+        "electorate": 6536,
+        "uncontested": false,
+        "candidates": [
+          {
+            "name": "HILARY TAWAN A/K MASAN",
+            "party": "PBB",
+            "coalition": "BN",
+            "votes": 2450,
+            "lostDeposit": false
+          },
+          {
+            "name": "LIEW MING CHUNG",
+            "party": "SNAP",
+            "coalition": null,
+            "votes": 2422,
+            "lostDeposit": false
+          }
+        ],
+        "year": 1974,
+        "sourceSeat": "N.14 Gedong",
+        "majority": 28,
+        "turnout": 81.01,
+        "validVotes": 4872
+      },
+      {
+        "code": "N.15",
+        "name": "LINGGA-SEBUYAU",
+        "state": "Sarawak",
+        "winner": "SNAP",
+        "group": "SNAP",
+        "winnerCandidate": "DANIEL TAJEN A/K MIRI",
+        "winnerParty": "SNAP",
+        "electorate": 8807,
+        "uncontested": false,
+        "candidates": [
+          {
+            "name": "DANIEL TAJEN A/K MIRI",
+            "party": "SNAP",
+            "coalition": null,
+            "votes": 3389,
+            "lostDeposit": false
+          },
+          {
+            "name": "DATUK PENGHULU TAWI SLI",
+            "party": "PBB",
+            "coalition": "BN",
+            "votes": 2663,
+            "lostDeposit": false
+          }
+        ],
+        "year": 1974,
+        "sourceSeat": "N.15 Lingga-Sebuyau",
+        "majority": 726,
+        "turnout": 73.7,
+        "validVotes": 6052
+      },
+      {
+        "code": "N.16",
+        "name": "SIMANGGANG",
+        "state": "Sarawak",
+        "winner": "BN - SUPP",
+        "group": "BN",
+        "winnerCandidate": "HOLLIS TINI",
+        "winnerParty": "SUPP",
+        "electorate": 9711,
+        "uncontested": false,
+        "candidates": [
+          {
+            "name": "HOLLIS TINI",
+            "party": "SUPP",
+            "coalition": "BN",
+            "votes": 3726,
+            "lostDeposit": false
+          },
+          {
+            "name": "NELSON LIAP KUDU",
+            "party": "SNAP",
+            "coalition": null,
+            "votes": 3184,
+            "lostDeposit": false
+          }
+        ],
+        "year": 1974,
+        "sourceSeat": "N.16 Simanggang",
+        "majority": 542,
+        "turnout": 76.69,
+        "validVotes": 6910
+      },
+      {
+        "code": "N.17",
+        "name": "ENGKILILI-SKRANG",
+        "state": "Sarawak",
+        "winner": "SNAP",
+        "group": "SNAP",
+        "winnerCandidate": "NADING ANAK LINGEH",
+        "winnerParty": "SNAP",
+        "electorate": 4929,
+        "uncontested": false,
+        "candidates": [
+          {
+            "name": "NADING ANAK LINGEH",
+            "party": "SNAP",
+            "coalition": null,
+            "votes": 1851,
+            "lostDeposit": false
+          },
+          {
+            "name": "SIMON DEMBAB ANAK MAJA",
+            "party": "PBB",
+            "coalition": "BN",
+            "votes": 1359,
+            "lostDeposit": false
+          }
+        ],
+        "year": 1974,
+        "sourceSeat": "N.17 Engkilili-Skrang",
+        "majority": 492,
+        "turnout": 73.71,
+        "validVotes": 3210
+      },
+      {
+        "code": "N.18",
+        "name": "ULU AI",
+        "state": "Sarawak",
+        "winner": "SNAP",
+        "group": "SNAP",
+        "winnerCandidate": "DAVID ANAK JIMUT",
+        "winnerParty": "SNAP",
+        "electorate": 4774,
+        "uncontested": false,
+        "candidates": [
+          {
+            "name": "DAVID ANAK JIMUT",
+            "party": "SNAP",
+            "coalition": null,
+            "votes": 1479,
+            "lostDeposit": false
+          },
+          {
+            "name": "BENEDICT BUJANG ANAK PENGHULU TEMBAK",
+            "party": "PBB",
+            "coalition": "BN",
+            "votes": 1280,
+            "lostDeposit": false
+          }
+        ],
+        "year": 1974,
+        "sourceSeat": "N.18 Ulu Ai",
+        "majority": 199,
+        "turnout": 65.27,
+        "validVotes": 2759
+      },
+      {
+        "code": "N.19",
+        "name": "SARIBAS",
+        "state": "Sarawak",
+        "winner": "BN - PBB",
+        "group": "BN",
+        "winnerCandidate": "ABANG AHMAD DATU HAKIM",
+        "winnerParty": "PBB",
+        "electorate": 7304,
+        "uncontested": false,
+        "candidates": [
+          {
+            "name": "ABANG AHMAD DATU HAKIM",
+            "party": "PBB",
+            "coalition": "BN",
+            "votes": 3224,
+            "lostDeposit": false
+          },
+          {
+            "name": "STEPHEN CHONG KAI HONG",
+            "party": "SNAP",
+            "coalition": null,
+            "votes": 2161,
+            "lostDeposit": false
+          }
+        ],
+        "year": 1974,
+        "sourceSeat": "N.19 Saribas",
+        "majority": 1063,
+        "turnout": 79.7,
+        "validVotes": 5385
+      },
+      {
+        "code": "N.20",
+        "name": "LAYAR",
+        "state": "Sarawak",
+        "winner": "BN - PBB",
+        "group": "BN",
+        "winnerCandidate": "ALFRED JABU ANAK NUMPANG",
+        "winnerParty": "PBB",
+        "electorate": 7044,
+        "uncontested": false,
+        "candidates": [
+          {
+            "name": "ALFRED JABU ANAK NUMPANG",
+            "party": "PBB",
+            "coalition": "BN",
+            "votes": 2851,
+            "lostDeposit": false
+          },
+          {
+            "name": "DATO' STEPHEN KALONG NINGKAN",
+            "party": "SNAP",
+            "coalition": null,
+            "votes": 2347,
+            "lostDeposit": false
+          }
+        ],
+        "year": 1974,
+        "sourceSeat": "N.20 Layar",
+        "majority": 504,
+        "turnout": 80.32,
+        "validVotes": 5198
+      },
+      {
+        "code": "N.21",
+        "name": "KALAKA",
+        "state": "Sarawak",
+        "winner": "BN - PBB",
+        "group": "BN",
+        "winnerCandidate": "AHMAD ZAIDI",
+        "winnerParty": "PBB",
+        "electorate": 6280,
+        "uncontested": false,
+        "candidates": [
+          {
+            "name": "AHMAD ZAIDI",
+            "party": "PBB",
+            "coalition": "BN",
+            "votes": 3163,
+            "lostDeposit": false
+          },
+          {
+            "name": "SENAWI BIN SULAIMAN (SENAWI SENIR)",
+            "party": "SNAP",
+            "coalition": null,
+            "votes": 1878,
+            "lostDeposit": false
+          }
+        ],
+        "year": 1974,
+        "sourceSeat": "N.21 Kalaka",
+        "majority": 1285,
+        "turnout": 85.64,
+        "validVotes": 5041
+      },
+      {
+        "code": "N.22",
+        "name": "KRIAN",
+        "state": "Sarawak",
+        "winner": "SNAP",
+        "group": "SNAP",
+        "winnerCandidate": "DATO' DUNSTAN ENDAWI A/K ANCHANA",
+        "winnerParty": "SNAP",
+        "electorate": 6883,
+        "uncontested": false,
+        "candidates": [
+          {
+            "name": "DATO' DUNSTAN ENDAWI A/K ANCHANA",
+            "party": "SNAP",
+            "coalition": null,
+            "votes": 3339,
+            "lostDeposit": false
+          },
+          {
+            "name": "LUKE ANAK TUNGKU",
+            "party": "PBB",
+            "coalition": "BN",
+            "votes": 1612,
+            "lostDeposit": false
+          }
+        ],
+        "year": 1974,
+        "sourceSeat": "N.22 Krian",
+        "majority": 1727,
+        "turnout": 77.1,
+        "validVotes": 4951
+      },
+      {
+        "code": "N.23",
+        "name": "KUALA RAJANG",
+        "state": "Sarawak",
+        "winner": "BN - PBB",
+        "group": "BN",
+        "winnerCandidate": "DATUK PATINGGI HAJI ABDUL RAHMAN YA'KUB",
+        "winnerParty": "PBB",
+        "electorate": 6077,
+        "uncontested": false,
+        "candidates": [
+          {
+            "name": "DATUK PATINGGI HAJI ABDUL RAHMAN YA'KUB",
+            "party": "PBB",
+            "coalition": "BN",
+            "votes": 3667,
+            "lostDeposit": false
+          },
+          {
+            "name": "SYLVESTER MELLING ANAK KUIN",
+            "party": "SNAP",
+            "coalition": null,
+            "votes": 1029,
+            "lostDeposit": false
+          }
+        ],
+        "year": 1974,
+        "sourceSeat": "N.23 Kuala Rajang",
+        "majority": 2638,
+        "turnout": 83.17,
+        "validVotes": 4696
+      },
+      {
+        "code": "N.24",
+        "name": "REPOK",
+        "state": "Sarawak",
+        "winner": "BN - SUPP",
+        "group": "BN",
+        "winnerCandidate": "CHONG SIEW CHIANG",
+        "winnerParty": "SUPP",
+        "electorate": 6419,
+        "uncontested": false,
+        "candidates": [
+          {
+            "name": "CHONG SIEW CHIANG",
+            "party": "SUPP",
+            "coalition": "BN",
+            "votes": 2667,
+            "lostDeposit": false
+          },
+          {
+            "name": "NGO KING HUONG",
+            "party": "SNAP",
+            "coalition": null,
+            "votes": 1849,
+            "lostDeposit": false
+          }
+        ],
+        "year": 1974,
+        "sourceSeat": "N.24 Repok",
+        "majority": 818,
+        "turnout": 74.87,
+        "validVotes": 4516
+      },
+      {
+        "code": "N.25",
+        "name": "MATU-DARO",
+        "state": "Sarawak",
+        "winner": "BN - PBB",
+        "group": "BN",
+        "winnerCandidate": "AWANG HIPNI BIN PENGERAN ANNU",
+        "winnerParty": "PBB",
+        "electorate": 7025,
+        "uncontested": false,
+        "candidates": [
+          {
+            "name": "AWANG HIPNI BIN PENGERAN ANNU",
+            "party": "PBB",
+            "coalition": "BN",
+            "votes": 4447,
+            "lostDeposit": false
+          },
+          {
+            "name": "ABANG HAJI AMIN",
+            "party": "SNAP",
+            "coalition": null,
+            "votes": 539,
+            "lostDeposit": true
+          }
+        ],
+        "year": 1974,
+        "sourceSeat": "N.25 Matu-Daro",
+        "majority": 3908,
+        "turnout": 76.14,
+        "validVotes": 4986
+      },
+      {
+        "code": "N.26",
+        "name": "BINATANG",
+        "state": "Sarawak",
+        "winner": "BN - SUPP",
+        "group": "BN",
+        "winnerCandidate": "ANTHONY TEO TIAO GIN",
+        "winnerParty": "SUPP",
+        "electorate": 9812,
+        "uncontested": false,
+        "candidates": [
+          {
+            "name": "ANTHONY TEO TIAO GIN",
+            "party": "SUPP",
+            "coalition": "BN",
+            "votes": 4494,
+            "lostDeposit": false
+          },
+          {
+            "name": "SALANG A/K GADUM",
+            "party": "SNAP",
+            "coalition": null,
+            "votes": 2642,
+            "lostDeposit": false
+          }
+        ],
+        "year": 1974,
+        "sourceSeat": "N.26 Binatang",
+        "majority": 1852,
+        "turnout": 76.89,
+        "validVotes": 7136
+      },
+      {
+        "code": "N.27",
+        "name": "SIBU TENGAH",
+        "state": "Sarawak",
+        "winner": "BN - SUPP",
+        "group": "BN",
+        "winnerCandidate": "CHEW KIM POON",
+        "winnerParty": "SUPP",
+        "electorate": 11284,
+        "uncontested": false,
+        "candidates": [
+          {
+            "name": "CHEW KIM POON",
+            "party": "SUPP",
+            "coalition": "BN",
+            "votes": 4038,
+            "lostDeposit": false
+          },
+          {
+            "name": "ALOYSIUS TAN PINGKAI",
+            "party": "SNAP",
+            "coalition": null,
+            "votes": 3372,
+            "lostDeposit": false
+          }
+        ],
+        "year": 1974,
+        "sourceSeat": "N.27 Sibu Tengah",
+        "majority": 666,
+        "turnout": 68.62,
+        "validVotes": 7410
+      },
+      {
+        "code": "N.28",
+        "name": "SIBU LUAR",
+        "state": "Sarawak",
+        "winner": "BN - SUPP",
+        "group": "BN",
+        "winnerCandidate": "DR WONG SUNG KAI",
+        "winnerParty": "SUPP",
+        "electorate": 8317,
+        "uncontested": false,
+        "candidates": [
+          {
+            "name": "DR WONG SUNG KAI",
+            "party": "SUPP",
+            "coalition": "BN",
+            "votes": 3220,
+            "lostDeposit": false
+          },
+          {
+            "name": "TAN AIK LEONG",
+            "party": "SNAP",
+            "coalition": null,
+            "votes": 1801,
+            "lostDeposit": false
+          }
+        ],
+        "year": 1974,
+        "sourceSeat": "N.28 Sibu Luar",
+        "majority": 1419,
+        "turnout": 65.12,
+        "validVotes": 5021
+      },
+      {
+        "code": "N.29",
+        "name": "IGAN",
+        "state": "Sarawak",
+        "winner": "BN - SUPP",
+        "group": "BN",
+        "winnerCandidate": "LING BENG SIONG",
+        "winnerParty": "SUPP",
+        "electorate": 7914,
+        "uncontested": false,
+        "candidates": [
+          {
+            "name": "LING BENG SIONG",
+            "party": "SUPP",
+            "coalition": "BN",
+            "votes": 3583,
+            "lostDeposit": false
+          },
+          {
+            "name": "PAO LIEW KHING",
+            "party": "SNAP",
+            "coalition": null,
+            "votes": 1853,
+            "lostDeposit": false
+          }
+        ],
+        "year": 1974,
+        "sourceSeat": "N.29 Igan",
+        "majority": 1730,
+        "turnout": 73.74,
+        "validVotes": 5436
+      },
+      {
+        "code": "N.30",
+        "name": "DUDONG",
+        "state": "Sarawak",
+        "winner": "SNAP",
+        "group": "SNAP",
+        "winnerCandidate": "SANDAH A/K PG. JARROW",
+        "winnerParty": "SNAP",
+        "electorate": 6753,
+        "uncontested": false,
+        "candidates": [
+          {
+            "name": "SANDAH A/K PG. JARROW",
+            "party": "SNAP",
+            "coalition": null,
+            "votes": 2164,
+            "lostDeposit": false
+          },
+          {
+            "name": "TING ING MIENG",
+            "party": "SUPP",
+            "coalition": "BN",
+            "votes": 2017,
+            "lostDeposit": false
+          },
+          {
+            "name": "KONG SIEW YONG",
+            "party": "INDEPENDENT",
+            "coalition": null,
+            "votes": 115,
+            "lostDeposit": true
+          }
+        ],
+        "year": 1974,
+        "sourceSeat": "N.30 Dudong",
+        "majority": 147,
+        "turnout": 68.62,
+        "validVotes": 4296
+      },
+      {
+        "code": "N.31",
+        "name": "BALINGIAN",
+        "state": "Sarawak",
+        "winner": "BN - PBB",
+        "group": "BN",
+        "winnerCandidate": "SALLEH JAFARUDDIN",
+        "winnerParty": "PBB",
+        "electorate": 9129,
+        "uncontested": false,
+        "candidates": [
+          {
+            "name": "SALLEH JAFARUDDIN",
+            "party": "PBB",
+            "coalition": "BN",
+            "votes": 4008,
+            "lostDeposit": false
+          },
+          {
+            "name": "KASSIM A/K TINDIN",
+            "party": "SNAP",
+            "coalition": null,
+            "votes": 1251,
+            "lostDeposit": false
+          }
+        ],
+        "year": 1974,
+        "sourceSeat": "N.31 Balingian",
+        "majority": 2757,
+        "turnout": 62.24,
+        "validVotes": 5259
+      },
+      {
+        "code": "N.32",
+        "name": "OYA",
+        "state": "Sarawak",
+        "winner": "BN - PBB",
+        "group": "BN",
+        "winnerCandidate": "EDWARD ESNEN BIN UNANG",
+        "winnerParty": "PBB",
+        "electorate": 9019,
+        "uncontested": false,
+        "candidates": [
+          {
+            "name": "EDWARD ESNEN BIN UNANG",
+            "party": "PBB",
+            "coalition": "BN",
+            "votes": 3558,
+            "lostDeposit": false
+          },
+          {
+            "name": "SIM BOON LIANG",
+            "party": "SNAP",
+            "coalition": null,
+            "votes": 2230,
+            "lostDeposit": false
+          }
+        ],
+        "year": 1974,
+        "sourceSeat": "N.32 Oya",
+        "majority": 1328,
+        "turnout": 68.59,
+        "validVotes": 5788
+      },
+      {
+        "code": "N.33",
+        "name": "PAKAN",
+        "state": "Sarawak",
+        "winner": "SNAP",
+        "group": "SNAP",
+        "winnerCandidate": "DR JAWIE MASING",
+        "winnerParty": "SNAP",
+        "electorate": 4445,
+        "uncontested": false,
+        "candidates": [
+          {
+            "name": "DR JAWIE MASING",
+            "party": "SNAP",
+            "coalition": null,
+            "votes": 1896,
+            "lostDeposit": false
+          },
+          {
+            "name": "JAGOK MANDI",
+            "party": "PBB",
+            "coalition": "BN",
+            "votes": 1129,
+            "lostDeposit": false
+          }
+        ],
+        "year": 1974,
+        "sourceSeat": "N.33 Pakan",
+        "majority": 767,
+        "turnout": 74.58,
+        "validVotes": 3025
+      },
+      {
+        "code": "N.34",
+        "name": "MELUAN",
+        "state": "Sarawak",
+        "winner": "SNAP",
+        "group": "SNAP",
+        "winnerCandidate": "GRAMONG A/K JELIAN",
+        "winnerParty": "SNAP",
+        "electorate": 4745,
+        "uncontested": false,
+        "candidates": [
+          {
+            "name": "GRAMONG A/K JELIAN",
+            "party": "SNAP",
+            "coalition": null,
+            "votes": 1891,
+            "lostDeposit": false
+          },
+          {
+            "name": "JANGGU A/K PENGARAH BANYANG",
+            "party": "PBB",
+            "coalition": "BN",
+            "votes": 928,
+            "lostDeposit": false
+          }
+        ],
+        "year": 1974,
+        "sourceSeat": "N.34 Meluan",
+        "majority": 963,
+        "turnout": 66.77,
+        "validVotes": 2819
+      },
+      {
+        "code": "N.35",
+        "name": "MACHAN",
+        "state": "Sarawak",
+        "winner": "SNAP",
+        "group": "SNAP",
+        "winnerCandidate": "LEO MOGGIE @ MUNGGIE A/L IROK",
+        "winnerParty": "SNAP",
+        "electorate": 5702,
+        "uncontested": false,
+        "candidates": [
+          {
+            "name": "LEO MOGGIE @ MUNGGIE A/L IROK",
+            "party": "SNAP",
+            "coalition": null,
+            "votes": 2110,
+            "lostDeposit": false
+          },
+          {
+            "name": "THOMAS KANA",
+            "party": "PBB",
+            "coalition": "BN",
+            "votes": 1846,
+            "lostDeposit": false
+          }
+        ],
+        "year": 1974,
+        "sourceSeat": "N.35 Machan",
+        "majority": 264,
+        "turnout": 73.2,
+        "validVotes": 3956
+      },
+      {
+        "code": "N.36",
+        "name": "NGEMAH",
+        "state": "Sarawak",
+        "winner": "SNAP",
+        "group": "SNAP",
+        "winnerCandidate": "FRANCIS UMPAU A/K EMPAM",
+        "winnerParty": "SNAP",
+        "electorate": 5123,
+        "uncontested": false,
+        "candidates": [
+          {
+            "name": "FRANCIS UMPAU A/K EMPAM",
+            "party": "SNAP",
+            "coalition": null,
+            "votes": 1382,
+            "lostDeposit": false
+          },
+          {
+            "name": "LISA A/K KANA",
+            "party": "PBB",
+            "coalition": "BN",
+            "votes": 977,
+            "lostDeposit": false
+          },
+          {
+            "name": "JOHN GAWEING MIGI",
+            "party": "INDEPENDENT",
+            "coalition": null,
+            "votes": 613,
+            "lostDeposit": false
+          }
+        ],
+        "year": 1974,
+        "sourceSeat": "N.36 Ngemah",
+        "majority": 405,
+        "turnout": 65.84,
+        "validVotes": 2972
+      },
+      {
+        "code": "N.37",
+        "name": "SONG",
+        "state": "Sarawak",
+        "winner": "BN - PBB",
+        "group": "BN",
+        "winnerCandidate": "NGELAMBONG A/K BANGAU",
+        "winnerParty": "PBB",
+        "electorate": 6476,
+        "uncontested": false,
+        "candidates": [
+          {
+            "name": "NGELAMBONG A/K BANGAU",
+            "party": "PBB",
+            "coalition": "BN",
+            "votes": 1823,
+            "lostDeposit": false
+          },
+          {
+            "name": "ANTHONY KUIN A/K KEDAL",
+            "party": "SNAP",
+            "coalition": null,
+            "votes": 1610,
+            "lostDeposit": false
+          }
+        ],
+        "year": 1974,
+        "sourceSeat": "N.37 Song",
+        "majority": 213,
+        "turnout": 60.44,
+        "validVotes": 3433
+      },
+      {
+        "code": "N.38",
+        "name": "PELAGUS",
+        "state": "Sarawak",
+        "winner": "SNAP",
+        "group": "SNAP",
+        "winnerCandidate": "JONATHAN SABAI A/K AJING",
+        "winnerParty": "SNAP",
+        "electorate": 5786,
+        "uncontested": false,
+        "candidates": [
+          {
+            "name": "JONATHAN SABAI A/K AJING",
+            "party": "SNAP",
+            "coalition": null,
+            "votes": 1974,
+            "lostDeposit": false
+          },
+          {
+            "name": "LEONARD LINGGI A/K JUGAH",
+            "party": "PBB",
+            "coalition": "BN",
+            "votes": 1877,
+            "lostDeposit": false
+          }
+        ],
+        "year": 1974,
+        "sourceSeat": "N.38 Pelagus",
+        "majority": 97,
+        "turnout": 73.92,
+        "validVotes": 3851
+      },
+      {
+        "code": "N.39",
+        "name": "BALEH",
+        "state": "Sarawak",
+        "winner": "SNAP",
+        "group": "SNAP",
+        "winnerCandidate": "PETER GANI A/K KIAI",
+        "winnerParty": "SNAP",
+        "electorate": 7143,
+        "uncontested": false,
+        "candidates": [
+          {
+            "name": "PETER GANI A/K KIAI",
+            "party": "SNAP",
+            "coalition": null,
+            "votes": 2344,
+            "lostDeposit": false
+          },
+          {
+            "name": "KENNETH KANYAN KOH",
+            "party": "PBB",
+            "coalition": "BN",
+            "votes": 1842,
+            "lostDeposit": false
+          }
+        ],
+        "year": 1974,
+        "sourceSeat": "N.39 Baleh",
+        "majority": 502,
+        "turnout": 65.31,
+        "validVotes": 4186
+      },
+      {
+        "code": "N.40",
+        "name": "BELAGA",
+        "state": "Sarawak",
+        "winner": "BN - SUPP",
+        "group": "BN",
+        "winnerCandidate": "NYIPA BATOH",
+        "winnerParty": "SUPP",
+        "electorate": 3760,
+        "uncontested": false,
+        "candidates": [
+          {
+            "name": "NYIPA BATOH",
+            "party": "SUPP",
+            "coalition": "BN",
+            "votes": 1419,
+            "lostDeposit": false
+          },
+          {
+            "name": "TAJANG LAING",
+            "party": "INDEPENDENT",
+            "coalition": null,
+            "votes": 1382,
+            "lostDeposit": false
+          }
+        ],
+        "year": 1974,
+        "sourceSeat": "N.40 Belaga",
+        "majority": 37,
+        "turnout": 81.65,
+        "validVotes": 2801
+      },
+      {
+        "code": "N.41",
+        "name": "TATAU",
+        "state": "Sarawak",
+        "winner": "SNAP",
+        "group": "SNAP",
+        "winnerCandidate": "JOSEPH SAMUEL",
+        "winnerParty": "SNAP",
+        "electorate": 7675,
+        "uncontested": false,
+        "candidates": [
+          {
+            "name": "JOSEPH SAMUEL",
+            "party": "SNAP",
+            "coalition": null,
+            "votes": 2751,
+            "lostDeposit": false
+          },
+          {
+            "name": "TING MING KIONG",
+            "party": "PBB",
+            "coalition": "BN",
+            "votes": 2484,
+            "lostDeposit": false
+          }
+        ],
+        "year": 1974,
+        "sourceSeat": "N.41 Tatau",
+        "majority": 267,
+        "turnout": 73.64,
+        "validVotes": 5235
+      },
+      {
+        "code": "N.42",
+        "name": "KEMENA",
+        "state": "Sarawak",
+        "winner": "BN - PBB",
+        "group": "BN",
+        "winnerCandidate": "UJANG ANAK JILAN",
+        "winnerParty": "PBB",
+        "electorate": 7961,
+        "uncontested": false,
+        "candidates": [
+          {
+            "name": "UJANG ANAK JILAN",
+            "party": "PBB",
+            "coalition": "BN",
+            "votes": 2429,
+            "lostDeposit": false
+          },
+          {
+            "name": "BARAN ANAK NALO",
+            "party": "SNAP",
+            "coalition": null,
+            "votes": 2140,
+            "lostDeposit": false
+          },
+          {
+            "name": "MOHD. JULAINI BIN MOHD. HANAFIE",
+            "party": "INDEPENDENT",
+            "coalition": null,
+            "votes": 676,
+            "lostDeposit": false
+          }
+        ],
+        "year": 1974,
+        "sourceSeat": "N.42 Kemena",
+        "majority": 289,
+        "turnout": 72.77,
+        "validVotes": 5245
+      },
+      {
+        "code": "N.43",
+        "name": "SUBIS",
+        "state": "Sarawak",
+        "winner": "BN - PBB",
+        "group": "BN",
+        "winnerCandidate": "MUMIN BIN KADER",
+        "winnerParty": "PBB",
+        "electorate": 10000,
+        "uncontested": false,
+        "candidates": [
+          {
+            "name": "MUMIN BIN KADER",
+            "party": "PBB",
+            "coalition": "BN",
+            "votes": 3783,
+            "lostDeposit": false
+          },
+          {
+            "name": "FRANCIS LOKE",
+            "party": "SNAP",
+            "coalition": null,
+            "votes": 2835,
+            "lostDeposit": false
+          }
+        ],
+        "year": 1974,
+        "sourceSeat": "N.43 Subis",
+        "majority": 948,
+        "turnout": 74.31,
+        "validVotes": 6618
+      },
+      {
+        "code": "N.44",
+        "name": "MIRI",
+        "state": "Sarawak",
+        "winner": "BN - SUPP",
+        "group": "BN",
+        "winnerCandidate": "CHIA CHIN SHIN",
+        "winnerParty": "SUPP",
+        "electorate": 14058,
+        "uncontested": false,
+        "candidates": [
+          {
+            "name": "CHIA CHIN SHIN",
+            "party": "SUPP",
+            "coalition": "BN",
+            "votes": 5495,
+            "lostDeposit": false
+          },
+          {
+            "name": "CHIEW CHOON LIM",
+            "party": "SNAP",
+            "coalition": null,
+            "votes": 3674,
+            "lostDeposit": false
+          }
+        ],
+        "year": 1974,
+        "sourceSeat": "N.44 Miri",
+        "majority": 1821,
+        "turnout": 68.79,
+        "validVotes": 9169
+      },
+      {
+        "code": "N.45",
+        "name": "MARUDI",
+        "state": "Sarawak",
+        "winner": "SNAP",
+        "group": "SNAP",
+        "winnerCandidate": "EDWARD JELI A/K BLAYONG",
+        "winnerParty": "SNAP",
+        "electorate": 8509,
+        "uncontested": false,
+        "candidates": [
+          {
+            "name": "EDWARD JELI A/K BLAYONG",
+            "party": "SNAP",
+            "coalition": null,
+            "votes": 3438,
+            "lostDeposit": false
+          },
+          {
+            "name": "BABU",
+            "party": "SUPP",
+            "coalition": "BN",
+            "votes": 2228,
+            "lostDeposit": false
+          }
+        ],
+        "year": 1974,
+        "sourceSeat": "N.45 Marudi",
+        "majority": 1210,
+        "turnout": 72.95,
+        "validVotes": 5666
+      },
+      {
+        "code": "N.46",
+        "name": "TELANG USAN",
+        "state": "Sarawak",
+        "winner": "SNAP",
+        "group": "SNAP",
+        "winnerCandidate": "BALAN SELING",
+        "winnerParty": "SNAP",
+        "electorate": 6709,
+        "uncontested": false,
+        "candidates": [
+          {
+            "name": "BALAN SELING",
+            "party": "SNAP",
+            "coalition": null,
+            "votes": 2315,
+            "lostDeposit": false
+          },
+          {
+            "name": "STEPHEN TIMOTHY WAN ULLOK",
+            "party": "PBB",
+            "coalition": "BN",
+            "votes": 1862,
+            "lostDeposit": false
+          }
+        ],
+        "year": 1974,
+        "sourceSeat": "N.46 Telang Usan",
+        "majority": 453,
+        "turnout": 69.5,
+        "validVotes": 4177
+      },
+      {
+        "code": "N.47",
+        "name": "LIMBANG",
+        "state": "Sarawak",
+        "winner": "SNAP",
+        "group": "SNAP",
+        "winnerCandidate": "DATUK JAMES WONG KIM MIN",
+        "winnerParty": "SNAP",
+        "electorate": 7233,
+        "uncontested": false,
+        "candidates": [
+          {
+            "name": "DATUK JAMES WONG KIM MIN",
+            "party": "SNAP",
+            "coalition": null,
+            "votes": 3224,
+            "lostDeposit": false
+          },
+          {
+            "name": "MUSTAPHA AWANG BESAR",
+            "party": "PBB",
+            "coalition": "BN",
+            "votes": 2224,
+            "lostDeposit": false
+          },
+          {
+            "name": "LIM CHUI SENG",
+            "party": "INDEPENDENT",
+            "coalition": null,
+            "votes": 157,
+            "lostDeposit": true
+          }
+        ],
+        "year": 1974,
+        "sourceSeat": "N.47 Limbang",
+        "majority": 1000,
+        "turnout": 81.78,
+        "validVotes": 5605
+      },
+      {
+        "code": "N.48",
+        "name": "LAWAS",
+        "state": "Sarawak",
+        "winner": "BN - PBB",
+        "group": "BN",
+        "winnerCandidate": "AWANG DAUD BIN METUSIN",
+        "winnerParty": "PBB",
+        "electorate": 6315,
+        "uncontested": false,
+        "candidates": [
+          {
+            "name": "AWANG DAUD BIN METUSIN",
+            "party": "PBB",
+            "coalition": "BN",
+            "votes": 3461,
+            "lostDeposit": false
+          },
+          {
+            "name": "BALANG ITAI",
+            "party": "SNAP",
+            "coalition": null,
+            "votes": 1470,
+            "lostDeposit": false
+          }
+        ],
+        "year": 1974,
+        "sourceSeat": "N.48 Lawas",
+        "majority": 1991,
+        "turnout": 78.56,
+        "validVotes": 4931
+      }
+    ]
+  }
+}

@@ -1,0 +1,528 @@
+{
+  "schemaVersion": 1,
+  "level": "state",
+  "state": "Perlis",
+  "year": 2008,
+  "source": "ElectionData.MY MECo (CC0), derived from Election Commission returns",
+  "sourceFile": "history/meco-perlis.json",
+  "sourceUrl": null,
+  "rows": [
+    {
+      "code": "N.01",
+      "name": "TITI TINGGI",
+      "state": "Perlis",
+      "winner": "BN - MCA",
+      "group": "BN",
+      "winnerCandidate": "YIP SUN ONN",
+      "winnerParty": "MCA",
+      "electorate": 7830,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "YIP SUN ONN",
+          "party": "MCA",
+          "coalition": "BN",
+          "votes": 3399,
+          "lostDeposit": false
+        },
+        {
+          "name": "MOHAMAD RAZI",
+          "party": "INDEPENDENT",
+          "coalition": null,
+          "votes": 1585,
+          "lostDeposit": false
+        },
+        {
+          "name": "KERIA SENAWI",
+          "party": "PKR",
+          "coalition": "PR",
+          "votes": 846,
+          "lostDeposit": false
+        }
+      ],
+      "year": 2008,
+      "sourceSeat": "N.01 Titi Tinggi",
+      "majority": 1814,
+      "turnout": 77.5,
+      "validVotes": 5830,
+      "id": "N.01",
+      "auditFlags": []
+    },
+    {
+      "code": "N.02",
+      "name": "BESERI",
+      "state": "Perlis",
+      "winner": "BN - UMNO",
+      "group": "BN",
+      "winnerCandidate": "MAT RAWI BIN KASSIM",
+      "winnerParty": "UMNO",
+      "electorate": 6932,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "DZULKEFLI MAT DE",
+          "party": "PKR",
+          "coalition": "PR",
+          "votes": 2012,
+          "lostDeposit": false
+        },
+        {
+          "name": "MAT RAWI BIN KASSIM",
+          "party": "UMNO",
+          "coalition": "BN",
+          "votes": 3123,
+          "lostDeposit": false
+        }
+      ],
+      "year": 2008,
+      "sourceSeat": "N.02 Beseri",
+      "majority": 1111,
+      "turnout": 75.95,
+      "validVotes": 5135,
+      "id": "N.02",
+      "auditFlags": []
+    },
+    {
+      "code": "N.03",
+      "name": "CHUPING",
+      "state": "Perlis",
+      "winner": "BN - UMNO",
+      "group": "BN",
+      "winnerCandidate": "MANSOR BIN JUSOH",
+      "winnerParty": "UMNO",
+      "electorate": 8825,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "HAJI MOHD. ALI PUTEH",
+          "party": "PAS",
+          "coalition": "PR",
+          "votes": 2169,
+          "lostDeposit": false
+        },
+        {
+          "name": "MANSOR BIN JUSOH",
+          "party": "UMNO",
+          "coalition": "BN",
+          "votes": 4972,
+          "lostDeposit": false
+        }
+      ],
+      "year": 2008,
+      "sourceSeat": "N.03 Chuping",
+      "majority": 2803,
+      "turnout": 82.73,
+      "validVotes": 7141,
+      "id": "N.03",
+      "auditFlags": []
+    },
+    {
+      "code": "N.04",
+      "name": "MATA AYER",
+      "state": "Perlis",
+      "winner": "BN - UMNO",
+      "group": "BN",
+      "winnerCandidate": "KHAIRI BIN HASAN",
+      "winnerParty": "UMNO",
+      "electorate": 5547,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "WAN KHARIZAL",
+          "party": "PAS",
+          "coalition": "PR",
+          "votes": 1437,
+          "lostDeposit": false
+        },
+        {
+          "name": "KHAIRI BIN HASAN",
+          "party": "UMNO",
+          "coalition": "BN",
+          "votes": 3059,
+          "lostDeposit": false
+        }
+      ],
+      "year": 2008,
+      "sourceSeat": "N.04 Mata Ayer",
+      "majority": 1622,
+      "turnout": 84.05,
+      "validVotes": 4496,
+      "id": "N.04",
+      "auditFlags": []
+    },
+    {
+      "code": "N.05",
+      "name": "SANTAN",
+      "state": "Perlis",
+      "winner": "BN - UMNO",
+      "group": "BN",
+      "winnerCandidate": "SABRY BIN AHMAD",
+      "winnerParty": "UMNO",
+      "electorate": 7479,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "SABRY BIN AHMAD",
+          "party": "UMNO",
+          "coalition": "BN",
+          "votes": 3475,
+          "lostDeposit": false
+        },
+        {
+          "name": "USTAZ ABD RASHID ABD RAHAMAN",
+          "party": "PAS",
+          "coalition": "PR",
+          "votes": 2763,
+          "lostDeposit": false
+        }
+      ],
+      "year": 2008,
+      "sourceSeat": "N.05 Santan",
+      "majority": 712,
+      "turnout": 84.92,
+      "validVotes": 6238,
+      "id": "N.05",
+      "auditFlags": []
+    },
+    {
+      "code": "N.06",
+      "name": "BINTONG",
+      "state": "Perlis",
+      "winner": "BN - UMNO",
+      "group": "BN",
+      "winnerCandidate": "DATO' MD ISA BIN SABU",
+      "winnerParty": "UMNO",
+      "electorate": 9386,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "HJ. ANUAR TAHIR",
+          "party": "PAS",
+          "coalition": "PR",
+          "votes": 2772,
+          "lostDeposit": false
+        },
+        {
+          "name": "DATO' MD ISA BIN SABU",
+          "party": "UMNO",
+          "coalition": "BN",
+          "votes": 4882,
+          "lostDeposit": false
+        }
+      ],
+      "year": 2008,
+      "sourceSeat": "N.06 Bintong",
+      "majority": 2110,
+      "turnout": 83.78,
+      "validVotes": 7654,
+      "id": "N.06",
+      "auditFlags": []
+    },
+    {
+      "code": "N.07",
+      "name": "SENA",
+      "state": "Perlis",
+      "winner": "BN - UMNO",
+      "group": "BN",
+      "winnerCandidate": "JAMIL SAAD",
+      "winnerParty": "UMNO",
+      "electorate": 9604,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "JAMIL SAAD",
+          "party": "UMNO",
+          "coalition": "BN",
+          "votes": 4697,
+          "lostDeposit": false
+        },
+        {
+          "name": "USTAZ OSMAN (CHE DAN)",
+          "party": "PAS",
+          "coalition": "PR",
+          "votes": 2828,
+          "lostDeposit": false
+        }
+      ],
+      "year": 2008,
+      "sourceSeat": "N.07 Sena",
+      "majority": 1869,
+      "turnout": 81.14,
+      "validVotes": 7525,
+      "id": "N.07",
+      "auditFlags": []
+    },
+    {
+      "code": "N.08",
+      "name": "INDERA KAYANGAN",
+      "state": "Perlis",
+      "winner": "BN - MCA",
+      "group": "BN",
+      "winnerCandidate": "DR POR CHOO CHOR",
+      "winnerParty": "MCA",
+      "electorate": 8517,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "POZIYAH HAMZAH",
+          "party": "PKR",
+          "coalition": "PR",
+          "votes": 2451,
+          "lostDeposit": false
+        },
+        {
+          "name": "DR POR CHOO CHOR",
+          "party": "MCA",
+          "coalition": "BN",
+          "votes": 3714,
+          "lostDeposit": false
+        }
+      ],
+      "year": 2008,
+      "sourceSeat": "N.08 Indera Kayangan",
+      "majority": 1263,
+      "turnout": 74.23,
+      "validVotes": 6165,
+      "id": "N.08",
+      "auditFlags": []
+    },
+    {
+      "code": "N.09",
+      "name": "KUALA PERLIS",
+      "state": "Perlis",
+      "winner": "BN - UMNO",
+      "group": "BN",
+      "winnerCandidate": "CIKGU MAT HASSAN",
+      "winnerParty": "UMNO",
+      "electorate": 8287,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "CIKGU MAT HASSAN",
+          "party": "UMNO",
+          "coalition": "BN",
+          "votes": 4448,
+          "lostDeposit": false
+        },
+        {
+          "name": "HAJI TAJUDDIN",
+          "party": "PAS",
+          "coalition": "PR",
+          "votes": 1927,
+          "lostDeposit": false
+        }
+      ],
+      "year": 2008,
+      "sourceSeat": "N.09 Kuala Perlis",
+      "majority": 2521,
+      "turnout": 78.73,
+      "validVotes": 6375,
+      "id": "N.09",
+      "auditFlags": []
+    },
+    {
+      "code": "N.10",
+      "name": "KAYANG",
+      "state": "Perlis",
+      "winner": "BN - UMNO",
+      "group": "BN",
+      "winnerCandidate": "AHMAD BAKRI BIN DATO' ALI",
+      "winnerParty": "UMNO",
+      "electorate": 7797,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "USTAZ YA'AKUB",
+          "party": "PAS",
+          "coalition": "PR",
+          "votes": 2405,
+          "lostDeposit": false
+        },
+        {
+          "name": "AHMAD BAKRI BIN DATO' ALI",
+          "party": "UMNO",
+          "coalition": "BN",
+          "votes": 3913,
+          "lostDeposit": false
+        }
+      ],
+      "year": 2008,
+      "sourceSeat": "N.10 Kayang",
+      "majority": 1508,
+      "turnout": 82.63,
+      "validVotes": 6318,
+      "id": "N.10",
+      "auditFlags": []
+    },
+    {
+      "code": "N.11",
+      "name": "PAUH",
+      "state": "Perlis",
+      "winner": "BN - UMNO",
+      "group": "BN",
+      "winnerCandidate": "SYED RAZLAN PUTRA",
+      "winnerParty": "UMNO",
+      "electorate": 8107,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "HJ. ABU BAKAR BIN ALI",
+          "party": "PAS",
+          "coalition": "PR",
+          "votes": 1889,
+          "lostDeposit": false
+        },
+        {
+          "name": "SYED RAZLAN PUTRA",
+          "party": "UMNO",
+          "coalition": "BN",
+          "votes": 4461,
+          "lostDeposit": false
+        }
+      ],
+      "year": 2008,
+      "sourceSeat": "N.11 Pauh",
+      "majority": 2572,
+      "turnout": 80.51,
+      "validVotes": 6350,
+      "id": "N.11",
+      "auditFlags": []
+    },
+    {
+      "code": "N.12",
+      "name": "TAMBUN TULANG",
+      "state": "Perlis",
+      "winner": "BN - UMNO",
+      "group": "BN",
+      "winnerCandidate": "SHAHIDAN BIN KASSIM",
+      "winnerParty": "UMNO",
+      "electorate": 8683,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "SHAHIDAN BIN KASSIM",
+          "party": "UMNO",
+          "coalition": "BN",
+          "votes": 4371,
+          "lostDeposit": false
+        },
+        {
+          "name": "USTAZ NORDIN AHMAD",
+          "party": "PAS",
+          "coalition": "PR",
+          "votes": 2361,
+          "lostDeposit": false
+        }
+      ],
+      "year": 2008,
+      "sourceSeat": "N.12 Tambun Tulang",
+      "majority": 2010,
+      "turnout": 79.14,
+      "validVotes": 6732,
+      "id": "N.12",
+      "auditFlags": []
+    },
+    {
+      "code": "N.13",
+      "name": "GUAR SANJI",
+      "state": "Perlis",
+      "winner": "BN - UMNO",
+      "group": "BN",
+      "winnerCandidate": "CIKGU JALPERI BIN HAJI OTHMAN",
+      "winnerParty": "UMNO",
+      "electorate": 8160,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "USTAZ AHMAD ADNAN BIN FADZIL",
+          "party": "PAS",
+          "coalition": "PR",
+          "votes": 3034,
+          "lostDeposit": false
+        },
+        {
+          "name": "CIKGU JALPERI BIN HAJI OTHMAN",
+          "party": "UMNO",
+          "coalition": "BN",
+          "votes": 3736,
+          "lostDeposit": false
+        }
+      ],
+      "year": 2008,
+      "sourceSeat": "N.13 Guar Sanji",
+      "majority": 702,
+      "turnout": 84.3,
+      "validVotes": 6770,
+      "id": "N.13",
+      "auditFlags": []
+    },
+    {
+      "code": "N.14",
+      "name": "SIMPANG EMPAT",
+      "state": "Perlis",
+      "winner": "PR - PAS",
+      "group": "PR",
+      "winnerCandidate": "RUS'SELE BIN EIZAN",
+      "winnerParty": "PAS",
+      "electorate": 6981,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "ZAHARI BIN BAKAR",
+          "party": "UMNO",
+          "coalition": "BN",
+          "votes": 2825,
+          "lostDeposit": false
+        },
+        {
+          "name": "RUS'SELE BIN EIZAN",
+          "party": "PAS",
+          "coalition": "PR",
+          "votes": 2878,
+          "lostDeposit": false
+        }
+      ],
+      "year": 2008,
+      "sourceSeat": "N.14 Simpang Empat",
+      "majority": 53,
+      "turnout": 82.98,
+      "validVotes": 5703,
+      "id": "N.14",
+      "auditFlags": []
+    },
+    {
+      "code": "N.15",
+      "name": "SANGLANG",
+      "state": "Perlis",
+      "winner": "PR - PAS",
+      "group": "PR",
+      "winnerCandidate": "USTAZ HASHIM BIN HJ. JASIN",
+      "winnerParty": "PAS",
+      "electorate": 7946,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "ABDULLAH BIN HASSAN",
+          "party": "UMNO",
+          "coalition": "BN",
+          "votes": 3286,
+          "lostDeposit": false
+        },
+        {
+          "name": "USTAZ HASHIM BIN HJ. JASIN",
+          "party": "PAS",
+          "coalition": "PR",
+          "votes": 3333,
+          "lostDeposit": false
+        }
+      ],
+      "year": 2008,
+      "sourceSeat": "N.15 Sanglang",
+      "majority": 47,
+      "turnout": 84.6,
+      "validVotes": 6619,
+      "id": "N.15",
+      "auditFlags": []
+    }
+  ]
+}

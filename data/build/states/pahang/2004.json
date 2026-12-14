@@ -1,0 +1,1439 @@
+{
+  "schemaVersion": 1,
+  "level": "state",
+  "state": "Pahang",
+  "year": 2004,
+  "source": "ElectionData.MY MECo (CC0), derived from Election Commission returns",
+  "sourceFile": "history/meco-pahang.json",
+  "sourceUrl": null,
+  "rows": [
+    {
+      "code": "N.01",
+      "name": "TANAH RATA",
+      "state": "Pahang",
+      "winner": "BN - MCA",
+      "group": "BN",
+      "winnerCandidate": "CHOONG CHIN YAN",
+      "winnerParty": "MCA",
+      "electorate": 14211,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "CHOONG CHIN YAN",
+          "party": "MCA",
+          "coalition": "BN",
+          "votes": 6193,
+          "lostDeposit": false
+        },
+        {
+          "name": "GO MONG NGING",
+          "party": "DAP",
+          "coalition": null,
+          "votes": 2290,
+          "lostDeposit": false
+        }
+      ],
+      "year": 2004,
+      "sourceSeat": "N.01 Tanah Rata",
+      "majority": 3903,
+      "turnout": 62.02,
+      "validVotes": 8483,
+      "id": "N.01",
+      "auditFlags": []
+    },
+    {
+      "code": "N.02",
+      "name": "JELAI",
+      "state": "Pahang",
+      "winner": "BN - UMNO",
+      "group": "BN",
+      "winnerCandidate": "WAN ROSDY BIN WAN ISMAIL",
+      "winnerParty": "UMNO",
+      "electorate": 8850,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "WAN ROSDY BIN WAN ISMAIL",
+          "party": "UMNO",
+          "coalition": "BN",
+          "votes": 4145,
+          "lostDeposit": false
+        },
+        {
+          "name": "ABDUL RAHMAN BIN AWANG NGAH",
+          "party": "PAS",
+          "coalition": "BA",
+          "votes": 1967,
+          "lostDeposit": false
+        }
+      ],
+      "year": 2004,
+      "sourceSeat": "N.02 Jelai",
+      "majority": 2178,
+      "turnout": 72.18,
+      "validVotes": 6112,
+      "id": "N.02",
+      "auditFlags": []
+    },
+    {
+      "code": "N.03",
+      "name": "PADANG TENGKU",
+      "state": "Pahang",
+      "winner": "BN - UMNO",
+      "group": "BN",
+      "winnerCandidate": "ABDUL RAHMAN BIN MOHAMAD",
+      "winnerParty": "UMNO",
+      "electorate": 9890,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "ABDULLAH BIN ABDUL WANTAB",
+          "party": "PAS",
+          "coalition": "BA",
+          "votes": 3062,
+          "lostDeposit": false
+        },
+        {
+          "name": "ABDUL RAHMAN BIN MOHAMAD",
+          "party": "UMNO",
+          "coalition": "BN",
+          "votes": 4683,
+          "lostDeposit": false
+        }
+      ],
+      "year": 2004,
+      "sourceSeat": "N.03 Padang Tengku",
+      "majority": 1621,
+      "turnout": 79.64,
+      "validVotes": 7745,
+      "id": "N.03",
+      "auditFlags": []
+    },
+    {
+      "code": "N.04",
+      "name": "CHEKA",
+      "state": "Pahang",
+      "winner": "BN - MCA",
+      "group": "BN",
+      "winnerCandidate": "FONG KOONG FUEE",
+      "winnerParty": "MCA",
+      "electorate": 10600,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "ABDUL WAHAB BIN SUDIN",
+          "party": "PAS",
+          "coalition": "BA",
+          "votes": 2567,
+          "lostDeposit": false
+        },
+        {
+          "name": "FONG KOONG FUEE",
+          "party": "MCA",
+          "coalition": "BN",
+          "votes": 4696,
+          "lostDeposit": false
+        }
+      ],
+      "year": 2004,
+      "sourceSeat": "N.04 Cheka",
+      "majority": 2129,
+      "turnout": 70.38,
+      "validVotes": 7263,
+      "id": "N.04",
+      "auditFlags": []
+    },
+    {
+      "code": "N.05",
+      "name": "BENTA",
+      "state": "Pahang",
+      "winner": "BN - UMNO",
+      "group": "BN",
+      "winnerCandidate": "MOHD SOFFI BIN ABD RAZAK",
+      "winnerParty": "UMNO",
+      "electorate": 7593,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "ZAKARIA BIN ABDUL HAMID",
+          "party": "PKR",
+          "coalition": "BA",
+          "votes": 1598,
+          "lostDeposit": false
+        },
+        {
+          "name": "MOHD SOFFI BIN ABD RAZAK",
+          "party": "UMNO",
+          "coalition": "BN",
+          "votes": 3610,
+          "lostDeposit": false
+        }
+      ],
+      "year": 2004,
+      "sourceSeat": "N.05 Benta",
+      "majority": 2012,
+      "turnout": 70.03,
+      "validVotes": 5208,
+      "id": "N.05",
+      "auditFlags": []
+    },
+    {
+      "code": "N.06",
+      "name": "BATU TALAM",
+      "state": "Pahang",
+      "winner": "BN - UMNO",
+      "group": "BN",
+      "winnerCandidate": "TENGKU PARIS BIN TENGKU RAZLAN",
+      "winnerParty": "UMNO",
+      "electorate": 10866,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "MAHAMED NILAM BIN ABDUL MANAP",
+          "party": "PAS",
+          "coalition": "BA",
+          "votes": 2653,
+          "lostDeposit": false
+        },
+        {
+          "name": "TENGKU PARIS BIN TENGKU RAZLAN",
+          "party": "UMNO",
+          "coalition": "BN",
+          "votes": 5414,
+          "lostDeposit": false
+        }
+      ],
+      "year": 2004,
+      "sourceSeat": "N.06 Batu Talam",
+      "majority": 2761,
+      "turnout": 76.59,
+      "validVotes": 8067,
+      "id": "N.06",
+      "auditFlags": []
+    },
+    {
+      "code": "N.07",
+      "name": "TRAS",
+      "state": "Pahang",
+      "winner": "DAP",
+      "group": "DAP",
+      "winnerCandidate": "LEONG MEE MENG",
+      "winnerParty": "DAP",
+      "electorate": 19314,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "LEONG MEE MENG",
+          "party": "DAP",
+          "coalition": null,
+          "votes": 7194,
+          "lostDeposit": false
+        },
+        {
+          "name": "CHAN CHOON FAH",
+          "party": "MCA",
+          "coalition": "BN",
+          "votes": 5998,
+          "lostDeposit": false
+        }
+      ],
+      "year": 2004,
+      "sourceSeat": "N.07 Tras",
+      "majority": 1196,
+      "turnout": 69.91,
+      "validVotes": 13192,
+      "id": "N.07",
+      "auditFlags": []
+    },
+    {
+      "code": "N.08",
+      "name": "DONG",
+      "state": "Pahang",
+      "winner": "BN - UMNO",
+      "group": "BN",
+      "winnerCandidate": "SHAHIRUDDIN BIN AB MOIN",
+      "winnerParty": "UMNO",
+      "electorate": 14363,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "SHAHIRUDDIN BIN AB MOIN",
+          "party": "UMNO",
+          "coalition": "BN",
+          "votes": 7791,
+          "lostDeposit": false
+        },
+        {
+          "name": "SELAMAT @ AHMAD KAMAL BIN ALANG",
+          "party": "PAS",
+          "coalition": "BA",
+          "votes": 2612,
+          "lostDeposit": false
+        }
+      ],
+      "year": 2004,
+      "sourceSeat": "N.08 Dong",
+      "majority": 5179,
+      "turnout": 74.56,
+      "validVotes": 10403,
+      "id": "N.08",
+      "auditFlags": []
+    },
+    {
+      "code": "N.09",
+      "name": "TAHAN",
+      "state": "Pahang",
+      "winner": "BN - UMNO",
+      "group": "BN",
+      "winnerCandidate": "AHMAD BIN JAFAAR",
+      "winnerParty": "UMNO",
+      "electorate": 10860,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "ABD MALIK BIN YUSOF",
+          "party": "PAS",
+          "coalition": "BA",
+          "votes": 3383,
+          "lostDeposit": false
+        },
+        {
+          "name": "AHMAD BIN JAFAAR",
+          "party": "UMNO",
+          "coalition": "BN",
+          "votes": 4911,
+          "lostDeposit": false
+        }
+      ],
+      "year": 2004,
+      "sourceSeat": "N.09 Tahan",
+      "majority": 1528,
+      "turnout": 78.07,
+      "validVotes": 8294,
+      "id": "N.09",
+      "auditFlags": []
+    },
+    {
+      "code": "N.10",
+      "name": "DAMAK",
+      "state": "Pahang",
+      "winner": "BN - MCA",
+      "group": "BN",
+      "winnerCandidate": "LAU LEE",
+      "winnerParty": "MCA",
+      "electorate": 18373,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "WOO CHEE WAN",
+          "party": "DAP",
+          "coalition": null,
+          "votes": 5324,
+          "lostDeposit": false
+        },
+        {
+          "name": "LAU LEE",
+          "party": "MCA",
+          "coalition": "BN",
+          "votes": 7563,
+          "lostDeposit": false
+        }
+      ],
+      "year": 2004,
+      "sourceSeat": "N.10 Damak",
+      "majority": 2239,
+      "turnout": 73.74,
+      "validVotes": 12887,
+      "id": "N.10",
+      "auditFlags": []
+    },
+    {
+      "code": "N.11",
+      "name": "PULAU TAWAR",
+      "state": "Pahang",
+      "winner": "BN - UMNO",
+      "group": "BN",
+      "winnerCandidate": "AHMAD SHUKRI BIN ISMAIL",
+      "winnerParty": "UMNO",
+      "electorate": 16826,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "MOHAMED BIN WAHID",
+          "party": "PAS",
+          "coalition": "BA",
+          "votes": 4912,
+          "lostDeposit": false
+        },
+        {
+          "name": "AHMAD SHUKRI BIN ISMAIL",
+          "party": "UMNO",
+          "coalition": "BN",
+          "votes": 8434,
+          "lostDeposit": false
+        }
+      ],
+      "year": 2004,
+      "sourceSeat": "N.11 Pulau Tawar",
+      "majority": 3522,
+      "turnout": 80.48,
+      "validVotes": 13346,
+      "id": "N.11",
+      "auditFlags": []
+    },
+    {
+      "code": "N.12",
+      "name": "BESERAH",
+      "state": "Pahang",
+      "winner": "BN - UMNO",
+      "group": "BN",
+      "winnerCandidate": "FISAR BIN HAJI ABDULLAH",
+      "winnerParty": "UMNO",
+      "electorate": 25331,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "FISAR BIN HAJI ABDULLAH",
+          "party": "UMNO",
+          "coalition": "BN",
+          "votes": 12447,
+          "lostDeposit": false
+        },
+        {
+          "name": "MOHAMAD HASSIM @ MOHAMAD BIN YAHIA",
+          "party": "PAS",
+          "coalition": "BA",
+          "votes": 7237,
+          "lostDeposit": false
+        }
+      ],
+      "year": 2004,
+      "sourceSeat": "N.12 Beserah",
+      "majority": 5210,
+      "turnout": 79.97,
+      "validVotes": 19684,
+      "id": "N.12",
+      "auditFlags": []
+    },
+    {
+      "code": "N.13",
+      "name": "SEMAMBU",
+      "state": "Pahang",
+      "winner": "BN - MCA",
+      "group": "BN",
+      "winnerCandidate": "PANG TSU MING",
+      "winnerParty": "MCA",
+      "electorate": 22124,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "PANG TSU MING",
+          "party": "MCA",
+          "coalition": "BN",
+          "votes": 11110,
+          "lostDeposit": false
+        },
+        {
+          "name": "MOHD ZUKRI BIN AKSAH",
+          "party": "PKR",
+          "coalition": "BA",
+          "votes": 5375,
+          "lostDeposit": false
+        }
+      ],
+      "year": 2004,
+      "sourceSeat": "N.13 Semambu",
+      "majority": 5735,
+      "turnout": 77.63,
+      "validVotes": 16485,
+      "id": "N.13",
+      "auditFlags": []
+    },
+    {
+      "code": "N.14",
+      "name": "TERUNTUM",
+      "state": "Pahang",
+      "winner": "BN - MCA",
+      "group": "BN",
+      "winnerCandidate": "TI LIAN KER",
+      "winnerParty": "MCA",
+      "electorate": 22733,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "TI LIAN KER",
+          "party": "MCA",
+          "coalition": "BN",
+          "votes": 12000,
+          "lostDeposit": false
+        },
+        {
+          "name": "PANG JON KONG",
+          "party": "PKR",
+          "coalition": "BA",
+          "votes": 3638,
+          "lostDeposit": false
+        }
+      ],
+      "year": 2004,
+      "sourceSeat": "N.14 Teruntum",
+      "majority": 8362,
+      "turnout": 71.04,
+      "validVotes": 15638,
+      "id": "N.14",
+      "auditFlags": []
+    },
+    {
+      "code": "N.15",
+      "name": "TANJUNG LUMPUR",
+      "state": "Pahang",
+      "winner": "BN - UMNO",
+      "group": "BN",
+      "winnerCandidate": "NASHARUDDIN BIN ZAINUDDIN",
+      "winnerParty": "UMNO",
+      "electorate": 15351,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "BAHRIN BIN MOHAMAD",
+          "party": "PAS",
+          "coalition": "BA",
+          "votes": 3972,
+          "lostDeposit": false
+        },
+        {
+          "name": "NASHARUDDIN BIN ZAINUDDIN",
+          "party": "UMNO",
+          "coalition": "BN",
+          "votes": 7780,
+          "lostDeposit": false
+        }
+      ],
+      "year": 2004,
+      "sourceSeat": "N.15 Tanjung Lumpur",
+      "majority": 3808,
+      "turnout": 77.74,
+      "validVotes": 11752,
+      "id": "N.15",
+      "auditFlags": []
+    },
+    {
+      "code": "N.16",
+      "name": "INDERAPURA",
+      "state": "Pahang",
+      "winner": "BN - UMNO",
+      "group": "BN",
+      "winnerCandidate": "SHAFIK FAUZAN BIN SHARIF",
+      "winnerParty": "UMNO",
+      "electorate": 7851,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "SHAFIK FAUZAN BIN SHARIF",
+          "party": "UMNO",
+          "coalition": "BN",
+          "votes": 3634,
+          "lostDeposit": false
+        },
+        {
+          "name": "ABDUL AZIZ BIN HAJI LONG",
+          "party": "PAS",
+          "coalition": "BA",
+          "votes": 2467,
+          "lostDeposit": false
+        }
+      ],
+      "year": 2004,
+      "sourceSeat": "N.16 Inderapura",
+      "majority": 1167,
+      "turnout": 79.54,
+      "validVotes": 6101,
+      "id": "N.16",
+      "auditFlags": []
+    },
+    {
+      "code": "N.17",
+      "name": "SUNGAI LEMBING",
+      "state": "Pahang",
+      "winner": "BN - UMNO",
+      "group": "BN",
+      "winnerCandidate": "MD SOHAIMI BIN MOHAMED SHAH",
+      "winnerParty": "UMNO",
+      "electorate": 11790,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "MD SOHAIMI BIN MOHAMED SHAH",
+          "party": "UMNO",
+          "coalition": "BN",
+          "votes": 5949,
+          "lostDeposit": false
+        },
+        {
+          "name": "IDRIS BIN HAJI AHMAD",
+          "party": "PAS",
+          "coalition": "BA",
+          "votes": 544,
+          "lostDeposit": true
+        }
+      ],
+      "year": 2004,
+      "sourceSeat": "N.17 Sungai Lembing",
+      "majority": 5405,
+      "turnout": 56.34,
+      "validVotes": 6493,
+      "id": "N.17",
+      "auditFlags": []
+    },
+    {
+      "code": "N.18",
+      "name": "LEPAR",
+      "state": "Pahang",
+      "winner": "BN - UMNO",
+      "group": "BN",
+      "winnerCandidate": "AHMAD TAJUDDIN BIN SULAIMAN",
+      "winnerParty": "UMNO",
+      "electorate": 11110,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "AHMAD TAJUDDIN BIN SULAIMAN",
+          "party": "UMNO",
+          "coalition": "BN",
+          "votes": 6677,
+          "lostDeposit": false
+        },
+        {
+          "name": "ROSLI BIN ABDUL JABAR",
+          "party": "PAS",
+          "coalition": "BA",
+          "votes": 1769,
+          "lostDeposit": false
+        }
+      ],
+      "year": 2004,
+      "sourceSeat": "N.18 Lepar",
+      "majority": 4908,
+      "turnout": 77.43,
+      "validVotes": 8446,
+      "id": "N.18",
+      "auditFlags": []
+    },
+    {
+      "code": "N.19",
+      "name": "PANCHING",
+      "state": "Pahang",
+      "winner": "BN - UMNO",
+      "group": "BN",
+      "winnerCandidate": "ABDUL MANAN BIN ISMAIL",
+      "winnerParty": "UMNO",
+      "electorate": 14540,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "ABDUL MANAN BIN ISMAIL",
+          "party": "UMNO",
+          "coalition": "BN",
+          "votes": 7527,
+          "lostDeposit": false
+        },
+        {
+          "name": "YUSOF BIN EMBONG",
+          "party": "PAS",
+          "coalition": "BA",
+          "votes": 3780,
+          "lostDeposit": false
+        }
+      ],
+      "year": 2004,
+      "sourceSeat": "N.19 Panching",
+      "majority": 3747,
+      "turnout": 79.0,
+      "validVotes": 11307,
+      "id": "N.19",
+      "auditFlags": []
+    },
+    {
+      "code": "N.20",
+      "name": "PULAU MANIS",
+      "state": "Pahang",
+      "winner": "BN - UMNO",
+      "group": "BN",
+      "winnerCandidate": "MOHD ARIFF SABRI BIN ABDUL",
+      "winnerParty": "UMNO",
+      "electorate": 13329,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "AHIATUDIN BIN DAUD",
+          "party": "PAS",
+          "coalition": "BA",
+          "votes": 2662,
+          "lostDeposit": false
+        },
+        {
+          "name": "MOHD ARIFF SABRI BIN ABDUL",
+          "party": "UMNO",
+          "coalition": "BN",
+          "votes": 7153,
+          "lostDeposit": false
+        }
+      ],
+      "year": 2004,
+      "sourceSeat": "N.20 Pulau Manis",
+      "majority": 4491,
+      "turnout": 80.98,
+      "validVotes": 9815,
+      "id": "N.20",
+      "auditFlags": []
+    },
+    {
+      "code": "N.21",
+      "name": "PERAMU JAYA",
+      "state": "Pahang",
+      "winner": "BN - UMNO",
+      "group": "BN",
+      "winnerCandidate": "WAN IQBAL AFDZA BIN WAN ABDUL HAMID",
+      "winnerParty": "UMNO",
+      "electorate": 18889,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "MOHD IQBAL HAMDY BIN MOHD RUSDI",
+          "party": "PAS",
+          "coalition": "BA",
+          "votes": 5367,
+          "lostDeposit": false
+        },
+        {
+          "name": "WAN IQBAL AFDZA BIN WAN ABDUL HAMID",
+          "party": "UMNO",
+          "coalition": "BN",
+          "votes": 9530,
+          "lostDeposit": false
+        }
+      ],
+      "year": 2004,
+      "sourceSeat": "N.21 Peramu Jaya",
+      "majority": 4163,
+      "turnout": 80.49,
+      "validVotes": 14897,
+      "id": "N.21",
+      "auditFlags": []
+    },
+    {
+      "code": "N.22",
+      "name": "BEBAR",
+      "state": "Pahang",
+      "winner": "BN - UMNO",
+      "group": "BN",
+      "winnerCandidate": "ISHAK BIN MUHAMMAD",
+      "winnerParty": "UMNO",
+      "electorate": 9104,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "ISHAK BIN MUHAMMAD",
+          "party": "UMNO",
+          "coalition": "BN",
+          "votes": 5004,
+          "lostDeposit": false
+        },
+        {
+          "name": "ABU KASIM BIN MANAF",
+          "party": "PAS",
+          "coalition": "BA",
+          "votes": 1757,
+          "lostDeposit": false
+        }
+      ],
+      "year": 2004,
+      "sourceSeat": "N.22 Bebar",
+      "majority": 3247,
+      "turnout": 77.01,
+      "validVotes": 6761,
+      "id": "N.22",
+      "auditFlags": []
+    },
+    {
+      "code": "N.23",
+      "name": "CHINI",
+      "state": "Pahang",
+      "winner": "BN - UMNO",
+      "group": "BN",
+      "winnerCandidate": "ABU BAKAR BIN HARUN",
+      "winnerParty": "UMNO",
+      "electorate": 11365,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "ABU BAKAR BIN HARUN",
+          "party": "UMNO",
+          "coalition": "BN",
+          "votes": 6664,
+          "lostDeposit": false
+        },
+        {
+          "name": "MOHD JAFRI BIN AB RASHID",
+          "party": "PKR",
+          "coalition": "BA",
+          "votes": 2659,
+          "lostDeposit": false
+        }
+      ],
+      "year": 2004,
+      "sourceSeat": "N.23 Chini",
+      "majority": 4005,
+      "turnout": 83.93,
+      "validVotes": 9323,
+      "id": "N.23",
+      "auditFlags": []
+    },
+    {
+      "code": "N.24",
+      "name": "LUIT",
+      "state": "Pahang",
+      "winner": "BN - UMNO",
+      "group": "BN",
+      "winnerCandidate": "AHMAD MUNAWAR BIN ABDUL JALIL",
+      "winnerParty": "UMNO",
+      "electorate": 9304,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "AHMAD MUNAWAR BIN ABDUL JALIL",
+          "party": "UMNO",
+          "coalition": "BN",
+          "votes": 4451,
+          "lostDeposit": false
+        },
+        {
+          "name": "MOHD FADZIL BIN ABDUL MALEK",
+          "party": "PAS",
+          "coalition": "BA",
+          "votes": 2313,
+          "lostDeposit": false
+        }
+      ],
+      "year": 2004,
+      "sourceSeat": "N.24 Luit",
+      "majority": 2138,
+      "turnout": 74.73,
+      "validVotes": 6764,
+      "id": "N.24",
+      "auditFlags": []
+    },
+    {
+      "code": "N.25",
+      "name": "KUALA SENTUL",
+      "state": "Pahang",
+      "winner": "BN - UMNO",
+      "group": "BN",
+      "winnerCandidate": "ROSNI BINTI ZAHARI",
+      "winnerParty": "UMNO",
+      "electorate": 10533,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "AHMAD NIZAM BIN HAMID",
+          "party": "PKR",
+          "coalition": "BA",
+          "votes": 2463,
+          "lostDeposit": false
+        },
+        {
+          "name": "ROSNI BINTI ZAHARI",
+          "party": "UMNO",
+          "coalition": "BN",
+          "votes": 5463,
+          "lostDeposit": false
+        }
+      ],
+      "year": 2004,
+      "sourceSeat": "N.25 Kuala Sentul",
+      "majority": 3000,
+      "turnout": 77.25,
+      "validVotes": 7926,
+      "id": "N.25",
+      "auditFlags": []
+    },
+    {
+      "code": "N.26",
+      "name": "CHENOR",
+      "state": "Pahang",
+      "winner": "BN - UMNO",
+      "group": "BN",
+      "winnerCandidate": "TAN MOHD AMINUDDIN BIN ISHAK",
+      "winnerParty": "UMNO",
+      "electorate": 12023,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "ARIS HAZLAN BIN ISMAIL",
+          "party": "PAS",
+          "coalition": "BA",
+          "votes": 3283,
+          "lostDeposit": false
+        },
+        {
+          "name": "TAN MOHD AMINUDDIN BIN ISHAK",
+          "party": "UMNO",
+          "coalition": "BN",
+          "votes": 6296,
+          "lostDeposit": false
+        }
+      ],
+      "year": 2004,
+      "sourceSeat": "N.26 Chenor",
+      "majority": 3013,
+      "turnout": 81.64,
+      "validVotes": 9579,
+      "id": "N.26",
+      "auditFlags": []
+    },
+    {
+      "code": "N.27",
+      "name": "JENDERAK",
+      "state": "Pahang",
+      "winner": "BN - UMNO",
+      "group": "BN",
+      "winnerCandidate": "MOHAMED BIN JAAFAR",
+      "winnerParty": "UMNO",
+      "electorate": 7749,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "MOHAMED BIN JAAFAR",
+          "party": "UMNO",
+          "coalition": "BN",
+          "votes": 4119,
+          "lostDeposit": false
+        },
+        {
+          "name": "ABU SAMAH BIN ALI",
+          "party": "PAS",
+          "coalition": "BA",
+          "votes": 1583,
+          "lostDeposit": false
+        }
+      ],
+      "year": 2004,
+      "sourceSeat": "N.27 Jenderak",
+      "majority": 2536,
+      "turnout": 75.64,
+      "validVotes": 5702,
+      "id": "N.27",
+      "auditFlags": []
+    },
+    {
+      "code": "N.28",
+      "name": "KERDAU",
+      "state": "Pahang",
+      "winner": "BN - UMNO",
+      "group": "BN",
+      "winnerCandidate": "REDZWAN BIN HARUN",
+      "winnerParty": "UMNO",
+      "electorate": 8027,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "ABU BAKAR BIN MOHAMED",
+          "party": "PAS",
+          "coalition": "BA",
+          "votes": 1871,
+          "lostDeposit": false
+        },
+        {
+          "name": "REDZWAN BIN HARUN",
+          "party": "UMNO",
+          "coalition": "BN",
+          "votes": 4436,
+          "lostDeposit": false
+        }
+      ],
+      "year": 2004,
+      "sourceSeat": "N.28 Kerdau",
+      "majority": 2565,
+      "turnout": 79.72,
+      "validVotes": 6307,
+      "id": "N.28",
+      "auditFlags": []
+    },
+    {
+      "code": "N.29",
+      "name": "JENGKA",
+      "state": "Pahang",
+      "winner": "BN - UMNO",
+      "group": "BN",
+      "winnerCandidate": "ABDU RAHMAN BIN IBRAHIM",
+      "winnerParty": "UMNO",
+      "electorate": 15628,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "ABDU RAHMAN BIN IBRAHIM",
+          "party": "UMNO",
+          "coalition": "BN",
+          "votes": 7246,
+          "lostDeposit": false
+        },
+        {
+          "name": "TUAN IBHARIM BIN TUAN MAN",
+          "party": "PAS",
+          "coalition": "BA",
+          "votes": 5532,
+          "lostDeposit": false
+        }
+      ],
+      "year": 2004,
+      "sourceSeat": "N.29 Jengka",
+      "majority": 1714,
+      "turnout": 82.82,
+      "validVotes": 12778,
+      "id": "N.29",
+      "auditFlags": []
+    },
+    {
+      "code": "N.30",
+      "name": "MENTAKAB",
+      "state": "Pahang",
+      "winner": "BN - MCA",
+      "group": "BN",
+      "winnerCandidate": "CHUAH BOON SEONG",
+      "winnerParty": "MCA",
+      "electorate": 15103,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "NG KWI LING",
+          "party": "DAP",
+          "coalition": null,
+          "votes": 3360,
+          "lostDeposit": false
+        },
+        {
+          "name": "CHUAH BOON SEONG",
+          "party": "MCA",
+          "coalition": "BN",
+          "votes": 7316,
+          "lostDeposit": false
+        }
+      ],
+      "year": 2004,
+      "sourceSeat": "N.30 Mentakab",
+      "majority": 3956,
+      "turnout": 74.95,
+      "validVotes": 10676,
+      "id": "N.30",
+      "auditFlags": []
+    },
+    {
+      "code": "N.31",
+      "name": "LANCHANG",
+      "state": "Pahang",
+      "winner": "BN - UMNO",
+      "group": "BN",
+      "winnerCandidate": "MOHD SHARKAR BIN SHAMSUDIN",
+      "winnerParty": "UMNO",
+      "electorate": 16667,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "MOHD SHARKAR BIN SHAMSUDIN",
+          "party": "UMNO",
+          "coalition": "BN",
+          "votes": 8320,
+          "lostDeposit": false
+        },
+        {
+          "name": "HASSANUDDIN BIN SALIM",
+          "party": "PAS",
+          "coalition": "BA",
+          "votes": 3254,
+          "lostDeposit": false
+        }
+      ],
+      "year": 2004,
+      "sourceSeat": "N.31 Lanchang",
+      "majority": 5066,
+      "turnout": 76.65,
+      "validVotes": 11574,
+      "id": "N.31",
+      "auditFlags": []
+    },
+    {
+      "code": "N.32",
+      "name": "KUALA SEMANTAN",
+      "state": "Pahang",
+      "winner": "BN - UMNO",
+      "group": "BN",
+      "winnerCandidate": "MD HAMDAN BIN SUDIN",
+      "winnerParty": "UMNO",
+      "electorate": 18214,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "MD HAMDAN BIN SUDIN",
+          "party": "UMNO",
+          "coalition": "BN",
+          "votes": 7421,
+          "lostDeposit": false
+        },
+        {
+          "name": "AB WAHAB BIN ISMAIL",
+          "party": "PAS",
+          "coalition": "BA",
+          "votes": 5962,
+          "lostDeposit": false
+        }
+      ],
+      "year": 2004,
+      "sourceSeat": "N.32 Kuala Semantan",
+      "majority": 1459,
+      "turnout": 76.22,
+      "validVotes": 13383,
+      "id": "N.32",
+      "auditFlags": []
+    },
+    {
+      "code": "N.33",
+      "name": "BILUT",
+      "state": "Pahang",
+      "winner": "BN - MCA",
+      "group": "BN",
+      "winnerCandidate": "HOH KHAI MUN",
+      "winnerParty": "MCA",
+      "electorate": 15211,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "TAM TAI SAN",
+          "party": "DAP",
+          "coalition": null,
+          "votes": 3058,
+          "lostDeposit": false
+        },
+        {
+          "name": "HOH KHAI MUN",
+          "party": "MCA",
+          "coalition": "BN",
+          "votes": 7666,
+          "lostDeposit": false
+        }
+      ],
+      "year": 2004,
+      "sourceSeat": "N.33 Bilut",
+      "majority": 4608,
+      "turnout": 73.33,
+      "validVotes": 10724,
+      "id": "N.33",
+      "auditFlags": []
+    },
+    {
+      "code": "N.34",
+      "name": "KETARI",
+      "state": "Pahang",
+      "winner": "BN - GERAKAN",
+      "group": "BN",
+      "winnerCandidate": "NG KEONG CHYE",
+      "winnerParty": "GERAKAN",
+      "electorate": 17925,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "KAM HAH @ CHEONG KOON KAM",
+          "party": "DAP",
+          "coalition": null,
+          "votes": 4897,
+          "lostDeposit": false
+        },
+        {
+          "name": "NG KEONG CHYE",
+          "party": "GERAKAN",
+          "coalition": "BN",
+          "votes": 8079,
+          "lostDeposit": false
+        }
+      ],
+      "year": 2004,
+      "sourceSeat": "N.34 Ketari",
+      "majority": 3182,
+      "turnout": 73.95,
+      "validVotes": 12976,
+      "id": "N.34",
+      "auditFlags": []
+    },
+    {
+      "code": "N.35",
+      "name": "SABAI",
+      "state": "Pahang",
+      "winner": "BN - MIC",
+      "group": "BN",
+      "winnerCandidate": "DAVENDRAN A/L MURTHY",
+      "winnerParty": "MIC",
+      "electorate": 9516,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "LEE HON",
+          "party": "DAP",
+          "coalition": null,
+          "votes": 2055,
+          "lostDeposit": false
+        },
+        {
+          "name": "DAVENDRAN A/L MURTHY",
+          "party": "MIC",
+          "coalition": "BN",
+          "votes": 4384,
+          "lostDeposit": false
+        }
+      ],
+      "year": 2004,
+      "sourceSeat": "N.35 Sabai",
+      "majority": 2329,
+      "turnout": 70.39,
+      "validVotes": 6439,
+      "id": "N.35",
+      "auditFlags": []
+    },
+    {
+      "code": "N.36",
+      "name": "PELANGAI",
+      "state": "Pahang",
+      "winner": "BN - UMNO",
+      "group": "BN",
+      "winnerCandidate": "ADNAN BIN YAAKOB",
+      "winnerParty": "UMNO",
+      "electorate": 10013,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "ADNAN BIN YAAKOB",
+          "party": "UMNO",
+          "coalition": "BN",
+          "votes": 5521,
+          "lostDeposit": false
+        },
+        {
+          "name": "MOHAMED BIN MAT ALI",
+          "party": "PAS",
+          "coalition": "BA",
+          "votes": 1850,
+          "lostDeposit": false
+        }
+      ],
+      "year": 2004,
+      "sourceSeat": "N.36 Pelangai",
+      "majority": 3671,
+      "turnout": 75.7,
+      "validVotes": 7371,
+      "id": "N.36",
+      "auditFlags": []
+    },
+    {
+      "code": "N.37",
+      "name": "GUAI",
+      "state": "Pahang",
+      "winner": "BN - UMNO",
+      "group": "BN",
+      "winnerCandidate": "HAMZAH BIN IBRAHIM",
+      "winnerParty": "UMNO",
+      "electorate": 14049,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "ABDUL AZIZ BIN YAAKOB",
+          "party": "PAS",
+          "coalition": "BA",
+          "votes": 4744,
+          "lostDeposit": false
+        },
+        {
+          "name": "HAMZAH BIN IBRAHIM",
+          "party": "UMNO",
+          "coalition": "BN",
+          "votes": 6265,
+          "lostDeposit": false
+        }
+      ],
+      "year": 2004,
+      "sourceSeat": "N.37 Guai",
+      "majority": 1521,
+      "turnout": 79.75,
+      "validVotes": 11009,
+      "id": "N.37",
+      "auditFlags": []
+    },
+    {
+      "code": "N.38",
+      "name": "TRIANG",
+      "state": "Pahang",
+      "winner": "DAP",
+      "group": "DAP",
+      "winnerCandidate": "LEONG NGAH NGAH",
+      "winnerParty": "DAP",
+      "electorate": 15380,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "LEONG NGAH NGAH",
+          "party": "DAP",
+          "coalition": null,
+          "votes": 5845,
+          "lostDeposit": false
+        },
+        {
+          "name": "TAN AH BEEN",
+          "party": "GERAKAN",
+          "coalition": "BN",
+          "votes": 5240,
+          "lostDeposit": false
+        }
+      ],
+      "year": 2004,
+      "sourceSeat": "N.38 Triang",
+      "majority": 605,
+      "turnout": 74.07,
+      "validVotes": 11085,
+      "id": "N.38",
+      "auditFlags": []
+    },
+    {
+      "code": "N.39",
+      "name": "KEMAYAN",
+      "state": "Pahang",
+      "winner": "BN - UMNO",
+      "group": "BN",
+      "winnerCandidate": "DATO' MOHD HAYANI BIN ABD RAHMAN",
+      "winnerParty": "UMNO",
+      "electorate": 11202,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "DATO' MOHD HAYANI BIN ABD RAHMAN",
+          "party": "UMNO",
+          "coalition": "BN",
+          "votes": 5690,
+          "lostDeposit": false
+        },
+        {
+          "name": "AMIR BIN ABD AZIZ",
+          "party": "PKR",
+          "coalition": "BA",
+          "votes": 2563,
+          "lostDeposit": false
+        }
+      ],
+      "year": 2004,
+      "sourceSeat": "N.39 Kemayan",
+      "majority": 3127,
+      "turnout": 75.7,
+      "validVotes": 8253,
+      "id": "N.39",
+      "auditFlags": []
+    },
+    {
+      "code": "N.40",
+      "name": "BUKIT IBAM",
+      "state": "Pahang",
+      "winner": "BN - UMNO",
+      "group": "BN",
+      "winnerCandidate": "MOHAMAD SAHFRI BIN AB AZIZ",
+      "winnerParty": "UMNO",
+      "electorate": 14034,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "NASRUDIN BIN HASSAN",
+          "party": "PAS",
+          "coalition": "BA",
+          "votes": 3808,
+          "lostDeposit": false
+        },
+        {
+          "name": "MOHAMAD SAHFRI BIN AB AZIZ",
+          "party": "UMNO",
+          "coalition": "BN",
+          "votes": 6980,
+          "lostDeposit": false
+        }
+      ],
+      "year": 2004,
+      "sourceSeat": "N.40 Bukit Ibam",
+      "majority": 3172,
+      "turnout": 78.45,
+      "validVotes": 10788,
+      "id": "N.40",
+      "auditFlags": []
+    },
+    {
+      "code": "N.41",
+      "name": "MUADZAM SHAH",
+      "state": "Pahang",
+      "winner": "BN - UMNO",
+      "group": "BN",
+      "winnerCandidate": "MAZNAH BINTI MAZLAN",
+      "winnerParty": "UMNO",
+      "electorate": 11651,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "MAZNAH BINTI MAZLAN",
+          "party": "UMNO",
+          "coalition": "BN",
+          "votes": 6114,
+          "lostDeposit": false
+        },
+        {
+          "name": "LONG BIN JIDIN",
+          "party": "PKR",
+          "coalition": "BA",
+          "votes": 2883,
+          "lostDeposit": false
+        }
+      ],
+      "year": 2004,
+      "sourceSeat": "N.41 Muadzam Shah",
+      "majority": 3231,
+      "turnout": 79.82,
+      "validVotes": 8997,
+      "id": "N.41",
+      "auditFlags": []
+    },
+    {
+      "code": "N.42",
+      "name": "TIOMAN",
+      "state": "Pahang",
+      "winner": "BN - UMNO",
+      "group": "BN",
+      "winnerCandidate": "MD. RUSLI BIN ISMAIL",
+      "winnerParty": "UMNO",
+      "electorate": 12634,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "MD. RUSLI BIN ISMAIL",
+          "party": "UMNO",
+          "coalition": "BN",
+          "votes": 5301,
+          "lostDeposit": false
+        },
+        {
+          "name": "MOHD FADZLI BIN MOHD RAMLY",
+          "party": "PAS",
+          "coalition": "BA",
+          "votes": 4061,
+          "lostDeposit": false
+        }
+      ],
+      "year": 2004,
+      "sourceSeat": "N.42 Tioman",
+      "majority": 1240,
+      "turnout": 75.89,
+      "validVotes": 9362,
+      "id": "N.42",
+      "auditFlags": []
+    }
+  ]
+}

@@ -1,0 +1,1467 @@
+{
+  "schemaVersion": 1,
+  "level": "state",
+  "state": "Pahang",
+  "year": 2008,
+  "source": "ElectionData.MY MECo (CC0), derived from Election Commission returns",
+  "sourceFile": "history/meco-pahang.json",
+  "sourceUrl": null,
+  "rows": [
+    {
+      "code": "N.01",
+      "name": "TANAH RATA",
+      "state": "Pahang",
+      "winner": "INDEPENDENT",
+      "group": "INDEPENDENT",
+      "winnerCandidate": "HO YIP KAP",
+      "winnerParty": "INDEPENDENT",
+      "electorate": 14569,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "CHAI KOK LIM",
+          "party": "MCA",
+          "coalition": "BN",
+          "votes": 3351,
+          "lostDeposit": false
+        },
+        {
+          "name": "GO MONG NGING",
+          "party": "DAP",
+          "coalition": "PR",
+          "votes": 2043,
+          "lostDeposit": false
+        },
+        {
+          "name": "HO YIP KAP",
+          "party": "INDEPENDENT",
+          "coalition": null,
+          "votes": 3926,
+          "lostDeposit": false
+        }
+      ],
+      "year": 2008,
+      "sourceSeat": "N.01 Tanah Rata",
+      "majority": 575,
+      "turnout": 67.14,
+      "validVotes": 9320,
+      "id": "N.01",
+      "auditFlags": []
+    },
+    {
+      "code": "N.02",
+      "name": "JELAI",
+      "state": "Pahang",
+      "winner": "BN - UMNO",
+      "group": "BN",
+      "winnerCandidate": "DATO' WAN ROSDY BIN WAN ISMAIL",
+      "winnerParty": "UMNO",
+      "electorate": 8892,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "ABDULLAH BIN ABDUL WAHAB",
+          "party": "PKR",
+          "coalition": "PR",
+          "votes": 1861,
+          "lostDeposit": false
+        },
+        {
+          "name": "DATO' WAN ROSDY BIN WAN ISMAIL",
+          "party": "UMNO",
+          "coalition": "BN",
+          "votes": 4482,
+          "lostDeposit": false
+        }
+      ],
+      "year": 2008,
+      "sourceSeat": "N.02 Jelai",
+      "majority": 2621,
+      "turnout": 75.06,
+      "validVotes": 6343,
+      "id": "N.02",
+      "auditFlags": []
+    },
+    {
+      "code": "N.03",
+      "name": "PADANG TENGKU",
+      "state": "Pahang",
+      "winner": "BN - UMNO",
+      "group": "BN",
+      "winnerCandidate": "ABDUL RAHMAN BIN MOHAMAD",
+      "winnerParty": "UMNO",
+      "electorate": 10282,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "ROSLAN ZAINAL",
+          "party": "PAS",
+          "coalition": "PR",
+          "votes": 3465,
+          "lostDeposit": false
+        },
+        {
+          "name": "ABDUL RAHMAN BIN MOHAMAD",
+          "party": "UMNO",
+          "coalition": "BN",
+          "votes": 4653,
+          "lostDeposit": false
+        }
+      ],
+      "year": 2008,
+      "sourceSeat": "N.03 Padang Tengku",
+      "majority": 1188,
+      "turnout": 80.7,
+      "validVotes": 8118,
+      "id": "N.03",
+      "auditFlags": []
+    },
+    {
+      "code": "N.04",
+      "name": "CHEKA",
+      "state": "Pahang",
+      "winner": "BN - MCA",
+      "group": "BN",
+      "winnerCandidate": "FONG KOONG FUEE",
+      "winnerParty": "MCA",
+      "electorate": 10544,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "FONG KOONG FUEE",
+          "party": "MCA",
+          "coalition": "BN",
+          "votes": 4391,
+          "lostDeposit": false
+        },
+        {
+          "name": "ISHAK BIN SAT",
+          "party": "PKR",
+          "coalition": "PR",
+          "votes": 3111,
+          "lostDeposit": false
+        }
+      ],
+      "year": 2008,
+      "sourceSeat": "N.04 Cheka",
+      "majority": 1280,
+      "turnout": 74.09,
+      "validVotes": 7502,
+      "id": "N.04",
+      "auditFlags": []
+    },
+    {
+      "code": "N.05",
+      "name": "BENTA",
+      "state": "Pahang",
+      "winner": "BN - UMNO",
+      "group": "BN",
+      "winnerCandidate": "DATO HJ. MOHD SOFFI TAN SRI ABD. RAZAK",
+      "winnerParty": "UMNO",
+      "electorate": 7599,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "ZAKARIA ABDUL HAMID",
+          "party": "PKR",
+          "coalition": "PR",
+          "votes": 2079,
+          "lostDeposit": false
+        },
+        {
+          "name": "DATO HJ. MOHD SOFFI TAN SRI ABD. RAZAK",
+          "party": "UMNO",
+          "coalition": "BN",
+          "votes": 3437,
+          "lostDeposit": false
+        }
+      ],
+      "year": 2008,
+      "sourceSeat": "N.05 Benta",
+      "majority": 1358,
+      "turnout": 74.33,
+      "validVotes": 5516,
+      "id": "N.05",
+      "auditFlags": []
+    },
+    {
+      "code": "N.06",
+      "name": "BATU TALAM",
+      "state": "Pahang",
+      "winner": "BN - UMNO",
+      "group": "BN",
+      "winnerCandidate": "ABD. AZIZ BIN MAT KIRAM",
+      "winnerParty": "UMNO",
+      "electorate": 11501,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "ABD. AZIZ BIN MAT KIRAM",
+          "party": "UMNO",
+          "coalition": "BN",
+          "votes": 5632,
+          "lostDeposit": false
+        },
+        {
+          "name": "ABDULLAH SUHAIMIN BIN SA'AT (USTAZ SULAIMAN)",
+          "party": "PAS",
+          "coalition": "PR",
+          "votes": 3217,
+          "lostDeposit": false
+        }
+      ],
+      "year": 2008,
+      "sourceSeat": "N.06 Batu Talam",
+      "majority": 2415,
+      "turnout": 79.0,
+      "validVotes": 8849,
+      "id": "N.06",
+      "auditFlags": []
+    },
+    {
+      "code": "N.07",
+      "name": "TRAS",
+      "state": "Pahang",
+      "winner": "PR - DAP",
+      "group": "PR",
+      "winnerCandidate": "CHOONG SIEW ONN",
+      "winnerParty": "DAP",
+      "electorate": 20419,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "CHOONG SIEW ONN",
+          "party": "DAP",
+          "coalition": "PR",
+          "votes": 8270,
+          "lostDeposit": false
+        },
+        {
+          "name": "CHAN CHOON FAH",
+          "party": "MCA",
+          "coalition": "BN",
+          "votes": 5819,
+          "lostDeposit": false
+        }
+      ],
+      "year": 2008,
+      "sourceSeat": "N.07 Tras",
+      "majority": 2451,
+      "turnout": 70.6,
+      "validVotes": 14089,
+      "id": "N.07",
+      "auditFlags": []
+    },
+    {
+      "code": "N.08",
+      "name": "DONG",
+      "state": "Pahang",
+      "winner": "BN - UMNO",
+      "group": "BN",
+      "winnerCandidate": "SHAHIRUDDIN BIN AB MOIN",
+      "winnerParty": "UMNO",
+      "electorate": 14534,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "TENGKU YUSOP B. TENGKU ABDUL HAMID",
+          "party": "INDEPENDENT",
+          "coalition": null,
+          "votes": 387,
+          "lostDeposit": true
+        },
+        {
+          "name": "KAMALUDIN ABD. RAHMAN",
+          "party": "PKR",
+          "coalition": "PR",
+          "votes": 3413,
+          "lostDeposit": false
+        },
+        {
+          "name": "SHAHIRUDDIN BIN AB MOIN",
+          "party": "UMNO",
+          "coalition": "BN",
+          "votes": 6804,
+          "lostDeposit": false
+        }
+      ],
+      "year": 2008,
+      "sourceSeat": "N.08 Dong",
+      "majority": 3391,
+      "turnout": 75.38,
+      "validVotes": 10604,
+      "id": "N.08",
+      "auditFlags": []
+    },
+    {
+      "code": "N.09",
+      "name": "TAHAN",
+      "state": "Pahang",
+      "winner": "BN - UMNO",
+      "group": "BN",
+      "winnerCandidate": "DATO' WAN AMIZAN BIN WAN ABDUL RAZAK",
+      "winnerParty": "UMNO",
+      "electorate": 11326,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "DATO' WAN AMIZAN BIN WAN ABDUL RAZAK",
+          "party": "UMNO",
+          "coalition": "BN",
+          "votes": 5112,
+          "lostDeposit": false
+        },
+        {
+          "name": "USTAZAH NURIDAH",
+          "party": "PAS",
+          "coalition": "PR",
+          "votes": 3755,
+          "lostDeposit": false
+        }
+      ],
+      "year": 2008,
+      "sourceSeat": "N.09 Tahan",
+      "majority": 1357,
+      "turnout": 80.11,
+      "validVotes": 8867,
+      "id": "N.09",
+      "auditFlags": []
+    },
+    {
+      "code": "N.10",
+      "name": "DAMAK",
+      "state": "Pahang",
+      "winner": "BN - MCA",
+      "group": "BN",
+      "winnerCandidate": "DATO' LAU LEE",
+      "winnerParty": "MCA",
+      "electorate": 19412,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "CIKGU KOH.",
+          "party": "INDEPENDENT",
+          "coalition": null,
+          "votes": 3295,
+          "lostDeposit": false
+        },
+        {
+          "name": "MOHD NOR BIN JAAFAR",
+          "party": "PKR",
+          "coalition": "PR",
+          "votes": 5165,
+          "lostDeposit": false
+        },
+        {
+          "name": "DATO' LAU LEE",
+          "party": "MCA",
+          "coalition": "BN",
+          "votes": 5674,
+          "lostDeposit": false
+        }
+      ],
+      "year": 2008,
+      "sourceSeat": "N.10 Damak",
+      "majority": 509,
+      "turnout": 75.2,
+      "validVotes": 14134,
+      "id": "N.10",
+      "auditFlags": []
+    },
+    {
+      "code": "N.11",
+      "name": "PULAU TAWAR",
+      "state": "Pahang",
+      "winner": "BN - UMNO",
+      "group": "BN",
+      "winnerCandidate": "DATO' DR. AHMAD SHUKRI BIN ISMAIL",
+      "winnerParty": "UMNO",
+      "electorate": 18074,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "ISHAK BIN A. GHANI (IMAM SAHAK)",
+          "party": "PAS",
+          "coalition": "PR",
+          "votes": 5426,
+          "lostDeposit": false
+        },
+        {
+          "name": "DATO' DR. AHMAD SHUKRI BIN ISMAIL",
+          "party": "UMNO",
+          "coalition": "BN",
+          "votes": 8720,
+          "lostDeposit": false
+        }
+      ],
+      "year": 2008,
+      "sourceSeat": "N.11 Pulau Tawar",
+      "majority": 3294,
+      "turnout": 79.65,
+      "validVotes": 14146,
+      "id": "N.11",
+      "auditFlags": []
+    },
+    {
+      "code": "N.12",
+      "name": "BESERAH",
+      "state": "Pahang",
+      "winner": "PR - PAS",
+      "group": "PR",
+      "winnerCandidate": "CIKGU SYED MOHAMMED",
+      "winnerParty": "PAS",
+      "electorate": 25808,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "CIKGU SYED MOHAMMED",
+          "party": "PAS",
+          "coalition": "PR",
+          "votes": 10728,
+          "lostDeposit": false
+        },
+        {
+          "name": "DATO' HAJI FAISAL BIN HAJI ABDULLAH",
+          "party": "UMNO",
+          "coalition": "BN",
+          "votes": 9187,
+          "lostDeposit": false
+        }
+      ],
+      "year": 2008,
+      "sourceSeat": "N.12 Beserah",
+      "majority": 1541,
+      "turnout": 79.13,
+      "validVotes": 19915,
+      "id": "N.12",
+      "auditFlags": []
+    },
+    {
+      "code": "N.13",
+      "name": "SEMAMBU",
+      "state": "Pahang",
+      "winner": "BN - MCA",
+      "group": "BN",
+      "winnerCandidate": "PANG TSU MING",
+      "winnerParty": "MCA",
+      "electorate": 25427,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "NANCY KHONG",
+          "party": "PKR",
+          "coalition": "PR",
+          "votes": 8164,
+          "lostDeposit": false
+        },
+        {
+          "name": "PANG TSU MING",
+          "party": "MCA",
+          "coalition": "BN",
+          "votes": 10300,
+          "lostDeposit": false
+        }
+      ],
+      "year": 2008,
+      "sourceSeat": "N.13 Semambu",
+      "majority": 2136,
+      "turnout": 75.71,
+      "validVotes": 18464,
+      "id": "N.13",
+      "auditFlags": []
+    },
+    {
+      "code": "N.14",
+      "name": "TERUNTUM",
+      "state": "Pahang",
+      "winner": "BN - MCA",
+      "group": "BN",
+      "winnerCandidate": "CHANG HONG SEONG",
+      "winnerParty": "MCA",
+      "electorate": 22742,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "CHANG HONG SEONG",
+          "party": "MCA",
+          "coalition": "BN",
+          "votes": 8015,
+          "lostDeposit": false
+        },
+        {
+          "name": "SIEW FOOK CHAN",
+          "party": "PKR",
+          "coalition": "PR",
+          "votes": 7722,
+          "lostDeposit": false
+        }
+      ],
+      "year": 2008,
+      "sourceSeat": "N.14 Teruntum",
+      "majority": 293,
+      "turnout": 71.48,
+      "validVotes": 15737,
+      "id": "N.14",
+      "auditFlags": []
+    },
+    {
+      "code": "N.15",
+      "name": "TANJUNG LUMPUR",
+      "state": "Pahang",
+      "winner": "BN - UMNO",
+      "group": "BN",
+      "winnerCandidate": "WAN ADNAN BIN WAN MAMAT",
+      "winnerParty": "UMNO",
+      "electorate": 16453,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "ROSLI BIN ABDUL JABAR",
+          "party": "PAS",
+          "coalition": "PR",
+          "votes": 5982,
+          "lostDeposit": false
+        },
+        {
+          "name": "WAN ADNAN BIN WAN MAMAT",
+          "party": "UMNO",
+          "coalition": "BN",
+          "votes": 6478,
+          "lostDeposit": false
+        }
+      ],
+      "year": 2008,
+      "sourceSeat": "N.15 Tanjung Lumpur",
+      "majority": 496,
+      "turnout": 77.17,
+      "validVotes": 12460,
+      "id": "N.15",
+      "auditFlags": []
+    },
+    {
+      "code": "N.16",
+      "name": "INDERAPURA",
+      "state": "Pahang",
+      "winner": "BN - UMNO",
+      "group": "BN",
+      "winnerCandidate": "HAJI SHAFIK FAUZAN BIN SHARIF",
+      "winnerParty": "UMNO",
+      "electorate": 8550,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "SYED ABDUL RAHMAN BIN SYED HUSSAIN",
+          "party": "PAS",
+          "coalition": "PR",
+          "votes": 2918,
+          "lostDeposit": false
+        },
+        {
+          "name": "HAJI SHAFIK FAUZAN BIN SHARIF",
+          "party": "UMNO",
+          "coalition": "BN",
+          "votes": 3791,
+          "lostDeposit": false
+        }
+      ],
+      "year": 2008,
+      "sourceSeat": "N.16 Inderapura",
+      "majority": 873,
+      "turnout": 79.77,
+      "validVotes": 6709,
+      "id": "N.16",
+      "auditFlags": []
+    },
+    {
+      "code": "N.17",
+      "name": "SUNGAI LEMBING",
+      "state": "Pahang",
+      "winner": "BN - UMNO",
+      "group": "BN",
+      "winnerCandidate": "DATO' HAJI MD SOHAIMI BIN HAJI MOHAMED SHAH",
+      "winnerParty": "UMNO",
+      "electorate": 12172,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "ISHAK BIN AHMAD",
+          "party": "PAS",
+          "coalition": "PR",
+          "votes": 3244,
+          "lostDeposit": false
+        },
+        {
+          "name": "DATO' HAJI MD SOHAIMI BIN HAJI MOHAMED SHAH",
+          "party": "UMNO",
+          "coalition": "BN",
+          "votes": 5913,
+          "lostDeposit": false
+        }
+      ],
+      "year": 2008,
+      "sourceSeat": "N.17 Sungai Lembing",
+      "majority": 2669,
+      "turnout": 76.8,
+      "validVotes": 9157,
+      "id": "N.17",
+      "auditFlags": []
+    },
+    {
+      "code": "N.18",
+      "name": "LEPAR",
+      "state": "Pahang",
+      "winner": "BN - UMNO",
+      "group": "BN",
+      "winnerCandidate": "MOHD SHOHAIMI BIN JUSOH",
+      "winnerParty": "UMNO",
+      "electorate": 11877,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "KHAZIZI BIN AHMAD",
+          "party": "PKR",
+          "coalition": "PR",
+          "votes": 2380,
+          "lostDeposit": false
+        },
+        {
+          "name": "MOHD SHOHAIMI BIN JUSOH",
+          "party": "UMNO",
+          "coalition": "BN",
+          "votes": 6543,
+          "lostDeposit": false
+        }
+      ],
+      "year": 2008,
+      "sourceSeat": "N.18 Lepar",
+      "majority": 4163,
+      "turnout": 76.42,
+      "validVotes": 8923,
+      "id": "N.18",
+      "auditFlags": []
+    },
+    {
+      "code": "N.19",
+      "name": "PANCHING",
+      "state": "Pahang",
+      "winner": "BN - UMNO",
+      "group": "BN",
+      "winnerCandidate": "MOHD ZAILI BIN BESAR",
+      "winnerParty": "UMNO",
+      "electorate": 15833,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "MOHD ZAILI BIN BESAR",
+          "party": "UMNO",
+          "coalition": "BN",
+          "votes": 6844,
+          "lostDeposit": false
+        },
+        {
+          "name": "USTAZ YUSOF EMBONG",
+          "party": "PAS",
+          "coalition": "PR",
+          "votes": 5400,
+          "lostDeposit": false
+        }
+      ],
+      "year": 2008,
+      "sourceSeat": "N.19 Panching",
+      "majority": 1444,
+      "turnout": 78.72,
+      "validVotes": 12244,
+      "id": "N.19",
+      "auditFlags": []
+    },
+    {
+      "code": "N.20",
+      "name": "PULAU MANIS",
+      "state": "Pahang",
+      "winner": "BN - UMNO",
+      "group": "BN",
+      "winnerCandidate": "KHAIRUDDIN MAHMUD",
+      "winnerParty": "UMNO",
+      "electorate": 14173,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "USTAZ OTHMAN BAKAR",
+          "party": "PAS",
+          "coalition": "PR",
+          "votes": 3084,
+          "lostDeposit": false
+        },
+        {
+          "name": "KHAIRUDDIN MAHMUD",
+          "party": "UMNO",
+          "coalition": "BN",
+          "votes": 8237,
+          "lostDeposit": false
+        }
+      ],
+      "year": 2008,
+      "sourceSeat": "N.20 Pulau Manis",
+      "majority": 5153,
+      "turnout": 85.15,
+      "validVotes": 11321,
+      "id": "N.20",
+      "auditFlags": []
+    },
+    {
+      "code": "N.21",
+      "name": "PERAMU JAYA",
+      "state": "Pahang",
+      "winner": "BN - UMNO",
+      "group": "BN",
+      "winnerCandidate": "IBRAHIM AWANG ISMAIL",
+      "winnerParty": "UMNO",
+      "electorate": 21523,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "USTAZ ABU KASSIM",
+          "party": "PAS",
+          "coalition": "PR",
+          "votes": 6231,
+          "lostDeposit": false
+        },
+        {
+          "name": "IBRAHIM AWANG ISMAIL",
+          "party": "UMNO",
+          "coalition": "BN",
+          "votes": 10903,
+          "lostDeposit": false
+        }
+      ],
+      "year": 2008,
+      "sourceSeat": "N.21 Peramu Jaya",
+      "majority": 4672,
+      "turnout": 81.42,
+      "validVotes": 17134,
+      "id": "N.21",
+      "auditFlags": []
+    },
+    {
+      "code": "N.22",
+      "name": "BEBAR",
+      "state": "Pahang",
+      "winner": "BN - UMNO",
+      "group": "BN",
+      "winnerCandidate": "ISHAK MUHAMMAD",
+      "winnerParty": "UMNO",
+      "electorate": 9664,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "ISHAK MUHAMMAD",
+          "party": "UMNO",
+          "coalition": "BN",
+          "votes": 5467,
+          "lostDeposit": false
+        },
+        {
+          "name": "KAPT(B) AHIATUDIN",
+          "party": "PAS",
+          "coalition": "PR",
+          "votes": 1927,
+          "lostDeposit": false
+        }
+      ],
+      "year": 2008,
+      "sourceSeat": "N.22 Bebar",
+      "majority": 3540,
+      "turnout": 80.07,
+      "validVotes": 7394,
+      "id": "N.22",
+      "auditFlags": []
+    },
+    {
+      "code": "N.23",
+      "name": "CHINI",
+      "state": "Pahang",
+      "winner": "BN - UMNO",
+      "group": "BN",
+      "winnerCandidate": "ABU BAKAR BIN HARUN",
+      "winnerParty": "UMNO",
+      "electorate": 12857,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "USTAZ FADHIL NOOR",
+          "party": "PAS",
+          "coalition": "PR",
+          "votes": 2874,
+          "lostDeposit": false
+        },
+        {
+          "name": "ABU BAKAR BIN HARUN",
+          "party": "UMNO",
+          "coalition": "BN",
+          "votes": 7398,
+          "lostDeposit": false
+        }
+      ],
+      "year": 2008,
+      "sourceSeat": "N.23 Chini",
+      "majority": 4524,
+      "turnout": 81.97,
+      "validVotes": 10272,
+      "id": "N.23",
+      "auditFlags": []
+    },
+    {
+      "code": "N.24",
+      "name": "LUIT",
+      "state": "Pahang",
+      "winner": "BN - UMNO",
+      "group": "BN",
+      "winnerCandidate": "DATO' HAJI AHMAD MUNAWAR BIN HAJI ABDUL JALIL",
+      "winnerParty": "UMNO",
+      "electorate": 9396,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "USTAZAH AZIZAH BINTI KHATIB MAT",
+          "party": "PAS",
+          "coalition": "PR",
+          "votes": 3008,
+          "lostDeposit": false
+        },
+        {
+          "name": "DATO' HAJI AHMAD MUNAWAR BIN HAJI ABDUL JALIL",
+          "party": "UMNO",
+          "coalition": "BN",
+          "votes": 4076,
+          "lostDeposit": false
+        }
+      ],
+      "year": 2008,
+      "sourceSeat": "N.24 Luit",
+      "majority": 1068,
+      "turnout": 76.89,
+      "validVotes": 7084,
+      "id": "N.24",
+      "auditFlags": []
+    },
+    {
+      "code": "N.25",
+      "name": "KUALA SENTUL",
+      "state": "Pahang",
+      "winner": "BN - UMNO",
+      "group": "BN",
+      "winnerCandidate": "DATO' SHAHANIZA BT. SHAMSUDDIN",
+      "winnerParty": "UMNO",
+      "electorate": 10901,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "DATO' SHAHANIZA BT. SHAMSUDDIN",
+          "party": "UMNO",
+          "coalition": "BN",
+          "votes": 5420,
+          "lostDeposit": false
+        },
+        {
+          "name": "BOSTAMIN BIN BAKAR",
+          "party": "PKR",
+          "coalition": "PR",
+          "votes": 2723,
+          "lostDeposit": false
+        }
+      ],
+      "year": 2008,
+      "sourceSeat": "N.25 Kuala Sentul",
+      "majority": 2697,
+      "turnout": 76.77,
+      "validVotes": 8143,
+      "id": "N.25",
+      "auditFlags": []
+    },
+    {
+      "code": "N.26",
+      "name": "CHENOR",
+      "state": "Pahang",
+      "winner": "BN - UMNO",
+      "group": "BN",
+      "winnerCandidate": "DATO' HAJI TAN MOHD AMINUDDIN BIN HAJI ISHAK",
+      "winnerParty": "UMNO",
+      "electorate": 12220,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "USTAZ MUJIBUR RAHMAN BIN ISHAK",
+          "party": "PAS",
+          "coalition": "PR",
+          "votes": 3702,
+          "lostDeposit": false
+        },
+        {
+          "name": "DATO' HAJI TAN MOHD AMINUDDIN BIN HAJI ISHAK",
+          "party": "UMNO",
+          "coalition": "BN",
+          "votes": 6170,
+          "lostDeposit": false
+        }
+      ],
+      "year": 2008,
+      "sourceSeat": "N.26 Chenor",
+      "majority": 2468,
+      "turnout": 82.73,
+      "validVotes": 9872,
+      "id": "N.26",
+      "auditFlags": []
+    },
+    {
+      "code": "N.27",
+      "name": "JENDERAK",
+      "state": "Pahang",
+      "winner": "BN - UMNO",
+      "group": "BN",
+      "winnerCandidate": "DATO' HAJI MOHAMED BIN HAJI JAAFAR",
+      "winnerParty": "UMNO",
+      "electorate": 8139,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "DATO' HAJI MOHAMED BIN HAJI JAAFAR",
+          "party": "UMNO",
+          "coalition": "BN",
+          "votes": 3745,
+          "lostDeposit": false
+        },
+        {
+          "name": "HAJI SUHAIMI SAID",
+          "party": "PKR",
+          "coalition": "PR",
+          "votes": 2371,
+          "lostDeposit": false
+        }
+      ],
+      "year": 2008,
+      "sourceSeat": "N.27 Jenderak",
+      "majority": 1374,
+      "turnout": 77.63,
+      "validVotes": 6116,
+      "id": "N.27",
+      "auditFlags": []
+    },
+    {
+      "code": "N.28",
+      "name": "KERDAU",
+      "state": "Pahang",
+      "winner": "BN - UMNO",
+      "group": "BN",
+      "winnerCandidate": "HJ. ZAHARUDDIN BIN ABU KASSIM",
+      "winnerParty": "UMNO",
+      "electorate": 8451,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "HJ. ZAHARUDDIN BIN ABU KASSIM",
+          "party": "UMNO",
+          "coalition": "BN",
+          "votes": 4135,
+          "lostDeposit": false
+        },
+        {
+          "name": "HASSANUDDIN BIN SALIM",
+          "party": "PAS",
+          "coalition": "PR",
+          "votes": 2520,
+          "lostDeposit": false
+        }
+      ],
+      "year": 2008,
+      "sourceSeat": "N.28 Kerdau",
+      "majority": 1615,
+      "turnout": 80.33,
+      "validVotes": 6655,
+      "id": "N.28",
+      "auditFlags": []
+    },
+    {
+      "code": "N.29",
+      "name": "JENGKA",
+      "state": "Pahang",
+      "winner": "BN - UMNO",
+      "group": "BN",
+      "winnerCandidate": "WAN SALMAN BIN WAN ISMAIL",
+      "winnerParty": "UMNO",
+      "electorate": 17549,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "USTAZ DATO' TUAN IBRAHIM BIN TUAN MAN",
+          "party": "PAS",
+          "coalition": "PR",
+          "votes": 6858,
+          "lostDeposit": false
+        },
+        {
+          "name": "WAN SALMAN BIN WAN ISMAIL",
+          "party": "UMNO",
+          "coalition": "BN",
+          "votes": 7454,
+          "lostDeposit": false
+        }
+      ],
+      "year": 2008,
+      "sourceSeat": "N.29 Jengka",
+      "majority": 596,
+      "turnout": 82.55,
+      "validVotes": 14312,
+      "id": "N.29",
+      "auditFlags": []
+    },
+    {
+      "code": "N.30",
+      "name": "MENTAKAB",
+      "state": "Pahang",
+      "winner": "BN - MCA",
+      "group": "BN",
+      "winnerCandidate": "CHUAH BOON SEONG",
+      "winnerParty": "MCA",
+      "electorate": 15143,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "CHUAH BOON SEONG",
+          "party": "MCA",
+          "coalition": "BN",
+          "votes": 6321,
+          "lostDeposit": false
+        },
+        {
+          "name": "MOHD SHOKRI MAHMOOD",
+          "party": "INDEPENDENT",
+          "coalition": null,
+          "votes": 863,
+          "lostDeposit": true
+        },
+        {
+          "name": "NG KWI LING",
+          "party": "DAP",
+          "coalition": "PR",
+          "votes": 3882,
+          "lostDeposit": false
+        }
+      ],
+      "year": 2008,
+      "sourceSeat": "N.30 Mentakab",
+      "majority": 2439,
+      "turnout": 75.7,
+      "validVotes": 11066,
+      "id": "N.30",
+      "auditFlags": []
+    },
+    {
+      "code": "N.31",
+      "name": "LANCHANG",
+      "state": "Pahang",
+      "winner": "BN - UMNO",
+      "group": "BN",
+      "winnerCandidate": "DATO' HAJI MOHD SHARKAR HAJI SHAMSUDIN",
+      "winnerParty": "UMNO",
+      "electorate": 18564,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "AHMAD SAIM",
+          "party": "PKR",
+          "coalition": "PR",
+          "votes": 5871,
+          "lostDeposit": false
+        },
+        {
+          "name": "DATO' HAJI MOHD SHARKAR HAJI SHAMSUDIN",
+          "party": "UMNO",
+          "coalition": "BN",
+          "votes": 8010,
+          "lostDeposit": false
+        }
+      ],
+      "year": 2008,
+      "sourceSeat": "N.31 Lanchang",
+      "majority": 2139,
+      "turnout": 76.77,
+      "validVotes": 13881,
+      "id": "N.31",
+      "auditFlags": []
+    },
+    {
+      "code": "N.32",
+      "name": "KUALA SEMANTAN",
+      "state": "Pahang",
+      "winner": "PR - PAS",
+      "group": "PR",
+      "winnerCandidate": "SYED HAMID B SYED MOHD",
+      "winnerParty": "PAS",
+      "electorate": 20303,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "MOHD KHAIRUDDIN HAJI ABDUL MANAN",
+          "party": "UMNO",
+          "coalition": "BN",
+          "votes": 7204,
+          "lostDeposit": false
+        },
+        {
+          "name": "SYED HAMID B SYED MOHD",
+          "party": "PAS",
+          "coalition": "PR",
+          "votes": 8136,
+          "lostDeposit": false
+        }
+      ],
+      "year": 2008,
+      "sourceSeat": "N.32 Kuala Semantan",
+      "majority": 932,
+      "turnout": 77.4,
+      "validVotes": 15340,
+      "id": "N.32",
+      "auditFlags": []
+    },
+    {
+      "code": "N.33",
+      "name": "BILUT",
+      "state": "Pahang",
+      "winner": "BN - MCA",
+      "group": "BN",
+      "winnerCandidate": "HOH KHAI MUN",
+      "winnerParty": "MCA",
+      "electorate": 15390,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "TAM TAI SAN",
+          "party": "DAP",
+          "coalition": "PR",
+          "votes": 4916,
+          "lostDeposit": false
+        },
+        {
+          "name": "HOH KHAI MUN",
+          "party": "MCA",
+          "coalition": "BN",
+          "votes": 6024,
+          "lostDeposit": false
+        }
+      ],
+      "year": 2008,
+      "sourceSeat": "N.33 Bilut",
+      "majority": 1108,
+      "turnout": 73.79,
+      "validVotes": 10940,
+      "id": "N.33",
+      "auditFlags": []
+    },
+    {
+      "code": "N.34",
+      "name": "KETARI",
+      "state": "Pahang",
+      "winner": "BN - GERAKAN",
+      "group": "BN",
+      "winnerCandidate": "DR. NG KEONG CHYE",
+      "winnerParty": "GERAKAN",
+      "electorate": 18384,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "DR. NG KEONG CHYE",
+          "party": "GERAKAN",
+          "coalition": "BN",
+          "votes": 6835,
+          "lostDeposit": false
+        },
+        {
+          "name": "LEE KOK YEEP",
+          "party": "DAP",
+          "coalition": "PR",
+          "votes": 5953,
+          "lostDeposit": false
+        }
+      ],
+      "year": 2008,
+      "sourceSeat": "N.34 Ketari",
+      "majority": 882,
+      "turnout": 71.15,
+      "validVotes": 12788,
+      "id": "N.34",
+      "auditFlags": []
+    },
+    {
+      "code": "N.35",
+      "name": "SABAI",
+      "state": "Pahang",
+      "winner": "BN - MIC",
+      "group": "BN",
+      "winnerCandidate": "M. DAVENDRAN",
+      "winnerParty": "MIC",
+      "electorate": 9486,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "M. DAVENDRAN",
+          "party": "MIC",
+          "coalition": "BN",
+          "votes": 3304,
+          "lostDeposit": false
+        },
+        {
+          "name": "KAMACHE A/P DORAY RAJOO",
+          "party": "DAP",
+          "coalition": "PR",
+          "votes": 3159,
+          "lostDeposit": false
+        }
+      ],
+      "year": 2008,
+      "sourceSeat": "N.35 Sabai",
+      "majority": 145,
+      "turnout": 70.8,
+      "validVotes": 6463,
+      "id": "N.35",
+      "auditFlags": []
+    },
+    {
+      "code": "N.36",
+      "name": "PELANGAI",
+      "state": "Pahang",
+      "winner": "BN - UMNO",
+      "group": "BN",
+      "winnerCandidate": "DATO SRI ADNAN YAAKOB",
+      "winnerParty": "UMNO",
+      "electorate": 10391,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "HAMDAN BIN AHMAD",
+          "party": "PAS",
+          "coalition": "PR",
+          "votes": 2436,
+          "lostDeposit": false
+        },
+        {
+          "name": "DATO SRI ADNAN YAAKOB",
+          "party": "UMNO",
+          "coalition": "BN",
+          "votes": 5406,
+          "lostDeposit": false
+        }
+      ],
+      "year": 2008,
+      "sourceSeat": "N.36 Pelangai",
+      "majority": 2970,
+      "turnout": 77.09,
+      "validVotes": 7842,
+      "id": "N.36",
+      "auditFlags": []
+    },
+    {
+      "code": "N.37",
+      "name": "GUAI",
+      "state": "Pahang",
+      "winner": "BN - UMNO",
+      "group": "BN",
+      "winnerCandidate": "NOROLAZALI BIN SULAIMAN",
+      "winnerParty": "UMNO",
+      "electorate": 14881,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "NOROLAZALI BIN SULAIMAN",
+          "party": "UMNO",
+          "coalition": "BN",
+          "votes": 6780,
+          "lostDeposit": false
+        },
+        {
+          "name": "MUSANIFF AB. RAHMAN",
+          "party": "PAS",
+          "coalition": "PR",
+          "votes": 4839,
+          "lostDeposit": false
+        }
+      ],
+      "year": 2008,
+      "sourceSeat": "N.37 Guai",
+      "majority": 1941,
+      "turnout": 79.32,
+      "validVotes": 11619,
+      "id": "N.37",
+      "auditFlags": []
+    },
+    {
+      "code": "N.38",
+      "name": "TRIANG",
+      "state": "Pahang",
+      "winner": "PR - DAP",
+      "group": "PR",
+      "winnerCandidate": "LEONG NGAH NGAH",
+      "winnerParty": "DAP",
+      "electorate": 15844,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "TAN TIN LOON",
+          "party": "GERAKAN",
+          "coalition": "BN",
+          "votes": 4652,
+          "lostDeposit": false
+        },
+        {
+          "name": "LEONG NGAH NGAH",
+          "party": "DAP",
+          "coalition": "PR",
+          "votes": 7121,
+          "lostDeposit": false
+        }
+      ],
+      "year": 2008,
+      "sourceSeat": "N.38 Triang",
+      "majority": 2469,
+      "turnout": 76.04,
+      "validVotes": 11773,
+      "id": "N.38",
+      "auditFlags": []
+    },
+    {
+      "code": "N.39",
+      "name": "KEMAYAN",
+      "state": "Pahang",
+      "winner": "BN - UMNO",
+      "group": "BN",
+      "winnerCandidate": "MOHD FADIL BIN OSMAN",
+      "winnerParty": "UMNO",
+      "electorate": 12268,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "MOHD SHUKRI",
+          "party": "PKR",
+          "coalition": "PR",
+          "votes": 2650,
+          "lostDeposit": false
+        },
+        {
+          "name": "MOHD FADIL BIN OSMAN",
+          "party": "UMNO",
+          "coalition": "BN",
+          "votes": 6328,
+          "lostDeposit": false
+        }
+      ],
+      "year": 2008,
+      "sourceSeat": "N.39 Kemayan",
+      "majority": 3678,
+      "turnout": 75.11,
+      "validVotes": 8978,
+      "id": "N.39",
+      "auditFlags": []
+    },
+    {
+      "code": "N.40",
+      "name": "BUKIT IBAM",
+      "state": "Pahang",
+      "winner": "BN - UMNO",
+      "group": "BN",
+      "winnerCandidate": "HJ MOHAMMAD SAHFRI AB AZIZ",
+      "winnerParty": "UMNO",
+      "electorate": 15499,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "USTAZ HAJI SHUKRI BIN HAJI AHMAD",
+          "party": "PAS",
+          "coalition": "PR",
+          "votes": 4658,
+          "lostDeposit": false
+        },
+        {
+          "name": "HJ MOHAMMAD SAHFRI AB AZIZ",
+          "party": "UMNO",
+          "coalition": "BN",
+          "votes": 7326,
+          "lostDeposit": false
+        }
+      ],
+      "year": 2008,
+      "sourceSeat": "N.40 Bukit Ibam",
+      "majority": 2668,
+      "turnout": 80.06,
+      "validVotes": 11984,
+      "id": "N.40",
+      "auditFlags": []
+    },
+    {
+      "code": "N.41",
+      "name": "MUADZAM SHAH",
+      "state": "Pahang",
+      "winner": "BN - UMNO",
+      "group": "BN",
+      "winnerCandidate": "DATO' MAZNAH BINTI MAZLAN",
+      "winnerParty": "UMNO",
+      "electorate": 12741,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "RABIDIN BIN KASMAWI",
+          "party": "PKR",
+          "coalition": "PR",
+          "votes": 3161,
+          "lostDeposit": false
+        },
+        {
+          "name": "DATO' MAZNAH BINTI MAZLAN",
+          "party": "UMNO",
+          "coalition": "BN",
+          "votes": 6681,
+          "lostDeposit": false
+        }
+      ],
+      "year": 2008,
+      "sourceSeat": "N.41 Muadzam Shah",
+      "majority": 3520,
+      "turnout": 79.62,
+      "validVotes": 9842,
+      "id": "N.41",
+      "auditFlags": []
+    },
+    {
+      "code": "N.42",
+      "name": "TIOMAN",
+      "state": "Pahang",
+      "winner": "BN - UMNO",
+      "group": "BN",
+      "winnerCandidate": "KAPT (B) HJ. MOHD JOHARI BIN HJ. HUSSAIN",
+      "winnerParty": "UMNO",
+      "electorate": 13461,
+      "uncontested": false,
+      "candidates": [
+        {
+          "name": "KAPT (B) HJ. MOHD JOHARI BIN HJ. HUSSAIN",
+          "party": "UMNO",
+          "coalition": "BN",
+          "votes": 6375,
+          "lostDeposit": false
+        },
+        {
+          "name": "MOHD FADZLI BIN MOHD RAMLY",
+          "party": "PAS",
+          "coalition": "PR",
+          "votes": 3761,
+          "lostDeposit": false
+        }
+      ],
+      "year": 2008,
+      "sourceSeat": "N.42 Tioman",
+      "majority": 2614,
+      "turnout": 77.08,
+      "validVotes": 10136,
+      "id": "N.42",
+      "auditFlags": []
+    }
+  ]
+}
