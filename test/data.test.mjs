@@ -192,5 +192,26 @@ test("the shipped successor list relabels Alliance variants as BN across 1974, a
   assert.ok(g("federal", "", 1969, 1974).includes("SABAH ALLIANCE"));
   assert.ok(!g("federal", "", 1974, 1982).includes("SARAWAK ALLIANCE"));   // both elections are after the change
   assert.deepEqual(g("state", "Sarawak", 2016, 2021), ["BN"]);
+  assert.deepEqual(g("federal", "", 2013, 2018), []);    // GE14 itself was still labelled BN
+  assert.deepEqual(g("federal", "", 2018, 2022), ["BN"]);
   assert.deepEqual(g("state", "Selangor", 2013, 2018), []);
+});
+
+test("federal 2018 vs 2022 counts only Sarawak BN seats as GPS successors", () => {
+  const load = (y) => JSON.parse(readFileSync(new URL(`../data/build/federal/${y}.json`, import.meta.url))).rows;
+  const list = JSON.parse(readFileSync(new URL("../data/successors.json", import.meta.url))).successors;
+  const successors = applicableSuccessors(list, { level: "federal", stateName: null, olderYear: 2018, newerYear: 2022 });
+  assert.deepEqual(successors.map((s) => s.from), ["BN"]);
+  const run = (useSuccessors) => compareSelected("federal", load(2022), load(2018), "group", { selectedYear: 2022, otherYear: 2018, successors, useSuccessors });
+  const plain = run(false).delta, relabelled = run(true).delta;
+  assert.deepEqual(plain.get("BN"), { now: 30, before: 79, diff: -49 });
+  assert.deepEqual(plain.get("GPS"), { now: 23, before: 0, diff: 23 });
+  // 19 Sarawak BN seats in 2018 move to GPS; the other 60 BN seats stay BN
+  assert.deepEqual(relabelled.get("BN"), { now: 30, before: 60, diff: -30 });
+  assert.deepEqual(relabelled.get("GPS"), { now: 23, before: 19, diff: 4 });
+  // the same comparison read from the older election's side agrees
+  const back = compareSelected("federal", load(2018), load(2022), "group", { selectedYear: 2018, otherYear: 2022, successors, useSuccessors: true }).delta;
+  // read from 2018, 2022's 23 Sarawak GPS seats count as BN (30 + 23), and Peninsular BN is untouched
+  assert.deepEqual(back.get("BN"), { now: 79, before: 53, diff: 26 });
+  assert.equal(back.get("GPS"), undefined);
 });

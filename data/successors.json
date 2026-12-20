@@ -1,16 +1,17 @@
 {
   "schemaVersion": 1,
-  "note": "Coalition labels change even when the same parties keep winning. When two elections are compared, an applicable entry lets the older election's label be counted under its successor. Each entry is a documented, checkable claim; the UI shows the reason and lets the reader switch it off.",
+  "note": "Coalition labels change even when the same parties keep winning. When two elections are compared, an applicable entry lets the older election's label be counted under its successor. Each entry is a documented, checkable claim; the UI shows the reason and lets the reader switch it off. `lastOld` is the last election year that used the old label (default: the year before `since`); an entry applies when the older election is no later than `lastOld` and the newer one is after it. `scope.state` limits a federal entry to the seats of that state.",
   "successors": [
     {
       "from": "BN",
       "to": "GPS",
       "since": 2018,
       "scope": {
-        "level": "state",
+        "level": "any",
         "state": "Sarawak"
       },
-      "reason": "Sarawak's Barisan Nasional parties (PBB, PRS, SUPP and SPDP/PDP) left BN in 2018 and formed Gabungan Parti Sarawak. The parties that won as BN in Sarawak in 2016 are the ones that won as GPS in 2021."
+      "reason": "Sarawak's Barisan Nasional parties (PBB, PRS, SUPP and SPDP/PDP) left BN in 2018 and formed Gabungan Parti Sarawak. Sarawak seats won as BN in 2018, including the 2018 general election, and the parties that won as BN in Sarawak in 2016 are the ones that won as GPS in 2021. In a federal comparison it relabels Sarawak seats only; Peninsular and Sabah BN seats stay BN.",
+      "lastOld": 2018
     },
     {
       "from": "ALLIANCE",
