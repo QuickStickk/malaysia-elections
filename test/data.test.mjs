@@ -79,7 +79,7 @@ test("state join keeps only the chosen state's polygons", () => {
 
 test("compare: seat deltas, changed seats by unique name, successor relabelling", () => {
   const now = [{ name: "A", group: "GPS", winnerParty: "PBB" }, { name: "B", group: "PH", winnerParty: "DAP" }, { name: "C", group: "GPS", winnerParty: "PBB" }];
-  const before = [{ name: "A", group: "BN", winnerParty: "PBB" }, { name: "B", group: "BN", winnerParty: "SUPP" }, { name: "C", group: "BN", winnerParty: "PBB" }];
+  const before = [{ name: "A", state: "Sarawak", group: "BN", winnerParty: "PBB" }, { name: "B", state: "Sarawak", group: "BN", winnerParty: "SUPP" }, { name: "C", state: "Sarawak", group: "BN", winnerParty: "PBB" }];
   const raw = compareElections("state", now, before);
   assert.deepEqual(raw.changed.map((c) => c.row.name), ["B"]);   // A and C: same party under a renamed coalition
   const succ = applicableSuccessors([{ from: "BN", to: "GPS", since: 2018, scope: { level: "state", state: "Sarawak" }, reason: "x" }],
@@ -124,12 +124,12 @@ import { compareSelected } from "../js/data.js";
 
 const SARAWAK_SUCCESSOR = [{ from: "BN", to: "GPS", since: 2018, scope: { level: "state", state: "Sarawak" }, reason: "x" }];
 const SEATS_2016 = [
-  { name: "A", group: "BN", winnerParty: "PBB" }, { name: "B", group: "BN", winnerParty: "SUPP" },
-  { name: "C", group: "BN", winnerParty: "PBB" }, { name: "D", group: "PH", winnerParty: "PKR" },
+  { name: "A", state: "Sarawak", group: "BN", winnerParty: "PBB" }, { name: "B", state: "Sarawak", group: "BN", winnerParty: "SUPP" },
+  { name: "C", state: "Sarawak", group: "BN", winnerParty: "PBB" }, { name: "D", state: "Sarawak", group: "PH", winnerParty: "PKR" },
 ];
 const SEATS_2021 = [
-  { name: "A", group: "GPS", winnerParty: "PBB" }, { name: "B", group: "PH", winnerParty: "DAP" },
-  { name: "C", group: "GPS", winnerParty: "PBB" }, { name: "D", group: "PH", winnerParty: "PKR" },
+  { name: "A", state: "Sarawak", group: "GPS", winnerParty: "PBB" }, { name: "B", state: "Sarawak", group: "PH", winnerParty: "DAP" },
+  { name: "C", state: "Sarawak", group: "GPS", winnerParty: "PBB" }, { name: "D", state: "Sarawak", group: "PH", winnerParty: "PKR" },
 ];
 const compareBoth = (opts = {}) => {
   const base = { successors: SARAWAK_SUCCESSOR, useSuccessors: true, ...opts };
@@ -214,4 +214,12 @@ test("federal 2018 vs 2022 counts only Sarawak BN seats as GPS successors", () =
   // read from 2018, 2022's 23 Sarawak GPS seats count as BN (30 + 23), and Peninsular BN is untouched
   assert.deepEqual(back.get("BN"), { now: 79, before: 53, diff: 26 });
   assert.equal(back.get("GPS"), undefined);
+});
+
+test("a state-scoped successor does not relabel a seat whose state is unknown or different", () => {
+  const successor = [{ from: "BN", to: "GPS", since: 2018, scope: { level: "any", state: "Sarawak" } }];
+  const rows = [
+    { name: "A", state: "SARAWAK", group: "BN" }, { name: "B", state: "SELANGOR", group: "BN" }, { name: "C", group: "BN" },
+  ];
+  assert.deepEqual(applySuccessors(rows, successor).map((r) => r.group), ["GPS", "BN", "BN"]);
 });

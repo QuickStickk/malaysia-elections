@@ -38,10 +38,10 @@ export function applicableSuccessors(list, { level, stateName, olderYear, newerY
   });
 }
 
-/** A state-scoped successor only relabels seats of that state (rows without a state are taken as in scope). */
+/** A state-scoped successor only relabels seats known to be in that state; a row with no state is left alone. */
 function inScope(row, successor) {
   const state = successor.scope && successor.scope.state;
-  return !state || !row.state || canonicalState(row.state) === canonicalState(state);
+  return !state || (Boolean(row.state) && canonicalState(row.state) === canonicalState(state));
 }
 
 /** Copy of the older election's rows with successor labels applied (group view only). */

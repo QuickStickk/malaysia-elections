@@ -20,11 +20,11 @@ The Atlas preserves attribution and source provenance, but this repository does 
 
 ## Source inventory
 
-Every result dataset in the repository, by origin. "Status" is what the repository can show; it is not legal advice, and none of these terms have been confirmed with the publishers. The Singapore Elections Department table is the one dataset whose reuse terms are still unknown.
+Every result dataset in the repository, by origin. "Status" is what the repository can show; it is not legal advice, and none of these terms have been confirmed with the publishers. The Singapore Elections Department table is the one dataset whose published reuse terms are unknown; the earlier Sabah and Sarawak atlas repositories are a separate gap (their licences have not been looked up, but they mainly pass on Tindak-derived data).
 
 | Dataset | Files | Publisher / origin | Stated terms | Status |
 |---|---|---|---|---|
-| Federal 1955-2022 and Peninsular state 1954-2023, 2026 (Johor, Melaka, Negeri Sembilan) | `data/federal/source/`, `data/states/source/*.csv` (except the rows below) | Tindak Malaysia, HISTORICAL-ELECTION-RESULTS | `General_Licence` in the upstream repository: CC BY 4.0 wherever a directory has no licence file of its own; attribution to Tindak Malaysia and to every data source named in each dataset's metadata is compulsory | Licence identified (checked 2026-12-20). Per-directory licence files and the metadata source lists have **not** been checked file by file; attribution to those sources is not yet reproduced here |
+| Federal 1955-2022 and Peninsular state 1954-2023, 2026 (Johor, Melaka, Negeri Sembilan) | `data/federal/source/`, `data/states/source/*.csv` (except the rows below) | Tindak Malaysia, HISTORICAL-ELECTION-RESULTS | Set per upstream folder: see [Tindak Malaysia licences by upstream folder](#tindak-malaysia-licences-by-upstream-folder) | Licences identified (checked 2026-12-20). Source citation is by link to each folder's metadata: see [Source citations by upstream folder](#source-citations-by-upstream-folder); not copied here |
 | 2004 and 2008 Peninsular state, Melaka 2021, Sarawak 1974 | `meco-state-gaps-*.csv`, `data/states/history/meco-*.json` | ElectionData.MY, MECo candidate-level tables | Described by this project as CC0 | Not independently confirmed here; record the dataset page that states CC0 |
 | Sarawak 2026 | `2026-sarawak-meco-*.csv`, `data/states/history/sarawak-2026.json` | ElectionData.MY, MECo candidate-level tables | Described by this project as CC0 | As above |
 | Sabah 1967-2025 | `data/states/history/sabah.json` | Migrated from SRonaldooo/sabah-election-atlas, itself sourced mainly from Tindak Malaysia | Derived from Tindak Malaysia data (CC BY 4.0 as above); the earlier atlas repository's own licence is not recorded here | Inherited attribution applies; repository licence **unchecked** |
@@ -32,6 +32,51 @@ Every result dataset in the repository, by origin. "Status" is what the reposito
 | Sarawak 1969 | `data/states/source/1969.csv` | Tindak Malaysia file set | As the first row | Licence identified, as the first row |
 | Singapore 1963 | `data/states/source/singapore-1963.csv` | Transcribed from the Singapore Elections Department results page | Reuse terms not established | **Unresolved** |
 | Boundary layers | `data/boundaries/` (fetched at build time) | ElectionData.MY | Described as CC0 | Not independently confirmed here |
+
+## Tindak Malaysia licences by upstream folder
+
+The upstream repository ([TindakMalaysia/HISTORICAL-ELECTION-RESULTS](https://github.com/TindakMalaysia/HISTORICAL-ELECTION-RESULTS)) has a root [`General_Licence`](https://github.com/TindakMalaysia/HISTORICAL-ELECTION-RESULTS/blob/main/General_Licence): Creative Commons Attribution 4.0 wherever a folder has no licence file of its own, with compulsory attribution to Tindak Malaysia and to every data source named in the metadata of each dataset used. Four folders have their own `Licence` file. Checked against the repository tree and files on 2026-12-20:
+
+| Upstream folder | Licence file | Used here for |
+|---|---|---|
+| `1955-ELECTION-RESULTS` | Public Domain Mark 1.0 | Federal 1955; Johor and Terengganu 1954 and the 1955 state tables |
+| `2013-ELECTION-RESULTS` | MIT, copyright 2023 TindakMalaysia Network Services PLT (the notice is reproduced below); also asks for "Mandatory Citations as per the Metadata Sources" | Federal 2013 and the 2013 state results |
+| `2023-PRN6-STATE-ELECTIONS` | CC BY 4.0, "Compulsory Citation of all Sources listed in Metadata" | The 2023 state results |
+| `1971-SABAH-STATE-ELECTIONS` | CC BY 4.0, same citation wording | Sabah 1971, through `data/states/history/sabah.json` |
+| every other folder used here | none, so the `General_Licence` CC BY 4.0 applies | Federal 1959-1999, 2004, 2008, 2018, 2022; state 1959-1999, 2018, 2022, Kelantan 1978, Johor 2022, Johor, Melaka and Negeri Sembilan 2026; Sarawak 1969 |
+
+Which upstream folder a file came from is inferred from its election year and file name; the repository does not record it per file. The Sabah and Sarawak files migrated from the earlier atlases (`sabah.json`, `sarawak.json`) are likely Tindak-derived for the same years, but the earlier repositories do not record which; their own licences are unchecked.
+
+### Source citations by upstream folder
+
+Tindak's licences ask for citation of the sources listed in each dataset's metadata. This project credits those sources by link, which CC BY 4.0 section 3(a)(2) allows, rather than copying them. The metadata folder to follow for each upstream folder:
+
+| Upstream folder | Used here for | Metadata (sources of the results) | Citation required by |
+|---|---|---|---|
+| `1955-ELECTION-RESULTS` | Federal 1955; 1954-55 state tables | [`METADATA_NEW`](https://github.com/TindakMalaysia/HISTORICAL-ELECTION-RESULTS/tree/main/1955-ELECTION-RESULTS/METADATA_NEW) | Public domain; no citation required, given as a courtesy |
+| `2013-ELECTION-RESULTS` | Federal 2013; 2013 state results | [`METADATA`](https://github.com/TindakMalaysia/HISTORICAL-ELECTION-RESULTS/tree/main/2013-ELECTION-RESULTS/METADATA) | Its `Licence` ("Mandatory Citations as per the Metadata Sources") |
+| `2023-PRN6-STATE-ELECTIONS` | 2023 state results | [`METADATA`](https://github.com/TindakMalaysia/HISTORICAL-ELECTION-RESULTS/tree/main/2023-PRN6-STATE-ELECTIONS/METADATA) | Its `Licence` ("Compulsory Citation of all Sources listed in Metadata") |
+| `1971-SABAH-STATE-ELECTIONS` | Sabah 1971 | [`METADATA`](https://github.com/TindakMalaysia/HISTORICAL-ELECTION-RESULTS/tree/main/1971-SABAH-STATE-ELECTIONS/METADATA) | Its `Licence` (same wording) |
+| `2022-ELECTION-RESULTS` | Federal and state 2022 | [`METADATA`](https://github.com/TindakMalaysia/HISTORICAL-ELECTION-RESULTS/tree/main/2022-ELECTION-RESULTS/METADATA) | `General_Licence` |
+| Other `YYYY-ELECTION-RESULTS` folders (1959, 1964, 1969, 1974, 1978, 1982, 1986, 1990, 1995, 1999, 2004, 2008, 2018) | Federal and state results for those years | Each folder's `METADATA` directory: [1959](https://github.com/TindakMalaysia/HISTORICAL-ELECTION-RESULTS/tree/main/1959-ELECTION-RESULTS/METADATA), [1964](https://github.com/TindakMalaysia/HISTORICAL-ELECTION-RESULTS/tree/main/1964-ELECTION-RESULTS/METADATA), [1969](https://github.com/TindakMalaysia/HISTORICAL-ELECTION-RESULTS/tree/main/1969-ELECTION-RESULTS/METADATA), [1974](https://github.com/TindakMalaysia/HISTORICAL-ELECTION-RESULTS/tree/main/1974-ELECTION-RESULTS/METADATA), [1978](https://github.com/TindakMalaysia/HISTORICAL-ELECTION-RESULTS/tree/main/1978-ELECTION-RESULTS/METADATA), [1982](https://github.com/TindakMalaysia/HISTORICAL-ELECTION-RESULTS/tree/main/1982-ELECTION-RESULTS/METADATA), [1986](https://github.com/TindakMalaysia/HISTORICAL-ELECTION-RESULTS/tree/main/1986-ELECTION-RESULTS/METADATA), [1990](https://github.com/TindakMalaysia/HISTORICAL-ELECTION-RESULTS/tree/main/1990-ELECTION-RESULTS/METADATA), [1995](https://github.com/TindakMalaysia/HISTORICAL-ELECTION-RESULTS/tree/main/1995-ELECTION-RESULTS/METADATA), [1999](https://github.com/TindakMalaysia/HISTORICAL-ELECTION-RESULTS/tree/main/1999-ELECTION-RESULTS/METADATA), [2004](https://github.com/TindakMalaysia/HISTORICAL-ELECTION-RESULTS/tree/main/2004-ELECTION-RESULTS/METADATA), [2008](https://github.com/TindakMalaysia/HISTORICAL-ELECTION-RESULTS/tree/main/2008-ELECTION-RESULTS/METADATA), [2018](https://github.com/TindakMalaysia/HISTORICAL-ELECTION-RESULTS/tree/main/2018-ELECTION-RESULTS/METADATA) | `General_Licence` |
+
+The metadata directory paths in this table were checked against the upstream directory listings on 2026-12-20 (1955, 2013, 2023 and 1971 by the author; the 1959-2018 folders by an independent reviewer; the 2022 link was already in this file). That the paths exist is verified. The contents of each metadata directory have not all been individually reconciled against the files imported here.
+
+Suggested citation, in the form Tindak Malaysia gives: TindakMalaysia. (2026). GitHub - TindakMalaysia/HISTORICAL-ELECTION-RESULTS: Repository for historical election results of Malaysia at the DUN and federal level. GitHub. https://github.com/TindakMalaysia/HISTORICAL-ELECTION-RESULTS
+
+### Notice for the MIT-licensed 2013 material
+
+Applies to the 2013 federal and state source files (`data/federal/source/2013.csv`, `data/states/source/2013.csv`) and the build files derived from them.
+
+> MIT License
+>
+> Copyright (c) 2023 TindakMalaysia Network Services PLT
+>
+> Permission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation files (the "Software"), to deal in the Software without restriction, including without limitation the rights to use, copy, modify, merge, publish, distribute, sublicense, and/or sell copies of the Software, and to permit persons to whom the Software is furnished to do so, subject to the following conditions:
+>
+> The above copyright notice and this permission notice shall be included in all copies or substantial portions of the Software.
+>
+> THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
 
 ## Generated datasets
 
