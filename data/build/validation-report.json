@@ -1759,6 +1759,3478 @@
       ]
     }
   },
+  "validationCoverage": {
+    "ballotReconciliation": {
+      "eligible": 4188,
+      "passed": 4188,
+      "failed": 0,
+      "skipped": {
+        "someColumnsAbsent": 3224,
+        "blankCell": 201,
+        "columnsAbsent": 2515
+      },
+      "bySource": {
+        "federal/1955": {
+          "eligible": 0,
+          "passed": 0,
+          "failed": 0,
+          "skipped": {
+            "someColumnsAbsent": 52
+          }
+        },
+        "federal/1959": {
+          "eligible": 0,
+          "passed": 0,
+          "failed": 0,
+          "skipped": {
+            "someColumnsAbsent": 104
+          }
+        },
+        "federal/1964": {
+          "eligible": 0,
+          "passed": 0,
+          "failed": 0,
+          "skipped": {
+            "someColumnsAbsent": 104
+          }
+        },
+        "federal/1969": {
+          "eligible": 0,
+          "passed": 0,
+          "failed": 0,
+          "skipped": {
+            "someColumnsAbsent": 144
+          }
+        },
+        "federal/1974": {
+          "eligible": 0,
+          "passed": 0,
+          "failed": 0,
+          "skipped": {
+            "someColumnsAbsent": 154
+          }
+        },
+        "federal/1978": {
+          "eligible": 0,
+          "passed": 0,
+          "failed": 0,
+          "skipped": {
+            "someColumnsAbsent": 154
+          }
+        },
+        "federal/1982": {
+          "eligible": 0,
+          "passed": 0,
+          "failed": 0,
+          "skipped": {
+            "someColumnsAbsent": 154
+          }
+        },
+        "federal/1986": {
+          "eligible": 0,
+          "passed": 0,
+          "failed": 0,
+          "skipped": {
+            "someColumnsAbsent": 177
+          }
+        },
+        "federal/1990": {
+          "eligible": 178,
+          "passed": 178,
+          "failed": 0,
+          "skipped": {
+            "blankCell": 2
+          }
+        },
+        "federal/1995": {
+          "eligible": 181,
+          "passed": 181,
+          "failed": 0,
+          "skipped": {
+            "blankCell": 11
+          }
+        },
+        "federal/1999": {
+          "eligible": 192,
+          "passed": 192,
+          "failed": 0,
+          "skipped": {
+            "blankCell": 1
+          }
+        },
+        "federal/2004": {
+          "eligible": 202,
+          "passed": 202,
+          "failed": 0,
+          "skipped": {
+            "blankCell": 17
+          }
+        },
+        "federal/2008": {
+          "eligible": 214,
+          "passed": 214,
+          "failed": 0,
+          "skipped": {
+            "blankCell": 8
+          }
+        },
+        "federal/2013": {
+          "eligible": 222,
+          "passed": 222,
+          "failed": 0,
+          "skipped": {}
+        },
+        "federal/2018": {
+          "eligible": 222,
+          "passed": 222,
+          "failed": 0,
+          "skipped": {}
+        },
+        "federal/2022": {
+          "eligible": 222,
+          "passed": 222,
+          "failed": 0,
+          "skipped": {}
+        },
+        "states/perlis/1955 (source/1955-perlis.csv)": {
+          "eligible": 0,
+          "passed": 0,
+          "failed": 0,
+          "skipped": {
+            "blankCell": 9
+          }
+        },
+        "states/perlis/1959 (source/1959.csv)": {
+          "eligible": 0,
+          "passed": 0,
+          "failed": 0,
+          "skipped": {
+            "someColumnsAbsent": 12
+          }
+        },
+        "states/perlis/1964 (source/1964.csv)": {
+          "eligible": 0,
+          "passed": 0,
+          "failed": 0,
+          "skipped": {
+            "someColumnsAbsent": 12
+          }
+        },
+        "states/perlis/1969 (source/1969.csv)": {
+          "eligible": 0,
+          "passed": 0,
+          "failed": 0,
+          "skipped": {
+            "someColumnsAbsent": 12
+          }
+        },
+        "states/perlis/1974 (source/1974.csv)": {
+          "eligible": 0,
+          "passed": 0,
+          "failed": 0,
+          "skipped": {
+            "someColumnsAbsent": 12
+          }
+        },
+        "states/perlis/1978 (source/1978.csv)": {
+          "eligible": 0,
+          "passed": 0,
+          "failed": 0,
+          "skipped": {
+            "someColumnsAbsent": 12
+          }
+        },
+        "states/perlis/1982 (source/1982.csv)": {
+          "eligible": 0,
+          "passed": 0,
+          "failed": 0,
+          "skipped": {
+            "someColumnsAbsent": 12
+          }
+        },
+        "states/perlis/1986 (source/1986.csv)": {
+          "eligible": 0,
+          "passed": 0,
+          "failed": 0,
+          "skipped": {
+            "someColumnsAbsent": 14
+          }
+        },
+        "states/perlis/1990 (source/1990.csv)": {
+          "eligible": 14,
+          "passed": 14,
+          "failed": 0,
+          "skipped": {}
+        },
+        "states/perlis/1995 (source/1995.csv)": {
+          "eligible": 15,
+          "passed": 15,
+          "failed": 0,
+          "skipped": {}
+        },
+        "states/perlis/1999 (source/1999.csv)": {
+          "eligible": 15,
+          "passed": 15,
+          "failed": 0,
+          "skipped": {}
+        },
+        "states/perlis/2004 (history/meco-perlis.json)": {
+          "eligible": 0,
+          "passed": 0,
+          "failed": 0,
+          "skipped": {
+            "columnsAbsent": 15
+          }
+        },
+        "states/perlis/2008 (history/meco-perlis.json)": {
+          "eligible": 0,
+          "passed": 0,
+          "failed": 0,
+          "skipped": {
+            "columnsAbsent": 15
+          }
+        },
+        "states/perlis/2013 (source/2013.csv)": {
+          "eligible": 15,
+          "passed": 15,
+          "failed": 0,
+          "skipped": {}
+        },
+        "states/perlis/2018 (source/2018.csv)": {
+          "eligible": 15,
+          "passed": 15,
+          "failed": 0,
+          "skipped": {}
+        },
+        "states/perlis/2022 (source/2022.csv)": {
+          "eligible": 15,
+          "passed": 15,
+          "failed": 0,
+          "skipped": {}
+        },
+        "states/kedah/1955 (source/1955-kedah.csv)": {
+          "eligible": 0,
+          "passed": 0,
+          "failed": 0,
+          "skipped": {
+            "blankCell": 12
+          }
+        },
+        "states/kedah/1959 (source/1959.csv)": {
+          "eligible": 0,
+          "passed": 0,
+          "failed": 0,
+          "skipped": {
+            "someColumnsAbsent": 24
+          }
+        },
+        "states/kedah/1964 (source/1964.csv)": {
+          "eligible": 0,
+          "passed": 0,
+          "failed": 0,
+          "skipped": {
+            "someColumnsAbsent": 24
+          }
+        },
+        "states/kedah/1969 (source/1969.csv)": {
+          "eligible": 0,
+          "passed": 0,
+          "failed": 0,
+          "skipped": {
+            "someColumnsAbsent": 24
+          }
+        },
+        "states/kedah/1974 (source/1974.csv)": {
+          "eligible": 0,
+          "passed": 0,
+          "failed": 0,
+          "skipped": {
+            "someColumnsAbsent": 26
+          }
+        },
+        "states/kedah/1978 (source/1978.csv)": {
+          "eligible": 0,
+          "passed": 0,
+          "failed": 0,
+          "skipped": {
+            "someColumnsAbsent": 26
+          }
+        },
+        "states/kedah/1982 (source/1982.csv)": {
+          "eligible": 0,
+          "passed": 0,
+          "failed": 0,
+          "skipped": {
+            "someColumnsAbsent": 26
+          }
+        },
+        "states/kedah/1986 (source/1986.csv)": {
+          "eligible": 0,
+          "passed": 0,
+          "failed": 0,
+          "skipped": {
+            "someColumnsAbsent": 28
+          }
+        },
+        "states/kedah/1990 (source/1990.csv)": {
+          "eligible": 28,
+          "passed": 28,
+          "failed": 0,
+          "skipped": {}
+        },
+        "states/kedah/1995 (source/1995.csv)": {
+          "eligible": 36,
+          "passed": 36,
+          "failed": 0,
+          "skipped": {}
+        },
+        "states/kedah/1999 (source/1999.csv)": {
+          "eligible": 36,
+          "passed": 36,
+          "failed": 0,
+          "skipped": {}
+        },
+        "states/kedah/2004 (history/meco-kedah.json)": {
+          "eligible": 0,
+          "passed": 0,
+          "failed": 0,
+          "skipped": {
+            "columnsAbsent": 36
+          }
+        },
+        "states/kedah/2008 (history/meco-kedah.json)": {
+          "eligible": 0,
+          "passed": 0,
+          "failed": 0,
+          "skipped": {
+            "columnsAbsent": 36
+          }
+        },
+        "states/kedah/2013 (source/2013.csv)": {
+          "eligible": 36,
+          "passed": 36,
+          "failed": 0,
+          "skipped": {}
+        },
+        "states/kedah/2018 (source/2018.csv)": {
+          "eligible": 36,
+          "passed": 36,
+          "failed": 0,
+          "skipped": {}
+        },
+        "states/kedah/2023 (source/2023.csv)": {
+          "eligible": 36,
+          "passed": 36,
+          "failed": 0,
+          "skipped": {}
+        },
+        "states/kelantan/1955 (source/1955-kelantan.csv)": {
+          "eligible": 0,
+          "passed": 0,
+          "failed": 0,
+          "skipped": {
+            "blankCell": 16
+          }
+        },
+        "states/kelantan/1959 (source/1959.csv)": {
+          "eligible": 0,
+          "passed": 0,
+          "failed": 0,
+          "skipped": {
+            "someColumnsAbsent": 30
+          }
+        },
+        "states/kelantan/1964 (source/1964.csv)": {
+          "eligible": 0,
+          "passed": 0,
+          "failed": 0,
+          "skipped": {
+            "someColumnsAbsent": 30
+          }
+        },
+        "states/kelantan/1969 (source/1969.csv)": {
+          "eligible": 0,
+          "passed": 0,
+          "failed": 0,
+          "skipped": {
+            "someColumnsAbsent": 30
+          }
+        },
+        "states/kelantan/1974 (source/1974.csv)": {
+          "eligible": 0,
+          "passed": 0,
+          "failed": 0,
+          "skipped": {
+            "someColumnsAbsent": 36
+          }
+        },
+        "states/kelantan/1978 (source/1978-kelantan.csv)": {
+          "eligible": 0,
+          "passed": 0,
+          "failed": 0,
+          "skipped": {
+            "someColumnsAbsent": 36
+          }
+        },
+        "states/kelantan/1982 (source/1982.csv)": {
+          "eligible": 0,
+          "passed": 0,
+          "failed": 0,
+          "skipped": {
+            "someColumnsAbsent": 36
+          }
+        },
+        "states/kelantan/1986 (source/1986.csv)": {
+          "eligible": 0,
+          "passed": 0,
+          "failed": 0,
+          "skipped": {
+            "someColumnsAbsent": 39
+          }
+        },
+        "states/kelantan/1990 (source/1990.csv)": {
+          "eligible": 39,
+          "passed": 39,
+          "failed": 0,
+          "skipped": {}
+        },
+        "states/kelantan/1995 (source/1995.csv)": {
+          "eligible": 43,
+          "passed": 43,
+          "failed": 0,
+          "skipped": {}
+        },
+        "states/kelantan/1999 (source/1999.csv)": {
+          "eligible": 43,
+          "passed": 43,
+          "failed": 0,
+          "skipped": {}
+        },
+        "states/kelantan/2004 (history/meco-kelantan.json)": {
+          "eligible": 0,
+          "passed": 0,
+          "failed": 0,
+          "skipped": {
+            "columnsAbsent": 45
+          }
+        },
+        "states/kelantan/2008 (history/meco-kelantan.json)": {
+          "eligible": 0,
+          "passed": 0,
+          "failed": 0,
+          "skipped": {
+            "columnsAbsent": 45
+          }
+        },
+        "states/kelantan/2013 (source/2013.csv)": {
+          "eligible": 45,
+          "passed": 45,
+          "failed": 0,
+          "skipped": {}
+        },
+        "states/kelantan/2018 (source/2018.csv)": {
+          "eligible": 45,
+          "passed": 45,
+          "failed": 0,
+          "skipped": {}
+        },
+        "states/kelantan/2023 (source/2023.csv)": {
+          "eligible": 45,
+          "passed": 45,
+          "failed": 0,
+          "skipped": {}
+        },
+        "states/terengganu/1954 (source/1954-terengganu.csv)": {
+          "eligible": 0,
+          "passed": 0,
+          "failed": 0,
+          "skipped": {
+            "blankCell": 15
+          }
+        },
+        "states/terengganu/1959 (source/1959.csv)": {
+          "eligible": 0,
+          "passed": 0,
+          "failed": 0,
+          "skipped": {
+            "someColumnsAbsent": 24
+          }
+        },
+        "states/terengganu/1964 (source/1964.csv)": {
+          "eligible": 0,
+          "passed": 0,
+          "failed": 0,
+          "skipped": {
+            "someColumnsAbsent": 24
+          }
+        },
+        "states/terengganu/1969 (source/1969.csv)": {
+          "eligible": 0,
+          "passed": 0,
+          "failed": 0,
+          "skipped": {
+            "someColumnsAbsent": 24
+          }
+        },
+        "states/terengganu/1974 (source/1974.csv)": {
+          "eligible": 0,
+          "passed": 0,
+          "failed": 0,
+          "skipped": {
+            "someColumnsAbsent": 28
+          }
+        },
+        "states/terengganu/1978 (source/1978.csv)": {
+          "eligible": 0,
+          "passed": 0,
+          "failed": 0,
+          "skipped": {
+            "someColumnsAbsent": 28
+          }
+        },
+        "states/terengganu/1982 (source/1982.csv)": {
+          "eligible": 0,
+          "passed": 0,
+          "failed": 0,
+          "skipped": {
+            "someColumnsAbsent": 28
+          }
+        },
+        "states/terengganu/1986 (source/1986.csv)": {
+          "eligible": 0,
+          "passed": 0,
+          "failed": 0,
+          "skipped": {
+            "someColumnsAbsent": 32
+          }
+        },
+        "states/terengganu/1990 (source/1990.csv)": {
+          "eligible": 32,
+          "passed": 32,
+          "failed": 0,
+          "skipped": {}
+        },
+        "states/terengganu/1995 (source/1995.csv)": {
+          "eligible": 30,
+          "passed": 30,
+          "failed": 0,
+          "skipped": {
+            "blankCell": 2
+          }
+        },
+        "states/terengganu/1999 (source/1999.csv)": {
+          "eligible": 32,
+          "passed": 32,
+          "failed": 0,
+          "skipped": {}
+        },
+        "states/terengganu/2004 (history/meco-terengganu.json)": {
+          "eligible": 0,
+          "passed": 0,
+          "failed": 0,
+          "skipped": {
+            "columnsAbsent": 32
+          }
+        },
+        "states/terengganu/2008 (history/meco-terengganu.json)": {
+          "eligible": 0,
+          "passed": 0,
+          "failed": 0,
+          "skipped": {
+            "columnsAbsent": 32
+          }
+        },
+        "states/terengganu/2013 (source/2013.csv)": {
+          "eligible": 32,
+          "passed": 32,
+          "failed": 0,
+          "skipped": {}
+        },
+        "states/terengganu/2018 (source/2018.csv)": {
+          "eligible": 32,
+          "passed": 32,
+          "failed": 0,
+          "skipped": {}
+        },
+        "states/terengganu/2023 (source/2023.csv)": {
+          "eligible": 32,
+          "passed": 32,
+          "failed": 0,
+          "skipped": {}
+        },
+        "states/pulau-penang/1955 (source/1955-pulau-penang.csv)": {
+          "eligible": 0,
+          "passed": 0,
+          "failed": 0,
+          "skipped": {
+            "blankCell": 14
+          }
+        },
+        "states/pulau-penang/1959 (source/1959.csv)": {
+          "eligible": 0,
+          "passed": 0,
+          "failed": 0,
+          "skipped": {
+            "someColumnsAbsent": 24
+          }
+        },
+        "states/pulau-penang/1964 (source/1964.csv)": {
+          "eligible": 0,
+          "passed": 0,
+          "failed": 0,
+          "skipped": {
+            "someColumnsAbsent": 24
+          }
+        },
+        "states/pulau-penang/1969 (source/1969.csv)": {
+          "eligible": 0,
+          "passed": 0,
+          "failed": 0,
+          "skipped": {
+            "someColumnsAbsent": 24
+          }
+        },
+        "states/pulau-penang/1974 (source/1974.csv)": {
+          "eligible": 0,
+          "passed": 0,
+          "failed": 0,
+          "skipped": {
+            "someColumnsAbsent": 27
+          }
+        },
+        "states/pulau-penang/1978 (source/1978.csv)": {
+          "eligible": 0,
+          "passed": 0,
+          "failed": 0,
+          "skipped": {
+            "someColumnsAbsent": 27
+          }
+        },
+        "states/pulau-penang/1982 (source/1982.csv)": {
+          "eligible": 0,
+          "passed": 0,
+          "failed": 0,
+          "skipped": {
+            "someColumnsAbsent": 27
+          }
+        },
+        "states/pulau-penang/1986 (source/1986.csv)": {
+          "eligible": 0,
+          "passed": 0,
+          "failed": 0,
+          "skipped": {
+            "someColumnsAbsent": 33
+          }
+        },
+        "states/pulau-penang/1990 (source/1990.csv)": {
+          "eligible": 33,
+          "passed": 33,
+          "failed": 0,
+          "skipped": {}
+        },
+        "states/pulau-penang/1995 (source/1995.csv)": {
+          "eligible": 33,
+          "passed": 33,
+          "failed": 0,
+          "skipped": {}
+        },
+        "states/pulau-penang/1999 (source/1999.csv)": {
+          "eligible": 33,
+          "passed": 33,
+          "failed": 0,
+          "skipped": {}
+        },
+        "states/pulau-penang/2004 (history/meco-pulau-penang.json)": {
+          "eligible": 0,
+          "passed": 0,
+          "failed": 0,
+          "skipped": {
+            "columnsAbsent": 40
+          }
+        },
+        "states/pulau-penang/2008 (history/meco-pulau-penang.json)": {
+          "eligible": 0,
+          "passed": 0,
+          "failed": 0,
+          "skipped": {
+            "columnsAbsent": 40
+          }
+        },
+        "states/pulau-penang/2013 (source/2013.csv)": {
+          "eligible": 40,
+          "passed": 40,
+          "failed": 0,
+          "skipped": {}
+        },
+        "states/pulau-penang/2018 (source/2018.csv)": {
+          "eligible": 40,
+          "passed": 40,
+          "failed": 0,
+          "skipped": {}
+        },
+        "states/pulau-penang/2023 (source/2023.csv)": {
+          "eligible": 40,
+          "passed": 40,
+          "failed": 0,
+          "skipped": {}
+        },
+        "states/perak/1955 (source/1955-perak.csv)": {
+          "eligible": 0,
+          "passed": 0,
+          "failed": 0,
+          "skipped": {
+            "blankCell": 20
+          }
+        },
+        "states/perak/1959 (source/1959.csv)": {
+          "eligible": 0,
+          "passed": 0,
+          "failed": 0,
+          "skipped": {
+            "someColumnsAbsent": 40
+          }
+        },
+        "states/perak/1964 (source/1964.csv)": {
+          "eligible": 0,
+          "passed": 0,
+          "failed": 0,
+          "skipped": {
+            "someColumnsAbsent": 40
+          }
+        },
+        "states/perak/1969 (source/1969.csv)": {
+          "eligible": 0,
+          "passed": 0,
+          "failed": 0,
+          "skipped": {
+            "someColumnsAbsent": 40
+          }
+        },
+        "states/perak/1974 (source/1974.csv)": {
+          "eligible": 0,
+          "passed": 0,
+          "failed": 0,
+          "skipped": {
+            "someColumnsAbsent": 42
+          }
+        },
+        "states/perak/1978 (source/1978.csv)": {
+          "eligible": 0,
+          "passed": 0,
+          "failed": 0,
+          "skipped": {
+            "someColumnsAbsent": 42
+          }
+        },
+        "states/perak/1982 (source/1982.csv)": {
+          "eligible": 0,
+          "passed": 0,
+          "failed": 0,
+          "skipped": {
+            "someColumnsAbsent": 42
+          }
+        },
+        "states/perak/1986 (source/1986.csv)": {
+          "eligible": 0,
+          "passed": 0,
+          "failed": 0,
+          "skipped": {
+            "someColumnsAbsent": 46
+          }
+        },
+        "states/perak/1990 (source/1990.csv)": {
+          "eligible": 46,
+          "passed": 46,
+          "failed": 0,
+          "skipped": {}
+        },
+        "states/perak/1995 (source/1995.csv)": {
+          "eligible": 52,
+          "passed": 52,
+          "failed": 0,
+          "skipped": {}
+        },
+        "states/perak/1999 (source/1999.csv)": {
+          "eligible": 52,
+          "passed": 52,
+          "failed": 0,
+          "skipped": {}
+        },
+        "states/perak/2004 (history/meco-perak.json)": {
+          "eligible": 0,
+          "passed": 0,
+          "failed": 0,
+          "skipped": {
+            "columnsAbsent": 59
+          }
+        },
+        "states/perak/2008 (history/meco-perak.json)": {
+          "eligible": 0,
+          "passed": 0,
+          "failed": 0,
+          "skipped": {
+            "columnsAbsent": 59
+          }
+        },
+        "states/perak/2013 (source/2013.csv)": {
+          "eligible": 59,
+          "passed": 59,
+          "failed": 0,
+          "skipped": {}
+        },
+        "states/perak/2018 (source/2018.csv)": {
+          "eligible": 59,
+          "passed": 59,
+          "failed": 0,
+          "skipped": {}
+        },
+        "states/perak/2022 (source/2022.csv)": {
+          "eligible": 59,
+          "passed": 59,
+          "failed": 0,
+          "skipped": {}
+        },
+        "states/selangor/1955 (source/1955-selangor.csv)": {
+          "eligible": 0,
+          "passed": 0,
+          "failed": 0,
+          "skipped": {
+            "blankCell": 13
+          }
+        },
+        "states/selangor/1959 (source/1959.csv)": {
+          "eligible": 0,
+          "passed": 0,
+          "failed": 0,
+          "skipped": {
+            "someColumnsAbsent": 28
+          }
+        },
+        "states/selangor/1964 (source/1964.csv)": {
+          "eligible": 0,
+          "passed": 0,
+          "failed": 0,
+          "skipped": {
+            "someColumnsAbsent": 28
+          }
+        },
+        "states/selangor/1969 (source/1969.csv)": {
+          "eligible": 0,
+          "passed": 0,
+          "failed": 0,
+          "skipped": {
+            "someColumnsAbsent": 28
+          }
+        },
+        "states/selangor/1974 (source/1974.csv)": {
+          "eligible": 0,
+          "passed": 0,
+          "failed": 0,
+          "skipped": {
+            "someColumnsAbsent": 33
+          }
+        },
+        "states/selangor/1978 (source/1978.csv)": {
+          "eligible": 0,
+          "passed": 0,
+          "failed": 0,
+          "skipped": {
+            "someColumnsAbsent": 33
+          }
+        },
+        "states/selangor/1982 (source/1982.csv)": {
+          "eligible": 0,
+          "passed": 0,
+          "failed": 0,
+          "skipped": {
+            "someColumnsAbsent": 33
+          }
+        },
+        "states/selangor/1986 (source/1986.csv)": {
+          "eligible": 0,
+          "passed": 0,
+          "failed": 0,
+          "skipped": {
+            "someColumnsAbsent": 42
+          }
+        },
+        "states/selangor/1990 (source/1990.csv)": {
+          "eligible": 42,
+          "passed": 42,
+          "failed": 0,
+          "skipped": {}
+        },
+        "states/selangor/1995 (source/1995.csv)": {
+          "eligible": 43,
+          "passed": 43,
+          "failed": 0,
+          "skipped": {
+            "blankCell": 5
+          }
+        },
+        "states/selangor/1999 (source/1999.csv)": {
+          "eligible": 48,
+          "passed": 48,
+          "failed": 0,
+          "skipped": {}
+        },
+        "states/selangor/2004 (history/meco-selangor.json)": {
+          "eligible": 0,
+          "passed": 0,
+          "failed": 0,
+          "skipped": {
+            "columnsAbsent": 56
+          }
+        },
+        "states/selangor/2008 (history/meco-selangor.json)": {
+          "eligible": 0,
+          "passed": 0,
+          "failed": 0,
+          "skipped": {
+            "columnsAbsent": 56
+          }
+        },
+        "states/selangor/2013 (source/2013.csv)": {
+          "eligible": 56,
+          "passed": 56,
+          "failed": 0,
+          "skipped": {}
+        },
+        "states/selangor/2018 (source/2018.csv)": {
+          "eligible": 56,
+          "passed": 56,
+          "failed": 0,
+          "skipped": {}
+        },
+        "states/selangor/2023 (source/2023.csv)": {
+          "eligible": 56,
+          "passed": 56,
+          "failed": 0,
+          "skipped": {}
+        },
+        "states/negeri-sembilan/1955 (source/1955-negeri-sembilan.csv)": {
+          "eligible": 0,
+          "passed": 0,
+          "failed": 0,
+          "skipped": {
+            "blankCell": 12
+          }
+        },
+        "states/negeri-sembilan/1959 (source/1959.csv)": {
+          "eligible": 0,
+          "passed": 0,
+          "failed": 0,
+          "skipped": {
+            "someColumnsAbsent": 24
+          }
+        },
+        "states/negeri-sembilan/1964 (source/1964.csv)": {
+          "eligible": 0,
+          "passed": 0,
+          "failed": 0,
+          "skipped": {
+            "someColumnsAbsent": 24
+          }
+        },
+        "states/negeri-sembilan/1969 (source/1969.csv)": {
+          "eligible": 0,
+          "passed": 0,
+          "failed": 0,
+          "skipped": {
+            "someColumnsAbsent": 24
+          }
+        },
+        "states/negeri-sembilan/1974 (source/1974.csv)": {
+          "eligible": 0,
+          "passed": 0,
+          "failed": 0,
+          "skipped": {
+            "someColumnsAbsent": 24
+          }
+        },
+        "states/negeri-sembilan/1978 (source/1978.csv)": {
+          "eligible": 0,
+          "passed": 0,
+          "failed": 0,
+          "skipped": {
+            "someColumnsAbsent": 24
+          }
+        },
+        "states/negeri-sembilan/1982 (source/1982.csv)": {
+          "eligible": 0,
+          "passed": 0,
+          "failed": 0,
+          "skipped": {
+            "someColumnsAbsent": 24
+          }
+        },
+        "states/negeri-sembilan/1986 (source/1986.csv)": {
+          "eligible": 0,
+          "passed": 0,
+          "failed": 0,
+          "skipped": {
+            "someColumnsAbsent": 28
+          }
+        },
+        "states/negeri-sembilan/1990 (source/1990.csv)": {
+          "eligible": 28,
+          "passed": 28,
+          "failed": 0,
+          "skipped": {}
+        },
+        "states/negeri-sembilan/1995 (source/1995.csv)": {
+          "eligible": 32,
+          "passed": 32,
+          "failed": 0,
+          "skipped": {}
+        },
+        "states/negeri-sembilan/1999 (source/1999.csv)": {
+          "eligible": 32,
+          "passed": 32,
+          "failed": 0,
+          "skipped": {}
+        },
+        "states/negeri-sembilan/2004 (history/meco-negeri-sembilan.json)": {
+          "eligible": 0,
+          "passed": 0,
+          "failed": 0,
+          "skipped": {
+            "columnsAbsent": 36
+          }
+        },
+        "states/negeri-sembilan/2008 (history/meco-negeri-sembilan.json)": {
+          "eligible": 0,
+          "passed": 0,
+          "failed": 0,
+          "skipped": {
+            "columnsAbsent": 36
+          }
+        },
+        "states/negeri-sembilan/2013 (source/2013.csv)": {
+          "eligible": 36,
+          "passed": 36,
+          "failed": 0,
+          "skipped": {}
+        },
+        "states/negeri-sembilan/2018 (source/2018.csv)": {
+          "eligible": 35,
+          "passed": 35,
+          "failed": 0,
+          "skipped": {
+            "blankCell": 1
+          }
+        },
+        "states/negeri-sembilan/2023 (source/2023.csv)": {
+          "eligible": 36,
+          "passed": 36,
+          "failed": 0,
+          "skipped": {}
+        },
+        "states/negeri-sembilan/2026 (source/2026-negeri-sembilan.csv)": {
+          "eligible": 36,
+          "passed": 36,
+          "failed": 0,
+          "skipped": {}
+        },
+        "states/melaka/1955 (source/1955-melaka.csv)": {
+          "eligible": 0,
+          "passed": 0,
+          "failed": 0,
+          "skipped": {
+            "blankCell": 8
+          }
+        },
+        "states/melaka/1959 (source/1959.csv)": {
+          "eligible": 0,
+          "passed": 0,
+          "failed": 0,
+          "skipped": {
+            "someColumnsAbsent": 20
+          }
+        },
+        "states/melaka/1964 (source/1964.csv)": {
+          "eligible": 0,
+          "passed": 0,
+          "failed": 0,
+          "skipped": {
+            "someColumnsAbsent": 20
+          }
+        },
+        "states/melaka/1969 (source/1969.csv)": {
+          "eligible": 0,
+          "passed": 0,
+          "failed": 0,
+          "skipped": {
+            "someColumnsAbsent": 20
+          }
+        },
+        "states/melaka/1974 (source/1974.csv)": {
+          "eligible": 0,
+          "passed": 0,
+          "failed": 0,
+          "skipped": {
+            "someColumnsAbsent": 20
+          }
+        },
+        "states/melaka/1978 (source/1978.csv)": {
+          "eligible": 0,
+          "passed": 0,
+          "failed": 0,
+          "skipped": {
+            "someColumnsAbsent": 20
+          }
+        },
+        "states/melaka/1982 (source/1982.csv)": {
+          "eligible": 0,
+          "passed": 0,
+          "failed": 0,
+          "skipped": {
+            "someColumnsAbsent": 20
+          }
+        },
+        "states/melaka/1986 (source/1986.csv)": {
+          "eligible": 0,
+          "passed": 0,
+          "failed": 0,
+          "skipped": {
+            "someColumnsAbsent": 20
+          }
+        },
+        "states/melaka/1990 (source/1990.csv)": {
+          "eligible": 20,
+          "passed": 20,
+          "failed": 0,
+          "skipped": {}
+        },
+        "states/melaka/1995 (source/1995.csv)": {
+          "eligible": 24,
+          "passed": 24,
+          "failed": 0,
+          "skipped": {
+            "blankCell": 1
+          }
+        },
+        "states/melaka/1999 (source/1999.csv)": {
+          "eligible": 25,
+          "passed": 25,
+          "failed": 0,
+          "skipped": {}
+        },
+        "states/melaka/2004 (history/meco-melaka.json)": {
+          "eligible": 0,
+          "passed": 0,
+          "failed": 0,
+          "skipped": {
+            "columnsAbsent": 28
+          }
+        },
+        "states/melaka/2008 (history/meco-melaka.json)": {
+          "eligible": 0,
+          "passed": 0,
+          "failed": 0,
+          "skipped": {
+            "columnsAbsent": 28
+          }
+        },
+        "states/melaka/2013 (source/2013.csv)": {
+          "eligible": 28,
+          "passed": 28,
+          "failed": 0,
+          "skipped": {}
+        },
+        "states/melaka/2018 (source/2018.csv)": {
+          "eligible": 28,
+          "passed": 28,
+          "failed": 0,
+          "skipped": {}
+        },
+        "states/melaka/2021 (history/meco-melaka.json)": {
+          "eligible": 0,
+          "passed": 0,
+          "failed": 0,
+          "skipped": {
+            "columnsAbsent": 28
+          }
+        },
+        "states/melaka/2026 (source/2026-melaka.csv)": {
+          "eligible": 28,
+          "passed": 28,
+          "failed": 0,
+          "skipped": {}
+        },
+        "states/johor/1954 (source/1954-johor.csv)": {
+          "eligible": 0,
+          "passed": 0,
+          "failed": 0,
+          "skipped": {
+            "blankCell": 16
+          }
+        },
+        "states/johor/1959 (source/1959.csv)": {
+          "eligible": 0,
+          "passed": 0,
+          "failed": 0,
+          "skipped": {
+            "someColumnsAbsent": 32
+          }
+        },
+        "states/johor/1964 (source/1964.csv)": {
+          "eligible": 0,
+          "passed": 0,
+          "failed": 0,
+          "skipped": {
+            "someColumnsAbsent": 32
+          }
+        },
+        "states/johor/1969 (source/1969.csv)": {
+          "eligible": 0,
+          "passed": 0,
+          "failed": 0,
+          "skipped": {
+            "someColumnsAbsent": 32
+          }
+        },
+        "states/johor/1974 (source/1974.csv)": {
+          "eligible": 0,
+          "passed": 0,
+          "failed": 0,
+          "skipped": {
+            "someColumnsAbsent": 32
+          }
+        },
+        "states/johor/1978 (source/1978.csv)": {
+          "eligible": 0,
+          "passed": 0,
+          "failed": 0,
+          "skipped": {
+            "someColumnsAbsent": 32
+          }
+        },
+        "states/johor/1982 (source/1982.csv)": {
+          "eligible": 0,
+          "passed": 0,
+          "failed": 0,
+          "skipped": {
+            "someColumnsAbsent": 32
+          }
+        },
+        "states/johor/1986 (source/1986.csv)": {
+          "eligible": 0,
+          "passed": 0,
+          "failed": 0,
+          "skipped": {
+            "someColumnsAbsent": 36
+          }
+        },
+        "states/johor/1990 (source/1990.csv)": {
+          "eligible": 36,
+          "passed": 36,
+          "failed": 0,
+          "skipped": {}
+        },
+        "states/johor/1995 (source/1995.csv)": {
+          "eligible": 39,
+          "passed": 39,
+          "failed": 0,
+          "skipped": {
+            "blankCell": 1
+          }
+        },
+        "states/johor/1999 (source/1999.csv)": {
+          "eligible": 39,
+          "passed": 39,
+          "failed": 0,
+          "skipped": {
+            "blankCell": 1
+          }
+        },
+        "states/johor/2004 (history/meco-johor.json)": {
+          "eligible": 0,
+          "passed": 0,
+          "failed": 0,
+          "skipped": {
+            "columnsAbsent": 56
+          }
+        },
+        "states/johor/2008 (history/meco-johor.json)": {
+          "eligible": 0,
+          "passed": 0,
+          "failed": 0,
+          "skipped": {
+            "columnsAbsent": 56
+          }
+        },
+        "states/johor/2013 (source/2013.csv)": {
+          "eligible": 56,
+          "passed": 56,
+          "failed": 0,
+          "skipped": {}
+        },
+        "states/johor/2018 (source/2018.csv)": {
+          "eligible": 56,
+          "passed": 56,
+          "failed": 0,
+          "skipped": {}
+        },
+        "states/johor/2022 (source/2022-johor.csv)": {
+          "eligible": 56,
+          "passed": 56,
+          "failed": 0,
+          "skipped": {}
+        },
+        "states/johor/2026 (source/2026-johor.csv)": {
+          "eligible": 56,
+          "passed": 56,
+          "failed": 0,
+          "skipped": {}
+        },
+        "states/pahang/1955 (source/1955-pahang.csv)": {
+          "eligible": 0,
+          "passed": 0,
+          "failed": 0,
+          "skipped": {
+            "blankCell": 16
+          }
+        },
+        "states/pahang/1959 (source/1959.csv)": {
+          "eligible": 0,
+          "passed": 0,
+          "failed": 0,
+          "skipped": {
+            "someColumnsAbsent": 24
+          }
+        },
+        "states/pahang/1964 (source/1964.csv)": {
+          "eligible": 0,
+          "passed": 0,
+          "failed": 0,
+          "skipped": {
+            "someColumnsAbsent": 24
+          }
+        },
+        "states/pahang/1969 (source/1969.csv)": {
+          "eligible": 0,
+          "passed": 0,
+          "failed": 0,
+          "skipped": {
+            "someColumnsAbsent": 24
+          }
+        },
+        "states/pahang/1974 (source/1974.csv)": {
+          "eligible": 0,
+          "passed": 0,
+          "failed": 0,
+          "skipped": {
+            "someColumnsAbsent": 32
+          }
+        },
+        "states/pahang/1978 (source/1978.csv)": {
+          "eligible": 0,
+          "passed": 0,
+          "failed": 0,
+          "skipped": {
+            "someColumnsAbsent": 32
+          }
+        },
+        "states/pahang/1982 (source/1982.csv)": {
+          "eligible": 0,
+          "passed": 0,
+          "failed": 0,
+          "skipped": {
+            "someColumnsAbsent": 32
+          }
+        },
+        "states/pahang/1986 (source/1986.csv)": {
+          "eligible": 0,
+          "passed": 0,
+          "failed": 0,
+          "skipped": {
+            "someColumnsAbsent": 33
+          }
+        },
+        "states/pahang/1990 (source/1990.csv)": {
+          "eligible": 33,
+          "passed": 33,
+          "failed": 0,
+          "skipped": {}
+        },
+        "states/pahang/1995 (source/1995.csv)": {
+          "eligible": 38,
+          "passed": 38,
+          "failed": 0,
+          "skipped": {}
+        },
+        "states/pahang/1999 (source/1999.csv)": {
+          "eligible": 38,
+          "passed": 38,
+          "failed": 0,
+          "skipped": {}
+        },
+        "states/pahang/2004 (history/meco-pahang.json)": {
+          "eligible": 0,
+          "passed": 0,
+          "failed": 0,
+          "skipped": {
+            "columnsAbsent": 42
+          }
+        },
+        "states/pahang/2008 (history/meco-pahang.json)": {
+          "eligible": 0,
+          "passed": 0,
+          "failed": 0,
+          "skipped": {
+            "columnsAbsent": 42
+          }
+        },
+        "states/pahang/2013 (source/2013.csv)": {
+          "eligible": 42,
+          "passed": 42,
+          "failed": 0,
+          "skipped": {}
+        },
+        "states/pahang/2018 (source/2018.csv)": {
+          "eligible": 42,
+          "passed": 42,
+          "failed": 0,
+          "skipped": {}
+        },
+        "states/pahang/2022 (source/2022.csv)": {
+          "eligible": 42,
+          "passed": 42,
+          "failed": 0,
+          "skipped": {}
+        },
+        "states/sabah/1967 (history/sabah.json)": {
+          "eligible": 0,
+          "passed": 0,
+          "failed": 0,
+          "skipped": {
+            "columnsAbsent": 32
+          }
+        },
+        "states/sabah/1971 (history/sabah.json)": {
+          "eligible": 0,
+          "passed": 0,
+          "failed": 0,
+          "skipped": {
+            "columnsAbsent": 32
+          }
+        },
+        "states/sabah/1976 (history/sabah.json)": {
+          "eligible": 0,
+          "passed": 0,
+          "failed": 0,
+          "skipped": {
+            "columnsAbsent": 48
+          }
+        },
+        "states/sabah/1981 (history/sabah.json)": {
+          "eligible": 0,
+          "passed": 0,
+          "failed": 0,
+          "skipped": {
+            "columnsAbsent": 48
+          }
+        },
+        "states/sabah/1985 (history/sabah.json)": {
+          "eligible": 0,
+          "passed": 0,
+          "failed": 0,
+          "skipped": {
+            "columnsAbsent": 48
+          }
+        },
+        "states/sabah/1986 (history/sabah.json)": {
+          "eligible": 0,
+          "passed": 0,
+          "failed": 0,
+          "skipped": {
+            "columnsAbsent": 48
+          }
+        },
+        "states/sabah/1990 (history/sabah.json)": {
+          "eligible": 0,
+          "passed": 0,
+          "failed": 0,
+          "skipped": {
+            "columnsAbsent": 48
+          }
+        },
+        "states/sabah/1994 (history/sabah.json)": {
+          "eligible": 0,
+          "passed": 0,
+          "failed": 0,
+          "skipped": {
+            "columnsAbsent": 48
+          }
+        },
+        "states/sabah/1999 (history/sabah.json)": {
+          "eligible": 0,
+          "passed": 0,
+          "failed": 0,
+          "skipped": {
+            "columnsAbsent": 48
+          }
+        },
+        "states/sabah/2004 (history/sabah.json)": {
+          "eligible": 0,
+          "passed": 0,
+          "failed": 0,
+          "skipped": {
+            "columnsAbsent": 60
+          }
+        },
+        "states/sabah/2008 (history/sabah.json)": {
+          "eligible": 0,
+          "passed": 0,
+          "failed": 0,
+          "skipped": {
+            "columnsAbsent": 60
+          }
+        },
+        "states/sabah/2013 (history/sabah.json)": {
+          "eligible": 0,
+          "passed": 0,
+          "failed": 0,
+          "skipped": {
+            "columnsAbsent": 60
+          }
+        },
+        "states/sabah/2018 (history/sabah.json)": {
+          "eligible": 0,
+          "passed": 0,
+          "failed": 0,
+          "skipped": {
+            "columnsAbsent": 60
+          }
+        },
+        "states/sabah/2020 (history/sabah.json)": {
+          "eligible": 0,
+          "passed": 0,
+          "failed": 0,
+          "skipped": {
+            "columnsAbsent": 73
+          }
+        },
+        "states/sabah/2025 (history/sabah.json)": {
+          "eligible": 0,
+          "passed": 0,
+          "failed": 0,
+          "skipped": {
+            "columnsAbsent": 73
+          }
+        },
+        "states/sarawak/1969 (source/1969.csv)": {
+          "eligible": 0,
+          "passed": 0,
+          "failed": 0,
+          "skipped": {
+            "someColumnsAbsent": 48
+          }
+        },
+        "states/sarawak/1974 (history/meco-sarawak.json)": {
+          "eligible": 0,
+          "passed": 0,
+          "failed": 0,
+          "skipped": {
+            "columnsAbsent": 48
+          }
+        },
+        "states/sarawak/1979 (history/sarawak.json)": {
+          "eligible": 0,
+          "passed": 0,
+          "failed": 0,
+          "skipped": {
+            "columnsAbsent": 48
+          }
+        },
+        "states/sarawak/1983 (history/sarawak.json)": {
+          "eligible": 0,
+          "passed": 0,
+          "failed": 0,
+          "skipped": {
+            "columnsAbsent": 48
+          }
+        },
+        "states/sarawak/1987 (history/sarawak.json)": {
+          "eligible": 0,
+          "passed": 0,
+          "failed": 0,
+          "skipped": {
+            "columnsAbsent": 48
+          }
+        },
+        "states/sarawak/1991 (history/sarawak.json)": {
+          "eligible": 0,
+          "passed": 0,
+          "failed": 0,
+          "skipped": {
+            "columnsAbsent": 56
+          }
+        },
+        "states/sarawak/1996 (history/sarawak.json)": {
+          "eligible": 0,
+          "passed": 0,
+          "failed": 0,
+          "skipped": {
+            "columnsAbsent": 62
+          }
+        },
+        "states/sarawak/2001 (history/sarawak.json)": {
+          "eligible": 0,
+          "passed": 0,
+          "failed": 0,
+          "skipped": {
+            "columnsAbsent": 62
+          }
+        },
+        "states/sarawak/2006 (history/sarawak.json)": {
+          "eligible": 0,
+          "passed": 0,
+          "failed": 0,
+          "skipped": {
+            "columnsAbsent": 71
+          }
+        },
+        "states/sarawak/2011 (history/sarawak.json)": {
+          "eligible": 0,
+          "passed": 0,
+          "failed": 0,
+          "skipped": {
+            "columnsAbsent": 71
+          }
+        },
+        "states/sarawak/2016 (history/sarawak.json)": {
+          "eligible": 0,
+          "passed": 0,
+          "failed": 0,
+          "skipped": {
+            "columnsAbsent": 82
+          }
+        },
+        "states/sarawak/2021 (history/sarawak.json)": {
+          "eligible": 0,
+          "passed": 0,
+          "failed": 0,
+          "skipped": {
+            "columnsAbsent": 82
+          }
+        },
+        "states/sarawak/2026 (history/sarawak-2026.json)": {
+          "eligible": 0,
+          "passed": 0,
+          "failed": 0,
+          "skipped": {
+            "columnsAbsent": 82
+          }
+        },
+        "states/singapore/1963 (source/singapore-1963.csv)": {
+          "eligible": 0,
+          "passed": 0,
+          "failed": 0,
+          "skipped": {
+            "columnsAbsent": 51
+          }
+        }
+      }
+    },
+    "candidateCount": {
+      "eligible": 120,
+      "passed": 120,
+      "failed": 0,
+      "skipped": {
+        "columnAbsent": 10008
+      },
+      "bySource": {
+        "federal/1955": {
+          "eligible": 0,
+          "passed": 0,
+          "failed": 0,
+          "skipped": {
+            "columnAbsent": 52
+          }
+        },
+        "federal/1959": {
+          "eligible": 0,
+          "passed": 0,
+          "failed": 0,
+          "skipped": {
+            "columnAbsent": 104
+          }
+        },
+        "federal/1964": {
+          "eligible": 0,
+          "passed": 0,
+          "failed": 0,
+          "skipped": {
+            "columnAbsent": 104
+          }
+        },
+        "federal/1969": {
+          "eligible": 0,
+          "passed": 0,
+          "failed": 0,
+          "skipped": {
+            "columnAbsent": 144
+          }
+        },
+        "federal/1974": {
+          "eligible": 0,
+          "passed": 0,
+          "failed": 0,
+          "skipped": {
+            "columnAbsent": 154
+          }
+        },
+        "federal/1978": {
+          "eligible": 0,
+          "passed": 0,
+          "failed": 0,
+          "skipped": {
+            "columnAbsent": 154
+          }
+        },
+        "federal/1982": {
+          "eligible": 0,
+          "passed": 0,
+          "failed": 0,
+          "skipped": {
+            "columnAbsent": 154
+          }
+        },
+        "federal/1986": {
+          "eligible": 0,
+          "passed": 0,
+          "failed": 0,
+          "skipped": {
+            "columnAbsent": 177
+          }
+        },
+        "federal/1990": {
+          "eligible": 0,
+          "passed": 0,
+          "failed": 0,
+          "skipped": {
+            "columnAbsent": 180
+          }
+        },
+        "federal/1995": {
+          "eligible": 0,
+          "passed": 0,
+          "failed": 0,
+          "skipped": {
+            "columnAbsent": 192
+          }
+        },
+        "federal/1999": {
+          "eligible": 0,
+          "passed": 0,
+          "failed": 0,
+          "skipped": {
+            "columnAbsent": 193
+          }
+        },
+        "federal/2004": {
+          "eligible": 0,
+          "passed": 0,
+          "failed": 0,
+          "skipped": {
+            "columnAbsent": 219
+          }
+        },
+        "federal/2008": {
+          "eligible": 0,
+          "passed": 0,
+          "failed": 0,
+          "skipped": {
+            "columnAbsent": 222
+          }
+        },
+        "federal/2013": {
+          "eligible": 0,
+          "passed": 0,
+          "failed": 0,
+          "skipped": {
+            "columnAbsent": 222
+          }
+        },
+        "federal/2018": {
+          "eligible": 0,
+          "passed": 0,
+          "failed": 0,
+          "skipped": {
+            "columnAbsent": 222
+          }
+        },
+        "federal/2022": {
+          "eligible": 0,
+          "passed": 0,
+          "failed": 0,
+          "skipped": {
+            "columnAbsent": 222
+          }
+        },
+        "states/perlis/1955 (source/1955-perlis.csv)": {
+          "eligible": 0,
+          "passed": 0,
+          "failed": 0,
+          "skipped": {
+            "columnAbsent": 9
+          }
+        },
+        "states/perlis/1959 (source/1959.csv)": {
+          "eligible": 0,
+          "passed": 0,
+          "failed": 0,
+          "skipped": {
+            "columnAbsent": 12
+          }
+        },
+        "states/perlis/1964 (source/1964.csv)": {
+          "eligible": 0,
+          "passed": 0,
+          "failed": 0,
+          "skipped": {
+            "columnAbsent": 12
+          }
+        },
+        "states/perlis/1969 (source/1969.csv)": {
+          "eligible": 0,
+          "passed": 0,
+          "failed": 0,
+          "skipped": {
+            "columnAbsent": 12
+          }
+        },
+        "states/perlis/1974 (source/1974.csv)": {
+          "eligible": 0,
+          "passed": 0,
+          "failed": 0,
+          "skipped": {
+            "columnAbsent": 12
+          }
+        },
+        "states/perlis/1978 (source/1978.csv)": {
+          "eligible": 0,
+          "passed": 0,
+          "failed": 0,
+          "skipped": {
+            "columnAbsent": 12
+          }
+        },
+        "states/perlis/1982 (source/1982.csv)": {
+          "eligible": 0,
+          "passed": 0,
+          "failed": 0,
+          "skipped": {
+            "columnAbsent": 12
+          }
+        },
+        "states/perlis/1986 (source/1986.csv)": {
+          "eligible": 0,
+          "passed": 0,
+          "failed": 0,
+          "skipped": {
+            "columnAbsent": 14
+          }
+        },
+        "states/perlis/1990 (source/1990.csv)": {
+          "eligible": 0,
+          "passed": 0,
+          "failed": 0,
+          "skipped": {
+            "columnAbsent": 14
+          }
+        },
+        "states/perlis/1995 (source/1995.csv)": {
+          "eligible": 0,
+          "passed": 0,
+          "failed": 0,
+          "skipped": {
+            "columnAbsent": 15
+          }
+        },
+        "states/perlis/1999 (source/1999.csv)": {
+          "eligible": 0,
+          "passed": 0,
+          "failed": 0,
+          "skipped": {
+            "columnAbsent": 15
+          }
+        },
+        "states/perlis/2004 (history/meco-perlis.json)": {
+          "eligible": 0,
+          "passed": 0,
+          "failed": 0,
+          "skipped": {
+            "columnAbsent": 15
+          }
+        },
+        "states/perlis/2008 (history/meco-perlis.json)": {
+          "eligible": 0,
+          "passed": 0,
+          "failed": 0,
+          "skipped": {
+            "columnAbsent": 15
+          }
+        },
+        "states/perlis/2013 (source/2013.csv)": {
+          "eligible": 0,
+          "passed": 0,
+          "failed": 0,
+          "skipped": {
+            "columnAbsent": 15
+          }
+        },
+        "states/perlis/2018 (source/2018.csv)": {
+          "eligible": 0,
+          "passed": 0,
+          "failed": 0,
+          "skipped": {
+            "columnAbsent": 15
+          }
+        },
+        "states/perlis/2022 (source/2022.csv)": {
+          "eligible": 0,
+          "passed": 0,
+          "failed": 0,
+          "skipped": {
+            "columnAbsent": 15
+          }
+        },
+        "states/kedah/1955 (source/1955-kedah.csv)": {
+          "eligible": 0,
+          "passed": 0,
+          "failed": 0,
+          "skipped": {
+            "columnAbsent": 12
+          }
+        },
+        "states/kedah/1959 (source/1959.csv)": {
+          "eligible": 0,
+          "passed": 0,
+          "failed": 0,
+          "skipped": {
+            "columnAbsent": 24
+          }
+        },
+        "states/kedah/1964 (source/1964.csv)": {
+          "eligible": 0,
+          "passed": 0,
+          "failed": 0,
+          "skipped": {
+            "columnAbsent": 24
+          }
+        },
+        "states/kedah/1969 (source/1969.csv)": {
+          "eligible": 0,
+          "passed": 0,
+          "failed": 0,
+          "skipped": {
+            "columnAbsent": 24
+          }
+        },
+        "states/kedah/1974 (source/1974.csv)": {
+          "eligible": 0,
+          "passed": 0,
+          "failed": 0,
+          "skipped": {
+            "columnAbsent": 26
+          }
+        },
+        "states/kedah/1978 (source/1978.csv)": {
+          "eligible": 0,
+          "passed": 0,
+          "failed": 0,
+          "skipped": {
+            "columnAbsent": 26
+          }
+        },
+        "states/kedah/1982 (source/1982.csv)": {
+          "eligible": 0,
+          "passed": 0,
+          "failed": 0,
+          "skipped": {
+            "columnAbsent": 26
+          }
+        },
+        "states/kedah/1986 (source/1986.csv)": {
+          "eligible": 0,
+          "passed": 0,
+          "failed": 0,
+          "skipped": {
+            "columnAbsent": 28
+          }
+        },
+        "states/kedah/1990 (source/1990.csv)": {
+          "eligible": 0,
+          "passed": 0,
+          "failed": 0,
+          "skipped": {
+            "columnAbsent": 28
+          }
+        },
+        "states/kedah/1995 (source/1995.csv)": {
+          "eligible": 0,
+          "passed": 0,
+          "failed": 0,
+          "skipped": {
+            "columnAbsent": 36
+          }
+        },
+        "states/kedah/1999 (source/1999.csv)": {
+          "eligible": 0,
+          "passed": 0,
+          "failed": 0,
+          "skipped": {
+            "columnAbsent": 36
+          }
+        },
+        "states/kedah/2004 (history/meco-kedah.json)": {
+          "eligible": 0,
+          "passed": 0,
+          "failed": 0,
+          "skipped": {
+            "columnAbsent": 36
+          }
+        },
+        "states/kedah/2008 (history/meco-kedah.json)": {
+          "eligible": 0,
+          "passed": 0,
+          "failed": 0,
+          "skipped": {
+            "columnAbsent": 36
+          }
+        },
+        "states/kedah/2013 (source/2013.csv)": {
+          "eligible": 0,
+          "passed": 0,
+          "failed": 0,
+          "skipped": {
+            "columnAbsent": 36
+          }
+        },
+        "states/kedah/2018 (source/2018.csv)": {
+          "eligible": 0,
+          "passed": 0,
+          "failed": 0,
+          "skipped": {
+            "columnAbsent": 36
+          }
+        },
+        "states/kedah/2023 (source/2023.csv)": {
+          "eligible": 0,
+          "passed": 0,
+          "failed": 0,
+          "skipped": {
+            "columnAbsent": 36
+          }
+        },
+        "states/kelantan/1955 (source/1955-kelantan.csv)": {
+          "eligible": 0,
+          "passed": 0,
+          "failed": 0,
+          "skipped": {
+            "columnAbsent": 16
+          }
+        },
+        "states/kelantan/1959 (source/1959.csv)": {
+          "eligible": 0,
+          "passed": 0,
+          "failed": 0,
+          "skipped": {
+            "columnAbsent": 30
+          }
+        },
+        "states/kelantan/1964 (source/1964.csv)": {
+          "eligible": 0,
+          "passed": 0,
+          "failed": 0,
+          "skipped": {
+            "columnAbsent": 30
+          }
+        },
+        "states/kelantan/1969 (source/1969.csv)": {
+          "eligible": 0,
+          "passed": 0,
+          "failed": 0,
+          "skipped": {
+            "columnAbsent": 30
+          }
+        },
+        "states/kelantan/1974 (source/1974.csv)": {
+          "eligible": 0,
+          "passed": 0,
+          "failed": 0,
+          "skipped": {
+            "columnAbsent": 36
+          }
+        },
+        "states/kelantan/1978 (source/1978-kelantan.csv)": {
+          "eligible": 0,
+          "passed": 0,
+          "failed": 0,
+          "skipped": {
+            "columnAbsent": 36
+          }
+        },
+        "states/kelantan/1982 (source/1982.csv)": {
+          "eligible": 0,
+          "passed": 0,
+          "failed": 0,
+          "skipped": {
+            "columnAbsent": 36
+          }
+        },
+        "states/kelantan/1986 (source/1986.csv)": {
+          "eligible": 0,
+          "passed": 0,
+          "failed": 0,
+          "skipped": {
+            "columnAbsent": 39
+          }
+        },
+        "states/kelantan/1990 (source/1990.csv)": {
+          "eligible": 0,
+          "passed": 0,
+          "failed": 0,
+          "skipped": {
+            "columnAbsent": 39
+          }
+        },
+        "states/kelantan/1995 (source/1995.csv)": {
+          "eligible": 0,
+          "passed": 0,
+          "failed": 0,
+          "skipped": {
+            "columnAbsent": 43
+          }
+        },
+        "states/kelantan/1999 (source/1999.csv)": {
+          "eligible": 0,
+          "passed": 0,
+          "failed": 0,
+          "skipped": {
+            "columnAbsent": 43
+          }
+        },
+        "states/kelantan/2004 (history/meco-kelantan.json)": {
+          "eligible": 0,
+          "passed": 0,
+          "failed": 0,
+          "skipped": {
+            "columnAbsent": 45
+          }
+        },
+        "states/kelantan/2008 (history/meco-kelantan.json)": {
+          "eligible": 0,
+          "passed": 0,
+          "failed": 0,
+          "skipped": {
+            "columnAbsent": 45
+          }
+        },
+        "states/kelantan/2013 (source/2013.csv)": {
+          "eligible": 0,
+          "passed": 0,
+          "failed": 0,
+          "skipped": {
+            "columnAbsent": 45
+          }
+        },
+        "states/kelantan/2018 (source/2018.csv)": {
+          "eligible": 0,
+          "passed": 0,
+          "failed": 0,
+          "skipped": {
+            "columnAbsent": 45
+          }
+        },
+        "states/kelantan/2023 (source/2023.csv)": {
+          "eligible": 0,
+          "passed": 0,
+          "failed": 0,
+          "skipped": {
+            "columnAbsent": 45
+          }
+        },
+        "states/terengganu/1954 (source/1954-terengganu.csv)": {
+          "eligible": 0,
+          "passed": 0,
+          "failed": 0,
+          "skipped": {
+            "columnAbsent": 15
+          }
+        },
+        "states/terengganu/1959 (source/1959.csv)": {
+          "eligible": 0,
+          "passed": 0,
+          "failed": 0,
+          "skipped": {
+            "columnAbsent": 24
+          }
+        },
+        "states/terengganu/1964 (source/1964.csv)": {
+          "eligible": 0,
+          "passed": 0,
+          "failed": 0,
+          "skipped": {
+            "columnAbsent": 24
+          }
+        },
+        "states/terengganu/1969 (source/1969.csv)": {
+          "eligible": 0,
+          "passed": 0,
+          "failed": 0,
+          "skipped": {
+            "columnAbsent": 24
+          }
+        },
+        "states/terengganu/1974 (source/1974.csv)": {
+          "eligible": 0,
+          "passed": 0,
+          "failed": 0,
+          "skipped": {
+            "columnAbsent": 28
+          }
+        },
+        "states/terengganu/1978 (source/1978.csv)": {
+          "eligible": 0,
+          "passed": 0,
+          "failed": 0,
+          "skipped": {
+            "columnAbsent": 28
+          }
+        },
+        "states/terengganu/1982 (source/1982.csv)": {
+          "eligible": 0,
+          "passed": 0,
+          "failed": 0,
+          "skipped": {
+            "columnAbsent": 28
+          }
+        },
+        "states/terengganu/1986 (source/1986.csv)": {
+          "eligible": 0,
+          "passed": 0,
+          "failed": 0,
+          "skipped": {
+            "columnAbsent": 32
+          }
+        },
+        "states/terengganu/1990 (source/1990.csv)": {
+          "eligible": 0,
+          "passed": 0,
+          "failed": 0,
+          "skipped": {
+            "columnAbsent": 32
+          }
+        },
+        "states/terengganu/1995 (source/1995.csv)": {
+          "eligible": 0,
+          "passed": 0,
+          "failed": 0,
+          "skipped": {
+            "columnAbsent": 32
+          }
+        },
+        "states/terengganu/1999 (source/1999.csv)": {
+          "eligible": 0,
+          "passed": 0,
+          "failed": 0,
+          "skipped": {
+            "columnAbsent": 32
+          }
+        },
+        "states/terengganu/2004 (history/meco-terengganu.json)": {
+          "eligible": 0,
+          "passed": 0,
+          "failed": 0,
+          "skipped": {
+            "columnAbsent": 32
+          }
+        },
+        "states/terengganu/2008 (history/meco-terengganu.json)": {
+          "eligible": 0,
+          "passed": 0,
+          "failed": 0,
+          "skipped": {
+            "columnAbsent": 32
+          }
+        },
+        "states/terengganu/2013 (source/2013.csv)": {
+          "eligible": 0,
+          "passed": 0,
+          "failed": 0,
+          "skipped": {
+            "columnAbsent": 32
+          }
+        },
+        "states/terengganu/2018 (source/2018.csv)": {
+          "eligible": 0,
+          "passed": 0,
+          "failed": 0,
+          "skipped": {
+            "columnAbsent": 32
+          }
+        },
+        "states/terengganu/2023 (source/2023.csv)": {
+          "eligible": 0,
+          "passed": 0,
+          "failed": 0,
+          "skipped": {
+            "columnAbsent": 32
+          }
+        },
+        "states/pulau-penang/1955 (source/1955-pulau-penang.csv)": {
+          "eligible": 0,
+          "passed": 0,
+          "failed": 0,
+          "skipped": {
+            "columnAbsent": 14
+          }
+        },
+        "states/pulau-penang/1959 (source/1959.csv)": {
+          "eligible": 0,
+          "passed": 0,
+          "failed": 0,
+          "skipped": {
+            "columnAbsent": 24
+          }
+        },
+        "states/pulau-penang/1964 (source/1964.csv)": {
+          "eligible": 0,
+          "passed": 0,
+          "failed": 0,
+          "skipped": {
+            "columnAbsent": 24
+          }
+        },
+        "states/pulau-penang/1969 (source/1969.csv)": {
+          "eligible": 0,
+          "passed": 0,
+          "failed": 0,
+          "skipped": {
+            "columnAbsent": 24
+          }
+        },
+        "states/pulau-penang/1974 (source/1974.csv)": {
+          "eligible": 0,
+          "passed": 0,
+          "failed": 0,
+          "skipped": {
+            "columnAbsent": 27
+          }
+        },
+        "states/pulau-penang/1978 (source/1978.csv)": {
+          "eligible": 0,
+          "passed": 0,
+          "failed": 0,
+          "skipped": {
+            "columnAbsent": 27
+          }
+        },
+        "states/pulau-penang/1982 (source/1982.csv)": {
+          "eligible": 0,
+          "passed": 0,
+          "failed": 0,
+          "skipped": {
+            "columnAbsent": 27
+          }
+        },
+        "states/pulau-penang/1986 (source/1986.csv)": {
+          "eligible": 0,
+          "passed": 0,
+          "failed": 0,
+          "skipped": {
+            "columnAbsent": 33
+          }
+        },
+        "states/pulau-penang/1990 (source/1990.csv)": {
+          "eligible": 0,
+          "passed": 0,
+          "failed": 0,
+          "skipped": {
+            "columnAbsent": 33
+          }
+        },
+        "states/pulau-penang/1995 (source/1995.csv)": {
+          "eligible": 0,
+          "passed": 0,
+          "failed": 0,
+          "skipped": {
+            "columnAbsent": 33
+          }
+        },
+        "states/pulau-penang/1999 (source/1999.csv)": {
+          "eligible": 0,
+          "passed": 0,
+          "failed": 0,
+          "skipped": {
+            "columnAbsent": 33
+          }
+        },
+        "states/pulau-penang/2004 (history/meco-pulau-penang.json)": {
+          "eligible": 0,
+          "passed": 0,
+          "failed": 0,
+          "skipped": {
+            "columnAbsent": 40
+          }
+        },
+        "states/pulau-penang/2008 (history/meco-pulau-penang.json)": {
+          "eligible": 0,
+          "passed": 0,
+          "failed": 0,
+          "skipped": {
+            "columnAbsent": 40
+          }
+        },
+        "states/pulau-penang/2013 (source/2013.csv)": {
+          "eligible": 0,
+          "passed": 0,
+          "failed": 0,
+          "skipped": {
+            "columnAbsent": 40
+          }
+        },
+        "states/pulau-penang/2018 (source/2018.csv)": {
+          "eligible": 0,
+          "passed": 0,
+          "failed": 0,
+          "skipped": {
+            "columnAbsent": 40
+          }
+        },
+        "states/pulau-penang/2023 (source/2023.csv)": {
+          "eligible": 0,
+          "passed": 0,
+          "failed": 0,
+          "skipped": {
+            "columnAbsent": 40
+          }
+        },
+        "states/perak/1955 (source/1955-perak.csv)": {
+          "eligible": 0,
+          "passed": 0,
+          "failed": 0,
+          "skipped": {
+            "columnAbsent": 20
+          }
+        },
+        "states/perak/1959 (source/1959.csv)": {
+          "eligible": 0,
+          "passed": 0,
+          "failed": 0,
+          "skipped": {
+            "columnAbsent": 40
+          }
+        },
+        "states/perak/1964 (source/1964.csv)": {
+          "eligible": 0,
+          "passed": 0,
+          "failed": 0,
+          "skipped": {
+            "columnAbsent": 40
+          }
+        },
+        "states/perak/1969 (source/1969.csv)": {
+          "eligible": 0,
+          "passed": 0,
+          "failed": 0,
+          "skipped": {
+            "columnAbsent": 40
+          }
+        },
+        "states/perak/1974 (source/1974.csv)": {
+          "eligible": 0,
+          "passed": 0,
+          "failed": 0,
+          "skipped": {
+            "columnAbsent": 42
+          }
+        },
+        "states/perak/1978 (source/1978.csv)": {
+          "eligible": 0,
+          "passed": 0,
+          "failed": 0,
+          "skipped": {
+            "columnAbsent": 42
+          }
+        },
+        "states/perak/1982 (source/1982.csv)": {
+          "eligible": 0,
+          "passed": 0,
+          "failed": 0,
+          "skipped": {
+            "columnAbsent": 42
+          }
+        },
+        "states/perak/1986 (source/1986.csv)": {
+          "eligible": 0,
+          "passed": 0,
+          "failed": 0,
+          "skipped": {
+            "columnAbsent": 46
+          }
+        },
+        "states/perak/1990 (source/1990.csv)": {
+          "eligible": 0,
+          "passed": 0,
+          "failed": 0,
+          "skipped": {
+            "columnAbsent": 46
+          }
+        },
+        "states/perak/1995 (source/1995.csv)": {
+          "eligible": 0,
+          "passed": 0,
+          "failed": 0,
+          "skipped": {
+            "columnAbsent": 52
+          }
+        },
+        "states/perak/1999 (source/1999.csv)": {
+          "eligible": 0,
+          "passed": 0,
+          "failed": 0,
+          "skipped": {
+            "columnAbsent": 52
+          }
+        },
+        "states/perak/2004 (history/meco-perak.json)": {
+          "eligible": 0,
+          "passed": 0,
+          "failed": 0,
+          "skipped": {
+            "columnAbsent": 59
+          }
+        },
+        "states/perak/2008 (history/meco-perak.json)": {
+          "eligible": 0,
+          "passed": 0,
+          "failed": 0,
+          "skipped": {
+            "columnAbsent": 59
+          }
+        },
+        "states/perak/2013 (source/2013.csv)": {
+          "eligible": 0,
+          "passed": 0,
+          "failed": 0,
+          "skipped": {
+            "columnAbsent": 59
+          }
+        },
+        "states/perak/2018 (source/2018.csv)": {
+          "eligible": 0,
+          "passed": 0,
+          "failed": 0,
+          "skipped": {
+            "columnAbsent": 59
+          }
+        },
+        "states/perak/2022 (source/2022.csv)": {
+          "eligible": 0,
+          "passed": 0,
+          "failed": 0,
+          "skipped": {
+            "columnAbsent": 59
+          }
+        },
+        "states/selangor/1955 (source/1955-selangor.csv)": {
+          "eligible": 0,
+          "passed": 0,
+          "failed": 0,
+          "skipped": {
+            "columnAbsent": 13
+          }
+        },
+        "states/selangor/1959 (source/1959.csv)": {
+          "eligible": 0,
+          "passed": 0,
+          "failed": 0,
+          "skipped": {
+            "columnAbsent": 28
+          }
+        },
+        "states/selangor/1964 (source/1964.csv)": {
+          "eligible": 0,
+          "passed": 0,
+          "failed": 0,
+          "skipped": {
+            "columnAbsent": 28
+          }
+        },
+        "states/selangor/1969 (source/1969.csv)": {
+          "eligible": 0,
+          "passed": 0,
+          "failed": 0,
+          "skipped": {
+            "columnAbsent": 28
+          }
+        },
+        "states/selangor/1974 (source/1974.csv)": {
+          "eligible": 0,
+          "passed": 0,
+          "failed": 0,
+          "skipped": {
+            "columnAbsent": 33
+          }
+        },
+        "states/selangor/1978 (source/1978.csv)": {
+          "eligible": 0,
+          "passed": 0,
+          "failed": 0,
+          "skipped": {
+            "columnAbsent": 33
+          }
+        },
+        "states/selangor/1982 (source/1982.csv)": {
+          "eligible": 0,
+          "passed": 0,
+          "failed": 0,
+          "skipped": {
+            "columnAbsent": 33
+          }
+        },
+        "states/selangor/1986 (source/1986.csv)": {
+          "eligible": 0,
+          "passed": 0,
+          "failed": 0,
+          "skipped": {
+            "columnAbsent": 42
+          }
+        },
+        "states/selangor/1990 (source/1990.csv)": {
+          "eligible": 0,
+          "passed": 0,
+          "failed": 0,
+          "skipped": {
+            "columnAbsent": 42
+          }
+        },
+        "states/selangor/1995 (source/1995.csv)": {
+          "eligible": 0,
+          "passed": 0,
+          "failed": 0,
+          "skipped": {
+            "columnAbsent": 48
+          }
+        },
+        "states/selangor/1999 (source/1999.csv)": {
+          "eligible": 0,
+          "passed": 0,
+          "failed": 0,
+          "skipped": {
+            "columnAbsent": 48
+          }
+        },
+        "states/selangor/2004 (history/meco-selangor.json)": {
+          "eligible": 0,
+          "passed": 0,
+          "failed": 0,
+          "skipped": {
+            "columnAbsent": 56
+          }
+        },
+        "states/selangor/2008 (history/meco-selangor.json)": {
+          "eligible": 0,
+          "passed": 0,
+          "failed": 0,
+          "skipped": {
+            "columnAbsent": 56
+          }
+        },
+        "states/selangor/2013 (source/2013.csv)": {
+          "eligible": 0,
+          "passed": 0,
+          "failed": 0,
+          "skipped": {
+            "columnAbsent": 56
+          }
+        },
+        "states/selangor/2018 (source/2018.csv)": {
+          "eligible": 0,
+          "passed": 0,
+          "failed": 0,
+          "skipped": {
+            "columnAbsent": 56
+          }
+        },
+        "states/selangor/2023 (source/2023.csv)": {
+          "eligible": 0,
+          "passed": 0,
+          "failed": 0,
+          "skipped": {
+            "columnAbsent": 56
+          }
+        },
+        "states/negeri-sembilan/1955 (source/1955-negeri-sembilan.csv)": {
+          "eligible": 0,
+          "passed": 0,
+          "failed": 0,
+          "skipped": {
+            "columnAbsent": 12
+          }
+        },
+        "states/negeri-sembilan/1959 (source/1959.csv)": {
+          "eligible": 0,
+          "passed": 0,
+          "failed": 0,
+          "skipped": {
+            "columnAbsent": 24
+          }
+        },
+        "states/negeri-sembilan/1964 (source/1964.csv)": {
+          "eligible": 0,
+          "passed": 0,
+          "failed": 0,
+          "skipped": {
+            "columnAbsent": 24
+          }
+        },
+        "states/negeri-sembilan/1969 (source/1969.csv)": {
+          "eligible": 0,
+          "passed": 0,
+          "failed": 0,
+          "skipped": {
+            "columnAbsent": 24
+          }
+        },
+        "states/negeri-sembilan/1974 (source/1974.csv)": {
+          "eligible": 0,
+          "passed": 0,
+          "failed": 0,
+          "skipped": {
+            "columnAbsent": 24
+          }
+        },
+        "states/negeri-sembilan/1978 (source/1978.csv)": {
+          "eligible": 0,
+          "passed": 0,
+          "failed": 0,
+          "skipped": {
+            "columnAbsent": 24
+          }
+        },
+        "states/negeri-sembilan/1982 (source/1982.csv)": {
+          "eligible": 0,
+          "passed": 0,
+          "failed": 0,
+          "skipped": {
+            "columnAbsent": 24
+          }
+        },
+        "states/negeri-sembilan/1986 (source/1986.csv)": {
+          "eligible": 0,
+          "passed": 0,
+          "failed": 0,
+          "skipped": {
+            "columnAbsent": 28
+          }
+        },
+        "states/negeri-sembilan/1990 (source/1990.csv)": {
+          "eligible": 0,
+          "passed": 0,
+          "failed": 0,
+          "skipped": {
+            "columnAbsent": 28
+          }
+        },
+        "states/negeri-sembilan/1995 (source/1995.csv)": {
+          "eligible": 0,
+          "passed": 0,
+          "failed": 0,
+          "skipped": {
+            "columnAbsent": 32
+          }
+        },
+        "states/negeri-sembilan/1999 (source/1999.csv)": {
+          "eligible": 0,
+          "passed": 0,
+          "failed": 0,
+          "skipped": {
+            "columnAbsent": 32
+          }
+        },
+        "states/negeri-sembilan/2004 (history/meco-negeri-sembilan.json)": {
+          "eligible": 0,
+          "passed": 0,
+          "failed": 0,
+          "skipped": {
+            "columnAbsent": 36
+          }
+        },
+        "states/negeri-sembilan/2008 (history/meco-negeri-sembilan.json)": {
+          "eligible": 0,
+          "passed": 0,
+          "failed": 0,
+          "skipped": {
+            "columnAbsent": 36
+          }
+        },
+        "states/negeri-sembilan/2013 (source/2013.csv)": {
+          "eligible": 0,
+          "passed": 0,
+          "failed": 0,
+          "skipped": {
+            "columnAbsent": 36
+          }
+        },
+        "states/negeri-sembilan/2018 (source/2018.csv)": {
+          "eligible": 0,
+          "passed": 0,
+          "failed": 0,
+          "skipped": {
+            "columnAbsent": 36
+          }
+        },
+        "states/negeri-sembilan/2023 (source/2023.csv)": {
+          "eligible": 0,
+          "passed": 0,
+          "failed": 0,
+          "skipped": {
+            "columnAbsent": 36
+          }
+        },
+        "states/negeri-sembilan/2026 (source/2026-negeri-sembilan.csv)": {
+          "eligible": 36,
+          "passed": 36,
+          "failed": 0,
+          "skipped": {}
+        },
+        "states/melaka/1955 (source/1955-melaka.csv)": {
+          "eligible": 0,
+          "passed": 0,
+          "failed": 0,
+          "skipped": {
+            "columnAbsent": 8
+          }
+        },
+        "states/melaka/1959 (source/1959.csv)": {
+          "eligible": 0,
+          "passed": 0,
+          "failed": 0,
+          "skipped": {
+            "columnAbsent": 20
+          }
+        },
+        "states/melaka/1964 (source/1964.csv)": {
+          "eligible": 0,
+          "passed": 0,
+          "failed": 0,
+          "skipped": {
+            "columnAbsent": 20
+          }
+        },
+        "states/melaka/1969 (source/1969.csv)": {
+          "eligible": 0,
+          "passed": 0,
+          "failed": 0,
+          "skipped": {
+            "columnAbsent": 20
+          }
+        },
+        "states/melaka/1974 (source/1974.csv)": {
+          "eligible": 0,
+          "passed": 0,
+          "failed": 0,
+          "skipped": {
+            "columnAbsent": 20
+          }
+        },
+        "states/melaka/1978 (source/1978.csv)": {
+          "eligible": 0,
+          "passed": 0,
+          "failed": 0,
+          "skipped": {
+            "columnAbsent": 20
+          }
+        },
+        "states/melaka/1982 (source/1982.csv)": {
+          "eligible": 0,
+          "passed": 0,
+          "failed": 0,
+          "skipped": {
+            "columnAbsent": 20
+          }
+        },
+        "states/melaka/1986 (source/1986.csv)": {
+          "eligible": 0,
+          "passed": 0,
+          "failed": 0,
+          "skipped": {
+            "columnAbsent": 20
+          }
+        },
+        "states/melaka/1990 (source/1990.csv)": {
+          "eligible": 0,
+          "passed": 0,
+          "failed": 0,
+          "skipped": {
+            "columnAbsent": 20
+          }
+        },
+        "states/melaka/1995 (source/1995.csv)": {
+          "eligible": 0,
+          "passed": 0,
+          "failed": 0,
+          "skipped": {
+            "columnAbsent": 25
+          }
+        },
+        "states/melaka/1999 (source/1999.csv)": {
+          "eligible": 0,
+          "passed": 0,
+          "failed": 0,
+          "skipped": {
+            "columnAbsent": 25
+          }
+        },
+        "states/melaka/2004 (history/meco-melaka.json)": {
+          "eligible": 0,
+          "passed": 0,
+          "failed": 0,
+          "skipped": {
+            "columnAbsent": 28
+          }
+        },
+        "states/melaka/2008 (history/meco-melaka.json)": {
+          "eligible": 0,
+          "passed": 0,
+          "failed": 0,
+          "skipped": {
+            "columnAbsent": 28
+          }
+        },
+        "states/melaka/2013 (source/2013.csv)": {
+          "eligible": 0,
+          "passed": 0,
+          "failed": 0,
+          "skipped": {
+            "columnAbsent": 28
+          }
+        },
+        "states/melaka/2018 (source/2018.csv)": {
+          "eligible": 0,
+          "passed": 0,
+          "failed": 0,
+          "skipped": {
+            "columnAbsent": 28
+          }
+        },
+        "states/melaka/2021 (history/meco-melaka.json)": {
+          "eligible": 0,
+          "passed": 0,
+          "failed": 0,
+          "skipped": {
+            "columnAbsent": 28
+          }
+        },
+        "states/melaka/2026 (source/2026-melaka.csv)": {
+          "eligible": 28,
+          "passed": 28,
+          "failed": 0,
+          "skipped": {}
+        },
+        "states/johor/1954 (source/1954-johor.csv)": {
+          "eligible": 0,
+          "passed": 0,
+          "failed": 0,
+          "skipped": {
+            "columnAbsent": 16
+          }
+        },
+        "states/johor/1959 (source/1959.csv)": {
+          "eligible": 0,
+          "passed": 0,
+          "failed": 0,
+          "skipped": {
+            "columnAbsent": 32
+          }
+        },
+        "states/johor/1964 (source/1964.csv)": {
+          "eligible": 0,
+          "passed": 0,
+          "failed": 0,
+          "skipped": {
+            "columnAbsent": 32
+          }
+        },
+        "states/johor/1969 (source/1969.csv)": {
+          "eligible": 0,
+          "passed": 0,
+          "failed": 0,
+          "skipped": {
+            "columnAbsent": 32
+          }
+        },
+        "states/johor/1974 (source/1974.csv)": {
+          "eligible": 0,
+          "passed": 0,
+          "failed": 0,
+          "skipped": {
+            "columnAbsent": 32
+          }
+        },
+        "states/johor/1978 (source/1978.csv)": {
+          "eligible": 0,
+          "passed": 0,
+          "failed": 0,
+          "skipped": {
+            "columnAbsent": 32
+          }
+        },
+        "states/johor/1982 (source/1982.csv)": {
+          "eligible": 0,
+          "passed": 0,
+          "failed": 0,
+          "skipped": {
+            "columnAbsent": 32
+          }
+        },
+        "states/johor/1986 (source/1986.csv)": {
+          "eligible": 0,
+          "passed": 0,
+          "failed": 0,
+          "skipped": {
+            "columnAbsent": 36
+          }
+        },
+        "states/johor/1990 (source/1990.csv)": {
+          "eligible": 0,
+          "passed": 0,
+          "failed": 0,
+          "skipped": {
+            "columnAbsent": 36
+          }
+        },
+        "states/johor/1995 (source/1995.csv)": {
+          "eligible": 0,
+          "passed": 0,
+          "failed": 0,
+          "skipped": {
+            "columnAbsent": 40
+          }
+        },
+        "states/johor/1999 (source/1999.csv)": {
+          "eligible": 0,
+          "passed": 0,
+          "failed": 0,
+          "skipped": {
+            "columnAbsent": 40
+          }
+        },
+        "states/johor/2004 (history/meco-johor.json)": {
+          "eligible": 0,
+          "passed": 0,
+          "failed": 0,
+          "skipped": {
+            "columnAbsent": 56
+          }
+        },
+        "states/johor/2008 (history/meco-johor.json)": {
+          "eligible": 0,
+          "passed": 0,
+          "failed": 0,
+          "skipped": {
+            "columnAbsent": 56
+          }
+        },
+        "states/johor/2013 (source/2013.csv)": {
+          "eligible": 0,
+          "passed": 0,
+          "failed": 0,
+          "skipped": {
+            "columnAbsent": 56
+          }
+        },
+        "states/johor/2018 (source/2018.csv)": {
+          "eligible": 0,
+          "passed": 0,
+          "failed": 0,
+          "skipped": {
+            "columnAbsent": 56
+          }
+        },
+        "states/johor/2022 (source/2022-johor.csv)": {
+          "eligible": 0,
+          "passed": 0,
+          "failed": 0,
+          "skipped": {
+            "columnAbsent": 56
+          }
+        },
+        "states/johor/2026 (source/2026-johor.csv)": {
+          "eligible": 56,
+          "passed": 56,
+          "failed": 0,
+          "skipped": {}
+        },
+        "states/pahang/1955 (source/1955-pahang.csv)": {
+          "eligible": 0,
+          "passed": 0,
+          "failed": 0,
+          "skipped": {
+            "columnAbsent": 16
+          }
+        },
+        "states/pahang/1959 (source/1959.csv)": {
+          "eligible": 0,
+          "passed": 0,
+          "failed": 0,
+          "skipped": {
+            "columnAbsent": 24
+          }
+        },
+        "states/pahang/1964 (source/1964.csv)": {
+          "eligible": 0,
+          "passed": 0,
+          "failed": 0,
+          "skipped": {
+            "columnAbsent": 24
+          }
+        },
+        "states/pahang/1969 (source/1969.csv)": {
+          "eligible": 0,
+          "passed": 0,
+          "failed": 0,
+          "skipped": {
+            "columnAbsent": 24
+          }
+        },
+        "states/pahang/1974 (source/1974.csv)": {
+          "eligible": 0,
+          "passed": 0,
+          "failed": 0,
+          "skipped": {
+            "columnAbsent": 32
+          }
+        },
+        "states/pahang/1978 (source/1978.csv)": {
+          "eligible": 0,
+          "passed": 0,
+          "failed": 0,
+          "skipped": {
+            "columnAbsent": 32
+          }
+        },
+        "states/pahang/1982 (source/1982.csv)": {
+          "eligible": 0,
+          "passed": 0,
+          "failed": 0,
+          "skipped": {
+            "columnAbsent": 32
+          }
+        },
+        "states/pahang/1986 (source/1986.csv)": {
+          "eligible": 0,
+          "passed": 0,
+          "failed": 0,
+          "skipped": {
+            "columnAbsent": 33
+          }
+        },
+        "states/pahang/1990 (source/1990.csv)": {
+          "eligible": 0,
+          "passed": 0,
+          "failed": 0,
+          "skipped": {
+            "columnAbsent": 33
+          }
+        },
+        "states/pahang/1995 (source/1995.csv)": {
+          "eligible": 0,
+          "passed": 0,
+          "failed": 0,
+          "skipped": {
+            "columnAbsent": 38
+          }
+        },
+        "states/pahang/1999 (source/1999.csv)": {
+          "eligible": 0,
+          "passed": 0,
+          "failed": 0,
+          "skipped": {
+            "columnAbsent": 38
+          }
+        },
+        "states/pahang/2004 (history/meco-pahang.json)": {
+          "eligible": 0,
+          "passed": 0,
+          "failed": 0,
+          "skipped": {
+            "columnAbsent": 42
+          }
+        },
+        "states/pahang/2008 (history/meco-pahang.json)": {
+          "eligible": 0,
+          "passed": 0,
+          "failed": 0,
+          "skipped": {
+            "columnAbsent": 42
+          }
+        },
+        "states/pahang/2013 (source/2013.csv)": {
+          "eligible": 0,
+          "passed": 0,
+          "failed": 0,
+          "skipped": {
+            "columnAbsent": 42
+          }
+        },
+        "states/pahang/2018 (source/2018.csv)": {
+          "eligible": 0,
+          "passed": 0,
+          "failed": 0,
+          "skipped": {
+            "columnAbsent": 42
+          }
+        },
+        "states/pahang/2022 (source/2022.csv)": {
+          "eligible": 0,
+          "passed": 0,
+          "failed": 0,
+          "skipped": {
+            "columnAbsent": 42
+          }
+        },
+        "states/sabah/1967 (history/sabah.json)": {
+          "eligible": 0,
+          "passed": 0,
+          "failed": 0,
+          "skipped": {
+            "columnAbsent": 32
+          }
+        },
+        "states/sabah/1971 (history/sabah.json)": {
+          "eligible": 0,
+          "passed": 0,
+          "failed": 0,
+          "skipped": {
+            "columnAbsent": 32
+          }
+        },
+        "states/sabah/1976 (history/sabah.json)": {
+          "eligible": 0,
+          "passed": 0,
+          "failed": 0,
+          "skipped": {
+            "columnAbsent": 48
+          }
+        },
+        "states/sabah/1981 (history/sabah.json)": {
+          "eligible": 0,
+          "passed": 0,
+          "failed": 0,
+          "skipped": {
+            "columnAbsent": 48
+          }
+        },
+        "states/sabah/1985 (history/sabah.json)": {
+          "eligible": 0,
+          "passed": 0,
+          "failed": 0,
+          "skipped": {
+            "columnAbsent": 48
+          }
+        },
+        "states/sabah/1986 (history/sabah.json)": {
+          "eligible": 0,
+          "passed": 0,
+          "failed": 0,
+          "skipped": {
+            "columnAbsent": 48
+          }
+        },
+        "states/sabah/1990 (history/sabah.json)": {
+          "eligible": 0,
+          "passed": 0,
+          "failed": 0,
+          "skipped": {
+            "columnAbsent": 48
+          }
+        },
+        "states/sabah/1994 (history/sabah.json)": {
+          "eligible": 0,
+          "passed": 0,
+          "failed": 0,
+          "skipped": {
+            "columnAbsent": 48
+          }
+        },
+        "states/sabah/1999 (history/sabah.json)": {
+          "eligible": 0,
+          "passed": 0,
+          "failed": 0,
+          "skipped": {
+            "columnAbsent": 48
+          }
+        },
+        "states/sabah/2004 (history/sabah.json)": {
+          "eligible": 0,
+          "passed": 0,
+          "failed": 0,
+          "skipped": {
+            "columnAbsent": 60
+          }
+        },
+        "states/sabah/2008 (history/sabah.json)": {
+          "eligible": 0,
+          "passed": 0,
+          "failed": 0,
+          "skipped": {
+            "columnAbsent": 60
+          }
+        },
+        "states/sabah/2013 (history/sabah.json)": {
+          "eligible": 0,
+          "passed": 0,
+          "failed": 0,
+          "skipped": {
+            "columnAbsent": 60
+          }
+        },
+        "states/sabah/2018 (history/sabah.json)": {
+          "eligible": 0,
+          "passed": 0,
+          "failed": 0,
+          "skipped": {
+            "columnAbsent": 60
+          }
+        },
+        "states/sabah/2020 (history/sabah.json)": {
+          "eligible": 0,
+          "passed": 0,
+          "failed": 0,
+          "skipped": {
+            "columnAbsent": 73
+          }
+        },
+        "states/sabah/2025 (history/sabah.json)": {
+          "eligible": 0,
+          "passed": 0,
+          "failed": 0,
+          "skipped": {
+            "columnAbsent": 73
+          }
+        },
+        "states/sarawak/1969 (source/1969.csv)": {
+          "eligible": 0,
+          "passed": 0,
+          "failed": 0,
+          "skipped": {
+            "columnAbsent": 48
+          }
+        },
+        "states/sarawak/1974 (history/meco-sarawak.json)": {
+          "eligible": 0,
+          "passed": 0,
+          "failed": 0,
+          "skipped": {
+            "columnAbsent": 48
+          }
+        },
+        "states/sarawak/1979 (history/sarawak.json)": {
+          "eligible": 0,
+          "passed": 0,
+          "failed": 0,
+          "skipped": {
+            "columnAbsent": 48
+          }
+        },
+        "states/sarawak/1983 (history/sarawak.json)": {
+          "eligible": 0,
+          "passed": 0,
+          "failed": 0,
+          "skipped": {
+            "columnAbsent": 48
+          }
+        },
+        "states/sarawak/1987 (history/sarawak.json)": {
+          "eligible": 0,
+          "passed": 0,
+          "failed": 0,
+          "skipped": {
+            "columnAbsent": 48
+          }
+        },
+        "states/sarawak/1991 (history/sarawak.json)": {
+          "eligible": 0,
+          "passed": 0,
+          "failed": 0,
+          "skipped": {
+            "columnAbsent": 56
+          }
+        },
+        "states/sarawak/1996 (history/sarawak.json)": {
+          "eligible": 0,
+          "passed": 0,
+          "failed": 0,
+          "skipped": {
+            "columnAbsent": 62
+          }
+        },
+        "states/sarawak/2001 (history/sarawak.json)": {
+          "eligible": 0,
+          "passed": 0,
+          "failed": 0,
+          "skipped": {
+            "columnAbsent": 62
+          }
+        },
+        "states/sarawak/2006 (history/sarawak.json)": {
+          "eligible": 0,
+          "passed": 0,
+          "failed": 0,
+          "skipped": {
+            "columnAbsent": 71
+          }
+        },
+        "states/sarawak/2011 (history/sarawak.json)": {
+          "eligible": 0,
+          "passed": 0,
+          "failed": 0,
+          "skipped": {
+            "columnAbsent": 71
+          }
+        },
+        "states/sarawak/2016 (history/sarawak.json)": {
+          "eligible": 0,
+          "passed": 0,
+          "failed": 0,
+          "skipped": {
+            "columnAbsent": 82
+          }
+        },
+        "states/sarawak/2021 (history/sarawak.json)": {
+          "eligible": 0,
+          "passed": 0,
+          "failed": 0,
+          "skipped": {
+            "columnAbsent": 82
+          }
+        },
+        "states/sarawak/2026 (history/sarawak-2026.json)": {
+          "eligible": 0,
+          "passed": 0,
+          "failed": 0,
+          "skipped": {
+            "columnAbsent": 82
+          }
+        },
+        "states/singapore/1963 (source/singapore-1963.csv)": {
+          "eligible": 0,
+          "passed": 0,
+          "failed": 0,
+          "skipped": {
+            "columnAbsent": 51
+          }
+        }
+      }
+    }
+  },
   "scopeNote": "Build-time structural and arithmetic checks only. Source imports are not independent verification against SPR gazetted returns.",
   "sourceCorrections": {
     "file": "data/source-corrections.json",
