@@ -550,14 +550,19 @@ def _count(coverage: dict[str, Any] | None, check: str, source: str, outcome: st
     if coverage is None:
         return
     entry = coverage[check]
+    # Every audited row creates its source entry, so a source whose rows were all
+    # skipped is still listed (with eligible 0).
+    per_source = entry["bySource"].setdefault(
+        source, {"eligible": 0, "passed": 0, "failed": 0, "skipped": {}}
+    )
     if outcome in ("passed", "failed"):
         entry["eligible"] += 1
         entry[outcome] += 1
-        per_source = entry["bySource"].setdefault(source, {"eligible": 0, "passed": 0, "failed": 0})
         per_source["eligible"] += 1
         per_source[outcome] += 1
     else:
         entry["skipped"][outcome] = entry["skipped"].get(outcome, 0) + 1
+        per_source["skipped"][outcome] = per_source["skipped"].get(outcome, 0) + 1
 
 
 def _whole_non_negative(figure: dict[str, Any], minimum: int = 0) -> bool:
@@ -717,17 +722,19 @@ def audit_rows(
                 for (key, label), figure in zip(BALLOT_FIELDS, needed)
                 if figure["status"] == "ok" and not _whole_non_negative(figure)
             ]
+            # Every invalid figure is reported, whether or not another field in the
+            # row is malformed (malformed cells are reported as malformed_numeric_value).
+            for label, figure in invalid:
+                record_issue(
+                    "invalid_validation_figure",
+                    f"{code or name}: {label} is {figure['value']!r}; ballot figures must be whole non-negative numbers",
+                    field=label,
+                    sourceValue=figure["value"],
+                )
             if "malformed" in statuses:
-                ballot_outcome = "malformed"  # already reported as malformed_numeric_value
+                ballot_outcome = "malformed"
             elif invalid:
                 ballot_outcome = "invalidValue"
-                for label, figure in invalid:
-                    record_issue(
-                        "invalid_validation_figure",
-                        f"{code or name}: {label} is {figure['value']!r}; ballot figures must be whole non-negative numbers",
-                        field=label,
-                        sourceValue=figure["value"],
-                    )
             elif {ballot_figures[key]["status"] for key in ("issued", "unreturned", "rejected")} == {"absent"}:
                 ballot_outcome = "columnsAbsent"  # the source has no ballot columns at all
             elif "absent" in statuses:

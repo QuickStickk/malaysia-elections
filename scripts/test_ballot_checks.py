@@ -156,8 +156,62 @@ class BallotReconciliationTests(unittest.TestCase):
         _, coverage = run(rows, source="states/johor/2020")
         self.assertEqual(
             coverage["ballotReconciliation"]["bySource"],
-            {"states/johor/2020": {"eligible": 1, "passed": 1, "failed": 0}},
+            {"states/johor/2020": {"eligible": 1, "passed": 1, "failed": 0, "skipped": {}}},
         )
+
+    def test_a_source_whose_rows_are_all_skipped_is_still_listed(self):
+        rows = make_rows(BALLOT_HEADERS, "100,,4") + make_rows(BALLOT_HEADERS, ",6,4")
+        _, coverage = run(rows, source="states/old/1955")
+        result = coverage["ballotReconciliation"]
+        self.assertEqual(
+            result["bySource"],
+            {"states/old/1955": {"eligible": 0, "passed": 0, "failed": 0, "skipped": {"blankCell": 2}}},
+        )
+        self.assertEqual(result["skipped"], {"blankCell": 2})
+        self.assertEqual(result["eligible"], 0)
+
+    def test_a_source_with_eligible_and_skipped_rows_reports_both(self):
+        rows = (
+            make_rows(BALLOT_HEADERS, "100,6,4")
+            + make_rows(BALLOT_HEADERS, "100,6,5")
+            + make_rows(BALLOT_HEADERS, "100,,4")
+            + make_rows(BALLOT_HEADERS, "100,6,4O")
+        )
+        _, coverage = run(rows, source="states/mixed/2020")
+        result = coverage["ballotReconciliation"]
+        self.assertEqual(
+            result["bySource"]["states/mixed/2020"],
+            {"eligible": 2, "passed": 1, "failed": 1, "skipped": {"blankCell": 1, "malformed": 1}},
+        )
+        self.assertEqual(result["skipped"], {"blankCell": 1, "malformed": 1})
+        self.assertEqual((result["eligible"], result["passed"], result["failed"]), (2, 1, 1))
+
+    def test_candidate_count_tracks_skipped_rows_by_source(self):
+        rows = make_rows("", "") + make_rows("NUMBER OF CANDIDATES", "2")
+        _, coverage = run(rows, source="states/x/2020")
+        self.assertEqual(
+            coverage["candidateCount"]["bySource"]["states/x/2020"],
+            {"eligible": 1, "passed": 1, "failed": 0, "skipped": {"columnAbsent": 1}},
+        )
+
+    def test_malformed_value_does_not_hide_an_invalid_one(self):
+        for cells, bad in (("100,-6,4O", -6), ("100.5,6,4O", 100.5)):
+            with self.subTest(cells=cells):
+                warnings, result = self.check(cells)
+                self.assertEqual(
+                    [i["sourceValue"] for i in warnings["invalid_validation_figure"]["issues"]], [bad]
+                )
+                self.assertEqual(
+                    [i["sourceValue"] for i in warnings["malformed_numeric_value"]["issues"]], ["4O"]
+                )
+                self.assertNotIn("ballot_totals_do_not_reconcile", warnings)
+                self.assertEqual((result["eligible"], result["skipped"]), (0, {"malformed": 1}))
+
+    def test_malformed_valid_votes_does_not_hide_an_invalid_ballot_figure(self):
+        warnings, result = self.check("100,-6,4", valid="9O")
+        self.assertIn("invalid_validation_figure", warnings)
+        self.assertIn("malformed_numeric_value", warnings)
+        self.assertNotIn("ballot_totals_do_not_reconcile", warnings)
 
 
 class CandidateCountTests(unittest.TestCase):
