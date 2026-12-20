@@ -1,5 +1,5 @@
 // App shell: URL state, pickers, and wiring between data, map and panels.
-import { esc, tally, tallyKey, normalizeName, migrateSeatId } from "./lib.js";
+import { esc, tally, tallyKey, normalizeName, migrateSeatId, parseSort } from "./lib.js";
 import {
   loadIndex, loadElection, loadSuccessors, applicableSuccessors, loadTrends, loadStateTrends, loadBoundaryMeta, boundaryPlan, loadLayers,
   joinSeats, compareSelected,
@@ -45,7 +45,7 @@ function parseHash() {
   out.groups = new Set((params.get("g") || "").split("~").filter(Boolean));
   out.succ = params.get("succ") !== "0";
   out.q = params.get("q") || "";
-  out.sort = params.get("sort") || "code";
+  out.sort = parseSort(params.get("sort"));
   return out;
 }
 
@@ -231,7 +231,7 @@ function visibleRows() {
     "majority-asc": (a, b) => (a.majority == null) - (b.majority == null) || num(a.majority) - num(b.majority),
     "turnout-desc": (a, b) => num(b.turnout) - num(a.turnout),
   };
-  const sorter = sorters[S.sort];
+  const sorter = Object.hasOwn(sorters, S.sort) ? sorters[S.sort] : null;
   return sorter ? [...rows].sort(sorter) : rows;
 }
 

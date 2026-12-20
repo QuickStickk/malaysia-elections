@@ -25,6 +25,30 @@ def read_json(path: Path) -> Any:
         return json.load(handle)
 
 
+def null_placeholder_zero_figures(rows: list[dict[str, Any]]) -> int:
+    """Seats with no candidate vote counts and turnout and valid votes of exactly 0.
+
+    Migrated Sarawak 2006 rows for Daro (N.37) and Dalat (N.50) have one candidate with no
+    votes, which is how the other unopposed seats look, but carry 0 for turnout and valid
+    votes where the others carry none. A zero there is a placeholder, not a measurement, and
+    would show as "0.0% turnout". They become empty, as for every other seat without figures.
+    Nothing else about the row changes.
+    """
+    changed = 0
+    for row in rows:
+        candidates = row.get("candidates") or []
+        if (
+            candidates
+            and all(c.get("votes") is None for c in candidates)
+            and row.get("turnout") == 0
+            and row.get("validVotes") == 0
+        ):
+            row["turnout"] = None
+            row["validVotes"] = None
+            changed += 1
+    return changed
+
+
 def write_json(path: Path, value: Any) -> None:
     path.parent.mkdir(parents=True, exist_ok=True)
     path.write_text(
@@ -932,6 +956,7 @@ def build(update_baseline: bool = False) -> dict[str, Any]:
                     row for row in source_rows
                     if canonical_state(str(row.get("state", state_name))) == canonical_state(state_name)
                 ]
+                null_placeholder_zero_figures(rows)
                 source_description = dataset.get("source") or document.get("source", "")
                 source_label = f"states/{state_slug}/{year} ({dataset['file']})"
             else:

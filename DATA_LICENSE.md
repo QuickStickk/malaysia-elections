@@ -18,6 +18,21 @@ Federal and Peninsular state source tables are attributed to Tindak Malaysia —
 
 The Atlas preserves attribution and source provenance, but this repository does not assert that all imported datasets are relicensed under MIT or CC0. Users must consult the original publisher and applicable licence or reuse terms before redistributing a source dataset or using it in a product. Where a source does not clearly state its reuse terms, treat the terms as unresolved and seek clarification from the publisher rather than assuming unrestricted reuse.
 
+## Source inventory
+
+Every result dataset in the repository, by origin. "Status" is what the repository can show; it is not legal advice, and none of these terms have been confirmed with the publishers.
+
+| Dataset | Files | Publisher / origin | Stated terms | Status |
+|---|---|---|---|---|
+| Federal 1955-2022 and Peninsular state 1954-2023, 2026 (Johor, Melaka, Negeri Sembilan) | `data/federal/source/`, `data/states/source/*.csv` (except the rows below) | Tindak Malaysia, HISTORICAL-ELECTION-RESULTS | No licence text found on the repository page at the 2026-12-20 audit; the README asks for a citation (updated 27 June 2026) | **Unresolved.** Cite as the publisher requests; seek written permission before redistributing |
+| 2004 and 2008 Peninsular state, Melaka 2021, Sarawak 1974 | `meco-state-gaps-*.csv`, `data/states/history/meco-*.json` | ElectionData.MY, MECo candidate-level tables | Described by this project as CC0 | Not independently confirmed here; record the dataset page that states CC0 |
+| Sarawak 2026 | `2026-sarawak-meco-*.csv`, `data/states/history/sarawak-2026.json` | ElectionData.MY, MECo candidate-level tables | Described by this project as CC0 | As above |
+| Sabah 1967-2025 | `data/states/history/sabah.json` | Migrated from SRonaldooo/sabah-election-atlas, itself sourced mainly from Tindak Malaysia | Not recorded here | **Unresolved** |
+| Sarawak 1979-2021 | `data/states/history/sarawak.json` | Migrated from SRonaldooo/sarawak-election-2026 | Not recorded here | **Unresolved** |
+| Sarawak 1969 | `data/states/source/1969.csv` | Tindak Malaysia file set | As the first row | **Unresolved** |
+| Singapore 1963 | `data/states/source/singapore-1963.csv` | Transcribed from the Singapore Elections Department results page | Reuse terms not established | **Unresolved** |
+| Boundary layers | `data/boundaries/` (fetched at build time) | ElectionData.MY | Described as CC0 | Not independently confirmed here |
+
 ## Generated datasets
 
 Files under data/build/ and data/boundaries/assets/ are generated from the preserved sources and the boundary catalogue. Their generated status does not change the licensing terms of the material they contain.

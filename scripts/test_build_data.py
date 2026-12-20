@@ -14,6 +14,7 @@ from build_data import (
     warning_baseline_issues,
     read_csv_rows,
     ROOT,
+    null_placeholder_zero_figures,
 )
 
 
@@ -566,3 +567,16 @@ class NumericParsingTests(unittest.TestCase):
         rows = one_row(majority="ten", winner="PAS - PAS")
         audit_rows(rows, "test", {})
         self.assertFalse([k for k in rows[0] if k.startswith("_")])
+
+
+class PlaceholderZeroTests(unittest.TestCase):
+    def test_only_seats_without_candidate_votes_lose_their_zero_figures(self):
+        unopposed = {"candidates": [{"votes": None}], "turnout": 0, "validVotes": 0}
+        contested = {"candidates": [{"votes": 10}, {"votes": 5}], "turnout": 0, "validVotes": 0}
+        no_zero = {"candidates": [{"votes": None}], "turnout": None, "validVotes": None}
+        rows = [unopposed, contested, no_zero]
+        self.assertEqual(null_placeholder_zero_figures(rows), 1)
+        self.assertIsNone(unopposed["turnout"])
+        self.assertIsNone(unopposed["validVotes"])
+        self.assertEqual(contested["turnout"], 0)
+        self.assertEqual(contested["validVotes"], 0)
