@@ -29,16 +29,26 @@ export function applicableSuccessors(list, { level, stateName, olderYear, newerY
   return (list || []).filter((s) => {
     const scope = s.scope || { level: "any" };
     if (scope.level !== "any" && scope.level !== level) return false;
-    if (scope.state && canonicalState(scope.state) !== canonicalState(stateName)) return false;
-    return olderYear < s.since && newerYear >= s.since;
+    // At state level the selected state decides. At federal level a state-scoped entry applies
+    // to the seats of that state only; applySuccessors() checks each row.
+    if (scope.state && level === "state" && canonicalState(scope.state) !== canonicalState(stateName)) return false;
+    // The old label was used up to `lastOld` (default: the year before `since`) and the new one after it.
+    const lastOld = s.lastOld != null ? s.lastOld : s.since - 1;
+    return olderYear <= lastOld && newerYear > lastOld;
   });
+}
+
+/** A state-scoped successor only relabels seats of that state (rows without a state are taken as in scope). */
+function inScope(row, successor) {
+  const state = successor.scope && successor.scope.state;
+  return !state || !row.state || canonicalState(row.state) === canonicalState(state);
 }
 
 /** Copy of the older election's rows with successor labels applied (group view only). */
 export function applySuccessors(rows, successors) {
   if (!successors.length) return rows;
   return rows.map((row) => {
-    const hit = successors.find((s) => seatGroup(row) === s.from);
+    const hit = successors.find((s) => seatGroup(row) === s.from && inScope(row, s));
     return hit ? { ...row, group: hit.to, _was: hit.from } : row;
   });
 }
