@@ -38,7 +38,13 @@ jobs:
           python scripts/build_index.py
 
       - name: Committed data must match the sources
-        run: git diff --exit-code -- data/build data/known-warnings.json
+        run: |
+          # `git diff` ignores new untracked files, so use status to also catch an election whose output was never committed.
+          changes="$(git status --porcelain -- data/build data/known-warnings.json)"
+          if [ -n "$changes" ]; then
+            echo "Committed data differs from a fresh build:"; echo "$changes"; git --no-pager diff --stat -- data/build data/known-warnings.json
+            exit 1
+          fi
 
       - name: Discrepancy page must match the validation report
         run: python scripts/build_discrepancy_doc.py --check

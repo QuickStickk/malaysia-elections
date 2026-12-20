@@ -17,6 +17,12 @@ export function safeUrl(value) {
   }
 }
 
+/** Sort modes the seat list supports. Anything else in a shared link falls back to seat order. */
+export const SORT_KEYS = Object.freeze(["code", "name", "majority-desc", "majority-asc", "turnout-desc"]);
+export function parseSort(value) {
+  return SORT_KEYS.includes(value) ? value : "code";
+}
+
 /** Old links used "Seat N" for rows whose source had no code. Those rows are now "row-N". */
 export function migrateSeatId(value) {
   if (value == null) return value;

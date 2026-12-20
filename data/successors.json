@@ -6,15 +6,38 @@
       "from": "BN",
       "to": "GPS",
       "since": 2018,
-      "scope": { "level": "state", "state": "Sarawak" },
+      "scope": {
+        "level": "state",
+        "state": "Sarawak"
+      },
       "reason": "Sarawak's Barisan Nasional parties (PBB, PRS, SUPP and SPDP/PDP) left BN in 2018 and formed Gabungan Parti Sarawak. The parties that won as BN in Sarawak in 2016 are the ones that won as GPS in 2021."
     },
     {
       "from": "ALLIANCE",
       "to": "BN",
       "since": 1974,
-      "scope": { "level": "any" },
+      "scope": {
+        "level": "any"
+      },
       "reason": "Barisan Nasional was formed in 1973 by widening the Alliance (UMNO, MCA, MIC) and first contested the 1974 general election."
+    },
+    {
+      "from": "SARAWAK ALLIANCE",
+      "to": "BN",
+      "since": 1974,
+      "scope": {
+        "level": "any"
+      },
+      "reason": "The Sarawak Alliance that won 15 of 48 seats in the 1969 Sarawak state election was absorbed into Barisan Nasional when BN was widened from the Alliance; the parties that stood as Sarawak Alliance in 1969 contested later elections under BN."
+    },
+    {
+      "from": "SABAH ALLIANCE",
+      "to": "BN",
+      "since": 1974,
+      "scope": {
+        "level": "any"
+      },
+      "reason": "The Sabah Alliance (USNO and its partners) joined Barisan Nasional when BN was widened from the Alliance and first contested the 1974 general election."
     }
   ]
 }

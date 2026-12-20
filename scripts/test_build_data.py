@@ -14,6 +14,7 @@ from build_data import (
     warning_baseline_issues,
     read_csv_rows,
     ROOT,
+    mark_unopposed_history_rows,
 )
 
 
@@ -566,3 +567,21 @@ class NumericParsingTests(unittest.TestCase):
         rows = one_row(majority="ten", winner="PAS - PAS")
         audit_rows(rows, "test", {})
         self.assertFalse([k for k in rows[0] if k.startswith("_")])
+
+
+class UnopposedHistoryRowTests(unittest.TestCase):
+    def test_single_candidate_without_votes_is_unopposed_and_loses_placeholder_zeros(self):
+        placeholder = {"candidates": [{"votes": None}], "turnout": 0, "validVotes": 0, "uncontested": False}
+        plain = {"candidates": [{"votes": None}], "turnout": None, "validVotes": None, "uncontested": False}
+        contested = {"candidates": [{"votes": 10}, {"votes": 5}], "turnout": 0, "validVotes": 0, "uncontested": False}
+        single_with_votes = {"candidates": [{"votes": 7}], "turnout": 50, "validVotes": 7, "uncontested": False}
+        rows = [placeholder, plain, contested, single_with_votes]
+        self.assertEqual(mark_unopposed_history_rows(rows), 2)
+        for row in (placeholder, plain):
+            self.assertTrue(row["uncontested"])
+            self.assertIsNone(row["turnout"])
+            self.assertIsNone(row["validVotes"])
+        self.assertFalse(contested["uncontested"])
+        self.assertEqual(contested["turnout"], 0)
+        self.assertFalse(single_with_votes["uncontested"])
+        self.assertEqual(single_with_votes["turnout"], 50)

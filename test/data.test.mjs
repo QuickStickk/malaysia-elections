@@ -182,3 +182,15 @@ test("successor relabelling can be switched off in either direction", () => {
   assert.deepEqual(reverse.delta.get("BN"), { now: 3, before: 0, diff: 3 });
   assert.equal(forward.changed.length, reverse.changed.length);
 });
+
+import { readFileSync } from "node:fs";
+
+test("the shipped successor list relabels Alliance variants as BN across 1974, and BN as GPS only in Sarawak", () => {
+  const list = JSON.parse(readFileSync(new URL("../data/successors.json", import.meta.url))).successors;
+  const g = (level, stateName, olderYear, newerYear) => applicableSuccessors(list, { level, stateName, olderYear, newerYear }).map((s) => s.from);
+  assert.deepEqual(g("state", "Sarawak", 1969, 1979).sort(), ["ALLIANCE", "SABAH ALLIANCE", "SARAWAK ALLIANCE"]);
+  assert.ok(g("federal", "", 1969, 1974).includes("SABAH ALLIANCE"));
+  assert.ok(!g("federal", "", 1974, 1982).includes("SARAWAK ALLIANCE"));   // both elections are after the change
+  assert.deepEqual(g("state", "Sarawak", 2016, 2021), ["BN"]);
+  assert.deepEqual(g("state", "Selangor", 2013, 2018), []);
+});

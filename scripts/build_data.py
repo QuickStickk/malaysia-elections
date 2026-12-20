@@ -25,6 +25,29 @@ def read_json(path: Path) -> Any:
         return json.load(handle)
 
 
+def mark_unopposed_history_rows(rows: list[dict[str, Any]]) -> int:
+    """A migrated seat with exactly one candidate and no vote count was won unopposed.
+
+    The migrated Sarawak history marks none of its unopposed seats as such. Marking them
+    lets the interface treat them as the 2026 import does: no votes, majority or turnout.
+    Sarawak 2006 N.37 Daro and N.50 Dalat also carry a placeholder 0 for turnout and valid
+    votes, which would show as "0.0% turnout"; a zero there is not a measurement, so it
+    becomes empty, as for every other seat without figures. Nothing else changes.
+    """
+    changed = 0
+    for row in rows:
+        candidates = row.get("candidates") or []
+        if len(candidates) != 1 or candidates[0].get("votes") is not None:
+            continue
+        if not row.get("uncontested"):
+            row["uncontested"] = True
+            changed += 1
+        if row.get("turnout") == 0 and row.get("validVotes") == 0:
+            row["turnout"] = None
+            row["validVotes"] = None
+    return changed
+
+
 def write_json(path: Path, value: Any) -> None:
     path.parent.mkdir(parents=True, exist_ok=True)
     path.write_text(
@@ -932,6 +955,7 @@ def build(update_baseline: bool = False) -> dict[str, Any]:
                     row for row in source_rows
                     if canonical_state(str(row.get("state", state_name))) == canonical_state(state_name)
                 ]
+                mark_unopposed_history_rows(rows)
                 source_description = dataset.get("source") or document.get("source", "")
                 source_label = f"states/{state_slug}/{year} ({dataset['file']})"
             else:

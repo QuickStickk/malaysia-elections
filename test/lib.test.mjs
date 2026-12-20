@@ -1,6 +1,6 @@
 import test from "node:test";
 import assert from "node:assert/strict";
-import { tally, majorityOf, seatGroup, seatParty, normalizeCode, normalizeName, canonicalState, regionOfState, candidateShare, auditMessages } from "../js/lib.js";
+import { tally, majorityOf, seatGroup, seatParty, normalizeCode, normalizeName, canonicalState, regionOfState, candidateShare, auditMessages, parseSort, SORT_KEYS } from "../js/lib.js";
 import { partyColour, inkOn, NEUTRAL, WIKIPEDIA } from "../js/palette.js";
 import { buildTrend } from "../js/trend.js";
 
@@ -160,4 +160,11 @@ test("buildTrend does not mutate the elections it is given", () => {
   assert.deepEqual(input, snapshot);
   assert.equal(out.columns[0].parts.Independent, 3);   // merged in the copy only
   assert.notEqual(out.columns, input);
+});
+
+test("parseSort accepts only the supported modes, including hostile prototype names", () => {
+  for (const key of SORT_KEYS) assert.equal(parseSort(key), key);
+  for (const bad of ["__proto__", "constructor", "toString", "hasOwnProperty", "", null, undefined, "NAME", "name "]) {
+    assert.equal(parseSort(bad), "code", String(bad));
+  }
 });
