@@ -123,6 +123,23 @@ def parse_number(value: Any) -> tuple[int | float | None, str]:
     return (int(result) if result.is_integer() else result), "ok"
 
 
+def parse_count(value: Any) -> tuple[int | None, str]:
+    """Parse a cell that must hold a whole count (votes, electorate, majority, ballots).
+
+    Same statuses as parse_number, but stricter: a percent sign ("1,234%") or a
+    fractional value ("12.5") is "malformed", never a valid count. An integral
+    value written with a decimal point ("5.0") is accepted as 5. Negative counts
+    still parse; the audit reports them under their own warnings.
+    """
+    original = "" if value is None else str(value)
+    if "%" in original:
+        return None, "malformed"
+    parsed, status = parse_number(value)
+    if status == "ok" and not isinstance(parsed, int):
+        return None, "malformed"
+    return parsed, status
+
+
 def number(value: Any) -> int | float | None:
     """Numeric value of a cell, or None when blank or malformed (see parse_number)."""
     return parse_number(value)[0]
@@ -305,7 +322,7 @@ def _figure(
     if header is None:
         return {"value": None, "status": "absent"}
     text = cell(raw, header)
-    value, status = parse_number(text)
+    value, status = parse_count(text)
     if status == "malformed" and label and numeric_issues is not None:
         numeric_issues.append({"field": label, "sourceValue": text})
     return {"value": value, "status": status}
@@ -386,9 +403,10 @@ def parse_csv_text(text: str, year: int, kind: str) -> list[dict[str, Any]]:
         candidates: list[dict[str, Any]] = []
         numeric_issues: list[dict[str, str]] = []
 
-        def read_number(field: str, header: str | None) -> int | float | None:
+        def read_number(field: str, header: str | None, parser=parse_count) -> int | float | None:
+            # Counts use parse_count; only percentages (turnout) may use parse_number.
             text = cell(raw, header)
-            value, status = parse_number(text)
+            value, status = parser(text)
             if status == "malformed":
                 numeric_issues.append({"field": field, "sourceValue": text})
             return value
@@ -463,7 +481,7 @@ def parse_csv_text(text: str, year: int, kind: str) -> list[dict[str, Any]]:
         name = cell(raw, name_header) or source_code
         uncontested_value = cell(raw, uncontested_header)
         majority = read_number("winning majority", majority_header)
-        turnout = read_number("turnout", turnout_header)
+        turnout = read_number("turnout", turnout_header, parse_number)
         electorate = read_number("total electorate", electorate_header)
         valid_votes = read_number("total valid votes", valid_header)
         ballot_figures = {

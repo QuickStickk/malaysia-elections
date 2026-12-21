@@ -123,14 +123,22 @@ class BallotReconciliationTests(unittest.TestCase):
         self.assertEqual(warnings["malformed_numeric_value"]["count"], 1)
         self.assertEqual(result["skipped"], {"malformed": 1})
 
-    def test_negative_or_fractional_figures_are_reported_and_skipped(self):
-        for cells, bad in (("100,-6,4", -6), ("100.5,6,4", 100.5)):
+    def test_negative_figures_are_reported_and_skipped(self):
+        warnings, result = self.check("100,-6,4")
+        issue = warnings["invalid_validation_figure"]["issues"][0]
+        self.assertEqual(issue["sourceValue"], -6)
+        self.assertNotIn("ballot_totals_do_not_reconcile", warnings)
+        self.assertEqual(result["skipped"], {"invalidValue": 1})
+
+    def test_fractional_and_percent_ballot_figures_are_malformed(self):
+        for cells, bad in (("100.5,6,4", "100.5"), ("100,6%,4", "6%"), ('"1,000%",6,4', "1,000%")):
             with self.subTest(cells=cells):
                 warnings, result = self.check(cells)
-                issue = warnings["invalid_validation_figure"]["issues"][0]
-                self.assertEqual(issue["sourceValue"], bad)
+                self.assertEqual(
+                    [i["sourceValue"] for i in warnings["malformed_numeric_value"]["issues"]], [bad]
+                )
                 self.assertNotIn("ballot_totals_do_not_reconcile", warnings)
-                self.assertEqual(result["skipped"], {"invalidValue": 1})
+                self.assertEqual(result["skipped"], {"malformed": 1})
 
     def test_zero_is_a_real_value_when_written(self):
         # An explicit 0 is a present figure (an uncontested seat reads 0/0/0/0).
@@ -195,17 +203,15 @@ class BallotReconciliationTests(unittest.TestCase):
         )
 
     def test_malformed_value_does_not_hide_an_invalid_one(self):
-        for cells, bad in (("100,-6,4O", -6), ("100.5,6,4O", 100.5)):
-            with self.subTest(cells=cells):
-                warnings, result = self.check(cells)
-                self.assertEqual(
-                    [i["sourceValue"] for i in warnings["invalid_validation_figure"]["issues"]], [bad]
-                )
-                self.assertEqual(
-                    [i["sourceValue"] for i in warnings["malformed_numeric_value"]["issues"]], ["4O"]
-                )
-                self.assertNotIn("ballot_totals_do_not_reconcile", warnings)
-                self.assertEqual((result["eligible"], result["skipped"]), (0, {"malformed": 1}))
+        warnings, result = self.check("100,-6,4O")
+        self.assertEqual(
+            [i["sourceValue"] for i in warnings["invalid_validation_figure"]["issues"]], [-6]
+        )
+        self.assertEqual(
+            [i["sourceValue"] for i in warnings["malformed_numeric_value"]["issues"]], ["4O"]
+        )
+        self.assertNotIn("ballot_totals_do_not_reconcile", warnings)
+        self.assertEqual((result["eligible"], result["skipped"]), (0, {"malformed": 1}))
 
     def test_malformed_valid_votes_does_not_hide_an_invalid_ballot_figure(self):
         warnings, result = self.check("100,-6,4", valid="9O")
@@ -252,13 +258,21 @@ class CandidateCountTests(unittest.TestCase):
         self.assertNotIn("candidate_count_mismatch", warnings)
         self.assertEqual(result["skipped"], {"malformed": 1})
 
-    def test_zero_negative_or_fractional_count_is_invalid(self):
-        for declared in ("0", "-2", "2.5"):
+    def test_zero_or_negative_count_is_invalid(self):
+        for declared in ("0", "-2"):
             with self.subTest(declared=declared):
                 warnings, result = self.check(declared)
                 self.assertIn("invalid_validation_figure", warnings)
                 self.assertNotIn("candidate_count_mismatch", warnings)
                 self.assertEqual(result["skipped"], {"invalidValue": 1})
+
+    def test_fractional_or_percent_count_is_malformed(self):
+        for declared in ("2.5", "2%"):
+            with self.subTest(declared=declared):
+                warnings, result = self.check(declared)
+                self.assertIn("malformed_numeric_value", warnings)
+                self.assertNotIn("candidate_count_mismatch", warnings)
+                self.assertEqual(result["skipped"], {"malformed": 1})
 
     def test_row_with_no_candidate_records_is_incomplete_not_a_mismatch(self):
         warnings, result = self.check("2", bn=",,", ph=",,")
