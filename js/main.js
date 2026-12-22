@@ -1,13 +1,13 @@
 // App shell: URL state, pickers, and wiring between data, map and panels.
 import { esc, tally, tallyKey, normalizeName, migrateSeatId, parseSort } from "./lib.js";
 import {
-  loadIndex, loadElection, loadSuccessors, applicableSuccessors, loadTrends, loadStateTrends, loadBoundaryMeta, boundaryPlan, loadLayers,
+  loadIndex, loadElection, loadSuccessors, applicableSuccessors, loadTrends, loadStateTrends, loadUnelected, loadBoundaryMeta, boundaryPlan, loadLayers,
   joinSeats, compareSelected,
 } from "./data.js";
 import { createMap } from "./map.js";
 import { partyColour, inkOn } from "./palette.js";
 import {
-  statsHTML, barsHTML, coalitionHTML, legendHTML, changedHTML, seatRowsHTML, cardHTML, tooltipHTML,
+  statsHTML, barsHTML, coalitionHTML, legendHTML, changedHTML, unelectedHTML, seatRowsHTML, cardHTML, tooltipHTML,
 } from "./ui.js";
 import { buildTrend, trendSVG, trendTableHTML, trendColour } from "./trend.js";
 
@@ -212,6 +212,22 @@ function renderBars() {
   ch.hidden = !S.compare;
   ch.innerHTML = S.compare ? changedHTML(S.compare, S.mode, [S.year, S.cmp], S.successors, S.succ) : "";
   $("legend").innerHTML = legendHTML(S.result, S.groups);
+  renderUnelected();
+}
+
+/** Only 1964 had MPs from states that did not vote. */
+async function renderUnelected() {
+  const box = $("unelected");
+  const wanted = () => S.level === "federal" && Number(S.year) === 1964;
+  box.hidden = !wanted() || !box.firstChild;
+  if (!wanted() || box.firstChild) return;
+  try {
+    const data = await loadUnelected(1964);
+    box.innerHTML = unelectedHTML(data);
+    box.hidden = !wanted();
+  } catch (error) {
+    console.error(error);
+  }
 }
 
 function visibleRows() {
@@ -263,7 +279,7 @@ function ensureMap() {
 function singaporeNote(plan) {
   if (!plan.some((p) => p.region === "singapore")) return "";
   return S.level === "federal"
-    ? " Singapore is an estimated outline for context: it did not vote in April 1964, and its 15 seats are not in these results."
+    ? " Singapore is an estimated outline for context: it did not vote in April 1964. Its 15 unelected MPs are listed under Seats won."
     : " Borders are estimates, traced from FelipeRev's 1963 results map on Wikimedia Commons (CC BY-SA 4.0); city-centre seats are rescaled from its inset.";
 }
 

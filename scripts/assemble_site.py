@@ -19,7 +19,7 @@ FILES = ["index.html", "LICENSE", ".nojekyll"]
 # Markdown docs are published as themed HTML (GitHub Pages with .nojekyll serves .md as a download).
 DOCS = {"README.md": "README.html", "DATA_LICENSE.md": "DATA_LICENSE.html"}
 DIRS = ["css", "js", "methodology"]
-DATA_FILES = ["successors.json", "source-corrections.json", "boundaries/catalogue.json",
+DATA_FILES = ["successors.json", "source-corrections.json", "federal/unelected-1964.json", "boundaries/catalogue.json",
               "boundaries/source-lock.json", "boundaries/assets-manifest.json"]
 DATA_DIRS = ["build", "boundaries/assets"]
 
