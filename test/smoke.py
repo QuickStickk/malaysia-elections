@@ -65,6 +65,15 @@ def main() -> int:
         check(page.locator("#card .cand").count() >= 2, "card lists candidates")
         page.keyboard.press("Escape")
         check(not page.locator("#card").is_visible(), "Escape closes the card")
+        check("222 of 222" in page.locator("#mapNote").inner_text(), "every 2022 seat has a shape, Labuan included")
+        check("moved closer" in page.locator("#mapNote").inner_text(), "compact layout moves the peninsula (Labuan must not block it)")
+        paper = "getComputedStyle(document.body).backgroundColor"
+        before = page.evaluate(paper)
+        page.click("#themeToggle")
+        after = page.evaluate(paper)
+        page.reload()
+        page.wait_for_selector("button.bar", state="attached", timeout=15000)
+        check(before != after and page.evaluate(paper) == after, "the theme switch changes the page and is remembered")
         check(not errors, f"no console errors on federal page: {errors}")
         page.close()
 
@@ -79,6 +88,7 @@ def main() -> int:
         page, errors = open_page("/state/sabah/2020?tab=trend")
         page.wait_for_selector("#trendChart svg", timeout=15000)
         check(page.locator("#trendChart .col").count() >= 10, "trend chart has a column per election")
+        check(page.locator("#trendChart .tick").count() == page.locator("#trendChart .col").count(), "every column marks its majority")
         check(not errors, f"no console errors on trend: {errors}")
         page.close()
 

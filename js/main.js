@@ -1,5 +1,5 @@
 // App shell: URL state, pickers, and wiring between data, map and panels.
-import { esc, tally, tallyKey, normalizeName, migrateSeatId, parseSort } from "./lib.js";
+import { esc, tally, tallyKey, normalizeName, migrateSeatId, parseSort, displayName } from "./lib.js";
 import {
   loadIndex, loadElection, loadSuccessors, applicableSuccessors, loadTrends, loadStateTrends, loadUnelected, loadBoundaryMeta, boundaryPlan, loadLayers,
   joinSeats, compareSelected,
@@ -9,7 +9,7 @@ import { partyColour, inkOn } from "./palette.js";
 import {
   statsHTML, barsHTML, coalitionHTML, legendHTML, changedHTML, unelectedHTML, seatRowsHTML, cardHTML, tooltipHTML,
 } from "./ui.js";
-import { buildTrend, trendSVG, trendTableHTML, trendColour } from "./trend.js";
+import { buildTrend, trendLegend, trendSVG, trendTableHTML } from "./trend.js";
 
 const $ = (id) => document.getElementById(id);
 /** Seats are identified by their internal id (the source code when it is unique, otherwise "row-N"). */
@@ -24,8 +24,6 @@ const S = {
 let loadToken = 0, mapView = null, lastHash = null, opener = null, searchTimer = 0;
 
 // ------------------------------------------------------------------ URL state
-
-function titleCase(s) { return String(s || "").toLowerCase().replace(/(^|[\s(-])([a-z])/g, (m, a, b) => a + b.toUpperCase()); }
 
 function parseHash() {
   const raw = location.hash.replace(/^#\/?/, "");
@@ -195,6 +193,8 @@ function refresh() {
 
 function renderBars() {
   const data = { result: S.result, selected: S.groups, compare: S.compare, mode: S.mode, showAll: S.showAll };
+  $("bars").classList.toggle("enter", S.barsFor !== S.doc);     // bars grow once per election, not on every click
+  S.barsFor = S.doc;
   $("bars").innerHTML = barsHTML(data);
   $("moreBars").hidden = S.result.entries.length <= 8;
   $("moreBars").textContent = S.showAll ? "Show fewer" : `Show all ${S.result.entries.length}`;
@@ -211,8 +211,13 @@ function renderBars() {
   const ch = $("changed");
   ch.hidden = !S.compare;
   ch.innerHTML = S.compare ? changedHTML(S.compare, S.mode, [S.year, S.cmp], S.successors, S.succ) : "";
-  $("legend").innerHTML = legendHTML(S.result, S.groups);
+  renderLegend();
   renderUnelected();
+}
+
+function renderLegend() {
+  const unjoined = !!S.join && S.view === "map" && S.join.shapes.some((s) => !s.row);
+  $("legend").innerHTML = legendHTML(S.result, S.groups, { unjoined });
 }
 
 /** Only 1964 had MPs from states that did not vote. */
@@ -270,6 +275,7 @@ function ensureMap() {
     mapView = createMap($("map"), {
       onSelect: (entry) => { if (entry.row) openCard(entry.row, { from: null }); },
       tooltip: (entry) => tooltipHTML(entry, S.mode),
+      onRelayout: () => { if (S.doc) drawMap(); },
     });
   }
   return mapView;
@@ -311,7 +317,7 @@ async function prepareMap(token) {
         const vint = plan.map((p) => `${p.label} ${p.vintage}`).join(" · ");
         S.boundaryNote = `Boundaries: ${vint}. ${rowsJoined} of ${S.rows.length} results joined to a shape`
           + (join.byName ? ` (${join.byName} by exact seat name)` : "")
-          + (rowsJoined < S.rows.length ? `; the rest are only in the list.` : ".")
+          + (rowsJoined < S.rows.length ? `; ${S.rows.length - rowsJoined === 1 ? "1 seat is" : `${S.rows.length - rowsJoined} seats are`} only in the list.` : ".")
           + (failures.length ? ` Not loaded: ${failures.join("; ")}.` : "")
           + singaporeNote(plan);
       }
@@ -341,24 +347,28 @@ function drawMap() {
     if (compacted) note += " Peninsular Malaysia is moved closer to Borneo so both fit; untick “Compact layout” for true positions.";
   } else {
     const byState = S.level === "federal";
-    map.showGrid(S.rows, byState ? (r) => titleCase(r.state) : null);
+    map.showGrid(S.rows, byState ? (r) => displayName(r.state).replace(/^Wilayah Persekutuan /, "W.P. ") : null);
     if (S.join) note = "Seat grid: one tile per seat, numbered by seat code. Switch to Boundaries for the map.";
   }
   $("mapNote").textContent = note;
   $("map").classList.remove("loading");
   $("mapTitle").textContent = useBoundaries ? "Map" : "Seats";
+  renderLegend();
   paintMap();
 }
 
-function paintMap() {
+/** `only`: a group being pointed at in the bars or legend; its seats show alone for as long as that lasts. */
+function paintMap(only = null) {
   if (!mapView) return;
+  const shown = (key) => (only ? key === only : !S.groups.size || S.groups.has(key));
   mapView.paint((entry) => {
     const row = entry.row;
-    if (!row) return { fill: "var(--neutral)", dim: S.groups.size > 0 };
+    if (!row) return { fill: "url(#nodata-hatch)", dim: false };
     const key = tallyKey(row, S.mode);
     const colour = partyColour(key);
-    return { fill: colour, dim: S.groups.size > 0 && !S.groups.has(key), ink: inkOn(colour) };
+    return shown(key) ? { fill: colour, dim: false, ink: inkOn(colour) } : { fill: "var(--map-ground)", dim: true, ink: "var(--muted)" };
   });
+  if (only) return;
   const row = rowById(S.sel);
   if (row) mapView.select(row);
 }
@@ -417,13 +427,32 @@ async function renderTrend(token) {
     }
     if (token !== undefined && token !== loadToken) return;
     const trend = buildTrend(elections);
-    host.innerHTML = trendSVG(trend);
-    $("trendLegend").innerHTML = trend.groups.map((g) => `<li><i style="background:${trendColour(g)}"></i>${esc(g)}</li>`).join("");
+    S.trend = trend;
+    drawTrend();
+    $("trendLegend").innerHTML = trendLegend(trend.groups).map((g) => `<li><i style="background:${g.colour}"></i>${esc(g.label)}</li>`).join("")
+      + `<li><i class="tick-key"></i>Majority</li>`;
     $("trendNote").textContent = note;
     $("trendTable").innerHTML = trendTableHTML(trend);
   } catch (error) {
     host.innerHTML = `<p class="empty">Could not load the history (${esc(error.message)}).</p>`;
   }
+}
+
+function drawTrend() {
+  const host = $("trendChart");
+  S.trendWidth = host.clientWidth;       // 0 while the tab is hidden, so showing it again redraws
+  if (!S.trend || !S.trendWidth) return;
+  host.innerHTML = trendSVG(S.trend, { width: host.clientWidth, selected: S.year });
+  const now = host.querySelector("[aria-current] .hit");      // on a narrow screen, open at the selected election
+  if (now) host.scrollLeft = Number(now.getAttribute("x")) + Number(now.getAttribute("width")) / 2 - host.clientWidth / 2;
+}
+
+// ---------------------------------------------------------------------- theme
+
+function showTheme() {
+  const dark = window.atlasTheme.isDark();
+  $("themeToggle").setAttribute("aria-pressed", String(dark));
+  $("themeToggle").title = dark ? "Use the light theme" : "Use the dark theme";
 }
 
 // --------------------------------------------------------------------- events
@@ -437,7 +466,9 @@ function navigate(patch) {
 function toggleGroup(key, force) {
   const on = force == null ? !S.groups.has(key) : force;
   if (on) S.groups.add(key); else S.groups.delete(key);
+  const hadFocus = $("bars").contains(document.activeElement);
   renderBars(); renderList(); paintMap(); commit(false);
+  if (hadFocus) [...$("bars").querySelectorAll("button.bar")].find((b) => b.dataset.key === key)?.focus({ preventScroll: true });
 }
 
 function wire() {
@@ -482,6 +513,22 @@ function wire() {
     searchTimer = setTimeout(() => { S.q = e.target.value.trim(); commit(false); renderList(); }, 120);
   });
   $("moreBars").addEventListener("click", () => { S.showAll = !S.showAll; renderBars(); });
+
+  $("themeToggle").addEventListener("click", () => { window.atlasTheme.toggle(); showTheme(); });
+  matchMedia("(prefers-color-scheme: dark)").addEventListener("change", showTheme);
+  showTheme();
+  new ResizeObserver(() => { if (S.trend && $("trendChart").clientWidth !== S.trendWidth) drawTrend(); }).observe($("trendChart"));
+
+  // point at a bar or legend entry to see that group's seats alone (near-identical party colours, such as PN and BN)
+  for (const id of ["bars", "legend"]) {
+    const box = $(id);
+    const preview = (e) => {
+      if (e.pointerType === "touch") return;
+      paintMap(e.target.closest("[data-key]")?.dataset.key || null);
+    };
+    box.addEventListener("pointerover", preview);
+    box.addEventListener("pointerleave", () => paintMap());
+  }
 
   // bars: click to select, drag one onto another to combine
   const bars = $("bars");
@@ -537,8 +584,8 @@ function wire() {
     if (!action || !row) return;
     if (action === "zoom") {
       if (S.view === "map" && !S.join) S.view = "grid";
-      mapView.select(row, { zoom: true });
       if (window.innerWidth < 1100) closeCardKeepSel();
+      mapView.select(row, { zoom: true, cover: coveredByCard() });
       $("map").scrollIntoView({ block: "nearest", behavior: "smooth" });
     } else if (action === "copy") {
       try { await navigator.clipboard.writeText(location.href); e.target.textContent = "Link copied"; } catch { e.target.textContent = "Copy failed"; }
@@ -553,6 +600,13 @@ function wire() {
     if (e.key === "Enter") e.target.closest(".col")?.dispatchEvent(new MouseEvent("click", { bubbles: true }));
   });
   window.addEventListener("hashchange", () => { if (location.hash !== lastHash) route(); });
+}
+
+/** How many px of the map's right side sit under the open seat card. */
+function coveredByCard() {
+  if ($("card").hidden) return 0;
+  const map = $("map").getBoundingClientRect(), card = $("card").getBoundingClientRect();
+  return Math.max(0, map.right - card.left);
 }
 
 function closeCardKeepSel() { $("card").hidden = true; }

@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "observedAt": "2026-12-14",
+  "observedAt": "2026-12-22",
   "policy": "Election-specific join floors. Each entry pins the boundary vintage, the number of result rows, the minimum direct code matches and documented exact-name matches, and lists every result seat that did not match a shape. The build fails if a combination is missing, a floor is breached, or a new seat goes unmatched. Exceptions are observed gaps pinned for visibility; they are not evidence that the seat is correctly unmatched. Proxy boundary layers are never audited as matches. Regenerate only with --update-join-thresholds and explain the diff.",
   "checks": {
     "dun|Johor|1959": {
@@ -1532,137 +1532,65 @@
     "parliament|sabah|1986": {
       "boundaryVintage": 1984,
       "resultRows": 21,
-      "minDirectCodeMatches": 20,
+      "minDirectCodeMatches": 21,
       "minExactNameMatches": 0,
-      "exceptions": [
-        {
-          "code": "P. 133",
-          "name": "LABUAN",
-          "category": "code_absent_from_boundary_vintage",
-          "reason": "The source code does not exist in the selected boundary vintage and no unique documented exact-name fallback applies. Typically a seat created or renumbered between delimitations.",
-          "note": "Labuan (P.133/P.145/P.166 in successive numberings) has no shape in the Sabah boundary layers, so its seat is listed in the table and left neutral on the map."
-        }
-      ]
+      "exceptions": []
     },
     "parliament|sabah|1990": {
       "boundaryVintage": 1984,
       "resultRows": 21,
-      "minDirectCodeMatches": 20,
+      "minDirectCodeMatches": 21,
       "minExactNameMatches": 0,
-      "exceptions": [
-        {
-          "code": "P. 133",
-          "name": "LABUAN",
-          "category": "code_absent_from_boundary_vintage",
-          "reason": "The source code does not exist in the selected boundary vintage and no unique documented exact-name fallback applies. Typically a seat created or renumbered between delimitations.",
-          "note": "Labuan (P.133/P.145/P.166 in successive numberings) has no shape in the Sabah boundary layers, so its seat is listed in the table and left neutral on the map."
-        }
-      ]
+      "exceptions": []
     },
     "parliament|sabah|1995": {
       "boundaryVintage": 1994,
       "resultRows": 21,
-      "minDirectCodeMatches": 20,
+      "minDirectCodeMatches": 21,
       "minExactNameMatches": 0,
-      "exceptions": [
-        {
-          "code": "P. 145",
-          "name": "LABUAN",
-          "category": "code_absent_from_boundary_vintage",
-          "reason": "The source code does not exist in the selected boundary vintage and no unique documented exact-name fallback applies. Typically a seat created or renumbered between delimitations.",
-          "note": "Labuan (P.133/P.145/P.166 in successive numberings) has no shape in the Sabah boundary layers, so its seat is listed in the table and left neutral on the map."
-        }
-      ]
+      "exceptions": []
     },
     "parliament|sabah|1999": {
       "boundaryVintage": 1994,
       "resultRows": 21,
-      "minDirectCodeMatches": 20,
+      "minDirectCodeMatches": 21,
       "minExactNameMatches": 0,
-      "exceptions": [
-        {
-          "code": "P. 145",
-          "name": "LABUAN",
-          "category": "code_absent_from_boundary_vintage",
-          "reason": "The source code does not exist in the selected boundary vintage and no unique documented exact-name fallback applies. Typically a seat created or renumbered between delimitations.",
-          "note": "Labuan (P.133/P.145/P.166 in successive numberings) has no shape in the Sabah boundary layers, so its seat is listed in the table and left neutral on the map."
-        }
-      ]
+      "exceptions": []
     },
     "parliament|sabah|2004": {
       "boundaryVintage": 2003,
       "resultRows": 26,
-      "minDirectCodeMatches": 25,
+      "minDirectCodeMatches": 26,
       "minExactNameMatches": 0,
-      "exceptions": [
-        {
-          "code": "P. 166",
-          "name": "LABUAN",
-          "category": "code_absent_from_boundary_vintage",
-          "reason": "The source code does not exist in the selected boundary vintage and no unique documented exact-name fallback applies. Typically a seat created or renumbered between delimitations.",
-          "note": "Labuan (P.133/P.145/P.166 in successive numberings) has no shape in the Sabah boundary layers, so its seat is listed in the table and left neutral on the map."
-        }
-      ]
+      "exceptions": []
     },
     "parliament|sabah|2008": {
       "boundaryVintage": 2003,
       "resultRows": 26,
-      "minDirectCodeMatches": 25,
+      "minDirectCodeMatches": 26,
       "minExactNameMatches": 0,
-      "exceptions": [
-        {
-          "code": "P. 166",
-          "name": "LABUAN",
-          "category": "code_absent_from_boundary_vintage",
-          "reason": "The source code does not exist in the selected boundary vintage and no unique documented exact-name fallback applies. Typically a seat created or renumbered between delimitations.",
-          "note": "Labuan (P.133/P.145/P.166 in successive numberings) has no shape in the Sabah boundary layers, so its seat is listed in the table and left neutral on the map."
-        }
-      ]
+      "exceptions": []
     },
     "parliament|sabah|2013": {
       "boundaryVintage": 2003,
       "resultRows": 26,
-      "minDirectCodeMatches": 25,
+      "minDirectCodeMatches": 26,
       "minExactNameMatches": 0,
-      "exceptions": [
-        {
-          "code": "P.166",
-          "name": "LABUAN",
-          "category": "code_absent_from_boundary_vintage",
-          "reason": "The source code does not exist in the selected boundary vintage and no unique documented exact-name fallback applies. Typically a seat created or renumbered between delimitations.",
-          "note": "Labuan (P.133/P.145/P.166 in successive numberings) has no shape in the Sabah boundary layers, so its seat is listed in the table and left neutral on the map."
-        }
-      ]
+      "exceptions": []
     },
     "parliament|sabah|2018": {
       "boundaryVintage": 2003,
       "resultRows": 26,
-      "minDirectCodeMatches": 25,
+      "minDirectCodeMatches": 26,
       "minExactNameMatches": 0,
-      "exceptions": [
-        {
-          "code": "P. 166",
-          "name": "LABUAN",
-          "category": "code_absent_from_boundary_vintage",
-          "reason": "The source code does not exist in the selected boundary vintage and no unique documented exact-name fallback applies. Typically a seat created or renumbered between delimitations.",
-          "note": "Labuan (P.133/P.145/P.166 in successive numberings) has no shape in the Sabah boundary layers, so its seat is listed in the table and left neutral on the map."
-        }
-      ]
+      "exceptions": []
     },
     "parliament|sabah|2022": {
       "boundaryVintage": 2019,
       "resultRows": 26,
-      "minDirectCodeMatches": 25,
+      "minDirectCodeMatches": 26,
       "minExactNameMatches": 0,
-      "exceptions": [
-        {
-          "code": "P. 166",
-          "name": "LABUAN",
-          "category": "code_absent_from_boundary_vintage",
-          "reason": "The source code does not exist in the selected boundary vintage and no unique documented exact-name fallback applies. Typically a seat created or renumbered between delimitations.",
-          "note": "Labuan (P.133/P.145/P.166 in successive numberings) has no shape in the Sabah boundary layers, so its seat is listed in the table and left neutral on the map."
-        }
-      ]
+      "exceptions": []
     },
     "parliament|sarawak|1969": {
       "boundaryVintage": 1968,

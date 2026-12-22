@@ -1,6 +1,6 @@
 // HTML renderers. Everything that comes from data goes through esc().
 import {
-  esc, fmt, pct, tallyKey, seatGroup, seatParty, auditMessages, candidateShare, majorityOf, safeUrl, codeText,
+  esc, fmt, pct, tallyKey, seatGroup, seatParty, auditMessages, candidateShare, majorityOf, safeUrl, codeText, displayName,
 } from "./lib.js";
 import { partyColour, inkOn } from "./palette.js";
 
@@ -28,7 +28,7 @@ export function barsHTML({ result, selected, compare, mode, showAll }) {
     const d = compare && compare.delta.get(entry.key);
     const delta = d
       ? `<span class="delta ${d.diff > 0 ? "up" : d.diff < 0 ? "down" : "flat"}" title="${esc(`${d.before} seats in the comparison election`)}">${d.diff > 0 ? "▲ +" : d.diff < 0 ? "▼ −" : "● "}${Math.abs(d.diff)}</span>` : "";
-    const marker = i === 0 ? `<span class="majority-label" style="left:${left}%">majority ${majority}</span>` : "";
+    const marker = i === 0 ? `<span class="majority-label" style="left:${left}%">Majority ${majority}</span>` : "";
     return `<li><button type="button" class="bar" draggable="true" data-key="${esc(entry.key)}" aria-pressed="${selected.has(entry.key)}"
       aria-label="${esc(entry.key)}: ${entry.count} of ${seats} seats">
       <span class="bar-count">${entry.count}</span>
@@ -56,15 +56,19 @@ export function coalitionHTML({ result, selected }) {
   const verdict = short <= 0
     ? `<p class="verdict ok">Reaches a majority with ${total - result.majority} to spare (${result.majority} needed).</p>`
     : `<p class="verdict">${short} short of a majority (${result.majority} of ${result.seats} needed).</p>`;
+  const at = (n) => (n / result.seats) * 100;
   return `<div><span class="hint">Coalition</span><br><strong>${total}</strong> seats</div>
+    <div class="track" aria-hidden="true">${chosen.map((e) => `<span class="fill" style="width:${at(e.count)}%;background:${partyColour(e.key)}"></span>`).join("")}<span class="majority-line" style="left:${at(result.majority)}%"></span></div>
     <div class="chips">${chosen.map((e) => chip(e.key)).join("")}</div>${verdict}
     <button type="button" class="link" data-action="clear-coalition">Clear selection</button>`;
 }
 
-export function legendHTML(result, selected) {
+/** `unjoined`: some shapes on the map have no result. */
+export function legendHTML(result, selected, { unjoined = true } = {}) {
   const shown = result.entries.filter((e) => !selected.size || selected.has(e.key)).slice(0, 14);
-  return shown.map((e) => `<li><i style="background:${partyColour(e.key)}"></i>${esc(e.key)} <b>${e.count}</b></li>`).join("")
-    + `<li><i style="background:var(--neutral)"></i>No result joined</li>`;
+  return shown.map((e) => `<li data-key="${esc(e.key)}"><i style="background:${partyColour(e.key)}"></i>${esc(e.key)} <b>${e.count}</b></li>`).join("")
+    + (selected.size ? `<li><i class="unselected"></i>Not selected</li>` : "")
+    + (unjoined ? `<li><i class="nodata"></i>No result joined</li>` : "");
 }
 
 export function changedHTML(compare, mode, years, successors = [], useSuccessors = true) {
@@ -77,20 +81,20 @@ export function changedHTML(compare, mode, years, successors = [], useSuccessors
     <span class="hint">among ${compare.comparable} seats whose name appears once in both elections. Seat boundaries may differ, so this is a guide, not a count.</span>`;
   if (!list.length) return head;
   return head + `<ul>${list.slice(0, 120).map((c, i) => `<li><button type="button" data-changed="${i}">
-    <b>${esc(c.row.name)}</b> <span title="${esc(c.fromGroup)}">${chip(c.from)}</span> → <span title="${esc(c.toGroup)}">${chip(c.to)}</span></button></li>`).join("")}</ul>`;
+    <b>${esc(displayName(c.row.name))}</b><span title="${esc(`${c.from} (${c.fromGroup})`)}">${chip(c.from)}</span><span aria-label="to">→</span><span title="${esc(`${c.to} (${c.toGroup})`)}">${chip(c.to)}</span></button></li>`).join("")}</ul>`;
 }
 
 export function seatRowsHTML(rows, mode, selectedCode, level) {
-  if (!rows.length) return `<li class="empty">No seats match.</li>`;
+  if (!rows.length) return `<li class="empty">No seats match</li>`;
   return rows.map((row) => {
     const key = tallyKey(row, mode);
     const flagged = Array.isArray(row.auditFlags) && row.auditFlags.length;
     const sub = level === "state"
-      ? (row.parentName ? `${esc(row.parentName)} (${esc(row.parentCode)})` : "")
-      : esc(row.state || "");
+      ? (row.parentName ? `${esc(displayName(row.parentName))} (${esc(row.parentCode)})` : "")
+      : esc(displayName(row.state));
     return `<li><button type="button" class="seat-row" data-id="${esc(row.id)}" aria-current="${row.id === selectedCode}">
       <span class="code${row.code ? "" : " missing"}"${row.code ? "" : ' title="The source has no constituency code for this seat"'}>${esc(codeText(row))}</span>
-      <span class="name">${esc(row.name)}${flagged ? `<span class="flag-badge" title="Source data flagged" aria-label="Source data flagged">!</span>` : ""}
+      <span class="name">${esc(displayName(row.name))}${flagged ? `<span class="flag-badge" title="Source data flagged" aria-label="Source data flagged">!</span>` : ""}
         <span class="sub">${sub}</span></span>
       <span class="maj">${chip(key)}<br>${row.majority != null ? fmt(row.majority) : row.uncontested ? "unopposed" : "—"}</span>
     </button></li>`;
@@ -106,10 +110,10 @@ export function cardHTML(row, { mode, level, doc, prev, prevYear }) {
   const winnerName = String(row.winnerCandidate || "").trim().toUpperCase();
   const messages = auditMessages(row);
   const notes = Array.isArray(row.correctionNotes) ? row.correctionNotes : [];
-  const parent = level === "state" && row.parentName ? ` · in parliamentary seat ${esc(row.parentName)} (${esc(row.parentCode)})` : "";
+  const parent = level === "state" && row.parentName ? ` · in parliamentary seat ${esc(displayName(row.parentName))} (${esc(row.parentCode)})` : "";
   return `
-    <p class="sub">${esc(codeText(row))} · ${esc(row.state || doc.state || "")} · ${esc(doc.year)}${parent}</p>
-    <h2 id="cardTitle">${esc(row.name)}</h2>
+    <p class="sub">${esc(codeText(row))} · ${esc(displayName(row.state || doc.state))} · ${esc(doc.year)}${parent}</p>
+    <h2 id="cardTitle">${esc(displayName(row.name))}</h2>
     <div class="winner" style="background:${colour};color:${ink}">
       <small>${row.uncontested ? "Won unopposed" : "Winner"}</small>
       <strong>${esc(row.winnerCandidate || "Not recorded")}</strong>
@@ -125,7 +129,7 @@ export function cardHTML(row, { mode, level, doc, prev, prevYear }) {
       const label = c.coalition || c.party || "—";
       const share = candidateShare(c, row);
       const isWinner = winnerName && String(c.name || "").trim().toUpperCase() === winnerName;
-      return `<li class="cand"><div class="row"><span class="who">${esc(c.name)}${isWinner ? '<span class="win">won</span>' : ""}</span>
+      return `<li class="cand"><div class="row"><span class="who">${esc(c.name)}${isWinner ? '<span class="win">Won</span>' : ""}</span>
         <span>${c.votes != null ? fmt(c.votes, 0) : "—"}</span></div>
         <div class="meta"><i class="swatch" style="background:${partyColour(label)}"></i>${esc(c.party || label)}${c.coalition && c.coalition !== c.party ? " · " + esc(c.coalition) : ""}${share != null ? ` · ${pct(share, 2)}` : ""}</div>
         <div class="track"><div class="fill" style="width:${((c.votes || 0) / top) * 100}%;background:${partyColour(label)}"></div></div></li>`;
@@ -158,6 +162,6 @@ export function unelectedHTML(data) {
 export function tooltipHTML(entry, mode) {
   const row = entry.row;
   if (!row) return `<b>${esc(entry.label)}</b><span>${esc(entry.code || "")}</span><span>No result joined to this shape</span>`;
-  return `<b>${esc(row.name)}</b><span>${esc(codeText(row))} · ${esc(tallyKey(row, mode))}</span>`
+  return `<b>${esc(displayName(row.name))}</b><span>${esc(codeText(row))} · ${esc(tallyKey(row, mode))}</span>`
     + `<span>${row.winnerCandidate ? esc(row.winnerCandidate) : ""}${row.majority != null ? " · majority " + fmt(row.majority) : ""}</span>`;
 }
