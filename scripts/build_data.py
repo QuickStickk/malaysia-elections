@@ -956,6 +956,11 @@ def apply_source_corrections(
                     f"Source correction {correction_id}: expected an unattributed winner and one matching candidate"
                 )
             winner = matches[0]
+            label = str(row.get("winner") or "").strip().upper()
+            if not re.match(r"^(INDEPENDENT|BEBAS)\b", label) or winner.get("party") != "Independent":
+                raise ValueError(
+                    f"Source correction {correction_id}: only an Independent win can be resolved this way"
+                )
             others = [c.get("votes") for c in row["candidates"] if c is not winner]
             majority = correction.get("expectedMajority")
             # The only evidence accepted: the source's own majority is this candidate's lead over the field.

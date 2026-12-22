@@ -38,6 +38,35 @@ class ResolveWinnerTests(unittest.TestCase):
         with self.assertRaises(ValueError):  # not the top vote-getter
             self.apply(copy.deepcopy(ROW), fix={**FIX, "candidate": {"name": "C", "votes": 5}})
 
+    def test_refuses_missing_votes_wrong_labels_and_wrong_seats(self):
+        def with_vote(votes):
+            row = copy.deepcopy(ROW)
+            row["candidates"][1]["votes"] = votes
+            return row
+        cases = {
+            "missing votes": (with_vote(None), FIX),
+            "no recorded majority": ({**copy.deepcopy(ROW), "majority": None}, FIX),
+            "source winner is a party": ({**copy.deepcopy(ROW), "winner": "USNO"}, FIX),
+            "candidate is not an independent": ({**copy.deepcopy(ROW), "majority": 10, "candidates": [
+                {"name": "A", "party": "USNO", "votes": 30}, {"name": "C", "party": "Independent", "votes": 20}]}, FIX),
+            "wrong seat name": (copy.deepcopy(ROW), {**FIX, "row": {"code": "P. 1", "name": "LABUAN"}}),
+            "wrong seat code": (copy.deepcopy(ROW), {**FIX, "row": {"code": "P. 2", "name": "SILAM"}}),
+        }
+        for label, (row, fix) in cases.items():
+            with self.subTest(label), self.assertRaises(ValueError):
+                self.apply(row, fix=fix)
+
+    def test_exactly_ten_named_seats_are_corrected_and_each_says_it_is_unverified(self):
+        document = json.loads((ROOT / "data/source-corrections.json").read_text(encoding="utf-8"))
+        fixes = [c for c in document["corrections"] if c["type"] == "resolve_winner"]
+        self.assertEqual(len(fixes), 10)
+        self.assertEqual(len({(c["level"], c["year"], c["state"], c["row"]["name"]) for c in fixes}), 10)
+        for fix in fixes:
+            self.assertIn("not been checked against the SPR gazette", fix["description"])
+        applied = json.loads((ROOT / "data/build/validation-report.json").read_text(encoding="utf-8"))
+        self.assertEqual({c["id"] for c in applied["sourceCorrections"]["applied"]},
+                         {c["id"] for c in document["corrections"]})
+
     def test_no_winner_is_left_unresolved_in_the_compiled_data(self):
         report = json.loads((ROOT / "data/build/validation-report.json").read_text(encoding="utf-8"))
         self.assertNotIn("winner_candidate_unresolved", report["warnings"])
