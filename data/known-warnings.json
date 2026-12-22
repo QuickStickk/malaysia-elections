@@ -6,8 +6,7 @@
     "candidate_votes_do_not_sum_to_valid_votes": 4,
     "contested_candidate_votes_missing": 1,
     "missing_constituency_code": 124,
-    "recorded_majority_differs_from_candidate_votes": 9,
-    "winner_candidate_unresolved": 10
+    "recorded_majority_differs_from_candidate_votes": 9
   },
   "policy": "A new warning category or a count above its ceiling fails the data build. When warningFingerprints is present, any new row-level fingerprint also fails even if the total count remains unchanged. Fewer warnings and removed fingerprints are allowed. The three resolved fingerprints were removed only after the two documented, value-guarded correction overlays were added. Remaining fingerprints track source discrepancies; they are not row-level approvals and do not certify source data as correct.",
   "warningFingerprints": {
@@ -156,18 +155,6 @@
       "c85b62de9d683ce97d19b9ffb6e1971482a9ae4560b306946f5805b3eb3a5b0b",
       "de4ba8eba6aa483a56cbdbb84db00646bcbbf577ff305c0ee6c0faa5bd1ed196",
       "f8353e0261a6c3d3073b03752bec35884ff7f1c6e107146f3bac2c6b726b1ad2"
-    ],
-    "winner_candidate_unresolved": [
-      "0562db5ca99c2be74312e062832ab7f9d9bd508b6362222a79e72f35f82b4869",
-      "059cd223b0ca9295802bd062c31c07dcdaa18e0deeabe8cc9510789a64d5566d",
-      "1145805b63c779bee8e94144a369bbeec01beb597e529abd2db5ce087286b9a7",
-      "168d3c64da6c1bfd0d5eb53223dc3a2eddf928e4de26f49dca3d498e2b503ce1",
-      "2c7fb49c63a957dda13f0efc60808d80c7781bd5504998cd629646acbbf5ce83",
-      "6a85d800bcb3e3624ba5716aa66a952f3bd414a7ad4042d8f9b1d22bf97a05b0",
-      "77cfbb93af99ebf22521159d0914a69896aa7201313954e03d5ff3b8e39a6c5b",
-      "93549a0ad4165e0b9961ccca5422fc760df1528543b2a89783f9faf21d3caf81",
-      "a9ba7f3bb4eeb69ba1143de10818ae313c0dd0a38d09eb9a2985a9a1312d583f",
-      "d486ffc6b324411302eb7f1de859ab966f012815088e340b6376f3f1867ff4d9"
     ]
   },
   "revisions": [

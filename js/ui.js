@@ -149,7 +149,8 @@ export function cardHTML(row, { mode, level, doc, prev, prevYear }) {
 export function unelectedHTML(data) {
   const member = (m) => `<li><b>${esc(m.name)}</b> <span>${esc(m.party || "party not recorded")}${m.from ? ` · from ${esc(m.from)}` : ""}${m.until ? ` · until ${esc(m.until)}` : ""}</span></li>`;
   const total = data.states.reduce((sum, s) => sum + s.seats, 0);
-  return `<summary>${total} MPs not elected in ${esc(data.year)}</summary>
+  const members = data.states.reduce((sum, s) => sum + s.members.length, 0);
+  return `<summary>${total} seats not elected in ${esc(data.year)}, held by ${members} members over the term</summary>
     <p>${esc(data.note)} Names, parties and dates as listed by <a href="${esc(data.sourceUrl)}" rel="noopener">${esc(data.source)}</a>, including mid-term replacements.</p>
     ${data.states.map((s) => `<h3>${esc(s.name)} · ${esc(s.seats)} seats</h3><ul>${s.members.map(member).join("")}</ul>`).join("")}`;
 }

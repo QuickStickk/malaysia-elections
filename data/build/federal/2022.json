@@ -9120,7 +9120,7 @@
       "parentName": "TENOM",
       "winner": "INDEPENDENT",
       "group": "INDEPENDENT",
-      "winnerCandidate": "",
+      "winnerCandidate": "RIDUAN BIN RUBIN",
       "winnerParty": "Independent",
       "majority": 1108,
       "turnout": 69.16,
@@ -9162,15 +9162,21 @@
         }
       ],
       "year": 2022,
-      "id": "P. 181",
-      "auditFlags": [
+      "correctionNotes": [
         {
-          "type": "winner_candidate_unresolved",
-          "reason": "ambiguous",
-          "sourceWinner": "INDEPENDENT",
-          "candidateCount": 5
+          "id": "federal-2022-sabah-tenom-independent-winner",
+          "evidenceLevel": "source_internal_consistency",
+          "description": "The source names the winner only as Independent, and more than one Independent stood. RIDUAN BIN RUBIN is marked as the winner because they polled the most votes (10,027) and their lead over the next candidate (1,108) equals the majority the source records. This rests on the source's own figures; it has not been checked against the SPR gazette.",
+          "sources": [
+            {
+              "label": "Preserved source import (see Data sources)",
+              "url": "https://github.com/QuickStickk/malaysia-elections/blob/main/methodology/data-sources.md"
+            }
+          ]
         }
-      ]
+      ],
+      "id": "P. 181",
+      "auditFlags": []
     },
     {
       "code": "P. 182",

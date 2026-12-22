@@ -70,167 +70,6 @@
     }
   },
   "warnings": {
-    "winner_candidate_unresolved": {
-      "count": 10,
-      "examples": [
-        {
-          "source": "federal/1959",
-          "detail": "P.51: source winner 'INDEPENDENT' could not be matched to exactly one candidate (ambiguous)"
-        },
-        {
-          "source": "federal/1982",
-          "detail": "P.117: source winner 'INDEPENDENT' could not be matched to exactly one candidate (ambiguous)"
-        },
-        {
-          "source": "federal/1982",
-          "detail": "P.128: source winner 'INDEPENDENT' could not be matched to exactly one candidate (ambiguous)"
-        },
-        {
-          "source": "federal/1982",
-          "detail": "P.131: source winner 'INDEPENDENT' could not be matched to exactly one candidate (ambiguous)"
-        },
-        {
-          "source": "federal/1982",
-          "detail": "P.138: source winner 'INDEPENDENT' could not be matched to exactly one candidate (ambiguous)"
-        },
-        {
-          "source": "federal/1982",
-          "detail": "P.141: source winner 'INDEPENDENT' could not be matched to exactly one candidate (ambiguous)"
-        },
-        {
-          "source": "federal/2022",
-          "detail": "P. 181: source winner 'INDEPENDENT' could not be matched to exactly one candidate (ambiguous)"
-        },
-        {
-          "source": "states/terengganu/1974 (source/1974.csv)",
-          "detail": "N.20: source winner 'INDEPENDENT' could not be matched to exactly one candidate (ambiguous)"
-        }
-      ],
-      "issues": [
-        {
-          "fingerprint": "2c7fb49c63a957dda13f0efc60808d80c7781bd5504998cd629646acbbf5ce83",
-          "type": "winner_candidate_unresolved",
-          "source": "federal/1959",
-          "code": "P.51",
-          "name": "SEREMBAN BARAT",
-          "rowPosition": 51,
-          "reason": "ambiguous",
-          "sourceWinner": "INDEPENDENT",
-          "candidateCount": 4
-        },
-        {
-          "fingerprint": "d486ffc6b324411302eb7f1de859ab966f012815088e340b6376f3f1867ff4d9",
-          "type": "winner_candidate_unresolved",
-          "source": "federal/1982",
-          "code": "P.117",
-          "name": "KOTA BELUD",
-          "rowPosition": 117,
-          "reason": "ambiguous",
-          "sourceWinner": "INDEPENDENT",
-          "candidateCount": 6
-        },
-        {
-          "fingerprint": "a9ba7f3bb4eeb69ba1143de10818ae313c0dd0a38d09eb9a2985a9a1312d583f",
-          "type": "winner_candidate_unresolved",
-          "source": "federal/1982",
-          "code": "P.128",
-          "name": "SILAM",
-          "rowPosition": 128,
-          "reason": "ambiguous",
-          "sourceWinner": "INDEPENDENT",
-          "candidateCount": 3
-        },
-        {
-          "fingerprint": "168d3c64da6c1bfd0d5eb53223dc3a2eddf928e4de26f49dca3d498e2b503ce1",
-          "type": "winner_candidate_unresolved",
-          "source": "federal/1982",
-          "code": "P.131",
-          "name": "MAS GADING",
-          "rowPosition": 131,
-          "reason": "ambiguous",
-          "sourceWinner": "INDEPENDENT",
-          "candidateCount": 5
-        },
-        {
-          "fingerprint": "059cd223b0ca9295802bd062c31c07dcdaa18e0deeabe8cc9510789a64d5566d",
-          "type": "winner_candidate_unresolved",
-          "source": "federal/1982",
-          "code": "P.138",
-          "name": "BATANG LUPAR",
-          "rowPosition": 138,
-          "reason": "ambiguous",
-          "sourceWinner": "INDEPENDENT",
-          "candidateCount": 3
-        },
-        {
-          "fingerprint": "1145805b63c779bee8e94144a369bbeec01beb597e529abd2db5ce087286b9a7",
-          "type": "winner_candidate_unresolved",
-          "source": "federal/1982",
-          "code": "P.141",
-          "name": "SARATOK",
-          "rowPosition": 141,
-          "reason": "ambiguous",
-          "sourceWinner": "INDEPENDENT",
-          "candidateCount": 3
-        },
-        {
-          "fingerprint": "0562db5ca99c2be74312e062832ab7f9d9bd508b6362222a79e72f35f82b4869",
-          "type": "winner_candidate_unresolved",
-          "source": "federal/2022",
-          "code": "P. 181",
-          "name": "TENOM",
-          "rowPosition": 181,
-          "reason": "ambiguous",
-          "sourceWinner": "INDEPENDENT",
-          "candidateCount": 5
-        },
-        {
-          "fingerprint": "6a85d800bcb3e3624ba5716aa66a952f3bd414a7ad4042d8f9b1d22bf97a05b0",
-          "type": "winner_candidate_unresolved",
-          "source": "states/terengganu/1974 (source/1974.csv)",
-          "code": "N.20",
-          "name": "BATU BUROK",
-          "rowPosition": 20,
-          "reason": "ambiguous",
-          "sourceWinner": "INDEPENDENT",
-          "candidateCount": 4
-        },
-        {
-          "fingerprint": "93549a0ad4165e0b9961ccca5422fc760df1528543b2a89783f9faf21d3caf81",
-          "type": "winner_candidate_unresolved",
-          "source": "states/pahang/1959 (source/1959.csv)",
-          "code": "NO. 5",
-          "name": "CAMERON HIGHLANDS",
-          "rowPosition": 5,
-          "reason": "ambiguous",
-          "sourceWinner": "INDEPENDENT",
-          "candidateCount": 3
-        },
-        {
-          "fingerprint": "77cfbb93af99ebf22521159d0914a69896aa7201313954e03d5ff3b8e39a6c5b",
-          "type": "winner_candidate_unresolved",
-          "source": "states/sarawak/1969 (source/1969.csv)",
-          "code": "S. 36",
-          "name": "NGEMAH",
-          "rowPosition": 36,
-          "reason": "ambiguous",
-          "sourceWinner": "INDEPENDENT",
-          "candidateCount": 7
-        }
-      ],
-      "fingerprints": [
-        "2c7fb49c63a957dda13f0efc60808d80c7781bd5504998cd629646acbbf5ce83",
-        "d486ffc6b324411302eb7f1de859ab966f012815088e340b6376f3f1867ff4d9",
-        "a9ba7f3bb4eeb69ba1143de10818ae313c0dd0a38d09eb9a2985a9a1312d583f",
-        "168d3c64da6c1bfd0d5eb53223dc3a2eddf928e4de26f49dca3d498e2b503ce1",
-        "059cd223b0ca9295802bd062c31c07dcdaa18e0deeabe8cc9510789a64d5566d",
-        "1145805b63c779bee8e94144a369bbeec01beb597e529abd2db5ce087286b9a7",
-        "0562db5ca99c2be74312e062832ab7f9d9bd508b6362222a79e72f35f82b4869",
-        "6a85d800bcb3e3624ba5716aa66a952f3bd414a7ad4042d8f9b1d22bf97a05b0",
-        "93549a0ad4165e0b9961ccca5422fc760df1528543b2a89783f9faf21d3caf81",
-        "77cfbb93af99ebf22521159d0914a69896aa7201313954e03d5ff3b8e39a6c5b"
-      ]
-    },
     "recorded_majority_differs_from_candidate_votes": {
       "count": 9,
       "examples": [
@@ -5234,8 +5073,176 @@
   "scopeNote": "Build-time structural and arithmetic checks only. Source imports are not independent verification against SPR gazetted returns.",
   "sourceCorrections": {
     "file": "data/source-corrections.json",
-    "appliedCount": 2,
+    "appliedCount": 12,
     "applied": [
+      {
+        "id": "federal-1959-negri-sembilan-seremban-barat-independent-winner",
+        "type": "resolve_winner",
+        "state": "NEGRI SEMBILAN",
+        "year": 1959,
+        "evidenceLevel": "source_internal_consistency",
+        "description": "The source names the winner only as Independent, and more than one Independent stood. QUEK KAI DONG is marked as the winner because they polled the most votes (4,752) and their lead over the next candidate (803) equals the majority the source records. This rests on the source's own figures; it has not been checked against the SPR gazette.",
+        "sources": [
+          {
+            "label": "Preserved source import (see Data sources)",
+            "url": "https://github.com/QuickStickk/malaysia-elections/blob/main/methodology/data-sources.md"
+          }
+        ],
+        "affectedSeats": [
+          {
+            "code": "P.51",
+            "name": "SEREMBAN BARAT"
+          }
+        ],
+        "rawSourcePreserved": true
+      },
+      {
+        "id": "federal-1982-sabah-kota-belud-independent-winner",
+        "type": "resolve_winner",
+        "state": "SABAH",
+        "year": 1982,
+        "evidenceLevel": "source_internal_consistency",
+        "description": "The source names the winner only as Independent, and more than one Independent stood. MOHAMMAD YAHYA BIN LAMPONG @ YAHYA LAMPONG is marked as the winner because they polled the most votes (9,952) and their lead over the next candidate (4,590) equals the majority the source records. This rests on the source's own figures; it has not been checked against the SPR gazette.",
+        "sources": [
+          {
+            "label": "Preserved source import (see Data sources)",
+            "url": "https://github.com/QuickStickk/malaysia-elections/blob/main/methodology/data-sources.md"
+          }
+        ],
+        "affectedSeats": [
+          {
+            "code": "P.117",
+            "name": "KOTA BELUD"
+          }
+        ],
+        "rawSourcePreserved": true
+      },
+      {
+        "id": "federal-1982-sabah-silam-independent-winner",
+        "type": "resolve_winner",
+        "state": "SABAH",
+        "year": 1982,
+        "evidenceLevel": "source_internal_consistency",
+        "description": "The source names the winner only as Independent, and more than one Independent stood. ABDILLAH HAJI ABDUL HAMID is marked as the winner because they polled the most votes (9,676) and their lead over the next candidate (1,777) equals the majority the source records. This rests on the source's own figures; it has not been checked against the SPR gazette.",
+        "sources": [
+          {
+            "label": "Preserved source import (see Data sources)",
+            "url": "https://github.com/QuickStickk/malaysia-elections/blob/main/methodology/data-sources.md"
+          }
+        ],
+        "affectedSeats": [
+          {
+            "code": "P.128",
+            "name": "SILAM"
+          }
+        ],
+        "rawSourcePreserved": true
+      },
+      {
+        "id": "federal-1982-sarawak-mas-gading-independent-winner",
+        "type": "resolve_winner",
+        "state": "SARAWAK",
+        "year": 1982,
+        "evidenceLevel": "source_internal_consistency",
+        "description": "The source names the winner only as Independent, and more than one Independent stood. PATRICK ANEK UREN is marked as the winner because they polled the most votes (8,283) and their lead over the next candidate (314) equals the majority the source records. This rests on the source's own figures; it has not been checked against the SPR gazette.",
+        "sources": [
+          {
+            "label": "Preserved source import (see Data sources)",
+            "url": "https://github.com/QuickStickk/malaysia-elections/blob/main/methodology/data-sources.md"
+          }
+        ],
+        "affectedSeats": [
+          {
+            "code": "P.131",
+            "name": "MAS GADING"
+          }
+        ],
+        "rawSourcePreserved": true
+      },
+      {
+        "id": "federal-1982-sarawak-batang-lupar-independent-winner",
+        "type": "resolve_winner",
+        "state": "SARAWAK",
+        "year": 1982,
+        "evidenceLevel": "source_internal_consistency",
+        "description": "The source names the winner only as Independent, and more than one Independent stood. EDWEN AK TANGKON is marked as the winner because they polled the most votes (6,573) and their lead over the next candidate (629) equals the majority the source records. This rests on the source's own figures; it has not been checked against the SPR gazette.",
+        "sources": [
+          {
+            "label": "Preserved source import (see Data sources)",
+            "url": "https://github.com/QuickStickk/malaysia-elections/blob/main/methodology/data-sources.md"
+          }
+        ],
+        "affectedSeats": [
+          {
+            "code": "P.138",
+            "name": "BATANG LUPAR"
+          }
+        ],
+        "rawSourcePreserved": true
+      },
+      {
+        "id": "federal-1982-sarawak-saratok-independent-winner",
+        "type": "resolve_winner",
+        "state": "SARAWAK",
+        "year": 1982,
+        "evidenceLevel": "source_internal_consistency",
+        "description": "The source names the winner only as Independent, and more than one Independent stood. LANGGU AK SAGA @ EDMUND is marked as the winner because they polled the most votes (6,517) and their lead over the next candidate (1,795) equals the majority the source records. This rests on the source's own figures; it has not been checked against the SPR gazette.",
+        "sources": [
+          {
+            "label": "Preserved source import (see Data sources)",
+            "url": "https://github.com/QuickStickk/malaysia-elections/blob/main/methodology/data-sources.md"
+          }
+        ],
+        "affectedSeats": [
+          {
+            "code": "P.141",
+            "name": "SARATOK"
+          }
+        ],
+        "rawSourcePreserved": true
+      },
+      {
+        "id": "federal-2022-sabah-tenom-independent-winner",
+        "type": "resolve_winner",
+        "state": "SABAH",
+        "year": 2022,
+        "evidenceLevel": "source_internal_consistency",
+        "description": "The source names the winner only as Independent, and more than one Independent stood. RIDUAN BIN RUBIN is marked as the winner because they polled the most votes (10,027) and their lead over the next candidate (1,108) equals the majority the source records. This rests on the source's own figures; it has not been checked against the SPR gazette.",
+        "sources": [
+          {
+            "label": "Preserved source import (see Data sources)",
+            "url": "https://github.com/QuickStickk/malaysia-elections/blob/main/methodology/data-sources.md"
+          }
+        ],
+        "affectedSeats": [
+          {
+            "code": "P. 181",
+            "name": "TENOM"
+          }
+        ],
+        "rawSourcePreserved": true
+      },
+      {
+        "id": "state-1974-terengganu-batu-burok-independent-winner",
+        "type": "resolve_winner",
+        "state": "Terengganu",
+        "year": 1974,
+        "evidenceLevel": "source_internal_consistency",
+        "description": "The source names the winner only as Independent, and more than one Independent stood. HAJI ABDUL MUTALIB BIN HAJI SALLEH is marked as the winner because they polled the most votes (1,706) and their lead over the next candidate (145) equals the majority the source records. This rests on the source's own figures; it has not been checked against the SPR gazette.",
+        "sources": [
+          {
+            "label": "Preserved source import (see Data sources)",
+            "url": "https://github.com/QuickStickk/malaysia-elections/blob/main/methodology/data-sources.md"
+          }
+        ],
+        "affectedSeats": [
+          {
+            "code": "N.20",
+            "name": "BATU BUROK"
+          }
+        ],
+        "rawSourcePreserved": true
+      },
       {
         "id": "perak-1982-jaganathan-reassigned-to-guntong",
         "type": "move_candidate",
@@ -5265,6 +5272,48 @@
           {
             "code": "N.21",
             "name": "GUNTONG"
+          }
+        ],
+        "rawSourcePreserved": true
+      },
+      {
+        "id": "state-1959-pahang-cameron-highlands-independent-winner",
+        "type": "resolve_winner",
+        "state": "Pahang",
+        "year": 1959,
+        "evidenceLevel": "source_internal_consistency",
+        "description": "The source names the winner only as Independent, and more than one Independent stood. YONG HONG CHONG is marked as the winner because they polled the most votes (1,402) and their lead over the next candidate (66) equals the majority the source records. This rests on the source's own figures; it has not been checked against the SPR gazette.",
+        "sources": [
+          {
+            "label": "Preserved source import (see Data sources)",
+            "url": "https://github.com/QuickStickk/malaysia-elections/blob/main/methodology/data-sources.md"
+          }
+        ],
+        "affectedSeats": [
+          {
+            "code": "NO. 5",
+            "name": "CAMERON HIGHLANDS"
+          }
+        ],
+        "rawSourcePreserved": true
+      },
+      {
+        "id": "state-1969-sarawak-ngemah-independent-winner",
+        "type": "resolve_winner",
+        "state": "Sarawak",
+        "year": 1969,
+        "evidenceLevel": "source_internal_consistency",
+        "description": "The source names the winner only as Independent, and more than one Independent stood. LIAS AK KANA is marked as the winner because they polled the most votes (796) and their lead over the next candidate (136) equals the majority the source records. This rests on the source's own figures; it has not been checked against the SPR gazette.",
+        "sources": [
+          {
+            "label": "Preserved source import (see Data sources)",
+            "url": "https://github.com/QuickStickk/malaysia-elections/blob/main/methodology/data-sources.md"
+          }
+        ],
+        "affectedSeats": [
+          {
+            "code": "S. 36",
+            "name": "NGEMAH"
           }
         ],
         "rawSourcePreserved": true
@@ -5302,14 +5351,13 @@
     "rawSourceFilesModified": false
   },
   "audit": {
-    "issueCount": 148,
-    "rowsWithFlags": 144,
+    "issueCount": 138,
+    "rowsWithFlags": 134,
     "flagCounts": {
       "candidate_votes_do_not_sum_to_valid_votes": 4,
       "contested_candidate_votes_missing": 1,
       "missing_constituency_code": 124,
-      "recorded_majority_differs_from_candidate_votes": 9,
-      "winner_candidate_unresolved": 10
+      "recorded_majority_differs_from_candidate_votes": 9
     }
   },
   "warningBaseline": {
@@ -5319,10 +5367,9 @@
       "candidate_votes_do_not_sum_to_valid_votes": 4,
       "contested_candidate_votes_missing": 1,
       "missing_constituency_code": 124,
-      "recorded_majority_differs_from_candidate_votes": 9,
-      "winner_candidate_unresolved": 10
+      "recorded_majority_differs_from_candidate_votes": 9
     },
-    "fingerprintCategories": 5,
-    "fingerprintedIssues": 148
+    "fingerprintCategories": 4,
+    "fingerprintedIssues": 138
   }
 }

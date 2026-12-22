@@ -279,7 +279,7 @@ function ensureMap() {
 function singaporeNote(plan) {
   if (!plan.some((p) => p.region === "singapore")) return "";
   return S.level === "federal"
-    ? " Singapore is an estimated outline for context: it did not vote in April 1964. Its 15 unelected MPs are listed under Seats won."
+    ? " Singapore is an estimated outline for context: it did not vote in April 1964. Its 15 unelected seats are listed under Seats won."
     : " Borders are estimates, traced from FelipeRev's 1963 results map on Wikimedia Commons (CC BY-SA 4.0); city-centre seats are rescaled from its inset.";
 }
 
