@@ -41,7 +41,7 @@ Every deployed site serves the normalized election data as plain JSON under `/da
 | `name`, `state` | string | Constituency name as in the source and the state it belongs to. |
 | `parentCode`, `parentName` | string | Parliamentary parent seat for DUN rows; equals the seat itself for federal rows. |
 | `winner`, `group` | string | Winning coalition/party label and its grouped form (e.g. `PN - PAS` / `PN`). |
-| `winnerCandidate`, `winnerParty` | string | Winning candidate and normalized party. Absent when the source label matches several candidates (`winner_candidate_unresolved`); never inferred from votes. |
+| `winnerCandidate`, `winnerParty` | string | Winning candidate and normalized party. Absent when the source label matches several candidates (`winner_candidate_unresolved`); never inferred from votes by the build; a documented `resolve_winner` correction can set them (see data-sources.md). |
 | `majority`, `validVotes`, `electorate` | number or null | As supplied by the source; `null` when not published. |
 | `turnout` | number or null | Percentage as supplied; never estimated. |
 | `uncontested` | boolean | True where the seat was won without a poll. |

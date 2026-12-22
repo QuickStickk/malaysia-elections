@@ -851,10 +851,13 @@ def apply_source_corrections(
     state_name: str,
     year: int,
     corrections: list[dict[str, Any]],
+    level: str = "state",
 ) -> list[dict[str, Any]]:
     """Apply documented, value-guarded overlays without editing preserved source files."""
     applied: list[dict[str, Any]] = []
     for correction in corrections:
+        if correction.get("level", "state") != level:
+            continue
         if canonical_state(str(correction.get("state", ""))) != canonical_state(state_name):
             continue
         if int(correction.get("year", -1)) != int(year):
@@ -938,6 +941,34 @@ def apply_source_corrections(
                     f"({row[field]!r} != {expected!r})"
                 )
             row[field] = replacement
+            row.setdefault("correctionNotes", []).append(note)
+            affected_seats = [{"code": row["code"], "name": row["name"]}]
+
+        elif correction_type == "resolve_winner":
+            row = _correction_row(rows, correction["row"], correction_id + " row")
+            spec = correction["candidate"]
+            matches = [
+                c for c in row.get("candidates", [])
+                if c.get("name") == spec.get("name") and c.get("votes") == spec.get("votes")
+            ]
+            if row.get("winnerCandidate") or len(matches) != 1:
+                raise ValueError(
+                    f"Source correction {correction_id}: expected an unattributed winner and one matching candidate"
+                )
+            winner = matches[0]
+            others = [c.get("votes") for c in row["candidates"] if c is not winner]
+            majority = correction.get("expectedMajority")
+            # The only evidence accepted: the source's own majority is this candidate's lead over the field.
+            if (
+                any(votes is None for votes in others) or not others or majority is None or majority <= 0
+                or row.get("majority") != majority or winner["votes"] - max(others) != majority
+            ):
+                raise ValueError(
+                    f"Source correction {correction_id}: the recorded majority does not single out this candidate"
+                )
+            row["winnerCandidate"] = winner["name"]
+            row["winnerParty"] = winner.get("party")
+            row.pop("_winnerProblem", None)
             row.setdefault("correctionNotes", []).append(note)
             affected_seats = [{"code": row["code"], "name": row["name"]}]
 
@@ -1110,6 +1141,10 @@ def build(update_baseline: bool = False) -> dict[str, Any]:
         if not rows:
             raise ValueError(f"Federal dataset {year} contains no constituency rows")
         label = f"federal/{year}"
+        for state_name in sorted({str(row.get("state", "")) for row in rows}):
+            applied_corrections.extend(apply_source_corrections(
+                [row for row in rows if str(row.get("state", "")) == state_name],
+                state_name, year, correction_specs, level="federal"))
         finalise_ids(rows)
         audit_rows(rows, label, warnings, coverage)
         output = BUILD / "federal" / f"{year}.json"

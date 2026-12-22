@@ -68,6 +68,246 @@
           "url": "https://github.com/TindakMalaysia/HISTORICAL-ELECTION-RESULTS/blob/main/2021-SARAWAK-STATE-ELECTIONS/SARAWAK_2021_DUN_COMPOSITION.csv"
         }
       ]
+    },
+    {
+      "id": "federal-1959-negri-sembilan-seremban-barat-independent-winner",
+      "type": "resolve_winner",
+      "level": "federal",
+      "state": "NEGRI SEMBILAN",
+      "year": 1959,
+      "row": {
+        "code": "P.51",
+        "name": "SEREMBAN BARAT"
+      },
+      "candidate": {
+        "name": "QUEK KAI DONG",
+        "votes": 4752
+      },
+      "expectedMajority": 803,
+      "evidenceLevel": "source_internal_consistency",
+      "description": "The source names the winner only as Independent, and more than one Independent stood. QUEK KAI DONG is marked as the winner because they polled the most votes (4,752) and their lead over the next candidate (803) equals the majority the source records. This rests on the source's own figures; it has not been checked against the SPR gazette.",
+      "sources": [
+        {
+          "label": "Preserved source import (see Data sources)",
+          "url": "https://github.com/QuickStickk/malaysia-elections/blob/main/methodology/data-sources.md"
+        }
+      ]
+    },
+    {
+      "id": "federal-1982-sabah-kota-belud-independent-winner",
+      "type": "resolve_winner",
+      "level": "federal",
+      "state": "SABAH",
+      "year": 1982,
+      "row": {
+        "code": "P.117",
+        "name": "KOTA BELUD"
+      },
+      "candidate": {
+        "name": "MOHAMMAD YAHYA BIN LAMPONG @ YAHYA LAMPONG",
+        "votes": 9952
+      },
+      "expectedMajority": 4590,
+      "evidenceLevel": "source_internal_consistency",
+      "description": "The source names the winner only as Independent, and more than one Independent stood. MOHAMMAD YAHYA BIN LAMPONG @ YAHYA LAMPONG is marked as the winner because they polled the most votes (9,952) and their lead over the next candidate (4,590) equals the majority the source records. This rests on the source's own figures; it has not been checked against the SPR gazette.",
+      "sources": [
+        {
+          "label": "Preserved source import (see Data sources)",
+          "url": "https://github.com/QuickStickk/malaysia-elections/blob/main/methodology/data-sources.md"
+        }
+      ]
+    },
+    {
+      "id": "federal-1982-sabah-silam-independent-winner",
+      "type": "resolve_winner",
+      "level": "federal",
+      "state": "SABAH",
+      "year": 1982,
+      "row": {
+        "code": "P.128",
+        "name": "SILAM"
+      },
+      "candidate": {
+        "name": "ABDILLAH HAJI ABDUL HAMID",
+        "votes": 9676
+      },
+      "expectedMajority": 1777,
+      "evidenceLevel": "source_internal_consistency",
+      "description": "The source names the winner only as Independent, and more than one Independent stood. ABDILLAH HAJI ABDUL HAMID is marked as the winner because they polled the most votes (9,676) and their lead over the next candidate (1,777) equals the majority the source records. This rests on the source's own figures; it has not been checked against the SPR gazette.",
+      "sources": [
+        {
+          "label": "Preserved source import (see Data sources)",
+          "url": "https://github.com/QuickStickk/malaysia-elections/blob/main/methodology/data-sources.md"
+        }
+      ]
+    },
+    {
+      "id": "federal-1982-sarawak-mas-gading-independent-winner",
+      "type": "resolve_winner",
+      "level": "federal",
+      "state": "SARAWAK",
+      "year": 1982,
+      "row": {
+        "code": "P.131",
+        "name": "MAS GADING"
+      },
+      "candidate": {
+        "name": "PATRICK ANEK UREN",
+        "votes": 8283
+      },
+      "expectedMajority": 314,
+      "evidenceLevel": "source_internal_consistency",
+      "description": "The source names the winner only as Independent, and more than one Independent stood. PATRICK ANEK UREN is marked as the winner because they polled the most votes (8,283) and their lead over the next candidate (314) equals the majority the source records. This rests on the source's own figures; it has not been checked against the SPR gazette.",
+      "sources": [
+        {
+          "label": "Preserved source import (see Data sources)",
+          "url": "https://github.com/QuickStickk/malaysia-elections/blob/main/methodology/data-sources.md"
+        }
+      ]
+    },
+    {
+      "id": "federal-1982-sarawak-batang-lupar-independent-winner",
+      "type": "resolve_winner",
+      "level": "federal",
+      "state": "SARAWAK",
+      "year": 1982,
+      "row": {
+        "code": "P.138",
+        "name": "BATANG LUPAR"
+      },
+      "candidate": {
+        "name": "EDWEN AK TANGKON",
+        "votes": 6573
+      },
+      "expectedMajority": 629,
+      "evidenceLevel": "source_internal_consistency",
+      "description": "The source names the winner only as Independent, and more than one Independent stood. EDWEN AK TANGKON is marked as the winner because they polled the most votes (6,573) and their lead over the next candidate (629) equals the majority the source records. This rests on the source's own figures; it has not been checked against the SPR gazette.",
+      "sources": [
+        {
+          "label": "Preserved source import (see Data sources)",
+          "url": "https://github.com/QuickStickk/malaysia-elections/blob/main/methodology/data-sources.md"
+        }
+      ]
+    },
+    {
+      "id": "federal-1982-sarawak-saratok-independent-winner",
+      "type": "resolve_winner",
+      "level": "federal",
+      "state": "SARAWAK",
+      "year": 1982,
+      "row": {
+        "code": "P.141",
+        "name": "SARATOK"
+      },
+      "candidate": {
+        "name": "LANGGU AK SAGA @ EDMUND",
+        "votes": 6517
+      },
+      "expectedMajority": 1795,
+      "evidenceLevel": "source_internal_consistency",
+      "description": "The source names the winner only as Independent, and more than one Independent stood. LANGGU AK SAGA @ EDMUND is marked as the winner because they polled the most votes (6,517) and their lead over the next candidate (1,795) equals the majority the source records. This rests on the source's own figures; it has not been checked against the SPR gazette.",
+      "sources": [
+        {
+          "label": "Preserved source import (see Data sources)",
+          "url": "https://github.com/QuickStickk/malaysia-elections/blob/main/methodology/data-sources.md"
+        }
+      ]
+    },
+    {
+      "id": "federal-2022-sabah-tenom-independent-winner",
+      "type": "resolve_winner",
+      "level": "federal",
+      "state": "SABAH",
+      "year": 2022,
+      "row": {
+        "code": "P. 181",
+        "name": "TENOM"
+      },
+      "candidate": {
+        "name": "RIDUAN BIN RUBIN",
+        "votes": 10027
+      },
+      "expectedMajority": 1108,
+      "evidenceLevel": "source_internal_consistency",
+      "description": "The source names the winner only as Independent, and more than one Independent stood. RIDUAN BIN RUBIN is marked as the winner because they polled the most votes (10,027) and their lead over the next candidate (1,108) equals the majority the source records. This rests on the source's own figures; it has not been checked against the SPR gazette.",
+      "sources": [
+        {
+          "label": "Preserved source import (see Data sources)",
+          "url": "https://github.com/QuickStickk/malaysia-elections/blob/main/methodology/data-sources.md"
+        }
+      ]
+    },
+    {
+      "id": "state-1959-pahang-cameron-highlands-independent-winner",
+      "type": "resolve_winner",
+      "level": "state",
+      "state": "Pahang",
+      "year": 1959,
+      "row": {
+        "code": "NO. 5",
+        "name": "CAMERON HIGHLANDS"
+      },
+      "candidate": {
+        "name": "YONG HONG CHONG",
+        "votes": 1402
+      },
+      "expectedMajority": 66,
+      "evidenceLevel": "source_internal_consistency",
+      "description": "The source names the winner only as Independent, and more than one Independent stood. YONG HONG CHONG is marked as the winner because they polled the most votes (1,402) and their lead over the next candidate (66) equals the majority the source records. This rests on the source's own figures; it has not been checked against the SPR gazette.",
+      "sources": [
+        {
+          "label": "Preserved source import (see Data sources)",
+          "url": "https://github.com/QuickStickk/malaysia-elections/blob/main/methodology/data-sources.md"
+        }
+      ]
+    },
+    {
+      "id": "state-1969-sarawak-ngemah-independent-winner",
+      "type": "resolve_winner",
+      "level": "state",
+      "state": "Sarawak",
+      "year": 1969,
+      "row": {
+        "code": "S. 36",
+        "name": "NGEMAH"
+      },
+      "candidate": {
+        "name": "LIAS AK KANA",
+        "votes": 796
+      },
+      "expectedMajority": 136,
+      "evidenceLevel": "source_internal_consistency",
+      "description": "The source names the winner only as Independent, and more than one Independent stood. LIAS AK KANA is marked as the winner because they polled the most votes (796) and their lead over the next candidate (136) equals the majority the source records. This rests on the source's own figures; it has not been checked against the SPR gazette.",
+      "sources": [
+        {
+          "label": "Preserved source import (see Data sources)",
+          "url": "https://github.com/QuickStickk/malaysia-elections/blob/main/methodology/data-sources.md"
+        }
+      ]
+    },
+    {
+      "id": "state-1974-terengganu-batu-burok-independent-winner",
+      "type": "resolve_winner",
+      "level": "state",
+      "state": "Terengganu",
+      "year": 1974,
+      "row": {
+        "code": "N.20",
+        "name": "BATU BUROK"
+      },
+      "candidate": {
+        "name": "HAJI ABDUL MUTALIB BIN HAJI SALLEH",
+        "votes": 1706
+      },
+      "expectedMajority": 145,
+      "evidenceLevel": "source_internal_consistency",
+      "description": "The source names the winner only as Independent, and more than one Independent stood. HAJI ABDUL MUTALIB BIN HAJI SALLEH is marked as the winner because they polled the most votes (1,706) and their lead over the next candidate (145) equals the majority the source records. This rests on the source's own figures; it has not been checked against the SPR gazette.",
+      "sources": [
+        {
+          "label": "Preserved source import (see Data sources)",
+          "url": "https://github.com/QuickStickk/malaysia-elections/blob/main/methodology/data-sources.md"
+        }
+      ]
     }
   ]
 }

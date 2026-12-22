@@ -18,6 +18,7 @@ test("1964 unelected members: allotted seats per state and Singapore's 12/3 spli
 test("1964 unelected members: the list says they were not elected, keeps unknown parties unknown and escapes text", () => {
   const html = unelectedHTML(data);
   assert.match(html, /not elected/i);
+  assert.match(html, /55 seats not elected in 1964, held by 62 members/);
   assert.match(html, /Lee Kuan Yew/);
   assert.match(html, /party not recorded/);
   assert.match(unelectedHTML({ ...data, states: [{ name: "X", seats: 1, members: [{ name: "<b>", party: null }] }] }), /&lt;b&gt;/);

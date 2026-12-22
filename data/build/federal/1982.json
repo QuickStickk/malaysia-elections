@@ -4251,7 +4251,7 @@
       "parentName": "KOTA BELUD",
       "winner": "INDEPENDENT",
       "group": "INDEPENDENT",
-      "winnerCandidate": "",
+      "winnerCandidate": "MOHAMMAD YAHYA BIN LAMPONG @ YAHYA LAMPONG",
       "winnerParty": "Independent",
       "majority": 4590,
       "turnout": 79.63,
@@ -4298,15 +4298,21 @@
         }
       ],
       "year": 1982,
-      "id": "P.117",
-      "auditFlags": [
+      "correctionNotes": [
         {
-          "type": "winner_candidate_unresolved",
-          "reason": "ambiguous",
-          "sourceWinner": "INDEPENDENT",
-          "candidateCount": 6
+          "id": "federal-1982-sabah-kota-belud-independent-winner",
+          "evidenceLevel": "source_internal_consistency",
+          "description": "The source names the winner only as Independent, and more than one Independent stood. MOHAMMAD YAHYA BIN LAMPONG @ YAHYA LAMPONG is marked as the winner because they polled the most votes (9,952) and their lead over the next candidate (4,590) equals the majority the source records. This rests on the source's own figures; it has not been checked against the SPR gazette.",
+          "sources": [
+            {
+              "label": "Preserved source import (see Data sources)",
+              "url": "https://github.com/QuickStickk/malaysia-elections/blob/main/methodology/data-sources.md"
+            }
+          ]
         }
-      ]
+      ],
+      "id": "P.117",
+      "auditFlags": []
     },
     {
       "code": "P.118",
@@ -4680,7 +4686,7 @@
       "parentName": "SILAM",
       "winner": "INDEPENDENT",
       "group": "INDEPENDENT",
-      "winnerCandidate": "",
+      "winnerCandidate": "ABDILLAH HAJI ABDUL HAMID",
       "winnerParty": "Independent",
       "majority": 1777,
       "turnout": 67.21,
@@ -4709,15 +4715,21 @@
         }
       ],
       "year": 1982,
-      "id": "P.128",
-      "auditFlags": [
+      "correctionNotes": [
         {
-          "type": "winner_candidate_unresolved",
-          "reason": "ambiguous",
-          "sourceWinner": "INDEPENDENT",
-          "candidateCount": 3
+          "id": "federal-1982-sabah-silam-independent-winner",
+          "evidenceLevel": "source_internal_consistency",
+          "description": "The source names the winner only as Independent, and more than one Independent stood. ABDILLAH HAJI ABDUL HAMID is marked as the winner because they polled the most votes (9,676) and their lead over the next candidate (1,777) equals the majority the source records. This rests on the source's own figures; it has not been checked against the SPR gazette.",
+          "sources": [
+            {
+              "label": "Preserved source import (see Data sources)",
+              "url": "https://github.com/QuickStickk/malaysia-elections/blob/main/methodology/data-sources.md"
+            }
+          ]
         }
-      ]
+      ],
+      "id": "P.128",
+      "auditFlags": []
     },
     {
       "code": "P.129",
@@ -4819,7 +4831,7 @@
       "parentName": "MAS GADING",
       "winner": "INDEPENDENT",
       "group": "INDEPENDENT",
-      "winnerCandidate": "",
+      "winnerCandidate": "PATRICK ANEK UREN",
       "winnerParty": "Independent",
       "majority": 314,
       "turnout": 74.4,
@@ -4860,15 +4872,21 @@
         }
       ],
       "year": 1982,
-      "id": "P.131",
-      "auditFlags": [
+      "correctionNotes": [
         {
-          "type": "winner_candidate_unresolved",
-          "reason": "ambiguous",
-          "sourceWinner": "INDEPENDENT",
-          "candidateCount": 5
+          "id": "federal-1982-sarawak-mas-gading-independent-winner",
+          "evidenceLevel": "source_internal_consistency",
+          "description": "The source names the winner only as Independent, and more than one Independent stood. PATRICK ANEK UREN is marked as the winner because they polled the most votes (8,283) and their lead over the next candidate (314) equals the majority the source records. This rests on the source's own figures; it has not been checked against the SPR gazette.",
+          "sources": [
+            {
+              "label": "Preserved source import (see Data sources)",
+              "url": "https://github.com/QuickStickk/malaysia-elections/blob/main/methodology/data-sources.md"
+            }
+          ]
         }
-      ]
+      ],
+      "id": "P.131",
+      "auditFlags": []
     },
     {
       "code": "P.132",
@@ -5082,7 +5100,7 @@
       "parentName": "BATANG LUPAR",
       "winner": "INDEPENDENT",
       "group": "INDEPENDENT",
-      "winnerCandidate": "",
+      "winnerCandidate": "EDWEN AK TANGKON",
       "winnerParty": "Independent",
       "majority": 629,
       "turnout": 60.17,
@@ -5111,15 +5129,21 @@
         }
       ],
       "year": 1982,
-      "id": "P.138",
-      "auditFlags": [
+      "correctionNotes": [
         {
-          "type": "winner_candidate_unresolved",
-          "reason": "ambiguous",
-          "sourceWinner": "INDEPENDENT",
-          "candidateCount": 3
+          "id": "federal-1982-sarawak-batang-lupar-independent-winner",
+          "evidenceLevel": "source_internal_consistency",
+          "description": "The source names the winner only as Independent, and more than one Independent stood. EDWEN AK TANGKON is marked as the winner because they polled the most votes (6,573) and their lead over the next candidate (629) equals the majority the source records. This rests on the source's own figures; it has not been checked against the SPR gazette.",
+          "sources": [
+            {
+              "label": "Preserved source import (see Data sources)",
+              "url": "https://github.com/QuickStickk/malaysia-elections/blob/main/methodology/data-sources.md"
+            }
+          ]
         }
-      ]
+      ],
+      "id": "P.138",
+      "auditFlags": []
     },
     {
       "code": "P.139",
@@ -5191,7 +5215,7 @@
       "parentName": "SARATOK",
       "winner": "INDEPENDENT",
       "group": "INDEPENDENT",
-      "winnerCandidate": "",
+      "winnerCandidate": "LANGGU AK SAGA @ EDMUND",
       "winnerParty": "Independent",
       "majority": 1795,
       "turnout": 73.19,
@@ -5220,15 +5244,21 @@
         }
       ],
       "year": 1982,
-      "id": "P.141",
-      "auditFlags": [
+      "correctionNotes": [
         {
-          "type": "winner_candidate_unresolved",
-          "reason": "ambiguous",
-          "sourceWinner": "INDEPENDENT",
-          "candidateCount": 3
+          "id": "federal-1982-sarawak-saratok-independent-winner",
+          "evidenceLevel": "source_internal_consistency",
+          "description": "The source names the winner only as Independent, and more than one Independent stood. LANGGU AK SAGA @ EDMUND is marked as the winner because they polled the most votes (6,517) and their lead over the next candidate (1,795) equals the majority the source records. This rests on the source's own figures; it has not been checked against the SPR gazette.",
+          "sources": [
+            {
+              "label": "Preserved source import (see Data sources)",
+              "url": "https://github.com/QuickStickk/malaysia-elections/blob/main/methodology/data-sources.md"
+            }
+          ]
         }
-      ]
+      ],
+      "id": "P.141",
+      "auditFlags": []
     },
     {
       "code": "P.142",

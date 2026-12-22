@@ -715,7 +715,7 @@
       "parentName": "KUALA TRENGGANU",
       "winner": "INDEPENDENT",
       "group": "INDEPENDENT",
-      "winnerCandidate": "",
+      "winnerCandidate": "HAJI ABDUL MUTALIB BIN HAJI SALLEH",
       "winnerParty": "Independent",
       "majority": 145,
       "turnout": 65.71,
@@ -750,15 +750,21 @@
         }
       ],
       "year": 1974,
-      "id": "N.20",
-      "auditFlags": [
+      "correctionNotes": [
         {
-          "type": "winner_candidate_unresolved",
-          "reason": "ambiguous",
-          "sourceWinner": "INDEPENDENT",
-          "candidateCount": 4
+          "id": "state-1974-terengganu-batu-burok-independent-winner",
+          "evidenceLevel": "source_internal_consistency",
+          "description": "The source names the winner only as Independent, and more than one Independent stood. HAJI ABDUL MUTALIB BIN HAJI SALLEH is marked as the winner because they polled the most votes (1,706) and their lead over the next candidate (145) equals the majority the source records. This rests on the source's own figures; it has not been checked against the SPR gazette.",
+          "sources": [
+            {
+              "label": "Preserved source import (see Data sources)",
+              "url": "https://github.com/QuickStickk/malaysia-elections/blob/main/methodology/data-sources.md"
+            }
+          ]
         }
-      ]
+      ],
+      "id": "N.20",
+      "auditFlags": []
     },
     {
       "code": "N.21",

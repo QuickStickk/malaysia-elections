@@ -157,7 +157,7 @@
       "parentName": "RAUB",
       "winner": "INDEPENDENT",
       "group": "INDEPENDENT",
-      "winnerCandidate": "",
+      "winnerCandidate": "YONG HONG CHONG",
       "winnerParty": "Independent",
       "majority": 66,
       "turnout": 75.88,
@@ -186,15 +186,21 @@
         }
       ],
       "year": 1959,
-      "id": "NO. 5",
-      "auditFlags": [
+      "correctionNotes": [
         {
-          "type": "winner_candidate_unresolved",
-          "reason": "ambiguous",
-          "sourceWinner": "INDEPENDENT",
-          "candidateCount": 3
+          "id": "state-1959-pahang-cameron-highlands-independent-winner",
+          "evidenceLevel": "source_internal_consistency",
+          "description": "The source names the winner only as Independent, and more than one Independent stood. YONG HONG CHONG is marked as the winner because they polled the most votes (1,402) and their lead over the next candidate (66) equals the majority the source records. This rests on the source's own figures; it has not been checked against the SPR gazette.",
+          "sources": [
+            {
+              "label": "Preserved source import (see Data sources)",
+              "url": "https://github.com/QuickStickk/malaysia-elections/blob/main/methodology/data-sources.md"
+            }
+          ]
         }
-      ]
+      ],
+      "id": "NO. 5",
+      "auditFlags": []
     },
     {
       "code": "NO. 6",
