@@ -23,7 +23,7 @@ function thin(ring, eps) {
   return out.length >= 4 ? out : ring;
 }
 
-function pathOf(geometry, dx, eps, box) {
+function pathOf(geometry, dx, eps, box, digits = 1) {
   const polygons = geometry.type === "Polygon" ? [geometry.coordinates]
     : geometry.type === "MultiPolygon" ? geometry.coordinates : [];
   let d = "";
@@ -34,13 +34,16 @@ function pathOf(geometry, dx, eps, box) {
         const x = (p[0] + dx) * COS * K, y = -p[1] * K;
         box.minX = Math.min(box.minX, x); box.maxX = Math.max(box.maxX, x);
         box.minY = Math.min(box.minY, y); box.maxY = Math.max(box.maxY, y);
-        d += (i ? "L" : "M") + x.toFixed(1) + " " + y.toFixed(1);
+        d += (i ? "L" : "M") + x.toFixed(digits) + " " + y.toFixed(digits);
       });
       d += "Z";
     }
   }
   return d;
 }
+
+// Singapore sits beside the peninsula, so it moves with it in the compact layout.
+const movesWithPeninsula = (shape) => shape.region === "peninsular" || shape.region === "singapore";
 
 export function createMap(host, { onSelect, tooltip }) {
   host.innerHTML = "";
@@ -177,8 +180,11 @@ export function createMap(host, { onSelect, tooltip }) {
   function showBoundaries(shapes, { layout = "compact", detail = 0.0015 } = {}) {
     reset();
     svg.classList.remove("is-grid");
-    const peninsular = shapes.filter((s) => s.region === "peninsular");
-    const borneo = shapes.filter((s) => s.region !== "peninsular");
+    const peninsular = shapes.filter(movesWithPeninsula);
+    const borneo = shapes.filter((s) => !movesWithPeninsula(s));
+    // A Singapore-only map spans half a degree: keep the finer points or the city seats collapse.
+    if (shapes.every((s) => s.region === "singapore")) detail = 0.0001;
+    const digits = detail < 0.001 ? 2 : 1;
     let dx = 0;
     if (layout === "compact" && peninsular.length && borneo.length) {
       const extent = (list) => {
@@ -192,8 +198,8 @@ export function createMap(host, { onSelect, tooltip }) {
     // unmatched shapes first so seats with results are never covered by neutral ones
     const ordered = [...shapes].sort((a, b) => Number(!!a.row) - Number(!!b.row));
     for (const shape of ordered) {
-      const shift = shape.region === "peninsular" ? dx : 0;
-      const d = pathOf(shape.feature.geometry, shift, detail, box);
+      const shift = movesWithPeninsula(shape) ? dx : 0;
+      const d = pathOf(shape.feature.geometry, shift, detail, box, digits);
       if (!d) continue;
       const node = el("path", { d, class: "seat", "data-i": entries.length });
       world.append(node);

@@ -13,7 +13,7 @@ test("boundary vintage: newest at or before the election; older-than-all becomes
   assert.equal(pickVintage([], 2000), null);
 });
 
-test("boundary plan: federal uses a layer per region present, Singapore gets none", () => {
+test("boundary plan: federal uses a layer per region present, no layer without a catalogue entry", () => {
   const meta = {
     catalogue: { kinds: { parliament: { peninsular: { label: "Peninsular", years: [2003, 2018] }, sabah: { label: "Sabah", years: [2003, 2019] } },
       dun: { sarawak: { label: "Sarawak", years: [2015] } } } },
@@ -25,6 +25,22 @@ test("boundary plan: federal uses a layer per region present, Singapore gets non
   assert.deepEqual(boundaryPlan({ level: "state", rows: [], stateName: "Singapore", year: 1963 }, meta), []);
   const missing = boundaryPlan({ level: "state", rows: [], stateName: "Sarawak", year: 2021 }, meta);
   assert.equal(missing[0].url, null);
+});
+
+test("boundary plan: Singapore gets its own state layer and a context shape on the 1964 federal map only", () => {
+  const meta = {
+    catalogue: { kinds: {
+      parliament: { peninsular: { label: "Peninsular", years: [1958] }, singapore: { label: "Singapore outline", years: [1964], contextYears: [1964] } },
+      dun: { singapore: { label: "Singapore (estimated)", years: [1963] } } } },
+    assets: { assets: {} },
+  };
+  const rows = [{ state: "SELANGOR" }];
+  const regions = (year) => boundaryPlan({ level: "federal", rows, year }, meta).map((p) => p.region);
+  assert.deepEqual(regions(1964), ["peninsular", "singapore"]);
+  assert.deepEqual(regions(1959), ["peninsular"]);
+  assert.deepEqual(regions(1969), ["peninsular"]);
+  const state = boundaryPlan({ level: "state", rows: [], stateName: "Singapore", year: 1963 }, meta);
+  assert.deepEqual(state.map((p) => [p.region, p.vintage, p.proxy]), [["singapore", 1963, false]]);
 });
 
 test("federal join: by code within the same region only", () => {

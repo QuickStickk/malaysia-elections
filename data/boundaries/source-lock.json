@@ -3,7 +3,7 @@
   "source": "ElectionData.MY open data lake — CC0 TopoJSON boundary layers",
   "observedAt": "2026-11-30",
   "observedCommit": "68796c2dde4c07a1102329e23ab710f3a0e7762a",
-  "assetCount": 37,
+  "assetCount": 39,
   "assets": {
     "peninsular_1954_parlimen.topojson": {
       "sha256": "8d0559ed57e74653b734a354230714494136f7aa5e74800c8b70a8bbeebf485e",
@@ -189,6 +189,16 @@
       "sha256": "21db48da9dab22ae9885bdc830a38e0549a62dd1c9c604dad4c80ce8d3d3d36c",
       "featureCount": 31,
       "bytes": 2758579
+    },
+    "singapore_1963_dun.topojson": {
+      "sha256": "3f7a48f1b03b797a39fa319936fa9e00b372d7c96092e3ad384742cb06cff5c6",
+      "featureCount": 51,
+      "bytes": 131923
+    },
+    "singapore_1964_parlimen.topojson": {
+      "sha256": "388e5df716c4afa1bc273c39893f2a4fd2f0d8e0d56ab3a8027455584f4bf44d",
+      "featureCount": 1,
+      "bytes": 1010
     }
   }
 }

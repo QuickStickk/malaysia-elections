@@ -68,6 +68,12 @@ def main():
         for region, info in regions.items():
             for year in info["years"]:
                 feats = []
+                key = f"{region}_{year}_{'parlimen' if kind == 'parliament' else 'dun'}.topojson"
+                if info.get("local"):  # committed layers need no synthetic stand-in
+                    raw = (ROOT / "data/boundaries/local" / info["local"]).read_text(encoding="utf-8")
+                    (OUT / key).write_text(raw)
+                    manifest[key] = {"file": key}
+                    continue
                 if kind == "parliament":
                     items = [({"code_parlimen": r["code"].replace(" ", ""), "parlimen": r["name"], "state": r["state"].upper()}) for r in parl[region]]
                     feats = [(p, ring) for p, ring in layout(items, region)]
@@ -77,7 +83,6 @@ def main():
                         if reg == region:
                             items += [{"code_dun": r["code"].replace(" ", ""), "dun": r["name"], "state": state.upper()} for r in rows]
                     feats = [(p, ring) for p, ring in layout(items, region)]
-                key = f"{region}_{year}_{'parlimen' if kind == 'parliament' else 'dun'}.topojson"
                 (OUT / key).write_text(json.dumps(topology(feats, "fixture")))
                 manifest[key] = {"file": key, "featureCount": len(feats), "synthetic": True}
     (ROOT / "data/boundaries/assets-manifest.json").write_text(json.dumps({"assets": manifest}, indent=1))

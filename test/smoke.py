@@ -82,9 +82,10 @@ def main() -> int:
         check(not errors, f"no console errors on trend: {errors}")
         page.close()
 
-        # no boundaries for Singapore 1963 -> grid fallback, not an error
+        # Singapore 1963: estimated borders, labelled and credited
         page, errors = open_page("/state/singapore/1963")
-        check(page.locator(".map-svg .tile").count() == 51, "Singapore 1963 shows 51 tiles")
+        check(page.locator(".map-svg path.seat").count() == 51, "Singapore 1963 draws 51 seat shapes")
+        check("estimates" in page.locator("#mapNote").inner_text(), "Singapore borders are labelled as estimates")
         check(not errors, f"no console errors on Singapore: {errors}")
         page.close()
 

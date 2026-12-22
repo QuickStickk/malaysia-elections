@@ -80,8 +80,14 @@ export function boundaryPlan({ level, rows, stateName, year }, meta) {
   const regions = level === "federal"
     ? [...new Set(rows.map((r) => regionOfState(r.state)))]
     : [regionOfState(stateName)];
+  // Shapes drawn for context in certain years although no result row belongs to them.
+  if (level === "federal") {
+    for (const [region, entry] of Object.entries(meta.catalogue.kinds[kind] || {})) {
+      if ((entry.contextYears || []).includes(Number(year)) && !regions.includes(region)) regions.push(region);
+    }
+  }
   const plan = [];
-  for (const region of regions.filter((r) => r !== "singapore").sort()) {
+  for (const region of regions.sort()) {
     const entry = meta.catalogue.kinds[kind] && meta.catalogue.kinds[kind][region];
     if (!entry) continue;
     const vintage = pickVintage(entry.years, year);
