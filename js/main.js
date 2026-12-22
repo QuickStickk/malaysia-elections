@@ -259,6 +259,14 @@ function ensureMap() {
   return mapView;
 }
 
+/** Singapore's shapes are estimates, and they are not CC0: say so and credit the source. */
+function singaporeNote(plan) {
+  if (!plan.some((p) => p.region === "singapore")) return "";
+  return S.level === "federal"
+    ? " Singapore is an estimated outline for context: it did not vote in April 1964, and its 15 seats are not in these results."
+    : " Borders are estimates, traced from FelipeRev's 1963 results map on Wikimedia Commons (CC BY-SA 4.0); city-centre seats are rescaled from its inset.";
+}
+
 async function prepareMap(token) {
   $("mapNote").classList.remove("error");
   $("mapNote").textContent = "Loading boundaries…";
@@ -268,9 +276,7 @@ async function prepareMap(token) {
     const plan = boundaryPlan({ level: S.level, rows: S.rows, stateName, year: S.year }, S.meta);
     if (!plan.length) {
       S.join = null;
-      S.boundaryNote = S.slug === "singapore"
-        ? "No verified 1963 electoral-division polygons exist, and today's boundaries are deliberately not substituted. Showing one tile per seat instead."
-        : "No boundary layer is published for this election. Showing one tile per seat instead.";
+      S.boundaryNote = "No boundary layer is published for this election. Showing one tile per seat instead.";
     } else {
       const { layers, failures } = await loadLayers(plan);
       if (token !== loadToken) return;
@@ -290,7 +296,8 @@ async function prepareMap(token) {
         S.boundaryNote = `Boundaries: ${vint}. ${rowsJoined} of ${S.rows.length} results joined to a shape`
           + (join.byName ? ` (${join.byName} by exact seat name)` : "")
           + (rowsJoined < S.rows.length ? `; the rest are only in the list.` : ".")
-          + (failures.length ? ` Not loaded: ${failures.join("; ")}.` : "");
+          + (failures.length ? ` Not loaded: ${failures.join("; ")}.` : "")
+          + singaporeNote(plan);
       }
     }
   } catch (error) {

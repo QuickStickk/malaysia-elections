@@ -90,8 +90,13 @@ The ElectionData.MY catalogue recommends citing the boundary digitisation and va
 Thevananthan, T., & Chacko, D. P. (2025). *The Malaysian Election Corpus (MECo): Electoral Maps and Cartograms from 1954 to 2025*. arXiv preprint arXiv:2512.24211.
 
 
-## Singapore historical map coverage
+## Singapore: estimated borders
 
-The 1963 Singapore election is available in the results table, but **verified 1963 electoral-division polygons have not yet been integrated**. The Singapore entry is explicitly excluded from the boundary join audit through `boundaryStatus: not_digitised`. Its map panel shows a plain **seat grid** (one numbered tile per constituency, 51 in all) with a notice that no 1963 electoral divisions are drawn. No contemporary basemap or modern boundary is substituted.
+No authoritative geodata for the 1963 electoral divisions was found, so the Atlas draws **estimates**, and labels them as such under the map.
 
-A georeferenced 1963 topographical map is not an electoral-boundary dataset. Similarly, today's Singapore electoral divisions cannot be used as proxies for 1963 seats: electoral boundaries and constituency names have changed. Neither is used to colour or join historical results. A future 1963 constituency layer must be sourced from an authoritative historical delimitation or Gazette plan, digitised and independently checked before it is enabled. Until that work is complete, every Singapore constituency remains accessible through the original-name results table without a polygon join.
+- **1963 state election (51 seats).** Shapes are traced from [Map of the results of the 1963 Singaporean general election](https://commons.wikimedia.org/wiki/File:Map_of_the_results_of_the_1963_Singaporean_general_election.svg) by FelipeRev on Wikimedia Commons, licensed [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). The drawing is not georeferenced, and its accuracy has not been checked against a Gazette or survey plan.
+- **1964 federal election.** A plain Singapore outline (Natural Earth, public domain) is shown for context. Singapore was part of Malaysia but did not vote in April 1964, so the shape carries no result. No other federal election shows it.
+
+`scripts/build_singapore_map.py` regenerates both layers in `data/boundaries/local/` from committed sources. It changes the drawing in these ways: paths are flattened to polygons; the main island is stretched to the bounding box of the Natural Earth outline; the city-centre seats, drawn in an enlarged inset, are scaled back into the gap left for them; and each seat takes the identifier of the result row with the same name (the drawing's "Chua Chu Kang" is the results' "Choa Chu Kang").
+
+Expect errors of position and shape, especially among the small city seats. Today's electoral divisions are not used. Replace these layers if the 1963 divisions are digitised from an authoritative plan, for example the Survey Department maps held by the National Archives of Singapore.

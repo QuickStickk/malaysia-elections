@@ -17,7 +17,7 @@ Same data as the earlier Atlas, with a new interface:
 python3 -m http.server 8000      # then open http://localhost:8000
 ```
 
-The compiled results in `data/build/` are committed, so the site works straight away with the **seat grid**. The boundary maps are CC0 files fetched from ElectionData.MY; get them with:
+The compiled results in `data/build/` are committed, so the site works straight away with the **seat grid**. The boundary maps are CC0 files fetched from ElectionData.MY (Singapore's estimated borders are committed, under CC BY-SA 4.0; see [DATA_LICENSE.md](DATA_LICENSE.md)). Get them with:
 
 ```bash
 python3 scripts/build_boundaries.py     # needs internet; writes data/boundaries/assets/ (git-ignored)

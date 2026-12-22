@@ -2,7 +2,7 @@
   "version": 2,
   "source": "ElectionData.MY open data lake — Electoral Maps / Delimitation",
   "sourceUrl": "https://electiondata.my/data-catalogue/",
-  "licensing": "CC0",
+  "licensing": "CC0, except the committed Singapore layers: see DATA_LICENSE.md",
   "endpointPattern": "https://lake.electiondata.my/maps/delimitations/{region}_{year}_{type}.topojson",
   "kinds": {
     "parliament": {
@@ -39,6 +39,16 @@
           2005,
           2015
         ]
+      },
+      "singapore": {
+        "label": "Singapore outline (estimated)",
+        "local": "singapore_1964_parlimen.topojson",
+        "contextYears": [
+          1964
+        ],
+        "years": [
+          1964
+        ]
       }
     },
     "dun": {
@@ -74,6 +84,13 @@
           2005,
           2015
         ]
+      },
+      "singapore": {
+        "label": "Singapore (estimated)",
+        "local": "singapore_1963_dun.topojson",
+        "years": [
+          1963
+        ]
       }
     }
   },
@@ -82,7 +99,7 @@
     "For 1954/1955 state contests, the earliest digitised DUN layer is 1958; it is displayed only as an approximate geography reference and is not coloured with historical results.",
     "When a historical source-seat code does not match the selected boundary vintage, leave that polygon uncoloured and retain the source-seat result in the table.",
     "Never prorate or duplicate historical votes to create modern-boundary totals.",
-    "Singapore is listed as a historical Malaysian jurisdiction for 1963–1965, but no verified 1963 electoral-division polygon dataset is included. It is intentionally excluded from DUN boundary joins; contemporary basemap geography is context only and must not be presented as 1963 constituency boundaries."
+    "Singapore 1963 is drawn from estimated borders traced from a CC BY-SA 4.0 results map (see methodology/map-boundaries.md). On the 1964 federal map it is a context outline only, with no results."
   ],
   "format": "TopoJSON"
 }

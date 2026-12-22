@@ -308,6 +308,22 @@ def fetch_one(task: tuple[str, int, str, str]) -> dict[str, Any]:
     raise RuntimeError(f"Could not fetch/validate {url}: {last_error}")
 
 
+def load_local(task: tuple[str, int, str, str], filename: str) -> dict[str, Any]:
+    """A layer committed under data/boundaries/local/ instead of downloaded."""
+    region, year, kind, _ = task
+    path = BOUNDARIES / "local" / filename
+    raw = path.read_bytes()
+    topology = json.loads(raw.decode("utf-8"))
+    object_name, features = validate_topology(topology, kind, filename)
+    return {
+        "key": filename, "url": str(path.relative_to(ROOT)), "raw": raw, "topology": topology,
+        "object": object_name, "features": features, "sha256": hashlib.sha256(raw).hexdigest(),
+        "bytes": len(raw), "featureCount": len(features),
+        "codeField": "code_parlimen" if kind == "parliament" else "code_dun",
+        "kind": kind, "region": region, "year": year,
+    }
+
+
 def feature_code(properties: dict[str, Any], kind: str) -> str:
     fields = ("code_parlimen", "parliamentary_code", "parlimen_code") if kind == "parliament" else ("code_dun", "dun_code")
     for field in fields:
@@ -464,7 +480,7 @@ def audit_election_joins(
             continue
         state_name = state["name"]
         state_slug = state["slug"]
-        region = "sabah" if canonical_state(state_name) == "SABAH" else "sarawak" if canonical_state(state_name) == "SARAWAK" else "peninsular"
+        region = {"SABAH": "sabah", "SARAWAK": "sarawak", "SINGAPORE": "singapore"}.get(canonical_state(state_name), "peninsular")
         config = catalogue["kinds"]["dun"][region]
         for dataset in state.get("datasets", []):
             year = int(dataset["year"])
@@ -642,19 +658,27 @@ def main() -> int:
             raise FileNotFoundError("Run scripts/build_data.py before scripts/build_boundaries.py")
         catalogue = read_json(BOUNDARIES / "catalogue.json")
         tasks: list[tuple[str, int, str, str]] = []
+        local_files: dict[tuple[str, int, str, str], str] = {}
         for kind, regions in catalogue.get("kinds", {}).items():
             endpoint_type = "parlimen" if kind == "parliament" else "dun"
             for region, config in regions.items():
                 for year in config.get("years", []):
-                    tasks.append((region, int(year), kind, endpoint_type))
+                    task = (region, int(year), kind, endpoint_type)
+                    tasks.append(task)
+                    if config.get("local"):
+                        local_files[task] = config["local"]
         if not tasks:
             raise ValueError("Boundary catalogue contains no assets")
 
         assets: dict[str, dict[str, Any]] = {}
         failures: list[str] = []
-        print(f"Fetching and validating {len(tasks)} CC0 TopoJSON boundary vintages...")
+        print(f"Loading and validating {len(tasks)} TopoJSON boundary vintages...")
         with concurrent.futures.ThreadPoolExecutor(max_workers=5) as executor:
-            futures = {executor.submit(fetch_one, task): task for task in tasks}
+            futures = {
+                (executor.submit(load_local, task, local_files[task]) if task in local_files
+                 else executor.submit(fetch_one, task)): task
+                for task in tasks
+            }
             for future in concurrent.futures.as_completed(futures):
                 task = futures[future]
                 try:

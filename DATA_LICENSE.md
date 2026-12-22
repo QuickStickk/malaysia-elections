@@ -12,6 +12,12 @@ The boundary layers are sourced from the ElectionData.MY data catalogue. The cat
 
 See the ElectionData.MY data catalogue, the boundary methodology, data/boundaries/catalogue.json and data/boundaries/source-lock.json.
 
+### Singapore layers (not CC0)
+
+`data/boundaries/local/singapore-1963-source.svg` is [Map of the results of the 1963 Singaporean general election](https://commons.wikimedia.org/wiki/File:Map_of_the_results_of_the_1963_Singaporean_general_election.svg) by FelipeRev, Wikimedia Commons, licensed [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) (checked on the file page on 2026-12-22). `singapore_1963_dun.topojson` in the same folder is adapted from it and is licensed CC BY-SA 4.0 too. The changes are listed in [the boundary methodology](methodology/map-boundaries.md#singapore-estimated-borders). Keep the credit, the licence link and the note of changes when reusing either file.
+
+The outline used to scale it, and shown on the 1964 federal map (`singapore-outline.json`, `singapore_1964_parlimen.topojson`), comes from [Natural Earth](https://www.naturalearthdata.com/about/terms-of-use/), public domain.
+
 ## Election results and candidate data
 
 Federal and Peninsular state source tables are attributed to Tindak Malaysia — Historical Election Results. Sabah and Sarawak research material was migrated from the earlier Atlas repositories identified in the data-source register.
@@ -32,6 +38,7 @@ Every result dataset in the repository, by origin. "Status" is what the reposito
 | Sarawak 1969 | `data/states/source/1969.csv` | Tindak Malaysia file set | As the first row | Licence identified, as the first row |
 | Singapore 1963 | `data/states/source/singapore-1963.csv` | Transcribed from the Singapore Elections Department results page | Reuse terms not established | **Unresolved** |
 | Boundary layers | `data/boundaries/` (fetched at build time) | ElectionData.MY | Described as CC0 | Not independently confirmed here |
+| Singapore 1963 estimated borders | `data/boundaries/local/` | FelipeRev, Wikimedia Commons | CC BY-SA 4.0 | Stated on the file page (checked 2026-12-22) |
 
 ## Tindak Malaysia licences by upstream folder
 
