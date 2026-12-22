@@ -108,6 +108,7 @@ def render(markdown: str) -> str:
 PAGE = """<!doctype html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
 <title>{title} · Malaysia Election Atlas</title>
+<meta name="color-scheme" content="light dark"><script src="{root}js/theme.js"></script>
 <link rel="stylesheet" href="{root}css/style.css"></head>
 <body class="doc"><header class="top"><a class="brand" href="{home}"><span class="brand-mark" aria-hidden="true"></span><span>Malaysia Election Atlas</span></a>
 <a class="back" href="{home}">&larr; Back to the map</a></header>

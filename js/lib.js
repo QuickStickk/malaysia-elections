@@ -36,6 +36,19 @@ export function codeText(row) {
   return code || "no code";
 }
 
+/** Seat and state names for display. Sources write most of them in capitals; those become
+ *  title case, and names the source already writes in mixed case stay as they are.
+ *  Display only: joins, search and links keep using the source text. */
+export function displayName(value) {
+  const text = String(value == null ? "" : value);
+  if (/\p{Ll}/u.test(text)) return text;
+  return text.replace(/[\p{L}][\p{L}'`’]*/gu, (word) => {
+    if (word === "OF" || word === "AND") return word.toLowerCase();
+    if (word.length > 1 && !/[AEIOU]/.test(word)) return word;   // initials such as PJ
+    return word[0] + word.slice(1).toLowerCase();
+  });
+}
+
 export function fmt(value, digits = 2) {
   if (value == null || value === "") return "—";
   const number = Number(value);

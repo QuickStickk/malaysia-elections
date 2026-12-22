@@ -172,12 +172,17 @@ export function joinSeats({ level, year, stateName, rows, layers }) {
     const byCode = uniqueIndex(regionRows, (r) => normalizeCode(r.code));
     const rowNames = uniqueIndex(regionRows, (r) => normalizeName(bareSeatName(r.name)));
     const featureNames = uniqueIndex(features, (f) => normalizeName(bareSeatName(featureName(f, level))));
+    // The Peninsular parliamentary files from 1984 on also carry Labuan, which lies off Sabah.
+    // Its shape joins Labuan's own row only, and is laid out with Borneo.
+    const labuanByCode = uniqueIndex(level === "federal" ? rows.filter((r) => canonicalState(r.state) === "LABUAN") : [],
+      (r) => normalizeCode(r.code));
     for (const feature of features) {
       const code = featureCode(feature, level);
       const name = featureName(feature, level);
+      const labuan = level === "federal" && layer.region === "peninsular" && canonicalState(props(feature).state) === "LABUAN";
       let row = null, method = null;
       if (!layer.proxy) {
-        const direct = code ? byCode.get(code) : null;
+        const direct = code ? (labuan ? labuanByCode : byCode).get(code) : null;
         if (direct) { row = direct; method = "code"; }
         else if (fallback) {
           const key = normalizeName(bareSeatName(name));
@@ -185,7 +190,7 @@ export function joinSeats({ level, year, stateName, rows, layers }) {
           if (candidate && featureNames.get(key) === feature) { row = candidate; method = "name"; }
         }
       }
-      shapes.push({ feature, region: layer.region, code, name, state: props(feature).state || "", row, method, proxy: layer.proxy, vintage: layer.vintage });
+      shapes.push({ feature, region: labuan ? "sabah" : layer.region, code, name, state: props(feature).state || "", row, method, proxy: layer.proxy, vintage: layer.vintage });
     }
   }
   const matched = shapes.filter((s) => s.row).length;

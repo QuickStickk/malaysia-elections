@@ -36,7 +36,7 @@ The boundary vintage schedule is stored in `data/boundaries/catalogue.json` so t
 
 ## Regions and the Federal Territories
 
-Parliamentary results are joined per region. Kuala Lumpur and Putrajaya (written `WILAYAH PERSEKUTUAN <name>` in the sources) are audited with Peninsular Malaysia, and Labuan with Sabah. Earlier versions of the audit skipped these 118 federal rows. Kuala Lumpur and Putrajaya join cleanly. **Labuan has no shape in the Sabah layers**, so its seat is unmatched in all nine elections it appears in; it stays in the list and neutral on the map, and is recorded as a pinned exception.
+Parliamentary results are joined per region. Kuala Lumpur and Putrajaya (written `WILAYAH PERSEKUTUAN <name>` in the sources) are audited with Peninsular Malaysia, and Labuan with Sabah. Earlier versions of the audit skipped these 118 federal rows. Kuala Lumpur and Putrajaya join cleanly. **Labuan's shape is not in the Sabah layers: upstream ships it in the Peninsular parliamentary files from 1984 on.** The browser and the audit both take it from there, join it only to Labuan's own row by seat code, and lay it out with Borneo. It matches in all nine elections it appears in.
 
 ## Join and historical-result rules
 
@@ -45,7 +45,7 @@ Parliamentary results are joined per region. Kuala Lumpur and Putrajaya (written
 3. The shared explorer joins by normalized original constituency code by default. For the narrowly documented legacy fallback years below, seat names are normalized by converting punctuation and repeated whitespace to spaces while preserving word order. This accepts presentation differences such as `Kangkong-Bukit Raya` versus `KANGKONG BUKIT RAYA`; it is not fuzzy matching, transliteration, synonym matching or a seat-number inference.
 4. One documented exception applies to the 1955 Federal Legislative Council election: the source uses legacy `NO. x` constituency identifiers, while the 1954 parliamentary boundary layer uses `P.xxx` codes. For that election only, the app permits an exact, unique constituency-name match. The 52 source seat names match the 52 boundary features one-to-one; ambiguous or unmatched names remain neutral.
 5. For the Peninsular state elections in 1959, 1964 and 1969, and the Sabah DUN elections in 1967 and 1971, source DUN codes do not directly correspond to the selected boundary layer's codes. For these specific years only, the app permits an exact, unique DUN-seat-name match within the same state. The match is accepted only when the boundary seat name is unique in that state's layer and the result name is unique in that state's selected results. No seat-number or fuzzy-name inference is used.
-6. Colour only a polygon that has a direct code match or one of the documented exact-name matches above. Unmatched polygons remain neutral.
+6. Colour only a polygon that has a direct code match or one of the documented exact-name matches above. Unmatched polygons are hatched, not coloured.
 7. Do not add or prorate votes across predecessor constituencies to fabricate totals for later boundaries.
 8. Successor links (for example BN to GPS in Sarawak) are used only to relabel coalitions when two elections are compared. The app does not show predecessor-seat lineage for individual constituencies.
 
@@ -63,7 +63,7 @@ The catalogue's earliest Peninsular DUN layer is 1958, while selected state cont
 
 The listed vintages are digitised map layers, not proof that every feature can be joined to every results file. Historical codes, names and delimitation schedules vary. The map note reports how many polygons are directly joined; unmatched features are left neutral, and the original results remain available in the table.
 
-The join audit makes the real gaps visible. As of the last review (213 election/vintage checks, 8,878 result rows, 8,797 matched, 81 unmatched), the unmatched seats are: Labuan in nine federal elections; one Perlis 1959 seat; and, most significantly, **Sarawak's parliamentary seats in 1974 (10 of 24), 1986 (23 of 24), 1995 (12 of 27) and 2004 (26 of 28)**, where the results' seat numbering does not match the selected boundary vintage's. On those federal maps most of Sarawak is neutral, and the on-page note says how many results were joined. Fixing this needs a reviewed code crosswalk; it has not been done, and no names are guessed. All 81 are pinned in `data/boundaries/join-thresholds.json` so they cannot grow unnoticed.
+The join audit makes the real gaps visible. As of the last review (239 election/vintage checks, 9,977 result rows, 9,905 matched, 72 unmatched), the unmatched seats are one Perlis 1959 seat and, most significantly, **Sarawak's parliamentary seats in 1974 (10 of 24), 1986 (23 of 24), 1995 (12 of 27) and 2004 (26 of 28)**, where the results' seat numbering does not match the selected boundary vintage's. On those federal maps most of Sarawak is hatched as "No result joined", and the on-page note says how many results were joined. Fixing this needs a reviewed code crosswalk; it has not been done, and no names are guessed. All 72 are pinned in `data/boundaries/join-thresholds.json` so they cannot grow unnoticed.
 
 ## Boundary asset build and audit
 

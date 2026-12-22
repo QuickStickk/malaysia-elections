@@ -40,7 +40,7 @@ REGION_STATES = {
         # Federal Territories: the source files write them "WILAYAH PERSEKUTUAN <name>".
         "KUALA LUMPUR", "PUTRAJAYA",
     },
-    "sabah": {"SABAH", "LABUAN"},   # Labuan's parliamentary seat sits in the Sabah boundary files
+    "sabah": {"SABAH", "LABUAN"},   # Labuan votes with Sabah here; its shape is in the Peninsular files (see labuan_features)
     "sarawak": {"SARAWAK"},
 }
 
@@ -450,6 +450,15 @@ def selected_asset(
     return asset, proxy
 
 
+def labuan_features(catalogue: dict[str, Any], assets_by_key: dict[str, dict[str, Any]], year: int) -> list[dict[str, Any]]:
+    """Labuan's shape, which upstream ships in the Peninsular parliamentary files from 1984 on.
+
+    js/data.js joins it to Labuan's own row and lays it out with Borneo, so the audit counts it with Sabah.
+    """
+    asset, proxy = selected_asset(assets_by_key, "parliament", "peninsular", year, catalogue["kinds"]["parliament"]["peninsular"])
+    return [] if proxy else [f for f in asset["features"] if feature_state(f["properties"]) == "LABUAN"]
+
+
 def audit_election_joins(
     catalogue: dict[str, Any],
     assets_by_key: dict[str, dict[str, Any]],
@@ -470,7 +479,12 @@ def audit_election_joins(
             asset, proxy = selected_asset(assets_by_key, "parliament", region, year, config)
             if proxy:
                 continue  # a proxy layer is only a neutral reference shape; it is never a result match
-            check = audit_join(regional_rows, asset["features"], "parliament", year, region, vintage=asset["year"])
+            features = asset["features"]
+            if region == "sabah":
+                features = features + labuan_features(catalogue, assets_by_key, year)
+            elif region == "peninsular":
+                features = [f for f in features if feature_state(f["properties"]) != "LABUAN"]
+            check = audit_join(regional_rows, features, "parliament", year, region, vintage=asset["year"])
             checks.append(check)
 
     for state in state_manifest:
