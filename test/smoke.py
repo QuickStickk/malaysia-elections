@@ -82,6 +82,16 @@ def main() -> int:
         check(not errors, f"no console errors on trend: {errors}")
         page.close()
 
+        # 1964: the unelected MPs are listed there and on no other election
+        page, errors = open_page("/federal/1964")
+        page.click("#unelected summary")
+        check(page.locator("#unelected li").count() == 62, "1964 lists every unelected member")
+        check("Lee Kuan Yew" in page.locator("#unelected").inner_text(), "Singapore's members are named")
+        page.select_option("#yearSelect", "1969")
+        page.wait_for_function("document.getElementById('unelected').hidden")
+        check(not errors, f"no console errors on the 1964 list: {errors}")
+        page.close()
+
         # Singapore 1963: estimated borders, labelled and credited
         page, errors = open_page("/state/singapore/1963")
         check(page.locator(".map-svg path.seat").count() == 51, "Singapore 1963 draws 51 seat shapes")

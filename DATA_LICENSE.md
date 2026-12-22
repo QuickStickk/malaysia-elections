@@ -39,6 +39,7 @@ Every result dataset in the repository, by origin. "Status" is what the reposito
 | Singapore 1963 | `data/states/source/singapore-1963.csv` | Transcribed from the Singapore Elections Department results page | Reuse terms not established | **Unresolved** |
 | Boundary layers | `data/boundaries/` (fetched at build time) | ElectionData.MY | Described as CC0 | Not independently confirmed here |
 | Singapore 1963 estimated borders | `data/boundaries/local/` | FelipeRev, Wikimedia Commons | CC BY-SA 4.0 | Stated on the file page (checked 2026-12-22) |
+| 1964 unelected MPs | `data/federal/unelected-1964.json` | [Wikipedia member list](https://en.wikipedia.org/wiki/Members_of_the_Dewan_Rakyat,_2nd_Malaysian_Parliament) | CC BY-SA 4.0 | Names, parties and dates only; not checked against Hansard or a gazette |
 
 ## Tindak Malaysia licences by upstream folder
 

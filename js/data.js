@@ -22,6 +22,7 @@ export const loadIndex = () => fetchJSON("data/build/index.json");
 export const loadElection = (file) => fetchJSON("data/build/" + file);
 export const loadTrends = () => fetchJSON("data/build/federal/trends.json");
 export const loadStateTrends = (slug) => fetchJSON(`data/build/states/${slug}/trends.json`);
+export const loadUnelected = (year) => fetchJSON(`data/federal/unelected-${year}.json`);
 export const loadSuccessors = () => fetchJSON("data/successors.json").catch(() => ({ successors: [] }));
 
 /** Successor entries that apply when comparing an older election with a newer one. */

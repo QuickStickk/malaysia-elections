@@ -145,6 +145,15 @@ export function cardHTML(row, { mode, level, doc, prev, prevYear }) {
     </div>`;
 }
 
+/** MPs who sat in a parliament without being elected at this general election (1964). */
+export function unelectedHTML(data) {
+  const member = (m) => `<li><b>${esc(m.name)}</b> <span>${esc(m.party || "party not recorded")}${m.from ? ` · from ${esc(m.from)}` : ""}${m.until ? ` · until ${esc(m.until)}` : ""}</span></li>`;
+  const total = data.states.reduce((sum, s) => sum + s.seats, 0);
+  return `<summary>${total} MPs not elected in ${esc(data.year)}</summary>
+    <p>${esc(data.note)} Names, parties and dates as listed by <a href="${esc(data.sourceUrl)}" rel="noopener">${esc(data.source)}</a>, including mid-term replacements.</p>
+    ${data.states.map((s) => `<h3>${esc(s.name)} · ${esc(s.seats)} seats</h3><ul>${s.members.map(member).join("")}</ul>`).join("")}`;
+}
+
 export function tooltipHTML(entry, mode) {
   const row = entry.row;
   if (!row) return `<b>${esc(entry.label)}</b><span>${esc(entry.code || "")}</span><span>No result joined to this shape</span>`;

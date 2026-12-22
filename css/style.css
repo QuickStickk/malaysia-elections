@@ -179,6 +179,13 @@ div.bar { cursor: default; }
 .changed li { border-bottom: var(--bw-1) solid var(--rule); }
 .changed li button { width: 100%; text-align: left; background: none; border: 0; cursor: pointer; padding: var(--s1h) var(--s1); }
 .changed li button:hover { background: var(--paper-2); }
+.unelected { margin-top: var(--s5); border-top: var(--bw-1) solid var(--ink); padding-top: var(--s3); font-size: var(--fs-sm); }
+.unelected summary { cursor: pointer; color: var(--accent); font-weight: var(--fw-semi); }
+.unelected p { margin-top: var(--s2); }
+.unelected h3 { margin-top: var(--s3); font-size: var(--fs-base); }
+.unelected ul { list-style: none; padding: 0; margin: var(--s1) 0 0; }
+.unelected li { border-bottom: var(--bw-1) solid var(--rule); padding: var(--s1) 0; }
+.unelected li span { color: var(--muted); }
 
 /* ---------- map ---------- */
 .map-tools { display: flex; gap: var(--s4); align-items: center; flex-wrap: wrap; }
