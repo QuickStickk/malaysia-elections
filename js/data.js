@@ -91,13 +91,17 @@ export function boundaryPlan({ level, rows, stateName, year }, meta) {
   for (const region of regions.sort()) {
     const entry = meta.catalogue.kinds[kind] && meta.catalogue.kinds[kind][region];
     if (!entry) continue;
-    const vintage = pickVintage(entry.years, year);
+    // Catalogue exceptions for elections the general rules get wrong (see map-boundaries.md).
+    const inForce = entry.vintageFor?.[year];
+    const vintage = inForce ? { year: inForce, proxy: false } : pickVintage(entry.years, year);
     if (!vintage) continue;
     const key = `${region}_${vintage.year}_${type}.topojson`;
     const asset = meta.assets && meta.assets.assets && meta.assets.assets[key];
     plan.push({
       region, kind, label: entry.label, vintage: vintage.year, proxy: vintage.proxy,
       url: asset && asset.file ? "data/boundaries/assets/" + asset.file : null,
+      ...(entry.joinByName?.[year] && { joinByName: true }),
+      ...(entry.swapCodes?.[year] && { swapCodes: entry.swapCodes[year] }),
     });
   }
   return plan;
@@ -154,7 +158,8 @@ function uniqueIndex(items, keyOf) {
 /**
  * Pair every boundary polygon with at most one result row.
  * Rules (see methodology/map-boundaries.md): direct code match; a strict,
- * unique exact-name fallback only for the documented legacy years; proxy
+ * unique exact-name fallback only for the documented legacy years; name only
+ * where a layer numbers its seats differently from the results; proxy
  * (older-than-election) layers are never coloured; unmatched polygons stay neutral.
  * Federal rows are only matched to polygons of the same region, because
  * Sabah/Sarawak vintages reuse P.xxx numbers.
@@ -174,6 +179,10 @@ export function joinSeats({ level, year, stateName, rows, layers }) {
     const featureNames = uniqueIndex(features, (f) => normalizeName(bareSeatName(featureName(f, level))));
     // The Peninsular parliamentary files from 1984 on also carry Labuan, which lies off Sabah.
     // Its shape joins Labuan's own row only, and is laid out with Borneo.
+    const swapped = new Map();
+    for (const [a, b] of layer.swapCodes?.[canonicalState(stateName)] || []) {
+      swapped.set(normalizeCode(a), normalizeCode(b)).set(normalizeCode(b), normalizeCode(a));
+    }
     const labuanByCode = uniqueIndex(level === "federal" ? rows.filter((r) => canonicalState(r.state) === "LABUAN") : [],
       (r) => normalizeCode(r.code));
     for (const feature of features) {
@@ -182,9 +191,9 @@ export function joinSeats({ level, year, stateName, rows, layers }) {
       const labuan = level === "federal" && layer.region === "peninsular" && canonicalState(props(feature).state) === "LABUAN";
       let row = null, method = null;
       if (!layer.proxy) {
-        const direct = code ? (labuan ? labuanByCode : byCode).get(code) : null;
+        const direct = code && !layer.joinByName ? (labuan ? labuanByCode : byCode).get(swapped.get(code) || code) : null;
         if (direct) { row = direct; method = "code"; }
-        else if (fallback) {
+        else if (fallback || layer.joinByName) {
           const key = normalizeName(bareSeatName(name));
           const candidate = key ? rowNames.get(key) : null;
           if (candidate && featureNames.get(key) === feature) { row = candidate; method = "name"; }

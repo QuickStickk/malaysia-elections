@@ -239,3 +239,34 @@ test("a state-scoped successor does not relabel a seat whose state is unknown or
   ];
   assert.deepEqual(applySuccessors(rows, successor).map((r) => r.group), ["GPS", "BN", "BN"]);
 });
+
+test("boundary plan: a catalogue exception picks the map that was in force and marks renumbered elections", () => {
+  const meta = {
+    catalogue: { kinds: { dun: { sabah: { label: "Sabah", years: [1984, 1994], vintageFor: { 1994: 1984 } } },
+      parliament: { sarawak: { label: "Sarawak", years: [1996], joinByName: { 2004: true } } } } },
+    assets: { assets: {} },
+  };
+  const state = (year) => boundaryPlan({ level: "state", rows: [], stateName: "Sabah", year }, meta)[0];
+  assert.equal(state(1994).vintage, 1984);
+  assert.equal(state(1994).proxy, false);
+  assert.equal(state(1999).vintage, 1994);
+  const federal = (year) => boundaryPlan({ level: "federal", rows: [{ state: "SARAWAK" }], year }, meta)[0];
+  assert.equal(federal(2004).joinByName, true);
+  assert.equal(federal(1999).joinByName, undefined);
+});
+
+test("renumbered elections join by name and never by seat number", () => {
+  const rows = [{ code: "P.192", name: "MAS GADING", state: "SARAWAK" }, { code: "P.193", name: "SANTUBONG", state: "SARAWAK" }];
+  const shapes = [feat({ code_parlimen: "P.192", parlimen: "P.192 Baram" }, 0), feat({ code_parlimen: "P.165", parlimen: "P.165 Mas Gading" }, 2)];
+  const out = joinSeats({ level: "federal", year: 2004, rows, layers: [{ ...layer("sarawak", shapes), joinByName: true }] });
+  assert.deepEqual(out.shapes.map((s) => s.row && s.row.name), [null, "MAS GADING"]);
+});
+
+test("a documented swap of two seat numbers is undone, in that state only", () => {
+  const rows = [{ code: "N.17", name: "KAJANG" }, { code: "N.18", name: "SEMENYIH" }];
+  const shapes = [feat({ code_dun: "N.17", dun: "N.17 Semenyih", state: "Selangor" }, 0), feat({ code_dun: "N.18", dun: "N.18 Kajang", state: "Selangor" }, 2)];
+  const join = (swapCodes) => joinSeats({ level: "state", year: 1982, stateName: "Selangor", rows, layers: [{ ...layer("peninsular", shapes), swapCodes }] })
+    .shapes.map((s) => s.row.name);
+  assert.deepEqual(join({ SELANGOR: [["N.17", "N.18"]] }), ["SEMENYIH", "KAJANG"]);
+  assert.deepEqual(join({ PERAK: [["N.17", "N.18"]] }), ["KAJANG", "SEMENYIH"]);
+});

@@ -63,11 +63,27 @@ The catalogue's earliest Peninsular DUN layer is 1958, while selected state cont
 
 The listed vintages are digitised map layers, not proof that every feature can be joined to every results file. Historical codes, names and delimitation schedules vary. The map note reports how many polygons are directly joined; unmatched features are left neutral, and the original results remain available in the table.
 
-The join audit makes the real gaps visible. As of the last review (239 election/vintage checks, 9,977 result rows, 9,905 matched, 72 unmatched), the unmatched seats are one Perlis 1959 seat and, most significantly, **Sarawak's parliamentary seats in 1974 (10 of 24), 1986 (23 of 24), 1995 (12 of 27) and 2004 (26 of 28)**, where the results' seat numbering does not match the selected boundary vintage's. On those federal maps most of Sarawak is hatched as "No result joined", and the on-page note says how many results were joined. Fixing this needs a reviewed code crosswalk; it has not been done, and no names are guessed. All 72 are pinned in `data/boundaries/join-thresholds.json` so they cannot grow unnoticed.
+### Catalogue exceptions
+
+Seat numbers in the results do not always agree with the numbers in the digitised layer, even when every number exists on both sides. Joining by number then colours the wrong seat. These elections are listed in `data/boundaries/catalogue.json`, which the browser and the build audit both read:
+
+| Election | Problem | Rule |
+|---|---|---|
+| Federal 1959, Peninsular | Results and the 1958 layer number all 104 seats differently | `joinByName` |
+| Federal 1974, 1986, 1995, 2004, Sarawak | The layer for that year numbers the seats differently | `joinByName` |
+| Sabah state 1994 | Fought on the 1984 seats; the 1994 layer does not apply until later | `vintageFor` |
+| Sarawak state 1987 | Fought on the 1977 seats | `vintageFor` |
+| Selangor state 1982 | N.17 Kajang and N.18 Semenyih are numbered the other way round in the layer | `swapCodes` |
+
+`joinByName` uses unique exact seat names only and ignores seat numbers. Each of these was confirmed by every seat name matching exactly one shape.
+
+The build fails if a seat number joins a result to a shape with a clearly different name. Spelling variants such as "Kemasik" and "Kemasek" are allowed.
+
+The join audit makes the real gaps visible. As of the last review (239 election/vintage checks, 9,977 result rows, 9,976 matched, 1 unmatched), the only unmatched seat is Perlis 1959 `NO. 4`. It is pinned in `data/boundaries/join-thresholds.json` so the gaps cannot grow unnoticed.
 
 ## Boundary asset build and audit
 
-`scripts/build_boundaries.py` fetches every historical vintage listed in `data/boundaries/catalogue.json` as TopoJSON. It validates the topology structure, arc references, required constituency identifiers and uniqueness constraints. Constituency layers may contain **only Polygon or MultiPolygon** geometry (the renderer draws nothing else); every ring must resolve its arcs, close, have at least four positions and a non-zero extent. Points and lines are rejected. It then checks the map joins used by the frontend for every imported federal and DUN election: normalized original codes are preferred, with only the documented exact-name fallbacks: the 1955 federal election, the 1959, 1964 and 1969 DUN elections, and the Sabah 1967 and 1971 DUN elections. Pre-1958 state proxy maps are intentionally not treated as election-result joins.
+`scripts/build_boundaries.py` fetches every historical vintage listed in `data/boundaries/catalogue.json` as TopoJSON. It validates the topology structure, arc references, required constituency identifiers and uniqueness constraints. Constituency layers may contain **only Polygon or MultiPolygon** geometry (the renderer draws nothing else); every ring must resolve its arcs, close, have at least four positions and a non-zero extent. Points and lines are rejected. It then checks the map joins used by the frontend for every imported federal and DUN election: normalized original codes are preferred, with only the documented exact-name fallbacks: the 1955 federal election, the 1959, 1964 and 1969 DUN elections, and the Sabah 1967 and 1971 DUN elections; the catalogue exceptions above are applied too. Pre-1958 state proxy maps are intentionally not treated as election-result joins.
 
 ### Election-specific join thresholds
 

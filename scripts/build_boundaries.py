@@ -8,6 +8,7 @@ missing or malformed source vintage prevents a new deployment.
 from __future__ import annotations
 
 import concurrent.futures
+import difflib
 import hashlib
 import json
 import math
@@ -26,6 +27,7 @@ from state_names import canonical_state
 
 ROOT = Path(__file__).resolve().parents[1]
 BOUNDARIES = ROOT / "data" / "boundaries"
+SIMILAR_NAME_RATIO = 0.6
 ASSETS = BOUNDARIES / "assets"
 ASSET_MANIFEST = BOUNDARIES / "assets-manifest.json"
 BUILD_REPORT = BOUNDARIES / "build-report.json"
@@ -79,10 +81,19 @@ def bare_seat_name(value: Any) -> str:
     return re.sub(r"\s+", " ", text).strip().upper()
 
 
+def similar_names(first: str, second: str) -> bool:
+    """True when two seat names are plausibly spellings of one name (Kemasik / Kemasek)."""
+    a, b = first.replace(" ", ""), second.replace(" ", "")
+    return not a or not b or difflib.SequenceMatcher(None, a, b).ratio() >= SIMILAR_NAME_RATIO
+
+
 def select_vintage(region_config: dict[str, Any], election_year: int) -> tuple[int, bool]:
     years = sorted(int(year) for year in region_config.get("years", []))
     if not years:
         raise ValueError("Boundary region has no published vintages")
+    override = region_config.get("vintageFor", {}).get(str(election_year))
+    if override:
+        return int(override), False
     eligible = [year for year in years if year <= election_year]
     if eligible:
         return eligible[-1], False
@@ -332,6 +343,8 @@ def audit_join(
     region: str,
     state_name: str | None = None,
     vintage: int | None = None,
+    name_only: bool = False,
+    swap_codes: list[list[str]] | None = None,
 ) -> dict[str, Any]:
     target_state = canonical_state(state_name) if state_name else None
     candidates = [
@@ -356,16 +369,29 @@ def audit_join(
     matched_codes = 0
     matched_names = 0
     unmatched: list[dict[str, str]] = []
-    fallback_allowed = (
+    swapped: dict[str, str] = {}
+    for first, second in swap_codes or []:
+        swapped[normalize_code(first)] = normalize_code(second)
+        swapped[normalize_code(second)] = normalize_code(first)
+    feature_names = {
+        code: bare_seat_name(feature_name(found[0]["properties"], kind))
+        for code, found in code_index.items() if len(found) == 1
+    }
+    name_conflicts: list[dict[str, str]] = []
+    fallback_allowed = name_only or (
         (kind == "parliament" and year == 1955)
         or (kind == "dun" and year in {1959, 1964, 1969})
         or (kind == "dun" and region == "sabah" and year in {1967, 1971})
     )
     for row in rows:
         code = normalize_code(row.get("code"))
-        matches = code_index.get(code, []) if code else []
+        shape_code = swapped.get(code, code)
+        matches = code_index.get(shape_code, []) if code and not name_only else []
         if len(matches) == 1 and row_codes[code] == 1:
             matched_codes += 1
+            shape_name = feature_names[shape_code]
+            if not similar_names(bare_seat_name(row.get("name")), shape_name):
+                name_conflicts.append({"code": str(row.get("code") or ""), "name": str(row.get("name") or ""), "shape": shape_name})
             continue
         name = bare_seat_name(row.get("name"))
         if fallback_allowed and name and name_counts[name] == 1 and row_names[name] == 1:
@@ -406,6 +432,7 @@ def audit_join(
         "documentedExactNameMatches": matched_names,
         "unmatchedRows": len(rows) - matched,
         "unmatchedSeats": unmatched,
+        "nameConflicts": name_conflicts,
         "unmatchedExamples": unmatched[:12],
         "directCodeMatchRate": round(matched_codes / len(rows) * 100, 2) if rows else None,
         "exactNameMatchRate": round(matched_names / len(rows) * 100, 2) if rows else None,
@@ -463,7 +490,8 @@ def audit_election_joins(
                 features = features + labuan_features(catalogue, assets_by_key, year)
             elif region == "peninsular":
                 features = [f for f in features if feature_state(f["properties"]) != "LABUAN"]
-            check = audit_join(regional_rows, features, "parliament", year, region, vintage=asset["year"])
+            check = audit_join(regional_rows, features, "parliament", year, region, vintage=asset["year"],
+                               name_only=bool(config.get("joinByName", {}).get(str(year))))
             checks.append(check)
 
     for state in state_manifest:
@@ -482,7 +510,11 @@ def audit_election_joins(
             asset, proxy = selected_asset(assets_by_key, "dun", region, year, config)
             if proxy or not rows:
                 continue
-            checks.append(audit_join(rows, asset["features"], "dun", year, region, state_name, vintage=asset["year"]))
+            checks.append(audit_join(
+                rows, asset["features"], "dun", year, region, state_name, vintage=asset["year"],
+                name_only=bool(config.get("joinByName", {}).get(str(year))),
+                swap_codes=config.get("swapCodes", {}).get(str(year), {}).get(canonical_state(state_name)),
+            ))
 
     return checks
 
@@ -544,6 +576,10 @@ def threshold_issues(checks: list[dict[str, Any]], thresholds: Any) -> list[str]
         if check["documentedExactNameMatches"] < int(entry.get("minExactNameMatches", 0)):
             issues.append(
                 f"{key}: exact-name matches fell to {check['documentedExactNameMatches']} (floor {entry.get('minExactNameMatches')})"
+            )
+        for seat in check.get("nameConflicts", []):
+            issues.append(
+                f"{key}: {seat['code']!r} {seat['name']!r} is coloured on the shape named {seat['shape']!r}"
             )
         allowed = {_seat_identity(item.get("code"), item.get("name")) for item in entry.get("exceptions", [])}
         for seat in check["unmatchedSeats"]:
