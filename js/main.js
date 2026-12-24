@@ -115,18 +115,25 @@ async function route() {
   }
   const entries = entriesOf();
   if (!entries.some((e) => e.year === h.year)) h.year = entries[entries.length - 1].year;
-  const same = S.doc && S.loadedLevel === h.level && S.loadedYear === h.year
-    && (h.level === "federal" || S.loadedSlug === S.slug);
-  const changed = !same;
   Object.assign(S, { year: h.year, cmp: entries.some((e) => e.year === h.cmp) && h.cmp !== h.year ? h.cmp : null,
     mode: h.mode, view: h.view, layout: h.layout, tab: h.tab, sel: h.sel, groups: h.groups, q: h.q, sort: h.sort, succ: h.succ });
   fillPickers();
-  if (changed || S.cmp !== S.loadedCmp) await load(); else refresh();
+  // Compare with what was last asked for, not what last finished: a slow download the reader has
+  // since left must be superseded even when they go back to the election still on screen.
+  if (requestKey() !== S.requested) await load();
+  else if (!S.loading) {
+    refresh();
+    if (S.tab === "trend") renderTrend(loadToken);
+  }
   commit(false);   // rewrite the URL if it named an election that does not exist
 }
 
+const requestKey = () => [S.level, S.level === "state" ? S.slug : "", S.year, S.cmp].join("|");
+
 async function load() {
   const token = ++loadToken;
+  S.requested = requestKey();
+  S.loading = true;
   const entry = currentEntry();
   $("heroTitle").textContent = "Loading…";
   $("bars").innerHTML = `<li class="empty">Loading results…</li>`;
@@ -139,7 +146,7 @@ async function load() {
     if (!S.successorList) S.successorList = (await loadSuccessors()).successors;
     if (token !== loadToken) return;
     S.doc = doc; S.rows = doc.rows; S.compareRows = before;
-    S.loadedLevel = S.level; S.loadedCmp = S.cmp; S.loadedYear = S.year; S.loadedSlug = S.slug;
+    S.loading = false;
     S.join = null; S.mapKind = "grid";
     if (mapView) mapView.clear();   // never show the previous election's shapes under new results
     $("map").classList.add("loading");
@@ -148,6 +155,8 @@ async function load() {
     prepareMap(token);
   } catch (error) {
     if (token !== loadToken) return;
+    S.loading = false;
+    S.requested = null;      // so that asking again retries
     $("heroTitle").textContent = "Could not load this election";
     $("bars").innerHTML = `<li class="empty">${esc(error.message)}</li>`;
   }
@@ -585,7 +594,7 @@ function wire() {
     if (action === "zoom") {
       if (S.view === "map" && !S.join) S.view = "grid";
       if (window.innerWidth < 1100) closeCardKeepSel();
-      mapView.select(row, { zoom: true, cover: coveredByCard() });
+      mapView?.select(row, { zoom: true, cover: coveredByCard() });   // no map yet while boundaries load
       $("map").scrollIntoView({ block: "nearest", behavior: "smooth" });
     } else if (action === "copy") {
       try { await navigator.clipboard.writeText(location.href); e.target.textContent = "Link copied"; } catch { e.target.textContent = "Copy failed"; }
@@ -599,7 +608,11 @@ function wire() {
   $("trendChart").addEventListener("keydown", (e) => {
     if (e.key === "Enter") e.target.closest(".col")?.dispatchEvent(new MouseEvent("click", { bubbles: true }));
   });
-  window.addEventListener("hashchange", () => { if (location.hash !== lastHash) route(); });
+  window.addEventListener("hashchange", () => {
+    if (location.hash === lastHash) return;
+    lastHash = location.hash;   // noted now, not after loading, so going back mid-download is seen as a change
+    route();
+  });
 }
 
 /** How many px of the map's right side sit under the open seat card. */

@@ -166,6 +166,47 @@ def main() -> int:
             check(page.url.split("#")[0] == base, f"top-level doc's back link returns to the map (landed on {page.url})")
             page.close()
 
+        # a slow election that the reader has already left must not replace what is on screen
+        page, errors = open_page("/federal/2022")
+        held = []
+        page.route("**/data/build/federal/2018.json", lambda route: held.append(route))
+        page.evaluate("location.hash = '#/federal/2018'")
+        page.wait_for_timeout(300)
+        page.evaluate("location.hash = '#/federal/2022'")
+        page.wait_for_timeout(300)
+        for route in held:
+            route.continue_()
+        page.wait_for_timeout(800)
+        page.click(".seat-row >> nth=0")
+        card = page.locator("#card .sub").first.inner_text()
+        check(held and "2022" in card and "2018" not in card, f"a late download does not replace the current election (card: {card!r})")
+
+        check(not errors, f"no console errors while navigating: {errors}")
+        page.close()
+
+        # a link that only switches to the history tab draws the chart
+        page, errors = open_page("/federal/2022")
+        page.evaluate("location.hash = '#/federal/2022?tab=trend'")
+        page.wait_for_timeout(800)
+        check(page.locator("#trendChart svg").count() == 1, "changing only the tab in the URL draws the trend chart")
+        page.close()
+
+        # "Show on map" pressed before the boundaries have arrived
+        page = browser.new_page(viewport={"width": 1300, "height": 900})
+        errors = []
+        page.on("pageerror", lambda e: errors.append(str(e)))
+        stalled = []
+        page.route("**/data/boundaries/catalogue.json", lambda route: stalled.append(route))
+        page.goto(base + "#/federal/2022")
+        page.wait_for_selector(".seat-row", timeout=15000)
+        page.click(".seat-row >> nth=0")
+        page.click("#card [data-action='zoom']")
+        page.wait_for_timeout(300)
+        check(not errors, f"'Show on map' is safe while the map is loading: {errors}")
+        for route in stalled:
+            route.abort()
+        page.close()
+
         # phone width: no horizontal overflow
         page, errors = open_page("/federal/2018", width=390, height=800)
         overflow = page.evaluate("document.documentElement.scrollWidth > document.documentElement.clientWidth + 1")
