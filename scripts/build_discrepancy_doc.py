@@ -66,7 +66,7 @@ def main() -> int:
             print("methodology/known-discrepancies.md is stale; run scripts/build_discrepancy_doc.py", file=sys.stderr)
             return 1
         return 0
-    TARGET.write_text(text, encoding="utf-8")
+    TARGET.write_text(text, encoding="utf-8", newline="\n")
     print(f"Wrote {TARGET.relative_to(ROOT)}")
     return 0
 

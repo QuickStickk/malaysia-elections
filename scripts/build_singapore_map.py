@@ -186,7 +186,7 @@ OUTPUTS = ("singapore_1963_dun.topojson", "singapore_1964_parlimen.topojson")
 
 def main():
     for filename, document in zip(OUTPUTS, build()):
-        (LOCAL / filename).write_text(json.dumps(document, separators=(",", ":")) + "\n", encoding="utf-8")
+        (LOCAL / filename).write_text(json.dumps(document, separators=(",", ":")) + "\n", encoding="utf-8", newline="\n")
         print(f"Wrote {filename}")
 
 
