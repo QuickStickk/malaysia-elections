@@ -8,6 +8,7 @@
     "parliament": {
       "peninsular": {
         "label": "Peninsular Malaysia",
+        "joinByName": { "1959": true },
         "years": [
           1954,
           1958,
@@ -31,6 +32,7 @@
       },
       "sarawak": {
         "label": "Sarawak",
+        "joinByName": { "1974": true, "1986": true, "1995": true, "2004": true },
         "years": [
           1968,
           1977,
@@ -54,6 +56,7 @@
     "dun": {
       "peninsular": {
         "label": "Peninsular Malaysia",
+        "swapCodes": { "1982": { "SELANGOR": [["N.17", "N.18"]] } },
         "years": [
           1958,
           1974,
@@ -65,6 +68,7 @@
       },
       "sabah": {
         "label": "Sabah",
+        "vintageFor": { "1994": 1984 },
         "years": [
           1966,
           1974,
@@ -76,6 +80,7 @@
       },
       "sarawak": {
         "label": "Sarawak",
+        "vintageFor": { "1987": 1977 },
         "years": [
           1968,
           1977,
@@ -95,7 +100,8 @@
     }
   },
   "rules": [
-    "For each election, use the most recent digitised delimitation published on or before the election year.",
+    "For each election, use the most recent digitised delimitation published on or before the election year, unless vintageFor names the one actually in force.",
+    "joinByName lists elections whose seat numbers differ from the layer; swapCodes lists pairs of numbers the layer has the other way round.",
     "For 1954/1955 state contests, the earliest digitised DUN layer is 1958; it is displayed only as an approximate geography reference and is not coloured with historical results.",
     "When a historical source-seat code does not match the selected boundary vintage, leave that polygon uncoloured and retain the source-seat result in the table.",
     "Never prorate or duplicate historical votes to create modern-boundary totals.",

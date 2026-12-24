@@ -1,5 +1,7 @@
 import unittest
 
+import build_boundaries
+
 from build_boundaries import (
     REGION_STATES,
     audit_join,
@@ -275,6 +277,40 @@ class DuplicateResultCodeTests(unittest.TestCase):
         features = [{"properties": {"code_dun": "N.01", "dun": "N.01 A", "state": "Perlis"}}]
         check = audit_join([{"code": "N. 01", "name": "A"}], features, "dun", 2018, "peninsular", "Perlis", vintage=2018)
         self.assertEqual(check["directCodeMatches"], 1)
+
+
+class JoinExceptionTests(unittest.TestCase):
+    @staticmethod
+    def feature(code, name):
+        return {"properties": {"code_parlimen": code, "parlimen": f"{code} {name}"}}
+
+    def test_a_vintage_override_replaces_the_newest_on_or_before_rule(self):
+        config = {"years": [1977, 1987], "vintageFor": {"1987": 1977}}
+        self.assertEqual(build_boundaries.select_vintage(config, 1987), (1977, False))
+        self.assertEqual(build_boundaries.select_vintage(config, 1991), (1987, False))
+
+    def test_a_renumbered_election_is_matched_by_name_not_number(self):
+        features = [self.feature("P.192", "Baram"), self.feature("P.165", "Mas Gading")]
+        rows = [{"code": "P.192", "name": "MAS GADING"}]
+        check = audit_join(rows, features, "parliament", 2004, "sarawak", name_only=True)
+        self.assertEqual((check["directCodeMatches"], check["documentedExactNameMatches"]), (0, 1))
+
+    def test_a_documented_swap_of_two_seat_numbers_is_undone(self):
+        features = [self.feature("P.17", "Semenyih"), self.feature("P.18", "Kajang")]
+        rows = [{"code": "P.17", "name": "KAJANG"}, {"code": "P.18", "name": "SEMENYIH"}]
+        check = audit_join(rows, features, "parliament", 1982, "peninsular", swap_codes=[["P.17", "P.18"]])
+        self.assertEqual((check["directCodeMatches"], check["nameConflicts"]), (2, []))
+
+    def test_a_conflicting_match_fails_the_threshold_check(self):
+        check = audit_join([{"code": "P.192", "name": "MAS GADING"}], [self.feature("P.192", "Baram")], "parliament", 2004, "sarawak", vintage=1996)
+        thresholds = build_boundaries.build_thresholds([check])
+        self.assertTrue(any("MAS GADING" in issue for issue in build_boundaries.threshold_issues([check], thresholds)))
+
+    def test_a_number_match_between_differently_named_seats_is_reported(self):
+        features = [self.feature("P.192", "Baram"), self.feature("P.193", "Kemasek")]
+        rows = [{"code": "P.192", "name": "MAS GADING"}, {"code": "P.193", "name": "KEMASIK"}]
+        check = audit_join(rows, features, "parliament", 2004, "sarawak")
+        self.assertEqual([c["code"] for c in check["nameConflicts"]], ["P.192"])
 
 
 class UnmatchedCategoryTests(unittest.TestCase):

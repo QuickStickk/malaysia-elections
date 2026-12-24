@@ -12,7 +12,7 @@ Election results belong to the constituency definitions used at that election.
 
 ## Current implementation
 
-- Predecessor-seat relationships exist only as coalition successor links used when comparing two elections (`data/successors.json`). Per-constituency predecessor lineage and delimitation crosswalks are **not** implemented; that is the work needed to fix the Sarawak parliamentary joins listed in `map-boundaries.md`.
+- Predecessor-seat relationships exist only as coalition successor links used when comparing two elections (`data/successors.json`). Per-constituency predecessor lineage and delimitation crosswalks are **not** implemented; elections whose seat numbers differ from the map are joined by name instead (see the catalogue exceptions in `map-boundaries.md`).
 - Federal and state maps use published historical boundary vintages. The 1955 Federal Legislative Council election uses an exact, unique seat-name join to its 1954 parliamentary boundary layer because its source codes predate the later P.xxx identifiers.
 - The 1959, 1964 and 1969 Peninsular DUN elections use exact, unique same-state seat-name joins where their legacy source codes do not match the boundary codes; unmatched names remain neutral.
 - The first direct Sarawak state election (1969–1970) is available in the shared selector from the preserved 1969 source CSV; its 1968 DUN boundary vintage is used, and all 48 seats join by exact name.
