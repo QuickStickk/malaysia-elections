@@ -13,8 +13,10 @@ import re
 import shutil
 import sys
 from pathlib import Path
-from typing import Any
+from typing import Any, Callable
 from io import StringIO
+
+from state_names import canonical_state
 
 ROOT = Path(__file__).resolve().parents[1]
 BUILD = ROOT / "data" / "build"
@@ -53,6 +55,7 @@ def write_json(path: Path, value: Any) -> None:
     path.write_text(
         json.dumps(value, ensure_ascii=False, indent=2) + "\n",
         encoding="utf-8",
+        newline="\n",   # the committed build is LF; Windows would otherwise rewrite every file
     )
 
 
@@ -143,21 +146,6 @@ def parse_count(value: Any) -> tuple[int | None, str]:
 def number(value: Any) -> int | float | None:
     """Numeric value of a cell, or None when blank or malformed (see parse_number)."""
     return parse_number(value)[0]
-
-
-def canonical_state(value: str) -> str:
-    state = re.sub(r"\s+", " ", str(value or "").strip().upper())
-    aliases = {
-        "JOHORE": "JOHOR",
-        "PENANG": "PULAU PINANG",
-        "PENANG (SETTLEMENT OF)": "PULAU PINANG",
-        "PULAU PINANG (SETTLEMENT OF)": "PULAU PINANG",
-        "TRENGGANU": "TERENGGANU",
-        "NEGRI SEMBILAN": "NEGERI SEMBILAN",
-        "MALACCA": "MELAKA",
-        "MALACCA (SETTLEMENT OF MALACCA)": "MELAKA",
-    }
-    return aliases.get(state, state)
 
 
 def group_party(value: str) -> str:
@@ -328,13 +316,11 @@ def _figure(
     return {"value": value, "status": status}
 
 
-def parse_csv_text(text: str, year: int, kind: str) -> list[dict[str, Any]]:
-    """Mirror the existing Atlas row shape while moving parsing to build time."""
-    reader = csv.DictReader(StringIO(text.lstrip("\ufeff")))
-    if not reader.fieldnames:
-        raise ValueError(f"{year} {kind}: CSV has no header row")
-    headers = [str(header or "").strip() for header in reader.fieldnames]
+COALITION_LABELS = {"BN", "ALLIANCE", "GPS", "GRS", "PH", "PN", "PR", "SABAH ALLIANCE"}
 
+
+def _find_columns(headers: list[str], year: int, kind: str) -> dict[str, str | None]:
+    """Locate each column, failing when a required one is missing."""
     is_state = kind == "state"
     code_header = find_header(
         headers,
@@ -386,7 +372,112 @@ def parse_csv_text(text: str, year: int, kind: str) -> list[dict[str, Any]]:
     unreturned_header = find_header(headers, BALLOT_HEADERS["unreturned"])
     rejected_header = find_header(headers, BALLOT_HEADERS["rejected"])
     declared_header = find_header(headers, ("NUMBER OF CANDIDATES",))
+    return {
+        "code": code_header,
+        "name": name_header,
+        "parent_code": parent_code_header,
+        "parent_name": parent_name_header,
+        "winner": winner_header,
+        "majority": majority_header,
+        "turnout": turnout_header,
+        "electorate": electorate_header,
+        "valid": valid_header,
+        "uncontested": uncontested_header,
+        "issued": issued_header,
+        "unreturned": unreturned_header,
+        "rejected": rejected_header,
+        "declared": declared_header,
+    }
 
+
+def _count_orphan_vote_cells(
+    raw: dict[str, str], candidate_headers: list[str], normalized_headers: dict[str, str]
+) -> int:
+    """Count vote figures that have no candidate name beside them.
+
+    Such a row's candidate list is incomplete, so a declared count cannot be tested.
+    """
+    orphan_vote_cells = 0
+    for candidate_header in candidate_headers:
+        if cell(raw, candidate_header):
+            continue
+        orphan_key = header_key(
+            re.sub(r" CANDIDATE(?: NAME)?$", "", candidate_header, flags=re.I)
+        )
+        orphan_vote = normalized_headers.get(orphan_key + " VOTE") or normalized_headers.get(
+            orphan_key + " CANDIDATE VOTE"
+        )
+        if cell(raw, orphan_vote):
+            orphan_vote_cells += 1
+    return orphan_vote_cells
+
+
+def _parse_candidates(
+    raw: dict[str, str],
+    headers: list[str],
+    candidate_headers: list[str],
+    normalized_headers: dict[str, str],
+    read_number: Callable[..., int | float | None],
+) -> list[dict[str, Any]]:
+    """Turn a row's per-party columns into candidate records."""
+    candidates: list[dict[str, Any]] = []
+    for candidate_header in candidate_headers:
+        candidate_name = cell(raw, candidate_header)
+        if not candidate_name:
+            continue
+        header_group = re.sub(
+            r" CANDIDATE(?: NAME)?$", "", candidate_header, flags=re.I
+        ).strip()
+        party_key = header_key(header_group)
+        vote_header = normalized_headers.get(party_key + " VOTE")
+        if vote_header is None:
+            vote_header = normalized_headers.get(party_key + " CANDIDATE VOTE")
+
+        party_header = find_header(headers, (header_group,))
+        source_party_label = cell(raw, party_header)
+        coalition: str | None = None
+        if re.match(r"^(INDEPENDENT|BEBAS)(?:\s*\(\d+\))?$", header_group, re.I):
+            party = "Independent"
+        elif source_party_label:
+            label = source_party_label.strip()
+            prefixed_coalition = re.match(
+                r"^(BN|ALLIANCE|GPS|GRS|PH|PN|PR)\s*-\s*(.+)$",
+                label,
+                re.I,
+            )
+            if prefixed_coalition:
+                coalition = prefixed_coalition.group(1).upper()
+                label = prefixed_coalition.group(2).strip()
+            elif header_group.upper() in COALITION_LABELS:
+                coalition = header_group.upper()
+            party = normalize_party_name(label)
+        elif header_group.upper() in COALITION_LABELS:
+            party = "Not recorded"
+            coalition = header_group.upper()
+        else:
+            party = normalize_party_name(header_group)
+
+        candidate = {
+            "name": candidate_name,
+            "party": party,
+            "votes": read_number(f"{candidate_name} votes", vote_header),
+        }
+        if coalition:
+            candidate["coalition"] = coalition
+        if source_party_label:
+            candidate["sourcePartyLabel"] = source_party_label
+        candidates.append(candidate)
+    return candidates
+
+
+def parse_csv_text(text: str, year: int, kind: str) -> list[dict[str, Any]]:
+    """Mirror the existing Atlas row shape while moving parsing to build time."""
+    reader = csv.DictReader(StringIO(text.lstrip("\ufeff")))
+    if not reader.fieldnames:
+        raise ValueError(f"{year} {kind}: CSV has no header row")
+    headers = [str(header or "").strip() for header in reader.fieldnames]
+
+    columns = _find_columns(headers, year, kind)
     candidate_headers = [
         header
         for header in headers
@@ -399,8 +490,7 @@ def parse_csv_text(text: str, year: int, kind: str) -> list[dict[str, Any]]:
     for row_index, raw in enumerate(reader, start=1):
         if not any(str(value or "").strip() for value in raw.values()):
             continue
-        winner = cell(raw, winner_header)
-        candidates: list[dict[str, Any]] = []
+        winner = cell(raw, columns["winner"])
         numeric_issues: list[dict[str, str]] = []
 
         def read_number(field: str, header: str | None, parser=parse_count) -> int | float | None:
@@ -411,89 +501,32 @@ def parse_csv_text(text: str, year: int, kind: str) -> list[dict[str, Any]]:
                 numeric_issues.append({"field": field, "sourceValue": text})
             return value
 
-        coalition_labels = {"BN", "ALLIANCE", "GPS", "GRS", "PH", "PN", "PR", "SABAH ALLIANCE"}
-        # A vote figure with no candidate name beside it means the candidate list
-        # for this seat is not complete, so a declared count cannot be tested.
-        orphan_vote_cells = 0
-        for candidate_header in candidate_headers:
-            if cell(raw, candidate_header):
-                continue
-            orphan_key = header_key(
-                re.sub(r" CANDIDATE(?: NAME)?$", "", candidate_header, flags=re.I)
-            )
-            orphan_vote = normalized_headers.get(orphan_key + " VOTE") or normalized_headers.get(
-                orphan_key + " CANDIDATE VOTE"
-            )
-            if cell(raw, orphan_vote):
-                orphan_vote_cells += 1
-        for candidate_header in candidate_headers:
-            candidate_name = cell(raw, candidate_header)
-            if not candidate_name:
-                continue
-            header_group = re.sub(
-                r" CANDIDATE(?: NAME)?$", "", candidate_header, flags=re.I
-            ).strip()
-            party_key = header_key(header_group)
-            vote_header = normalized_headers.get(party_key + " VOTE")
-            if vote_header is None:
-                vote_header = normalized_headers.get(party_key + " CANDIDATE VOTE")
-
-            party_header = find_header(headers, (header_group,))
-            source_party_label = cell(raw, party_header)
-            coalition: str | None = None
-            if re.match(r"^(INDEPENDENT|BEBAS)(?:\s*\(\d+\))?$", header_group, re.I):
-                party = "Independent"
-            elif source_party_label:
-                label = source_party_label.strip()
-                prefixed_coalition = re.match(
-                    r"^(BN|ALLIANCE|GPS|GRS|PH|PN|PR)\s*-\s*(.+)$",
-                    label,
-                    re.I,
-                )
-                if prefixed_coalition:
-                    coalition = prefixed_coalition.group(1).upper()
-                    label = prefixed_coalition.group(2).strip()
-                elif header_group.upper() in coalition_labels:
-                    coalition = header_group.upper()
-                party = normalize_party_name(label)
-            elif header_group.upper() in coalition_labels:
-                party = "Not recorded"
-                coalition = header_group.upper()
-            else:
-                party = normalize_party_name(header_group)
-
-            candidate = {
-                "name": candidate_name,
-                "party": party,
-                "votes": read_number(f"{candidate_name} votes", vote_header),
-            }
-            if coalition:
-                candidate["coalition"] = coalition
-            if source_party_label:
-                candidate["sourcePartyLabel"] = source_party_label
-            candidates.append(candidate)
+        orphan_vote_cells = _count_orphan_vote_cells(raw, candidate_headers, normalized_headers)
+        candidates = _parse_candidates(
+            raw, headers, candidate_headers, normalized_headers, read_number
+        )
 
         winner_candidate, winner_problem = match_winner_candidate(winner, candidates)
         if winner_candidate is None and not candidates:
             winner_problem = None  # nothing to attribute: no candidate records exist
 
-        source_code = cell(raw, code_header)
-        name = cell(raw, name_header) or source_code
-        uncontested_value = cell(raw, uncontested_header)
-        majority = read_number("winning majority", majority_header)
-        turnout = read_number("turnout", turnout_header, parse_number)
-        electorate = read_number("total electorate", electorate_header)
-        valid_votes = read_number("total valid votes", valid_header)
+        source_code = cell(raw, columns["code"])
+        name = cell(raw, columns["name"]) or source_code
+        uncontested_value = cell(raw, columns["uncontested"])
+        majority = read_number("winning majority", columns["majority"])
+        turnout = read_number("turnout", columns["turnout"], parse_number)
+        electorate = read_number("total electorate", columns["electorate"])
+        valid_votes = read_number("total valid votes", columns["valid"])
         ballot_figures = {
             field: _figure(raw, header, label, numeric_issues)
             for field, header, label in (
-                ("issued", issued_header, "total ballots issued"),
-                ("unreturned", unreturned_header, "total unreturned ballots"),
-                ("rejected", rejected_header, "total rejected votes"),
-                ("declaredCandidates", declared_header, "number of candidates"),
+                ("issued", columns["issued"], "total ballots issued"),
+                ("unreturned", columns["unreturned"], "total unreturned ballots"),
+                ("rejected", columns["rejected"], "total rejected votes"),
+                ("declaredCandidates", columns["declared"], "number of candidates"),
             )
         }
-        ballot_figures["validVotes"] = _figure(raw, valid_header, None, None)
+        ballot_figures["validVotes"] = _figure(raw, columns["valid"], None, None)
         row_out: dict[str, Any] = {
             "_position": row_index,
             "id": None,
@@ -502,8 +535,8 @@ def parse_csv_text(text: str, year: int, kind: str) -> list[dict[str, Any]]:
             "code": source_code or None,
             "name": name,
             "state": cell(raw, find_header(headers, ("STATE",))),
-            "parentCode": cell(raw, parent_code_header),
-            "parentName": cell(raw, parent_name_header),
+            "parentCode": cell(raw, columns["parent_code"]),
+            "parentName": cell(raw, columns["parent_name"]),
             "winner": winner,
             "group": group_party(winner),
             "winnerCandidate": winner_candidate["name"] if winner_candidate else "",
@@ -588,6 +621,197 @@ def _whole_non_negative(figure: dict[str, Any], minimum: int = 0) -> bool:
     return isinstance(value, int) and not isinstance(value, bool) and value >= minimum
 
 
+def _check_figures(row: dict[str, Any], code: str, record_issue: Callable[..., None]) -> None:
+    """Vote, turnout, electorate and candidate-record consistency for one row."""
+    votes = [candidate.get("votes") for candidate in row.get("candidates", [])]
+    valid_votes = row.get("validVotes")
+    if valid_votes is not None and votes and all(vote is not None for vote in votes):
+        total = sum(votes)
+        if total != valid_votes:
+            record_issue(
+                "candidate_votes_do_not_sum_to_valid_votes",
+                f"{code}: candidate sum {total}, source valid votes {valid_votes}",
+                candidateVotesTotal=total,
+                sourceValidVotes=valid_votes,
+                difference=total - valid_votes,
+            )
+
+    candidates = row.get("candidates", [])
+    known_votes = [vote for vote in votes if vote is not None]
+    if any(vote < 0 for vote in known_votes):
+        record_issue(
+            "negative_candidate_votes",
+            f"{code}: a candidate has a negative vote count",
+            lowestVotes=min(known_votes),
+        )
+    if not row.get("uncontested") and len(candidates) > 1 and len(known_votes) < len(votes):
+        record_issue(
+            "contested_candidate_votes_missing",
+            f"{code}: {len(votes) - len(known_votes)} of {len(votes)} candidate vote counts are missing",
+            missingCount=len(votes) - len(known_votes),
+            candidateCount=len(votes),
+        )
+    turnout = row.get("turnout")
+    if turnout is not None and not 0 <= turnout <= 100:
+        record_issue(
+            "turnout_out_of_range",
+            f"{code}: turnout {turnout} is outside 0-100",
+            turnout=turnout,
+        )
+    electorate = row.get("electorate")
+    if valid_votes is not None and electorate is not None and valid_votes > electorate:
+        record_issue(
+            "valid_votes_exceed_electorate",
+            f"{code}: valid votes {valid_votes} exceed electorate {electorate}",
+            validVotes=valid_votes,
+            electorate=electorate,
+        )
+    identities = [
+        (re.sub(r"\s+", " ", str(c.get("name") or "")).strip().upper(), str(c.get("party") or ""))
+        for c in candidates
+        if str(c.get("name") or "").strip()
+    ]
+    if len(set(identities)) != len(identities):
+        record_issue(
+            "duplicate_candidate_record",
+            f"{code}: the same candidate and party appears more than once",
+            candidateCount=len(identities),
+            distinctCount=len(set(identities)),
+        )
+    winner_name = re.sub(r"\s+", " ", str(row.get("winnerCandidate") or "")).strip().upper()
+    if winner_name and len(votes) > 1 and len(known_votes) == len(votes):
+        winners = [
+            c for c in candidates
+            if re.sub(r"\s+", " ", str(c.get("name") or "")).strip().upper() == winner_name
+        ]
+        if len(winners) == 1 and winners[0]["votes"] < max(known_votes):
+            record_issue(
+                "winner_is_not_top_vote_getter",
+                f"{code}: recorded winner has {winners[0]['votes']} votes but another candidate has {max(known_votes)}",
+                winnerVotes=winners[0]["votes"],
+                topVotes=max(known_votes),
+            )
+
+
+def _check_ballots(
+    ballot_figures: dict[str, Any] | None, code: str, name: str, record_issue: Callable[..., None]
+) -> str:
+    """issued - unreturned - rejected must equal valid votes. Returns the coverage outcome.
+
+    Blank, absent, malformed or invalid inputs make the row "not testable"; they are
+    never read as zero.
+    """
+    ballot_outcome = "columnsAbsent"
+    if ballot_figures is not None:
+        needed = [ballot_figures[key] for key, _ in BALLOT_FIELDS]
+        statuses = {figure["status"] for figure in needed}
+        invalid = [
+            (label, figure)
+            for (key, label), figure in zip(BALLOT_FIELDS, needed)
+            if figure["status"] == "ok" and not _whole_non_negative(figure)
+        ]
+        # Every invalid figure is reported, whether or not another field in the
+        # row is malformed (malformed cells are reported as malformed_numeric_value).
+        for label, figure in invalid:
+            record_issue(
+                "invalid_validation_figure",
+                f"{code or name}: {label} is {figure['value']!r}; ballot figures must be whole non-negative numbers",
+                field=label,
+                sourceValue=figure["value"],
+            )
+        if "malformed" in statuses:
+            ballot_outcome = "malformed"
+        elif invalid:
+            ballot_outcome = "invalidValue"
+        elif {ballot_figures[key]["status"] for key in ("issued", "unreturned", "rejected")} == {"absent"}:
+            ballot_outcome = "columnsAbsent"  # the source has no ballot columns at all
+        elif "absent" in statuses:
+            ballot_outcome = "someColumnsAbsent"
+        elif "empty" in statuses:
+            ballot_outcome = "blankCell"
+        else:
+            issued, unreturned, rejected, valid = (figure["value"] for figure in needed)
+            expected = issued - unreturned - rejected
+            if expected == valid:
+                ballot_outcome = "passed"
+            else:
+                ballot_outcome = "failed"
+                record_issue(
+                    "ballot_totals_do_not_reconcile",
+                    f"{code or name}: issued {issued} - unreturned {unreturned} - rejected {rejected} = {expected}, source valid votes {valid}",
+                    ballotsIssued=issued,
+                    unreturnedBallots=unreturned,
+                    rejectedVotes=rejected,
+                    sourceValidVotes=valid,
+                    calculatedValidVotes=expected,
+                    difference=valid - expected,
+                )
+    return ballot_outcome
+
+
+def _check_candidate_count(
+    ballot_figures: dict[str, Any] | None,
+    candidates: list[dict[str, Any]],
+    orphan_vote_cells: int,
+    code: str,
+    name: str,
+    record_issue: Callable[..., None],
+) -> str:
+    """Declared NUMBER OF CANDIDATES against the parsed records, only when those are complete."""
+    declared = ballot_figures["declaredCandidates"] if ballot_figures is not None else None
+    if declared is None or declared["status"] == "absent":
+        count_outcome = "columnAbsent"
+    elif declared["status"] == "malformed":
+        count_outcome = "malformed"  # already reported as malformed_numeric_value
+    elif declared["status"] == "empty":
+        count_outcome = "blankCell"
+    elif not _whole_non_negative(declared, minimum=1):
+        count_outcome = "invalidValue"
+        record_issue(
+            "invalid_validation_figure",
+            f"{code or name}: number of candidates is {declared['value']!r}; it must be a whole number of at least 1",
+            field="number of candidates",
+            sourceValue=declared["value"],
+        )
+    elif not candidates or orphan_vote_cells:
+        count_outcome = "incompleteCandidateRecords"
+    elif len(candidates) == declared["value"]:
+        count_outcome = "passed"
+    else:
+        count_outcome = "failed"
+        record_issue(
+            "candidate_count_mismatch",
+            f"{code or name}: source declares {declared['value']} candidates, {len(candidates)} parsed",
+            declaredCandidates=declared["value"],
+            parsedCandidates=len(candidates),
+            difference=len(candidates) - declared["value"],
+        )
+    return count_outcome
+
+
+def _check_majority(row: dict[str, Any], code: str, record_issue: Callable[..., None]) -> None:
+    """The recorded majority must be non-negative and agree with the candidate votes."""
+    votes = [candidate.get("votes") for candidate in row.get("candidates", [])]
+    majority = row.get("majority")
+    if majority is not None and majority < 0:
+        record_issue(
+            "negative_majority",
+            f"{code}: recorded majority {majority} is negative",
+            sourceMajority=majority,
+        )
+    if majority is not None and len(votes) >= 2 and all(vote is not None for vote in votes):
+        ordered = sorted(votes, reverse=True)
+        calculated = ordered[0] - ordered[1]
+        if calculated != majority:
+            record_issue(
+                "recorded_majority_differs_from_candidate_votes",
+                f"{code}: calculated {calculated}, source majority {majority}",
+                calculatedMajority=calculated,
+                sourceMajority=majority,
+                difference=majority - calculated,
+            )
+
+
 def audit_rows(
     rows: list[dict[str, Any]],
     source: str,
@@ -659,176 +883,14 @@ def audit_rows(
                 candidateCount=len(row.get("candidates", [])),
             )
 
-        votes = [candidate.get("votes") for candidate in row.get("candidates", [])]
-        valid_votes = row.get("validVotes")
-        if valid_votes is not None and votes and all(vote is not None for vote in votes):
-            total = sum(votes)
-            if total != valid_votes:
-                record_issue(
-                    "candidate_votes_do_not_sum_to_valid_votes",
-                    f"{code}: candidate sum {total}, source valid votes {valid_votes}",
-                    candidateVotesTotal=total,
-                    sourceValidVotes=valid_votes,
-                    difference=total - valid_votes,
-                )
-
-        candidates = row.get("candidates", [])
-        known_votes = [vote for vote in votes if vote is not None]
-        if any(vote < 0 for vote in known_votes):
-            record_issue(
-                "negative_candidate_votes",
-                f"{code}: a candidate has a negative vote count",
-                lowestVotes=min(known_votes),
-            )
-        if not row.get("uncontested") and len(candidates) > 1 and len(known_votes) < len(votes):
-            record_issue(
-                "contested_candidate_votes_missing",
-                f"{code}: {len(votes) - len(known_votes)} of {len(votes)} candidate vote counts are missing",
-                missingCount=len(votes) - len(known_votes),
-                candidateCount=len(votes),
-            )
-        turnout = row.get("turnout")
-        if turnout is not None and not 0 <= turnout <= 100:
-            record_issue(
-                "turnout_out_of_range",
-                f"{code}: turnout {turnout} is outside 0-100",
-                turnout=turnout,
-            )
-        electorate = row.get("electorate")
-        if valid_votes is not None and electorate is not None and valid_votes > electorate:
-            record_issue(
-                "valid_votes_exceed_electorate",
-                f"{code}: valid votes {valid_votes} exceed electorate {electorate}",
-                validVotes=valid_votes,
-                electorate=electorate,
-            )
-        identities = [
-            (re.sub(r"\s+", " ", str(c.get("name") or "")).strip().upper(), str(c.get("party") or ""))
-            for c in candidates
-            if str(c.get("name") or "").strip()
-        ]
-        if len(set(identities)) != len(identities):
-            record_issue(
-                "duplicate_candidate_record",
-                f"{code}: the same candidate and party appears more than once",
-                candidateCount=len(identities),
-                distinctCount=len(set(identities)),
-            )
-        winner_name = re.sub(r"\s+", " ", str(row.get("winnerCandidate") or "")).strip().upper()
-        if winner_name and len(votes) > 1 and len(known_votes) == len(votes):
-            winners = [
-                c for c in candidates
-                if re.sub(r"\s+", " ", str(c.get("name") or "")).strip().upper() == winner_name
-            ]
-            if len(winners) == 1 and winners[0]["votes"] < max(known_votes):
-                record_issue(
-                    "winner_is_not_top_vote_getter",
-                    f"{code}: recorded winner has {winners[0]['votes']} votes but another candidate has {max(known_votes)}",
-                    winnerVotes=winners[0]["votes"],
-                    topVotes=max(known_votes),
-                )
-
-        # Ballot reconciliation: issued - unreturned - rejected must equal valid
-        # votes. Blank, absent, malformed or invalid inputs make the row "not
-        # testable"; they are never read as zero.
-        ballot_outcome = "columnsAbsent"
-        if ballot_figures is not None:
-            needed = [ballot_figures[key] for key, _ in BALLOT_FIELDS]
-            statuses = {figure["status"] for figure in needed}
-            invalid = [
-                (label, figure)
-                for (key, label), figure in zip(BALLOT_FIELDS, needed)
-                if figure["status"] == "ok" and not _whole_non_negative(figure)
-            ]
-            # Every invalid figure is reported, whether or not another field in the
-            # row is malformed (malformed cells are reported as malformed_numeric_value).
-            for label, figure in invalid:
-                record_issue(
-                    "invalid_validation_figure",
-                    f"{code or name}: {label} is {figure['value']!r}; ballot figures must be whole non-negative numbers",
-                    field=label,
-                    sourceValue=figure["value"],
-                )
-            if "malformed" in statuses:
-                ballot_outcome = "malformed"
-            elif invalid:
-                ballot_outcome = "invalidValue"
-            elif {ballot_figures[key]["status"] for key in ("issued", "unreturned", "rejected")} == {"absent"}:
-                ballot_outcome = "columnsAbsent"  # the source has no ballot columns at all
-            elif "absent" in statuses:
-                ballot_outcome = "someColumnsAbsent"
-            elif "empty" in statuses:
-                ballot_outcome = "blankCell"
-            else:
-                issued, unreturned, rejected, valid = (figure["value"] for figure in needed)
-                expected = issued - unreturned - rejected
-                if expected == valid:
-                    ballot_outcome = "passed"
-                else:
-                    ballot_outcome = "failed"
-                    record_issue(
-                        "ballot_totals_do_not_reconcile",
-                        f"{code or name}: issued {issued} - unreturned {unreturned} - rejected {rejected} = {expected}, source valid votes {valid}",
-                        ballotsIssued=issued,
-                        unreturnedBallots=unreturned,
-                        rejectedVotes=rejected,
-                        sourceValidVotes=valid,
-                        calculatedValidVotes=expected,
-                        difference=valid - expected,
-                    )
+        _check_figures(row, code, record_issue)
+        ballot_outcome = _check_ballots(ballot_figures, code, name, record_issue)
         _count(coverage, "ballotReconciliation", source, ballot_outcome)
-
-        # Candidate count: the declared NUMBER OF CANDIDATES against the parsed
-        # candidate records, only when those records are demonstrably complete.
-        declared = ballot_figures["declaredCandidates"] if ballot_figures is not None else None
-        if declared is None or declared["status"] == "absent":
-            count_outcome = "columnAbsent"
-        elif declared["status"] == "malformed":
-            count_outcome = "malformed"  # already reported as malformed_numeric_value
-        elif declared["status"] == "empty":
-            count_outcome = "blankCell"
-        elif not _whole_non_negative(declared, minimum=1):
-            count_outcome = "invalidValue"
-            record_issue(
-                "invalid_validation_figure",
-                f"{code or name}: number of candidates is {declared['value']!r}; it must be a whole number of at least 1",
-                field="number of candidates",
-                sourceValue=declared["value"],
-            )
-        elif not candidates or orphan_vote_cells:
-            count_outcome = "incompleteCandidateRecords"
-        elif len(candidates) == declared["value"]:
-            count_outcome = "passed"
-        else:
-            count_outcome = "failed"
-            record_issue(
-                "candidate_count_mismatch",
-                f"{code or name}: source declares {declared['value']} candidates, {len(candidates)} parsed",
-                declaredCandidates=declared["value"],
-                parsedCandidates=len(candidates),
-                difference=len(candidates) - declared["value"],
-            )
+        count_outcome = _check_candidate_count(
+            ballot_figures, row.get("candidates", []), orphan_vote_cells, code, name, record_issue
+        )
         _count(coverage, "candidateCount", source, count_outcome)
-
-        majority = row.get("majority")
-        if majority is not None and majority < 0:
-            record_issue(
-                "negative_majority",
-                f"{code}: recorded majority {majority} is negative",
-                sourceMajority=majority,
-            )
-        if majority is not None and len(votes) >= 2 and all(vote is not None for vote in votes):
-            ordered = sorted(votes, reverse=True)
-            calculated = ordered[0] - ordered[1]
-            if calculated != majority:
-                record_issue(
-                    "recorded_majority_differs_from_candidate_votes",
-                    f"{code}: calculated {calculated}, source majority {majority}",
-                    calculatedMajority=calculated,
-                    sourceMajority=majority,
-                    difference=majority - calculated,
-                )
-
+        _check_majority(row, code, record_issue)
 
 
 def _correction_row(rows: list[dict[str, Any]], selector: dict[str, Any], label: str) -> dict[str, Any]:
@@ -996,7 +1058,6 @@ def apply_source_corrections(
     return applied
 
 
-
 def warning_baseline_issues(
     warnings: dict[str, dict[str, Any]], baseline: dict[str, Any]
 ) -> list[str]:
@@ -1104,11 +1165,7 @@ def state_trend_entry(year: int, label: str, rows: list[dict[str, Any]]) -> dict
     }
 
 
-def build(update_baseline: bool = False) -> dict[str, Any]:
-    warnings: dict[str, dict[str, Any]] = {}
-    coverage = new_coverage()
-    federal_catalogue = read_json(ROOT / "data" / "federal" / "elections.json")
-    state_manifest = read_json(ROOT / "data" / "states" / "manifest.json")
+def _load_corrections() -> list[dict[str, Any]]:
     correction_document = read_json(ROOT / "data" / "source-corrections.json")
     if correction_document.get("schemaVersion") != 1 or not isinstance(correction_document.get("corrections"), list):
         raise ValueError("data/source-corrections.json has an unsupported schema or missing corrections list")
@@ -1116,26 +1173,18 @@ def build(update_baseline: bool = False) -> dict[str, Any]:
     correction_ids = [str(item.get("id", "")).strip() for item in correction_specs]
     if not all(correction_ids) or len(set(correction_ids)) != len(correction_ids):
         raise ValueError("Source correction ids must be non-empty and unique")
+    return correction_specs
+
+
+def _build_federal(
+    correction_specs: list[dict[str, Any]],
+    warnings: dict[str, dict[str, Any]],
+    coverage: dict[str, Any],
+    summary: dict[str, Any],
+) -> list[dict[str, Any]]:
+    """Write one file per federal election plus national trends; return applied corrections."""
+    federal_catalogue = read_json(ROOT / "data" / "federal" / "elections.json")
     applied_corrections: list[dict[str, Any]] = []
-
-    # Remove stale files if a dataset has been retired from a manifest.
-    if BUILD.exists():
-        shutil.rmtree(BUILD)
-
-    summary: dict[str, Any] = {
-        "schemaVersion": 1,
-        "generatedBy": "scripts/build_data.py",
-        "federal": {"datasets": 0, "rows": 0, "candidateEntries": 0},
-        "states": {"datasets": 0, "rows": 0, "candidateEntries": 0, "byState": {}},
-        "warnings": warnings,
-        "validationCoverage": coverage,
-        "scopeNote": (
-            "Build-time structural and arithmetic checks only. Source imports are not "
-            "independent verification against SPR gazetted returns."
-        ),
-    }
-
-    # Federal source files become one canonical JSON file per election.
     national_trends: list[dict[str, Any]] = []
     for election in federal_catalogue:
         year = int(election["year"])
@@ -1182,8 +1231,18 @@ def build(update_baseline: bool = False) -> dict[str, Any]:
             "elections": national_trends,
         },
     )
+    return applied_corrections
 
-    # Configured state and historical-jurisdiction datasets use the same build output, regardless of source format.
+
+def _build_states(
+    correction_specs: list[dict[str, Any]],
+    warnings: dict[str, dict[str, Any]],
+    coverage: dict[str, Any],
+    summary: dict[str, Any],
+) -> list[dict[str, Any]]:
+    """Write every state dataset plus per-state trends; return applied corrections."""
+    state_manifest = read_json(ROOT / "data" / "states" / "manifest.json")
+    applied_corrections: list[dict[str, Any]] = []
     for state in state_manifest:
         state_name = state["name"]
         state_slug = state["slug"]
@@ -1261,15 +1320,10 @@ def build(update_baseline: bool = False) -> dict[str, Any]:
                     "elections": sorted(state_trends, key=lambda entry: entry["year"]),
                 },
             )
+    return applied_corrections
 
-    applied_ids = {item["id"] for item in applied_corrections}
-    missing_corrections = sorted(set(correction_ids) - applied_ids)
-    if missing_corrections:
-        raise ValueError(
-            "Source corrections were not applied to exactly one configured dataset: "
-            + ", ".join(missing_corrections)
-        )
 
+def _audit_summary(warnings: dict[str, dict[str, Any]]) -> dict[str, Any]:
     all_issues = [
         issue
         for warning in warnings.values()
@@ -1279,13 +1333,7 @@ def build(update_baseline: bool = False) -> dict[str, Any]:
         (issue.get("source"), issue.get("code"), issue.get("name"))
         for issue in all_issues
     }
-    summary["sourceCorrections"] = {
-        "file": "data/source-corrections.json",
-        "appliedCount": len(applied_corrections),
-        "applied": applied_corrections,
-        "rawSourceFilesModified": False,
-    }
-    summary["audit"] = {
+    return {
         "issueCount": len(all_issues),
         "rowsWithFlags": len(flagged_rows),
         "flagCounts": {
@@ -1293,6 +1341,11 @@ def build(update_baseline: bool = False) -> dict[str, Any]:
         },
     }
 
+
+def _check_baseline(
+    warnings: dict[str, dict[str, Any]], update_baseline: bool
+) -> tuple[dict[str, Any], list[str]]:
+    """Compare this run with data/known-warnings.json; return the report entry and failures."""
     baseline_path = ROOT / "data" / "known-warnings.json"
     baseline = read_json(baseline_path)
     if update_baseline:
@@ -1305,8 +1358,8 @@ def build(update_baseline: bool = False) -> dict[str, Any]:
         write_json(baseline_path, baseline)
         print(f"Updated {baseline_path.relative_to(ROOT)} from the current audit results.")
     issues = warning_baseline_issues(warnings, baseline)
-    summary["warningBaseline"] = {
-        "file": str(baseline_path.relative_to(ROOT)),
+    report = {
+        "file": baseline_path.relative_to(ROOT).as_posix(),
         "status": "failed" if issues else "passed",
         "warningLimits": baseline.get("warningLimits", {}),
         "fingerprintCategories": len(baseline.get("warningFingerprints", {}))
@@ -1315,6 +1368,50 @@ def build(update_baseline: bool = False) -> dict[str, Any]:
             len(values) for values in baseline.get("warningFingerprints", {}).values()
         ) if isinstance(baseline.get("warningFingerprints"), dict) else 0,
     }
+    return report, issues
+
+
+def build(update_baseline: bool = False) -> dict[str, Any]:
+    warnings: dict[str, dict[str, Any]] = {}
+    coverage = new_coverage()
+    correction_specs = _load_corrections()
+    correction_ids = [str(item.get("id", "")).strip() for item in correction_specs]
+    # Remove stale files if a dataset has been retired from a manifest.
+    if BUILD.exists():
+        shutil.rmtree(BUILD)
+
+    summary: dict[str, Any] = {
+        "schemaVersion": 1,
+        "generatedBy": "scripts/build_data.py",
+        "federal": {"datasets": 0, "rows": 0, "candidateEntries": 0},
+        "states": {"datasets": 0, "rows": 0, "candidateEntries": 0, "byState": {}},
+        "warnings": warnings,
+        "validationCoverage": coverage,
+        "scopeNote": (
+            "Build-time structural and arithmetic checks only. Source imports are not "
+            "independent verification against SPR gazetted returns."
+        ),
+    }
+
+    applied_corrections = _build_federal(correction_specs, warnings, coverage, summary)
+    applied_corrections += _build_states(correction_specs, warnings, coverage, summary)
+
+    applied_ids = {item["id"] for item in applied_corrections}
+    missing_corrections = sorted(set(correction_ids) - applied_ids)
+    if missing_corrections:
+        raise ValueError(
+            "Source corrections were not applied to exactly one configured dataset: "
+            + ", ".join(missing_corrections)
+        )
+
+    summary["sourceCorrections"] = {
+        "file": "data/source-corrections.json",
+        "appliedCount": len(applied_corrections),
+        "applied": applied_corrections,
+        "rawSourceFilesModified": False,
+    }
+    summary["audit"] = _audit_summary(warnings)
+    summary["warningBaseline"], issues = _check_baseline(warnings, update_baseline)
     write_json(BUILD / "validation-report.json", summary)
     if issues:
         raise ValueError("Warning baseline failed: " + "; ".join(issues))

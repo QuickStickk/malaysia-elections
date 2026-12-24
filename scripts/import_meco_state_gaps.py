@@ -185,7 +185,7 @@ def build() -> None:
 
     for state, document in documents.items():
         path = HISTORY / f"meco-{slugs[state]}.json"
-        path.write_text(json.dumps(document, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
+        path.write_text(json.dumps(document, indent=2, ensure_ascii=False) + "\n", encoding="utf-8", newline="\n")
         print(f"wrote {path.relative_to(ROOT)}")
 
 

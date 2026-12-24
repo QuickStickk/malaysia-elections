@@ -22,6 +22,8 @@ from collections import Counter
 from pathlib import Path
 from typing import Any
 
+from state_names import canonical_state
+
 ROOT = Path(__file__).resolve().parents[1]
 BOUNDARIES = ROOT / "data" / "boundaries"
 ASSETS = BOUNDARIES / "assets"
@@ -52,30 +54,7 @@ def read_json(path: Path) -> Any:
 
 def write_json(path: Path, value: Any) -> None:
     path.parent.mkdir(parents=True, exist_ok=True)
-    path.write_text(json.dumps(value, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
-
-
-def canonical_state(value: Any) -> str:
-    state = re.sub(r"\s+", " ", str(value or "").strip().upper())
-    aliases = {
-        "JOHORE": "JOHOR",
-        "PENANG": "PULAU PINANG",
-        "PENANG (SETTLEMENT OF)": "PULAU PINANG",
-        "PULAU PINANG (SETTLEMENT OF)": "PULAU PINANG",
-        "TRENGGANU": "TERENGGANU",
-        "NEGRI SEMBILAN": "NEGERI SEMBILAN",
-        "MALACCA": "MELAKA",
-        "MALACCA (SETTLEMENT OF MALACCA)": "MELAKA",
-        "MALACCA (SETTLEMENT OF)": "MELAKA",
-        "TRENGGANU (STATE OF)": "TERENGGANU",
-    }
-    if state in aliases:
-        return aliases[state]
-    # "WILAYAH PERSEKUTUAN KUALA LUMPUR", "W.P. KUALA LUMPUR", "WP LABUAN" -> "KUALA LUMPUR", "LABUAN"
-    territory = re.fullmatch(r"(?:WILAYAH PERSEKUTUAN|W\.?\s?P\.?)\s+(.+)", state)
-    if territory:
-        return territory.group(1).strip()
-    return state
+    path.write_text(json.dumps(value, ensure_ascii=False, indent=2) + "\n", encoding="utf-8", newline="\n")
 
 
 def normalize_code(value: Any) -> str:
@@ -316,7 +295,7 @@ def load_local(task: tuple[str, int, str, str], filename: str) -> dict[str, Any]
     topology = json.loads(raw.decode("utf-8"))
     object_name, features = validate_topology(topology, kind, filename)
     return {
-        "key": filename, "url": str(path.relative_to(ROOT)), "raw": raw, "topology": topology,
+        "key": filename, "url": path.relative_to(ROOT).as_posix(), "raw": raw, "topology": topology,
         "object": object_name, "features": features, "sha256": hashlib.sha256(raw).hexdigest(),
         "bytes": len(raw), "featureCount": len(features),
         "codeField": "code_parlimen" if kind == "parliament" else "code_dun",

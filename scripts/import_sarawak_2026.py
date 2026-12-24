@@ -100,7 +100,7 @@ def main() -> None:
         "sourceMethod": "scripts/import_sarawak_2026.py from data/states/source/2026-sarawak-meco-*.csv",
         "elections": {"2026": rows},
     }
-    OUT.write_text(json.dumps(document, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
+    OUT.write_text(json.dumps(document, indent=2, ensure_ascii=False) + "\n", encoding="utf-8", newline="\n")
     print(f"Wrote {OUT.relative_to(ROOT)}: {len(rows)} seats, {len(contested)} contested, "
           f"{sum(len(r['candidates']) for r in contested)} contested candidates, "
           f"{sum(r['validVotes'] for r in contested)} valid votes")

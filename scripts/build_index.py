@@ -59,7 +59,7 @@ def main() -> None:
 
     out = BUILD / "index.json"
     out.write_text(json.dumps({"schemaVersion": 1, "federal": federal, "states": states},
-                              ensure_ascii=False, separators=(",", ":")) + "\n", encoding="utf-8")
+                              ensure_ascii=False, separators=(",", ":")) + "\n", encoding="utf-8", newline="\n")
     print(f"Wrote {out.relative_to(ROOT)}: {len(federal)} federal, {len(states)} states")
 
 
