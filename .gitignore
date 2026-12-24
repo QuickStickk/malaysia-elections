@@ -6,3 +6,5 @@ _site/
 node_modules/
 __pycache__/
 *.pyc
+# Local knowledge graph (rebuild with /graphify)
+graphify-out/
